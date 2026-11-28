@@ -171,3 +171,4 @@ materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/numero-de-vagas-no-
 pixabay-video:277042
 pixabay:7048170
 commons:2501217
+pixabay-video:274929
