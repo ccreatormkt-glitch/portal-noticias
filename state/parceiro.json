@@ -2049,6 +2049,19 @@
    "categoria": "cg",
    "editoria": "CULTURA",
    "story": "18239811382323010"
+  },
+  "18046441178836654": {
+   "ts": 1795892069.471478,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Conta de luz continua sem taxa extra em dezembro, diz Aneel"
+  },
+  "18151848805565130": {
+   "ts": 1795892256.7774343,
+   "status": "publicado",
+   "nota": "18125179015979127",
+   "categoria": "jp",
+   "editoria": "CIDADE",
+   "story": "18200027590403022"
   }
  },
  "tentativas": {
@@ -2139,10 +2152,9 @@
   "18002757308826703": 1,
   "18141975076626814": 1,
   "18128756239916116": 1,
-  "18123435880968590": 2,
-  "18151848805565130": 1
+  "18123435880968590": 2
  },
  "refazer": {},
- "aguardando": 1795891555.2204516,
- "ultimo_tipo": "video"
+ "aguardando": 1795892322.3808901,
+ "ultimo_tipo": "imagem"
 }
