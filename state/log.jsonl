@@ -816,3 +816,5 @@
 {"ts": "2026-11-28T23:23:30", "event": "pulado", "headline": "Terremoto de magnitude 5 atinge Los Angeles, nos Estados Unidos", "source": "", "ig_id": "", "note": "mesmo fato já postado: Estudante cearense ganha bolsa integral em pesquisa vinculad"}
 {"ts": "2026-11-28T23:31:27", "event": "gerado", "headline": "Ministério da Saúde mobiliza 11 estados contra o Aedes aegypti neste sábado", "source": "Portal CZN, Agência Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-11-28T23:32:49", "event": "published", "headline": "Ministério da Saúde mobiliza 11 estados contra o Aedes aegypti neste sábado", "source": "Portal CZN, Agência Brasil", "ig_id": "17968362705212470", "note": ""}
+{"ts": "2026-11-28T23:57:42", "event": "gerado", "headline": "Gadi Eisenkot assume governo em revezamento proposto por Netanyahu em Israel", "source": "BBC News Brasil, O GLOBO", "ig_id": "", "note": ""}
+{"ts": "2026-11-28T23:59:24", "event": "published", "headline": "Gadi Eisenkot assume governo em revezamento proposto por Netanyahu em Israel", "source": "BBC News Brasil, O GLOBO", "ig_id": "18110600477322487", "note": ""}
