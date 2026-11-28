@@ -806,3 +806,6 @@
 {"ts": "2026-11-28T21:25:15", "event": "falha_publicacao", "headline": "Paraíba tem redução de 23% na oferta de graduação em cinco anos", "source": "Jornal da Paraíba, G1 e +5", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-11-28T21:34:06", "event": "gerado", "headline": "Faculdades da Paraíba reduzem oferta de vagas em 23% desde 2020", "source": "Jornal da Paraíba, G1 e +6", "ig_id": "", "note": ""}
 {"ts": "2026-11-28T21:34:06", "event": "falha_publicacao", "headline": "Paraíba tem redução de 23% na oferta de graduação em cinco anos", "source": "Jornal da Paraíba, G1 e +5", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-11-28T21:39:39", "event": "gerado", "headline": "Paraíba perde 23% das vagas de graduação em cinco anos", "source": "G1, Jornal da Paraíba e +6", "ig_id": "", "note": ""}
+{"ts": "2026-11-28T21:40:27", "event": "published", "headline": "Paraíba tem redução de 23% na oferta de graduação em cinco anos", "source": "Jornal da Paraíba, G1 e +5", "ig_id": "18106450079552260", "note": ""}
+{"ts": "2026-11-28T21:41:45", "event": "story", "headline": "Paraíba perde 23% das vagas de graduação em cinco anos", "source": "", "ig_id": "18128589326013979", "note": ""}
