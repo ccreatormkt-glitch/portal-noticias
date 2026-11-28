@@ -2092,6 +2092,19 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "17979972759175125"
+  },
+  "18103936919411034": {
+   "ts": 1795906084.7923615,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Fala de Lula sobre saúde de FHC gera críticas da Fundação FH"
+  },
+  "18121126511078476": {
+   "ts": 1795906312.0026658,
+   "status": "publicado",
+   "nota": "18405479431202380",
+   "categoria": "cg",
+   "editoria": "POLÍTICA",
+   "story": "18090692183305796"
   }
  },
  "tentativas": {
@@ -2186,6 +2199,6 @@
   "17916941307501914": 1
  },
  "refazer": {},
- "aguardando": 1795905723.0994575,
- "ultimo_tipo": "imagem"
+ "aguardando": 1795906394.722474,
+ "ultimo_tipo": "video"
 }
