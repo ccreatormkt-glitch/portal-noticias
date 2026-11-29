@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17930653665440247": {
-   "ts": 1795277951.4153543,
-   "status": "publicado",
-   "nota": "17884978485629611"
-  },
-  "18112459814191084": {
-   "ts": 1795280533.1251023,
-   "status": "publicado",
-   "nota": "17916312579560782"
-  },
   "18119862491098322": {
    "ts": 1795283242.6662734,
    "status": "publicado",
@@ -2140,6 +2130,19 @@
    "ts": 1795922021.0687547,
    "status": "pulado",
    "nota": "possível collab/publi (\"publicidade\" na legenda)"
+  },
+  "17966478936210139": {
+   "ts": 1795924438.0617232,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de uma pizzaria, não constituindo uma notícia de interesse público ou fato jornalístico."
+  },
+  "17885364744652099": {
+   "ts": 1795924839.1026442,
+   "status": "publicado",
+   "nota": "18022066937978167",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18132622192906103"
   }
  },
  "tentativas": {
@@ -2230,9 +2233,13 @@
   "18002757308826703": 1,
   "18141975076626814": 1,
   "18128756239916116": 1,
-  "18123435880968590": 2
+  "18123435880968590": 2,
+  "18079872194737037": 1,
+  "17958373500274541": 1,
+  "17999756529052469": 1,
+  "17894487873456561": 1
  },
  "refazer": {},
- "aguardando": 1795923380.4198487,
+ "aguardando": 1795924882.1132398,
  "ultimo_tipo": "video"
 }
