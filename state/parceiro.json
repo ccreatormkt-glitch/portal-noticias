@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18087022967527905": {
-   "ts": 1795298679.0206494,
-   "status": "pulado",
-   "nota": "IA: O conteúdo é uma peça publicitária de uma loja de informática, não uma notícia."
-  },
   "18418097470091235": {
    "ts": 1795298722.613568,
    "status": "pulado",
@@ -2151,6 +2146,14 @@
    "ts": 1795938295.0652552,
    "status": "erro",
    "nota": "ERROR: [Instagram] DgQ_jUIByPQ: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "18078520145773141": {
+   "ts": 1795941872.555903,
+   "status": "publicado",
+   "nota": "18134536288770985",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18103173185453420"
   }
  },
  "tentativas": {
@@ -2242,7 +2245,6 @@
   "18141975076626814": 1,
   "18128756239916116": 1,
   "18123435880968590": 2,
-  "18078520145773141": 2,
   "18400228030160870": 1,
   "18608113177068955": 1,
   "18114243062180682": 1,
@@ -2262,6 +2264,6 @@
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1795941221.4786985,
+ "aguardando": 1795941946.7698674,
  "ultimo_tipo": "video"
 }
