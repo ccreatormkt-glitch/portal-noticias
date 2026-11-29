@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "17957131449312245": {
-   "ts": 1795372338.6201649,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Suspeitos executam homem de 41 anos a tiros no bairro Tibiri"
-  },
-  "18097256120507235": {
-   "ts": 1795375687.8742557,
-   "status": "publicado",
-   "nota": "17888385744691502",
-   "categoria": "jp",
-   "story": "18037861688670071"
-  },
   "18101118284420663": {
    "ts": 1795379823.5104306,
    "status": "pulado",
@@ -2179,6 +2167,19 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18459028909192144"
+  },
+  "18131187406859273": {
+   "ts": 1795995281.5897188,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Unifacisa homenageia governador Lucas Ribeiro em Campina Gra"
+  },
+  "18095105357228510": {
+   "ts": 1795995520.4575517,
+   "status": "publicado",
+   "nota": "17991070920120451",
+   "categoria": "pb",
+   "editoria": "CULTURA",
+   "story": "17956187211353799"
   }
  },
  "tentativas": {
@@ -2275,14 +2276,12 @@
   "18041443922852283": 1,
   "18003906284816807": 1,
   "17875756965695341": 2,
-  "18131187406859273": 1,
-  "18128556589944882": 1,
-  "18095105357228510": 1,
+  "18128556589944882": 2,
   "17920267359471007": 1,
   "17907753762656003": 1,
   "17894966604458281": 1
  },
  "refazer": {},
- "aguardando": 0,
- "ultimo_tipo": "video"
+ "aguardando": 1795995557.0448236,
+ "ultimo_tipo": "imagem"
 }
