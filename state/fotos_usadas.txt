@@ -174,3 +174,4 @@ commons:2501217
 pixabay-video:274929
 materia:https://www.portaldolitoralpb.com.br/wp-content/uploads/2025/09/ipc.jpg
 pixabay:6778953
+materia:https://patosonline.com/images/noticias/282515/a1da7eda5e0e06763df33a0bd42ba7d8.webp
