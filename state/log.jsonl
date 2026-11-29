@@ -907,3 +907,6 @@
 {"ts": "2026-11-29T19:22:35", "event": "published", "headline": "Fachin nega papel do STF na sugestão de novos ministros ao governo", "source": "Poder Paraíba, MaisPB e +2", "ig_id": "18140327221636221", "note": ""}
 {"ts": "2026-11-29T19:51:13", "event": "gerado", "headline": "Inmet coloca 137 municípios da Paraíba em alerta por tempo seco", "source": "83 Agora, G1 e +7", "ig_id": "", "note": ""}
 {"ts": "2026-11-29T19:51:13", "event": "falha_publicacao", "headline": "Inmet coloca 137 municípios da Paraíba em alerta por tempo seco", "source": "83 Agora, G1 e +7", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-11-29T19:59:23", "event": "gerado", "headline": "Inmet coloca 137 cidades da Paraíba em aviso amarelo por tempo seco", "source": "G1, 83 Agora e +7", "ig_id": "", "note": ""}
+{"ts": "2026-11-29T20:00:54", "event": "published", "headline": "Inmet coloca 137 municípios da Paraíba em alerta por tempo seco", "source": "83 Agora, G1 e +7", "ig_id": "18103066673416836", "note": ""}
+{"ts": "2026-11-29T20:01:37", "event": "story", "headline": "Inmet coloca 137 cidades da Paraíba em aviso amarelo por tempo seco", "source": "", "ig_id": "18499326331109321", "note": ""}
