@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18418097470091235": {
-   "ts": 1795298722.613568,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Colisão entre moto e caminhão-pipa resulta na morte de jovem"
-  },
-  "18495777400109550": {
-   "ts": 1795298752.582675,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Briga entre condutores termina com motociclista baleado em C"
-  },
   "18040496300894047": {
    "ts": 1795298806.713725,
    "status": "pulado",
@@ -2154,6 +2144,18 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18103173185453420"
+  },
+  "18400228030160870": {
+   "ts": 1795945934.1526897,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
+  },
+  "18608113177068955": {
+   "ts": 1795946130.755252,
+   "status": "publicado",
+   "nota": "18111065177260709",
+   "categoria": "brasil",
+   "editoria": "POLÍCIA"
   }
  },
  "tentativas": {
@@ -2245,8 +2247,6 @@
   "18141975076626814": 1,
   "18128756239916116": 1,
   "18123435880968590": 2,
-  "18400228030160870": 1,
-  "18608113177068955": 1,
   "18114243062180682": 1,
   "18122398484100381": 1,
   "18122214074002442": 1,
@@ -2264,6 +2264,6 @@
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1795944412.361758,
+ "aguardando": 1795946131.355414,
  "ultimo_tipo": "video"
 }
