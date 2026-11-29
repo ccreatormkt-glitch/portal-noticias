@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18134576138484680": {
-   "ts": 1795359545.5606647,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Governo Lula prepara repasse de cargos na Caixa para o grupo"
-  },
-  "18404076487164155": {
-   "ts": 1795359648.4459968,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Flamengo joga por empate contra Palmeiras para selar título "
-  },
-  "18129483100914017": {
-   "ts": 1795359668.3053393,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Caravana Iluminada da Coca-Cola passa por João Pessoa nesta "
-  },
-  "17978171799176149": {
-   "ts": 1795359693.666876,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Briga entre condutores termina com motociclista baleado em C"
-  },
   "18090612800321894": {
    "ts": 1795359741.297568,
    "status": "pulado",
@@ -2172,6 +2152,29 @@
    "nota": "18140041426722143",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "18105804812549735": {
+   "ts": 1795985950.4921908,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia prende suspeito de espancar e asfixiar companheira e"
+  },
+  "18656470423014512": {
+   "ts": 1795985958.371131,
+   "status": "pulado",
+   "nota": "O material recebido é uma propaganda comercial de uma barbearia, não constituindo uma notícia de interesse público ou fato jornalístico."
+  },
+  "17997283353028072": {
+   "ts": 1795986003.0858462,
+   "status": "pulado",
+   "nota": "já está no Instagram:  PM apreende arma e drogas no Bairro dos Ipês em João Pessoa"
+  },
+  "18118232380851903": {
+   "ts": 1795986212.7263923,
+   "status": "publicado",
+   "nota": "18214760254369766",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "17956632639319757"
   }
  },
  "tentativas": {
@@ -2270,6 +2273,6 @@
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1795984568.7793067,
- "ultimo_tipo": "video"
+ "aguardando": 1795986258.9757175,
+ "ultimo_tipo": "imagem"
 }
