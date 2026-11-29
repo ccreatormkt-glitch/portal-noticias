@@ -923,3 +923,5 @@
 {"ts": "2026-11-29T21:14:44", "event": "published", "headline": "Comer acompanhado reduz riscos de depressão e protege o cérebro", "source": "BBC News Brasil", "ig_id": "18352268131280645", "note": ""}
 {"ts": "2026-11-29T21:45:14", "event": "gerado", "headline": "Pluxee bloqueia cartões virtuais no Brasil após invasão", "source": "Portal CZN, 83 Agora e +3", "ig_id": "", "note": ""}
 {"ts": "2026-11-29T21:45:14", "event": "falha_publicacao", "headline": "Pluxee bloqueia cartões virtuais no Brasil após invasão", "source": "Portal CZN, 83 Agora e +3", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-11-29T22:19:47", "event": "gerado", "headline": "Pluxee bloqueia cartões digitais no Brasil após invasão", "source": "Portal CZN, Portal Sertão da Paraíba e +3", "ig_id": "", "note": ""}
+{"ts": "2026-11-29T22:19:47", "event": "falha_publicacao", "headline": "Pluxee bloqueia cartões virtuais no Brasil após invasão", "source": "Portal CZN, 83 Agora e +3", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
