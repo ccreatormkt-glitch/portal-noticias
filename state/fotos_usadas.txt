@@ -188,3 +188,4 @@ materia:https://s2-g1.glbimg.com/oXiuKRUWJoHPOyj4zxpHrXccYQw=/5039x0/filters:for
 materia:https://s2-g1.glbimg.com/eL2CDKw7fszp4MiJ5mjtnTZQNlM=/2578x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/y/4Eg0XORAaxtde8Njq8SQ/2026-08-06t121428z-1545967995-rc2csma2fx1q-rtrmadp-3-germany-security-airport.jpg
 commons:68811071
 materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/formacao-medica-contemporanea-reforca-a-centralida0022154100202610081806.jpg?xid=1244800
+pixabay-video:47743
