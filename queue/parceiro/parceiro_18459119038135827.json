@@ -1,0 +1,50 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "noticia",
+ "chapeu": "CULTURA",
+ "titulo": "Guilherme Lira grava primeiro audiovisual em Cabaceiras",
+ "linha_fina": "Projeto traz músicas inéditas e releituras com foco na cultura nordestina",
+ "resumo": "O cantor paraibano gravou o projeto no último sábado, no Cariri. A produção valoriza as raízes regionais e marca nova fase na carreira.",
+ "pontos": [
+  "Gravação ocorreu no último sábado",
+  "Cenário temático valoriza o interior",
+  "Repertório inclui músicas inéditas"
+ ],
+ "destaques": [
+  "Guilherme Lira",
+  "Cabaceiras",
+  "primeiro audiovisual"
+ ],
+ "legenda": "🎸 Cantor paraibano Guilherme Lira grava primeiro audiovisual em Cabaceiras\n\nO artista Guilherme Lira escolheu Cabaceiras, no Cariri, para gravar seu primeiro audiovisual. O trabalho aconteceu no último sábado.\n\nO projeto aposta na cultura nordestina. O cenário remete às cidades do interior e usa elementos das tradições regionais.\n\nO repertório tem músicas inéditas e releituras. O projeto marca um novo momento na carreira do cantor.\n\nMarca alguém que gosta de acompanhar o trabalho dos artistas da nossa terra.",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "guilhermelira",
+  "cabaceiras",
+  "paraiba",
+  "musicanordestina"
+ ],
+ "foto_busca": "acoustic guitar on stage",
+ "foto_local": "Lajedo de Pai Mateus Cabaceiras",
+ "imagem_prompt": "cinematic stage setup in a rustic outdoor setting, warm sunset lighting, wooden structures, traditional nordestino decor, wide angle shot",
+ "gatilho": "emocao",
+ "potencial": 3,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18459119038135827",
+  "permalink": "https://www.instagram.com/p/DgU73YbEXHA/",
+  "timestamp": "2026-11-29T13:27:14+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original menciona que o cantor iniciou sua trajetória em abril deste ano, mas não especifica o ano (2024), deixando a data incompleta.",
+  "O texto original cita que o cantor tem 'fortes raízes em Cabaceiras', mas não explica a natureza dessa ligação (se nasceu lá, se tem família, etc), deixando a informação vaga."
+ ],
+ "_video": "parceiro_18459119038135827.mp4",
+ "_capa": "parceiro_18459119038135827_capa_reels.jpg"
+}

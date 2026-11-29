@@ -1,0 +1,50 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "o_que_se_sabe",
+ "chapeu": "POLÍCIA",
+ "titulo": "Homem é preso por espancar mulher e usar documento falso em Cajazeiras",
+ "linha_fina": "Suspeito de 28 anos cometeu violência doméstica e tentou enganar policiais com nome falso",
+ "resumo": "A vítima denunciou socos e chutes. O agressor foi preso em flagrante. Ele apresentou documento adulterado aos policiais.",
+ "pontos": [
+  "SAMU prestou socorro à vítima",
+  "Acusado responde por lesão corporal e falsidade ideológica"
+ ],
+ "destaques": [
+  "Cajazeiras"
+ ],
+ "legenda": "🚨 PM prende homem por agressão e uso de documento falso em Cajazeiras\n\nA Polícia Militar prendeu um homem de 28 anos neste sábado (28) em Cajazeiras, no Sertão da Paraíba.\n\nA vítima procurou a polícia. Ela relatou socos e chutes. O SAMU prestou atendimento médico à mulher.\n\nO suspeito apresentou um documento adulterado aos policiais durante a abordagem. Ele está preso na unidade policial da cidade.\n\nJá passou por uma situação de violência doméstica no seu bairro?",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "cajazeiras",
+  "paraiba",
+  "policia",
+  "violenciadomestica"
+ ],
+ "foto_busca": "police handcuffs",
+ "foto_local": "Delegacia de Polícia Civil Cajazeiras",
+ "imagem_prompt": "police tape on a street, dramatic lighting, urban setting, cinematic composition",
+ "gatilho": "identificacao",
+ "potencial": 4,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18115030208225579",
+  "permalink": "https://www.instagram.com/p/DgVMa5whYmh/",
+  "timestamp": "2026-11-29T15:51:57+0000",
+  "parceiro": "bombaparaiba_"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original menciona que o suspeito apresentou uma 'identidade falsa', enquanto o texto novo afirma que ele apresentou um 'documento adulterado'. São conceitos jurídicos distintos.",
+  "O texto novo afirma que o acusado responde por 'lesão corporal e falsidade ideológica', porém o texto original não especifica quais crimes foram imputados formalmente, apenas menciona a apresentação à",
+  "O texto original cita que a mulher foi estrangulada, detalhe omitido no resumo e nos pontos do texto novo.",
+  "O texto original informa que o suspeito tentou fugir pulando muros e resistiu à prisão, fatos omitidos no texto novo.",
+  "O campo 'cidade' no JSON está preenchido com o estado ('Paraíba') em vez da cidade ('Cajazeiras')."
+ ],
+ "_video": "parceiro_18115030208225579.mp4",
+ "_capa": "parceiro_18115030208225579_capa_reels.jpg"
+}

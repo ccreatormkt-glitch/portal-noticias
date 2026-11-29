@@ -1,45 +1,5 @@
 {
  "vistos": {
-  "18110816141204916": {
-   "ts": 1795309335.5774949,
-   "status": "publicado",
-   "nota": "18101786336533839"
-  },
-  "18024035744728864": {
-   "ts": 1795311835.659824,
-   "status": "publicado",
-   "nota": "18039361364845457"
-  },
-  "18139712638641600": {
-   "ts": 1795314412.8462985,
-   "status": "publicado",
-   "nota": "17967246846219265"
-  },
-  "18132318616913393": {
-   "ts": 1795316924.8052263,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Campina Grande abre Natal Iluminado 2026 dia 19 de novembro "
-  },
-  "18431044804149052": {
-   "ts": 1795346871.1738808,
-   "status": "publicado",
-   "nota": "17943820914398258"
-  },
-  "18445944814181297": {
-   "ts": 1795350836.9760668,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Procon-CG mobiliza equipe e abre plantão no Natal Iluminado "
-  },
-  "18118405805116877": {
-   "ts": 1795350930.0843174,
-   "status": "publicado",
-   "nota": "18210148417374277"
-  },
-  "18171491275473710": {
-   "ts": 1795354609.467321,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Boca Juniors vence o Atlético Mineiro e conquista a Sul-Amer"
-  },
   "18078548069468950": {
    "ts": 1795355482.42135,
    "status": "publicado",
@@ -2167,6 +2127,49 @@
    "categoria": "pb",
    "editoria": "CIDADE",
    "story": "17920675578263500"
+  },
+  "18032046182698409": {
+   "ts": 1795975351.9546173,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Treze e Nacional de Patos jogam por vaga na final do torneio"
+  },
+  "18115030208225579": {
+   "ts": 1795975544.1767201,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18099027755149678": {
+   "ts": 1795975649.7803812,
+   "status": "pulado",
+   "nota": "texto ainda parecido com a fonte"
+  },
+  "18146345398614412": {
+   "ts": 1795975668.1004775,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de uma empresa, não contendo fatos jornalísticos ou notícias de interesse público para o portal."
+  },
+  "18124502752939611": {
+   "ts": 1795975752.4899006,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Coronel Jousilene assume Secretaria Executiva da Segurança e"
+  },
+  "18351993058283240": {
+   "ts": 1795975777.5163982,
+   "status": "pulado",
+   "nota": "já está no Instagram:  PM retira armas e drogas de circulação no Castelo Branco em"
+  },
+  "18459119038135827": {
+   "ts": 1795975908.249416,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18118409282163495": {
+   "ts": 1795976138.4364767,
+   "status": "publicado",
+   "nota": "18423573463082966",
+   "categoria": "jp",
+   "editoria": "ECONOMIA",
+   "story": "18404639995162122"
   }
  },
  "tentativas": {
@@ -2265,6 +2268,6 @@
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1795974931.2788959,
+ "aguardando": 1795976217.0282972,
  "ultimo_tipo": "video"
 }
