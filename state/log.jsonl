@@ -821,3 +821,6 @@
 {"ts": "2026-11-29T00:18:43", "event": "gerado", "headline": "Polícia apura homicídios de dois homens em João Pessoa e Bayeux", "source": "Portal do Litoral PB, RotaPB e +4", "ig_id": "", "note": ""}
 {"ts": "2026-11-29T00:19:50", "event": "published", "headline": "Polícia apura homicídios de dois homens em João Pessoa e Bayeux", "source": "Portal do Litoral PB, RotaPB e +4", "ig_id": "17884462578543802", "note": ""}
 {"ts": "2026-11-29T00:20:28", "event": "story", "headline": "Polícia apura homicídios de dois homens em João Pessoa e Bayeux", "source": "", "ig_id": "18175750459409912", "note": ""}
+{"ts": "2026-11-29T00:59:53", "event": "pulado", "headline": "Lula diz que escolheu Trabuco para a Fazenda por relação de confiança e experiência no mercado financeiro", "source": "", "ig_id": "", "note": "repetida: Lula escolhe Luiz Carlos Trabuco para o Ministério da Fazenda"}
+{"ts": "2026-11-29T01:05:12", "event": "gerado", "headline": "STF julga em 11 de dezembro regra contra pautas-bomba no Congresso", "source": "Portal CZN, Agência Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-11-29T01:06:14", "event": "published", "headline": "STF julga em 11 de dezembro regra contra pautas-bomba no Congresso", "source": "Portal CZN, Agência Brasil", "ig_id": "18038721665854309", "note": ""}
