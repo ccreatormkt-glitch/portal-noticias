@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17978410650070628": {
-   "ts": 1795306863.3200576,
-   "status": "publicado",
-   "nota": "18092907500254778"
-  },
-  "18123157171971140": {
-   "ts": 1795309042.7497635,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Suspeitos executam homem de 41 anos a tiros no bairro Tibiri"
-  },
   "18110816141204916": {
    "ts": 1795309335.5774949,
    "status": "publicado",
@@ -2164,6 +2154,19 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17916975192560904"
+  },
+  "18081502610413586": {
+   "ts": 1795967738.0517194,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Terremoto na Califórnia causa arremetida de avião no aeropo"
+  },
+  "18143761849528805": {
+   "ts": 1795968123.8666945,
+   "status": "publicado",
+   "nota": "18196630465365674",
+   "categoria": "pb",
+   "editoria": "CIDADE",
+   "story": "17920675578263500"
   }
  },
  "tentativas": {
@@ -2262,6 +2265,6 @@
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1795967333.4696195,
- "ultimo_tipo": "imagem"
+ "aguardando": 1795968211.2081935,
+ "ultimo_tipo": "video"
 }
