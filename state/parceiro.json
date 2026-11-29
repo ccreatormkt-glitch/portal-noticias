@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18415722613089569": {
-   "ts": 1795295871.3573895,
-   "status": "pulado",
-   "nota": "IA: O conteúdo enviado é apenas uma peça publicitária de um estabelecimento comercial, sem caráter informativo ou notícia."
-  },
-  "18130214623900064": {
-   "ts": 1795296251.4816911,
-   "status": "publicado",
-   "nota": "17886519948529682"
-  },
-  "18419769586086577": {
-   "ts": 1795298669.180587,
-   "status": "pulado",
-   "nota": "IA: O conteúdo é apenas uma peça publicitária de supermercado sem valor jornalístico."
-  },
   "18087022967527905": {
    "ts": 1795298679.0206494,
    "status": "pulado",
@@ -2151,6 +2136,21 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18060676433813480"
+  },
+  "18002969865045717": {
+   "ts": 1795938274.7105129,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18128395063901696": {
+   "ts": 1795938293.9883401,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18135422210495152": {
+   "ts": 1795938295.0652552,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DgQ_jUIByPQ: This content isn't available to everyone: It can't be seen by certain audiences."
   }
  },
  "tentativas": {
@@ -2242,12 +2242,26 @@
   "18141975076626814": 1,
   "18128756239916116": 1,
   "18123435880968590": 2,
-  "18002969865045717": 2,
-  "18128395063901696": 2,
-  "18135422210495152": 2,
-  "18078520145773141": 1
+  "18078520145773141": 2,
+  "18400228030160870": 1,
+  "18608113177068955": 1,
+  "18114243062180682": 1,
+  "18122398484100381": 1,
+  "18122214074002442": 1,
+  "18027141113948288": 1,
+  "18019901945993312": 1,
+  "18117576167173172": 1,
+  "18017609267988844": 1,
+  "18018339863957749": 1,
+  "18104825867433201": 1,
+  "18020897921745453": 1,
+  "17967979047209927": 1,
+  "18030665345866444": 1,
+  "18140372227629584": 1,
+  "18041443922852283": 1,
+  "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1795937047.8881364,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
