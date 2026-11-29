@@ -828,3 +828,5 @@
 {"ts": "2026-11-29T01:33:03", "event": "falha_publicacao", "headline": "Palmeiras vence Estudiantes e conquista o tetra da Libertadores", "source": "Agência Brasil, Folha Patoense e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-11-29T02:04:19", "event": "gerado", "headline": "Palmeiras vence Estudiantes por 1 a 0 e conquista o tetracampeonato da Libertadores", "source": "Agência Brasil, Folha Patoense e +2", "ig_id": "", "note": ""}
 {"ts": "2026-11-29T02:04:19", "event": "falha_publicacao", "headline": "Palmeiras vence Estudiantes e conquista o tetra da Libertadores", "source": "Agência Brasil, Folha Patoense e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-11-29T02:19:48", "event": "gerado", "headline": "Elon Musk reage após Irã usar Starlink contra tropas dos EUA", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-11-29T02:21:45", "event": "published", "headline": "Elon Musk reage após Irã usar Starlink contra tropas dos EUA", "source": "g1", "ig_id": "18117046205156897", "note": ""}
