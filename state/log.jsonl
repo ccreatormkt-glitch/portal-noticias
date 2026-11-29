@@ -884,3 +884,7 @@
 {"ts": "2026-11-29T14:00:45", "event": "gerado", "headline": "PM abate homem após assassinato de mulher de 36 anos em Treze Tílias", "source": "Rádio Rural, www.oimagem.com.br e +6", "ig_id": "", "note": ""}
 {"ts": "2026-11-29T14:01:31", "event": "published", "headline": "PM abate homem após assassinato de mulher de 36 anos em Treze Tílias", "source": "Rádio Rural, www.oimagem.com.br e +6", "ig_id": "18179205085490069", "note": ""}
 {"ts": "2026-11-29T14:02:05", "event": "story", "headline": "PM abate homem após assassinato de mulher de 36 anos em Treze Tílias", "source": "", "ig_id": "18197371360405133", "note": ""}
+{"ts": "2026-11-29T15:06:46", "event": "pulado", "headline": "Sine-PB abre mais de 1,7 mil vagas de emprego em 13 municípios na segunda-feira", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.93): Sines da Paraíba oferecem 3.341 oportunidades de trabalho ne"}
+{"ts": "2026-11-29T15:24:21", "event": "gerado", "headline": "PM detém suspeito com três armas e drogas no bairro Castelo Branco em Campina Grande", "source": "PB Agora, Blog do Márcio Rangel", "ig_id": "", "note": ""}
+{"ts": "2026-11-29T15:25:06", "event": "published", "headline": "PM detém suspeito com três armas e drogas no bairro Castelo Branco em Campina Grande", "source": "PB Agora, Blog do Márcio Rangel", "ig_id": "18156022420543842", "note": ""}
+{"ts": "2026-11-29T15:25:42", "event": "story", "headline": "PM detém suspeito com três armas e drogas no bairro Castelo Branco em Campina Grande", "source": "", "ig_id": "17931733152436548", "note": ""}
