@@ -1,27 +1,5 @@
 {
  "vistos": {
-  "18090612800321894": {
-   "ts": 1795359741.297568,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Boca Juniors vence o Atlético Mineiro e conquista a Sul-Amer"
-  },
-  "18511897726098864": {
-   "ts": 1795359875.9746063,
-   "status": "publicado",
-   "nota": "18138970121508126"
-  },
-  "18381269884242306": {
-   "ts": 1795361659.3268638,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
-  "18183436678447845": {
-   "ts": 1795362821.0487275,
-   "status": "publicado",
-   "nota": "18148116007519265",
-   "categoria": "jp",
-   "story": "18144729586715756"
-  },
   "17894391351458385": {
    "ts": 1795367639.2452152,
    "status": "pulado",
@@ -2175,6 +2153,29 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17956632639319757"
+  },
+  "17967979047209927": {
+   "ts": 1795987997.422615,
+   "status": "erro",
+   "nota": "a IA não conseguiu escrever sem repetir o original"
+  },
+  "18233686462326789": {
+   "ts": 1795988012.3950086,
+   "status": "pulado",
+   "nota": "IA: O conteúdo trata de fofoca sobre celebridades sem relevância jornalística para o formato de notícias do PB Minuto, além de apresentar uma fala desconexa e sem sentido no vídeo."
+  },
+  "17888350920512459": {
+   "ts": 1795988041.688526,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Romaria da Penha reúne 600 mil fiéis em João Pessoa nesta no"
+  },
+  "17879663733650210": {
+   "ts": 1795988446.8003168,
+   "status": "publicado",
+   "nota": "18118512404152659",
+   "categoria": "pb",
+   "editoria": "POLÍCIA",
+   "story": "18068550278632486"
   }
  },
  "tentativas": {
@@ -2266,13 +2267,12 @@
   "18141975076626814": 1,
   "18128756239916116": 1,
   "18123435880968590": 2,
-  "17967979047209927": 2,
   "18030665345866444": 1,
   "18140372227629584": 1,
   "18041443922852283": 1,
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1795987324.2639182,
- "ultimo_tipo": "imagem"
+ "aguardando": 1795988542.1007907,
+ "ultimo_tipo": "video"
 }
