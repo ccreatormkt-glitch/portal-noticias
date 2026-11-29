@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18018693956752171": {
-   "ts": 1795264188.757204,
-   "status": "falha_publicacao",
-   "nota": "Instagram API 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"Você atingiu o número máxim"
-  },
   "18006122592050531": {
    "ts": 1795264250.10035,
    "status": "publicado",
@@ -2132,6 +2127,14 @@
    "nota": "18123264263009187",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "17916941307501914": {
+   "ts": 1795915630.8965693,
+   "status": "publicado",
+   "nota": "18380497135211609",
+   "categoria": "cg",
+   "editoria": "TRÂNSITO",
+   "story": "18026328806933030"
   }
  },
  "tentativas": {
@@ -2223,10 +2226,9 @@
   "18141975076626814": 1,
   "18128756239916116": 1,
   "18123435880968590": 2,
-  "17916941307501914": 2,
   "18104785406067552": 1
  },
  "refazer": {},
- "aguardando": 1795914869.7360618,
- "ultimo_tipo": "video"
+ "aguardando": 1795915673.3756304,
+ "ultimo_tipo": "imagem"
 }
