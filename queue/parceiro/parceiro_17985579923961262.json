@@ -1,0 +1,50 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "noticia",
+ "chapeu": "CULTURA",
+ "titulo": "Natal na Usina começa neste domingo em João Pessoa com 90 atrações gratuitas",
+ "linha_fina": "Programação cultural segue até 20 de dezembro na Usina Cultural Energisa",
+ "resumo": "A 13ª edição do evento oferece teatro, dança e circo durante 19 dias. O público confere exposições, oficinas e cultura popular sem pagar nada.",
+ "pontos": [
+  "Mais de 90 atrações gratuitas",
+  "Programação até 20 de dezembro",
+  "Atividades de teatro, dança e circo"
+ ],
+ "destaques": [
+  "90 atrações",
+  "até 20 de dezembro",
+  "João Pessoa"
+ ],
+ "legenda": "🎄 O Natal na Usina começa neste domingo em João Pessoa com atrações gratuitas para a família.\n\nA 13ª edição do evento abre neste domingo, dia 29, na Usina Cultural Energisa. O espaço oferece mais de 90 atrações culturais gratuitas.\n\nA programação inclui teatro, dança, circo e cinema.\n\nAs atividades duram 19 dias e seguem até 20 de dezembro. O público encontra exposições de artes visuais, oficinas e atividades infantis.\n\nMarca alguém de João Pessoa que vai gostar de ver isso.",
+ "cidade": "João Pessoa",
+ "hashtags": [
+  "joaopessoa",
+  "paraiba",
+  "natalnausina",
+  "cultura"
+ ],
+ "foto_busca": "christmas light decorations",
+ "foto_local": "Usina Cultural Energisa João Pessoa",
+ "imagem_prompt": "festive christmas decorations in a cultural center courtyard, warm fairy lights, artistic stage setup, soft evening lighting, wide angle",
+ "gatilho": "emocao",
+ "potencial": 4,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "17985579923961262",
+  "permalink": "https://www.instagram.com/p/DgUzWVoBLt_/",
+  "timestamp": "2026-11-29T12:12:51+0000",
+  "parceiro": "bombaparaiba_"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original apresenta uma contradição de horários: o primeiro parágrafo menciona o acendimento das luzes às 17h50, enquanto a lista da programação indica 17h30.",
+  "O texto original cita o dia 29 como domingo, mas o calendário de 2026 indica que 29 de novembro é um domingo, enquanto o texto novo omite o mês, deixando a data incompleta."
+ ],
+ "_video": "parceiro_17985579923961262.mp4",
+ "_capa": "parceiro_17985579923961262_capa_reels.jpg"
+}

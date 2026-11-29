@@ -1,60 +1,5 @@
 {
  "vistos": {
-  "18116062088520695": {
-   "ts": 1795298896.6559446,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Bombeiros controlam incêndio em terreno com materiais descar"
-  },
-  "18076499840769550": {
-   "ts": 1795299211.632281,
-   "status": "publicado",
-   "nota": "18135607577495538"
-  },
-  "17888244387626143": {
-   "ts": 1795301498.0231524,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DgA2-3YhSBi: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
-  "17969317931982146": {
-   "ts": 1795301554.069238,
-   "status": "pulado",
-   "nota": "IA: Relato envolvendo denúncia de crime sexual e assédio."
-  },
-  "18077418968763589": {
-   "ts": 1795301704.9269445,
-   "status": "publicado",
-   "nota": "18133952773769767"
-  },
-  "18144626071615908": {
-   "ts": 1795304066.6701546,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Procon-CG mobiliza equipe e abre plantão no Natal Iluminado "
-  },
-  "18157023157531501": {
-   "ts": 1795304129.2296834,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Ataque a tiros deixa um morto e um ferido em Esperança"
-  },
-  "17915753118508916": {
-   "ts": 1795304246.0150564,
-   "status": "publicado",
-   "nota": "17942252217403701"
-  },
-  "17908301265356167": {
-   "ts": 1795306674.9426553,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Festa de Nossa Senhora da Penha inicia programação nesta sex"
-  },
-  "18043153949894930": {
-   "ts": 1795306698.0488873,
-   "status": "pulado",
-   "nota": "IA: O vídeo trata-se de material estritamente promocional e publicitário de uma empresa privada, sem relevância jornalística."
-  },
-  "18076490702781487": {
-   "ts": 1795306719.8490944,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Procon-CG mobiliza equipe e abre plantão no Natal Iluminado "
-  },
   "17973053970198735": {
    "ts": 1795306752.2635732,
    "status": "pulado",
@@ -2159,6 +2104,63 @@
    "categoria": "cg",
    "editoria": "ECONOMIA",
    "story": "18391296895237179"
+  },
+  "17985579923961262": {
+   "ts": 1795955413.1038063,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "17931300996431187": {
+   "ts": 1795955496.9956307,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18122214074002442": {
+   "ts": 1795955524.7064095,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Adolescente e mãe ajudam FBI a resgatar garota sequestrada a"
+  },
+  "18027141113948288": {
+   "ts": 1795955593.589479,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Sesuma combate cobrança ilegal de vagas no Natal Iluminado d"
+  },
+  "18019901945993312": {
+   "ts": 1795955614.1685236,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: MP-Procon notifica 17 comércios na PB por falhas na Black Fr"
+  },
+  "18117576167173172": {
+   "ts": 1795955638.6232214,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Romaria da Penha reúne 600 mil fiéis em João Pessoa nesta no"
+  },
+  "18017609267988844": {
+   "ts": 1795955676.1936266,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Sesuma combate cobrança ilegal de vagas no Natal Iluminado d"
+  },
+  "18018339863957749": {
+   "ts": 1795955698.7926292,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Sesuma combate cobrança ilegal de vagas no Natal Iluminado d"
+  },
+  "18104825867433201": {
+   "ts": 1795955714.5938482,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: GCM protege moradora sob risco de agressão em Campina Grande"
+  },
+  "18020897921745453": {
+   "ts": 1795955768.0574,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Terremoto na Califórnia causa arremetida de avião no aeropo"
+  },
+  "17906575242672565": {
+   "ts": 1795956022.7313719,
+   "status": "publicado",
+   "nota": "17984046555146949",
+   "categoria": "brasil",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2250,21 +2252,13 @@
   "18141975076626814": 1,
   "18128756239916116": 1,
   "18123435880968590": 2,
-  "18122214074002442": 1,
-  "18027141113948288": 1,
-  "18019901945993312": 1,
-  "18117576167173172": 1,
-  "18017609267988844": 1,
-  "18018339863957749": 1,
-  "18104825867433201": 1,
-  "18020897921745453": 1,
-  "17967979047209927": 1,
+  "17967979047209927": 2,
   "18030665345866444": 1,
   "18140372227629584": 1,
   "18041443922852283": 1,
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1795955036.2934117,
+ "aguardando": 1795956023.6724477,
  "ultimo_tipo": "video"
 }
