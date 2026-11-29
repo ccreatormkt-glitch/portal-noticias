@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18119862491098322": {
-   "ts": 1795283242.6662734,
-   "status": "publicado",
-   "nota": "18139837526507372"
-  },
-  "18130967644655375": {
-   "ts": 1795286142.1883593,
-   "status": "publicado",
-   "nota": "17917910463557313"
-  },
-  "18029571770704767": {
-   "ts": 1795288344.9909456,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: João Pessoa detalha plano para complexo viário entre Beira R"
-  },
   "17911511121333125": {
    "ts": 1795288488.7716882,
    "status": "pulado",
@@ -2143,6 +2128,24 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18132622192906103"
+  },
+  "18079872194737037": {
+   "ts": 1795928868.780372,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Unifacisa homenageia governador Lucas Ribeiro em Campina Gra"
+  },
+  "17958373500274541": {
+   "ts": 1795928892.55714,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.90): Polícia de João Pessoa prende pais suspeitos de trancar mulh"
+  },
+  "18197600917401473": {
+   "ts": 1795929292.6756213,
+   "status": "publicado",
+   "nota": "17919071241540176",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18113170384923222"
   }
  },
  "tentativas": {
@@ -2234,12 +2237,10 @@
   "18141975076626814": 1,
   "18128756239916116": 1,
   "18123435880968590": 2,
-  "18079872194737037": 1,
-  "17958373500274541": 1,
-  "17999756529052469": 1,
-  "17894487873456561": 1
+  "17999756529052469": 2,
+  "17894487873456561": 2
  },
  "refazer": {},
- "aguardando": 1795928549.5167017,
+ "aguardando": 1795929325.5508797,
  "ultimo_tipo": "video"
 }
