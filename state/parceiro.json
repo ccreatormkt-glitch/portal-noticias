@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17973053970198735": {
-   "ts": 1795306752.2635732,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Flamengo é decacampeão brasileiro"
-  },
   "17978410650070628": {
    "ts": 1795306863.3200576,
    "status": "publicado",
@@ -2161,6 +2156,14 @@
    "nota": "17984046555146949",
    "categoria": "brasil",
    "editoria": "MUNDO"
+  },
+  "17906214585607763": {
+   "ts": 1795962872.2391224,
+   "status": "publicado",
+   "nota": "17918360556505597",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "17916975192560904"
   }
  },
  "tentativas": {
@@ -2259,6 +2262,6 @@
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1795962316.867249,
- "ultimo_tipo": "video"
+ "aguardando": 1795962937.5937512,
+ "ultimo_tipo": "imagem"
 }
