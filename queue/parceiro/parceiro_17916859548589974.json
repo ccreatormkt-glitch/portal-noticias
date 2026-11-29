@@ -1,0 +1,50 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "servico",
+ "chapeu": "ECONOMIA",
+ "titulo": "Supermercado Estrela vende chocolate Snickers por R$ 2,99 até sexta-feira",
+ "linha_fina": "A promoção de Black Friday ocorre entre os dias 27 e 29 de novembro",
+ "resumo": "O Supermercado Estrela iniciou a Black Friday com descontos. O chocolate Snickers de 40 gramas custa R$ 2,99 até o dia 29.",
+ "pontos": [
+  "Preço: R$ 2,99 a unidade",
+  "Data: de 27 a 29 de novembro",
+  "Oferta válida enquanto durarem os estoques"
+ ],
+ "destaques": [
+  "R$ 2,99",
+  "até sexta-feira",
+  "Black Friday"
+ ],
+ "legenda": "🛒 Ofertas de Black Friday no Supermercado Estrela\n\nO Supermercado Estrela iniciou a Black Friday. O chocolate Snickers de 40 gramas custa R$ 2,99 a unidade.\n\nA promoção vale de 27 a 29 de novembro. Os produtos estão disponíveis enquanto durarem os estoques.\n\nSalve este post e envie para quem gosta de promoção.",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "paraiba",
+  "blackfriday",
+  "ofertas",
+  "economia"
+ ],
+ "foto_busca": "chocolate bars on shelf",
+ "foto_local": "",
+ "imagem_prompt": "close up of chocolate bars on a clean supermarket shelf, soft lighting, professional photography, neutral background",
+ "gatilho": "utilidade",
+ "potencial": 3,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "17916859548589974",
+  "permalink": "https://www.instagram.com/p/DgU8I56kURi/",
+  "timestamp": "2026-11-29T13:29:37+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto novo inventou a informação de que a cidade é 'Paraíba', dado que não consta no post original.",
+  "O título do texto novo afirma que a oferta vai 'até sexta-feira', mas o post original não especifica o dia da semana, apenas as datas numéricas."
+ ],
+ "_video": "parceiro_17916859548589974.mp4",
+ "_capa": "parceiro_17916859548589974_capa_reels.jpg"
+}
