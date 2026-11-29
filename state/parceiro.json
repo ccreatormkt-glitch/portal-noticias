@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "17911511121333125": {
-   "ts": 1795288488.7716882,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Bombeiros controlam incêndio em terreno com materiais descar"
-  },
-  "18354057421281909": {
-   "ts": 1795288540.2314909,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Restos de drones atingem embaixada do Brasil em Kiev"
-  },
-  "18170987569520475": {
-   "ts": 1795288716.2500944,
-   "status": "publicado",
-   "nota": "18152128549567820"
-  },
-  "18197737243400953": {
-   "ts": 1795291131.6231933,
-   "status": "publicado",
-   "nota": "18654259462025593"
-  },
   "17963494296011654": {
    "ts": 1795293550.4839625,
    "status": "publicado",
@@ -2146,6 +2126,28 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18113170384923222"
+  },
+  "17999756529052469": {
+   "ts": 1795933048.7752285,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: HTTP 503)"
+  },
+  "17894487873456561": {
+   "ts": 1795933083.686238,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17907157713602807": {
+   "ts": 1795933130.1943326,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: MP-Procon notifica 17 comércios na PB por falhas na Black Fr"
+  },
+  "17915011827487772": {
+   "ts": 1795933797.4220884,
+   "status": "publicado",
+   "nota": "18127819799515977",
+   "categoria": "brasil",
+   "editoria": "POLÍCIA"
   }
  },
  "tentativas": {
@@ -2237,10 +2239,13 @@
   "18141975076626814": 1,
   "18128756239916116": 1,
   "18123435880968590": 2,
-  "17999756529052469": 2,
-  "17894487873456561": 2
+  "18002969865045717": 1,
+  "18128395063901696": 1,
+  "18135422210495152": 1,
+  "17968418688078931": 1,
+  "18078520145773141": 1
  },
  "refazer": {},
- "aguardando": 1795931630.4014668,
+ "aguardando": 1795933798.190114,
  "ultimo_tipo": "video"
 }
