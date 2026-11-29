@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "17894391351458385": {
-   "ts": 1795367639.2452152,
-   "status": "pulado",
-   "nota": "IA: O conteúdo trata de exposição de menor de idade em situação de vulnerabilidade e conflito familiar, sem fato jornalístico de interesse público ou desdobramento institucional."
-  },
-  "18171937573415848": {
-   "ts": 1795367695.1173468,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Inmet coloca 124 cidades da Paraíba em alerta por tempo seco"
-  },
-  "18080172968723390": {
-   "ts": 1795372316.402407,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: PM recupera 38 medidores da Cagepa descartados em área abert"
-  },
   "17957131449312245": {
    "ts": 1795372338.6201649,
    "status": "pulado",
@@ -2176,6 +2161,24 @@
    "categoria": "pb",
    "editoria": "POLÍCIA",
    "story": "18068550278632486"
+  },
+  "18023474549736402": {
+   "ts": 1795991057.6413515,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18202438087383617": {
+   "ts": 1795991246.3883467,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18139170784729321": {
+   "ts": 1795991428.6194396,
+   "status": "publicado",
+   "nota": "17920418037514296",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18459028909192144"
   }
  },
  "tentativas": {
@@ -2270,9 +2273,10 @@
   "18030665345866444": 1,
   "18140372227629584": 1,
   "18041443922852283": 1,
-  "18003906284816807": 1
+  "18003906284816807": 1,
+  "17875756965695341": 1
  },
  "refazer": {},
- "aguardando": 1795989172.0625858,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
