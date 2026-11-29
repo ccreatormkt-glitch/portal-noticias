@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18040496300894047": {
-   "ts": 1795298806.713725,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Jovem é achado morto com marcas de tiros em terreno em Bayeu"
-  },
-  "18440592508179761": {
-   "ts": 1795298849.4417236,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Procon-CG mobiliza equipe e abre plantão no Natal Iluminado "
-  },
   "18116062088520695": {
    "ts": 1795298896.6559446,
    "status": "pulado",
@@ -2156,6 +2146,19 @@
    "nota": "18111065177260709",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "18114243062180682": {
+   "ts": 1795947039.8781755,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
+  },
+  "18122398484100381": {
+   "ts": 1795947413.2704282,
+   "status": "publicado",
+   "nota": "17884842486629958",
+   "categoria": "cg",
+   "editoria": "ECONOMIA",
+   "story": "18391296895237179"
   }
  },
  "tentativas": {
@@ -2247,8 +2250,6 @@
   "18141975076626814": 1,
   "18128756239916116": 1,
   "18123435880968590": 2,
-  "18114243062180682": 1,
-  "18122398484100381": 1,
   "18122214074002442": 1,
   "18027141113948288": 1,
   "18019901945993312": 1,
@@ -2264,6 +2265,6 @@
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1795946131.355414,
+ "aguardando": 1795947511.2745454,
  "ultimo_tipo": "video"
 }
