@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "18344615344260144": {
-   "ts": 1795259897.4527075,
-   "status": "publicado",
-   "nota": "17894170182457094"
-  },
-  "18120473284812004": {
-   "ts": 1795260328.6477244,
-   "status": "publicado",
-   "nota": "17918402196498932"
-  },
-  "18090893252290063": {
-   "ts": 1795261312.9396067,
-   "status": "publicado",
-   "nota": "18120500087044431"
-  },
-  "18139555561657695": {
-   "ts": 1795263514.3219938,
-   "status": "publicado",
-   "nota": "18124370795319585"
-  },
-  "18108117053378991": {
-   "ts": 1795263744.5446215,
-   "status": "publicado",
-   "nota": "17932227891183116"
-  },
   "18018693956752171": {
    "ts": 1795264188.757204,
    "status": "falha_publicacao",
@@ -2105,6 +2080,58 @@
    "categoria": "cg",
    "editoria": "POLÍTICA",
    "story": "18090692183305796"
+  },
+  "18077686949768718": {
+   "ts": 1795913621.475962,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Banda Fanfarra e grupo Arte em Movimento se apresentam no Pa"
+  },
+  "17924165661464635": {
+   "ts": 1795913655.103803,
+   "status": "pulado",
+   "nota": "texto ainda parecido com a fonte"
+  },
+  "18159071077521583": {
+   "ts": 1795913655.1039793,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"publicidade\" na legenda)"
+  },
+  "18138360397786880": {
+   "ts": 1795913665.7320123,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
+  },
+  "18052326911819109": {
+   "ts": 1795913909.856547,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
+  },
+  "17965108983000665": {
+   "ts": 1795913930.5435417,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Conta de luz continua sem taxa extra em dezembro, diz Aneel"
+  },
+  "18117730844037742": {
+   "ts": 1795914018.899029,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "17877927048638813": {
+   "ts": 1795914050.2919948,
+   "status": "pulado",
+   "nota": "IA: A transcrição do vídeo não corresponde ao fato narrado na legenda, tratando-se de áudio desconexo e sem relação com a notícia."
+  },
+  "18059479889801539": {
+   "ts": 1795914073.2636175,
+   "status": "pulado",
+   "nota": "IA: O material fornecido contém apenas a legenda e a indicação de reprodução, sem a transcrição ou o conteúdo narrativo do vídeo para basear a reescrita."
+  },
+  "18226303282338660": {
+   "ts": 1795914200.965054,
+   "status": "publicado",
+   "nota": "18123264263009187",
+   "categoria": "mundo",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2196,9 +2223,10 @@
   "18141975076626814": 1,
   "18128756239916116": 1,
   "18123435880968590": 2,
-  "17916941307501914": 1
+  "17916941307501914": 2,
+  "18104785406067552": 1
  },
  "refazer": {},
- "aguardando": 1795913071.683781,
+ "aguardando": 1795914202.88792,
  "ultimo_tipo": "video"
 }
