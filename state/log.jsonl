@@ -854,3 +854,6 @@
 {"ts": "2026-11-29T07:11:14", "event": "falha_publicacao", "headline": "Mais de 600 mil devotos devem seguir em procissão até o Santuário da Penha em João Pessoa", "source": "Big PB, BigPB", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-11-29T07:57:13", "event": "gerado", "headline": "Botafogo-PB define data para início da pré-temporada e apresenta elenco para 2027", "source": "ge", "ig_id": "", "note": ""}
 {"ts": "2026-11-29T07:57:13", "event": "falha_publicacao", "headline": "Botafogo-PB define data para início da pré-temporada e apresenta elenco para 2027", "source": "ge", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-11-29T08:08:12", "event": "gerado", "headline": "Romaria da Penha reúne 600 mil fiéis em João Pessoa nesta noite", "source": "BigPB, G1", "ig_id": "", "note": ""}
+{"ts": "2026-11-29T08:09:38", "event": "published", "headline": "Romaria da Penha reúne 600 mil fiéis em João Pessoa nesta noite", "source": "BigPB, G1", "ig_id": "18135168553841465", "note": ""}
+{"ts": "2026-11-29T08:10:25", "event": "story", "headline": "Romaria da Penha reúne 600 mil fiéis em João Pessoa nesta noite", "source": "", "ig_id": "18120574361130138", "note": ""}
