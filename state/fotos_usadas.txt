@@ -189,3 +189,4 @@ materia:https://s2-g1.glbimg.com/eL2CDKw7fszp4MiJ5mjtnTZQNlM=/2578x0/filters:for
 commons:68811071
 materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/formacao-medica-contemporanea-reforca-a-centralida0022154100202610081806.jpg?xid=1244800
 pixabay-video:47743
+pixabay-video:216470
