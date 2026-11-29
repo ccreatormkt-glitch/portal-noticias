@@ -1,0 +1,49 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "noticia",
+ "chapeu": "CULTURA",
+ "titulo": "Cachaça de Areia ganha destaque nacional em programa de TV",
+ "linha_fina": "Bebida paraibana foi apresentada como ingrediente especial para caipirinha em rede nacional",
+ "resumo": "A qualidade da cachaça de Areia apareceu no programa Brasil Urgente. O repórter exibiu o produto comprado em uma promoção.",
+ "pontos": [
+  "Cachaça Triunfo é produzida em Areia",
+  "Produto ganhou destaque em rede nacional",
+  "Bebida foi recomendada para preparar caipirinhas"
+ ],
+ "destaques": [
+  "Areia",
+  "Cachaça Triunfo",
+  "destaque nacional"
+ ],
+ "legenda": "🥃 Cachaça de Areia ganha destaque em rede nacional\n\nA qualidade da cachaça de Areia, no Brejo paraibano, apareceu para todo o país. O produto surgiu durante o programa Brasil Urgente, da Band.\n\nO repórter mostrou a Cachaça Triunfo. Ele comprou a garrafa durante a Black Friday. Ele recomendou a bebida para o preparo de caipirinhas.\n\nVocê já provou essa cachaça produzida aqui na Paraíba?",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "paraiba",
+  "areia",
+  "cachacatriunfo",
+  "culturaparaibana"
+ ],
+ "foto_busca": "glass of caipirinha on wooden table",
+ "foto_local": "Centro Histórico de Areia",
+ "imagem_prompt": "a rustic wooden table with a glass of caipirinha, lime slices, and a bottle of artisanal cachaça, warm afternoon sunlight, soft focus background of a countryside landscape",
+ "gatilho": "emocao",
+ "potencial": 4,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18104785406067552",
+  "permalink": "https://www.instagram.com/p/DgSmRaREUer/",
+  "timestamp": "2026-11-28T15:40:04+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original menciona que o repórter comprou os produtos na Black Friday, mas também diz que a bebida foi 'presenteada ao repórter e ao apresentador Joel Datena por Nezinho'. O texto novo mantém a"
+ ],
+ "_video": "parceiro_18104785406067552.mp4",
+ "_capa": "parceiro_18104785406067552_capa_reels.jpg"
+}
