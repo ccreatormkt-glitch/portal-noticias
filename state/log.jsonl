@@ -835,3 +835,5 @@
 {"ts": "2026-11-29T02:48:48", "event": "falha_publicacao", "headline": "Javier Milei descarta presença na posse de Lula em 2027", "source": "Polêmica Paraíba, g1 e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-11-29T02:55:12", "event": "gerado", "headline": "Javier Milei descarta presença na posse de Lula em 2027", "source": "Polêmica Paraíba, g1 e +1", "ig_id": "", "note": ""}
 {"ts": "2026-11-29T02:55:12", "event": "falha_publicacao", "headline": "Javier Milei descarta presença na posse de Lula em 2027", "source": "Polêmica Paraíba, g1 e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-11-29T03:27:50", "event": "gerado", "headline": "Javier Milei descarta presença na posse de Lula em 2027", "source": "Polêmica Paraíba, g1 e +1", "ig_id": "", "note": ""}
+{"ts": "2026-11-29T03:28:46", "event": "published", "headline": "Javier Milei descarta presença na posse de Lula em 2027", "source": "Polêmica Paraíba, g1 e +1", "ig_id": "17961852090257258", "note": ""}
