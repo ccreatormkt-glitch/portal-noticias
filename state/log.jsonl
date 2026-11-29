@@ -842,3 +842,6 @@
 {"ts": "2026-11-29T03:52:30", "event": "pulado", "headline": "Zepelim e o Sopro do Cão recebe a Banda Eddie em show gratuito em Campina Grande", "source": "", "ig_id": "", "note": "mesmo fato já postado: Banda Fanfarra e grupo Arte em Movimento se apresentam no Pa"}
 {"ts": "2026-11-29T04:02:22", "event": "gerado", "headline": "GCM protege moradora sob intimidação em Campina Grande", "source": "Prefeitura de Campina Grande, pb agora", "ig_id": "", "note": ""}
 {"ts": "2026-11-29T04:02:22", "event": "falha_publicacao", "headline": "GCM protege moradora sob intimidação em Campina Grande", "source": "Prefeitura de Campina Grande, pb agora", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-11-29T04:37:31", "event": "gerado", "headline": "GCM protege moradora sob risco de agressão em Campina Grande", "source": "Prefeitura de Campina Grande, pb agora", "ig_id": "", "note": ""}
+{"ts": "2026-11-29T04:38:41", "event": "published", "headline": "GCM protege moradora sob intimidação em Campina Grande", "source": "Prefeitura de Campina Grande, pb agora", "ig_id": "18136790176787955", "note": ""}
+{"ts": "2026-11-29T04:39:17", "event": "story", "headline": "GCM protege moradora sob risco de agressão em Campina Grande", "source": "", "ig_id": "18053095640827681", "note": ""}
