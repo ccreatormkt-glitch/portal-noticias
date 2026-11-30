@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "18186332782376367": {
-   "ts": 1795397562.0335522,
-   "status": "publicado",
-   "nota": "18036808220854781",
-   "categoria": "pb",
-   "story": "18214381987363814"
-  },
   "17993419662078215": {
    "ts": 1795400962.6547503,
    "status": "publicado",
@@ -2182,6 +2175,14 @@
    "nota": "18648791893055442",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "17998332627110816": {
+   "ts": 1796040176.6525817,
+   "status": "publicado",
+   "nota": "18130330306897017",
+   "categoria": "jp",
+   "editoria": "CIDADE",
+   "story": "18357228697267164"
   }
  },
  "tentativas": {
@@ -2279,6 +2280,6 @@
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1796039235.1701002,
- "ultimo_tipo": "video"
+ "aguardando": 1796040218.9807937,
+ "ultimo_tipo": "imagem"
 }
