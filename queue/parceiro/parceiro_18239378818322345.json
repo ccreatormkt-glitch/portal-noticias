@@ -1,0 +1,52 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "noticia",
+ "chapeu": "BRASIL",
+ "titulo": "Justiça pode condenar Deolane Bezerra a 66 anos por lavagem de dinheiro",
+ "linha_fina": "Influenciadora responde a inquérito sobre suposta participação em rede criminosa",
+ "resumo": "Deolane Bezerra é investigada por lavagem de dinheiro. A soma das penas pode chegar a 66 anos de prisão.",
+ "pontos": [
+  "Investigação apura lavagem de dinheiro",
+  "Delitos seguem normas da Lei Antifacção",
+  "Pena total pode somar 66 anos"
+ ],
+ "destaques": [
+  "66 anos",
+  "lavagem de dinheiro",
+  "Deolane Bezerra"
+ ],
+ "legenda": "⚖️ Deolane Bezerra pode pegar 66 anos de prisão\n\nA influenciadora Deolane Bezerra responde a inquérito por lavagem de dinheiro. A polícia investiga possíveis ligações dela com organizações criminosas.\n\nA soma das penas para todos os crimes investigados chega a 66 anos de reclusão. O cálculo segue as regras da Lei Antifacção.\n\nManda para aquele amigo que sempre quer saber primeiro.",
+ "cidade": "Brasil",
+ "hashtags": [
+  "deolanebezerra",
+  "brasil",
+  "justica",
+  "policia"
+ ],
+ "foto_busca": "gavel and law books",
+ "foto_local": "",
+ "imagem_prompt": "a wooden judge gavel resting on a stack of legal documents, soft dramatic lighting, professional atmosphere, blurred background",
+ "gatilho": "status",
+ "potencial": 4,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18239378818322345",
+  "permalink": "https://www.instagram.com/p/DgXbc1tRoo4/",
+  "timestamp": "2026-11-30T12:41:45+0000",
+  "parceiro": "bombaparaiba_"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original menciona uma ligação específica com o PCC e a cúpula da facção, enquanto o texto novo generaliza como 'organizações criminosas', omitindo a gravidade da menção ao PCC.",
+  "O texto original cita a advogada Daniele Taveira como fonte da estimativa da pena, enquanto o texto novo apresenta a informação como um fato absoluto sem citar a fonte da análise jurídica.",
+  "O texto original menciona o bloqueio de R$ 327 milhões e apreensão de bens, detalhes omitidos no texto novo.",
+  "O texto original não especifica qual autoridade ou órgão policial está conduzindo a investigação, deixando a origem da informação sobre o inquérito vaga."
+ ],
+ "_video": "parceiro_18239378818322345.mp4",
+ "_capa": "parceiro_18239378818322345_capa_reels.jpg"
+}
