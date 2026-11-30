@@ -220,3 +220,4 @@ materia:https://www.paraibamix.com.br/wp-content/uploads/2026/11/Concurso-Paraib
 pixabay:4299303
 pixabay:5187694
 pixabay-video:126815
+materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/11/governo-cria-grupo-para-coordenar-posse-presidencial-de-20271796064020.jpg
