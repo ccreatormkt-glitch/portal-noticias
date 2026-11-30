@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18114915212150697": {
-   "ts": 1795413201.1753447,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Suspeitos executam homem de 41 anos a tiros no bairro Tibiri"
-  },
-  "18137249341587953": {
-   "ts": 1795413247.6550198,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Falsos motoboys matam morador de 29 anos no Santo Antônio em"
-  },
   "18187616497423760": {
    "ts": 1795413253.766374,
    "status": "erro",
@@ -2187,6 +2177,19 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17941785201402691"
+  },
+  "18156604849529857": {
+   "ts": 1796069204.8569508,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DgXRm5HhUKS: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "18124029326515857": {
+   "ts": 1796069445.836915,
+   "status": "publicado",
+   "nota": "18181886578384531",
+   "categoria": "pb",
+   "editoria": "ECONOMIA",
+   "story": "18141149140633608"
   }
  },
  "tentativas": {
@@ -2281,10 +2284,9 @@
   "18030665345866444": 1,
   "18140372227629584": 1,
   "18041443922852283": 1,
-  "18003906284816807": 1,
-  "18156604849529857": 2
+  "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1796067759.0561256,
- "ultimo_tipo": "imagem"
+ "aguardando": 1796069532.5808954,
+ "ultimo_tipo": "video"
 }
