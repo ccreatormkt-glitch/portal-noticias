@@ -1,41 +1,5 @@
 {
  "vistos": {
-  "18124158581285135": {
-   "ts": 1795404424.5866008,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Xuxa anuncia que espera o primeiro neto no palco do Domingão"
-  },
-  "18149743087574881": {
-   "ts": 1795404538.0964766,
-   "status": "publicado",
-   "nota": "18067577309795110",
-   "categoria": "brasil"
-  },
-  "18103755947392994": {
-   "ts": 1795407765.0143874,
-   "status": "erro",
-   "nota": "não achei a faixa do parceiro na foto"
-  },
-  "18043841588892437": {
-   "ts": 1795407765.5544434,
-   "status": "erro",
-   "nota": "não achei a faixa do parceiro na foto"
-  },
-  "17997792861106562": {
-   "ts": 1795407783.8704169,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Um homem foi preso ao furtar materiais públicos no Centro d"
-  },
-  "18415178734091856": {
-   "ts": 1795407790.5923693,
-   "status": "pulado",
-   "nota": "O conteúdo envolve violência sexual contra criança, o que se enquadra na regra de risco 'skip' para proteção de menores e sensibilidade do tema."
-  },
-  "18117718868624903": {
-   "ts": 1795407797.5191293,
-   "status": "pulado",
-   "nota": "O conteúdo é uma peça publicitária de um estabelecimento comercial, não se tratando de uma notícia de interesse público ou fato jornalístico."
-  },
   "17874542907648696": {
    "ts": 1795407822.081047,
    "status": "pulado",
@@ -2184,6 +2148,44 @@
    "categoria": "cg",
    "editoria": "ECONOMIA",
    "story": "17979480957174439"
+  },
+  "18143863264723024": {
+   "ts": 1796051149.1681917,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "17958264921036702": {
+   "ts": 1796051273.3175197,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Cagepa retoma fornecimento de água em Campina Grande nesta s"
+  },
+  "18494925862129428": {
+   "ts": 1796051562.6546192,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia prende suspeito de espancar e asfixiar companheira e"
+  },
+  "18146436805717567": {
+   "ts": 1796051778.9149742,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18093486956701280": {
+   "ts": 1796051950.83616,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Morre a leoa Mimi no Parque Zoobotânico da Bica, em João Pe"
+  },
+  "18125535580942788": {
+   "ts": 1796052187.941206,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18120785075041623": {
+   "ts": 1796052523.1006405,
+   "status": "publicado",
+   "nota": "17946683763383945",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18120852166805086"
   }
  },
  "tentativas": {
@@ -2279,9 +2281,9 @@
   "18140372227629584": 1,
   "18041443922852283": 1,
   "18003906284816807": 1,
-  "18156604849529857": 1
+  "18156604849529857": 2
  },
  "refazer": {},
- "aguardando": 1796050661.6296184,
+ "aguardando": 1796052600.207232,
  "ultimo_tipo": "video"
 }
