@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "17920677300537200": {
-   "ts": 1795388513.1331267,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Bebê de sete meses atingido por tiro em Congo segue na UTI e"
-  },
-  "18101759840391406": {
-   "ts": 1795388528.0147758,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Jovem é achado morto com marcas de tiros em terreno em Bayeu"
-  },
-  "18109555607300499": {
-   "ts": 1795388551.913658,
-   "status": "pulado",
-   "nota": "texto ainda parecido com a fonte"
-  },
   "18110006539976688": {
    "ts": 1795388655.5838857,
    "status": "pulado",
@@ -2180,6 +2165,21 @@
    "categoria": "jp",
    "editoria": "TRÂNSITO",
    "story": "18136769656800347"
+  },
+  "18121834733599448": {
+   "ts": 1796002060.710116,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18067162997538995": {
+   "ts": 1796002126.4811602,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18137515084707392": {
+   "ts": 1796002128.1338959,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DgWFVl8haPe: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --coo"
   }
  },
  "tentativas": {
@@ -2274,12 +2274,9 @@
   "18030665345866444": 1,
   "18140372227629584": 1,
   "18041443922852283": 1,
-  "18003906284816807": 1,
-  "18067162997538995": 2,
-  "18137515084707392": 2,
-  "18121834733599448": 2
+  "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1796000872.4889152,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
