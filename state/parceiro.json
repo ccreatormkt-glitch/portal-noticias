@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18039804692849704": {
-   "ts": 1795388478.2202182,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: PM detém mulher por suspeita de agredir mãe e ferir criança "
-  },
   "17920677300537200": {
    "ts": 1795388513.1331267,
    "status": "pulado",
@@ -2177,6 +2172,14 @@
    "ts": 1795998043.4541047,
    "status": "pulado",
    "nota": "já está no Instagram:  Morre Sombra, parceiro de Ratinho no SBT, aos 69 anos"
+  },
+  "17886950640527300": {
+   "ts": 1795999645.6053774,
+   "status": "publicado",
+   "nota": "18137853796757229",
+   "categoria": "jp",
+   "editoria": "TRÂNSITO",
+   "story": "18136769656800347"
   }
  },
  "tentativas": {
@@ -2272,12 +2275,11 @@
   "18140372227629584": 1,
   "18041443922852283": 1,
   "18003906284816807": 1,
-  "17886950640527300": 2,
   "18067162997538995": 2,
   "18137515084707392": 2,
   "18121834733599448": 2
  },
  "refazer": {},
- "aguardando": 0,
- "ultimo_tipo": "imagem"
+ "aguardando": 1795999684.0162735,
+ "ultimo_tipo": "video"
 }
