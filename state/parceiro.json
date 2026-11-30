@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "17978251152151802": {
-   "ts": 1795437492.1812124,
-   "status": "publicado",
-   "nota": "18141085186733990",
-   "categoria": "jp",
-   "story": "17957684250319644"
-  },
   "18427056484156856": {
    "ts": 1795445787.7067814,
    "status": "publicado",
@@ -2189,6 +2182,11 @@
    "ts": 1796072932.6382754,
    "status": "na_fila",
    "nota": ""
+  },
+  "17991531731878619": {
+   "ts": 1796075215.3128755,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"parceria com\" na legenda)"
   }
  },
  "tentativas": {
@@ -2288,6 +2286,6 @@
   "18094874216703182": 1
  },
  "refazer": {},
- "aguardando": 0,
+ "aguardando": 1796075216.6913078,
  "ultimo_tipo": "video"
 }
