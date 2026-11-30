@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18110006539976688": {
-   "ts": 1795388655.5838857,
-   "status": "pulado",
-   "nota": "IA: O conteúdo trata-se de desinformação e teorias da conspiração sem fundamento, violando as diretrizes de veracidade do PB Minuto."
-  },
   "18647513179025884": {
    "ts": 1795393248.8407934,
    "status": "pulado",
@@ -2180,6 +2175,13 @@
    "ts": 1796002128.1338959,
    "status": "erro",
    "nota": "ERROR: [Instagram] DgWFVl8haPe: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --coo"
+  },
+  "18226128700347213": {
+   "ts": 1796032022.2618754,
+   "status": "publicado",
+   "nota": "17889440901623195",
+   "categoria": "brasil",
+   "editoria": "TRÂNSITO"
   }
  },
  "tentativas": {
@@ -2277,6 +2279,6 @@
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1796030811.1922307,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
