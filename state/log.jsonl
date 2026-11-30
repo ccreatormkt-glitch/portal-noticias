@@ -933,3 +933,5 @@
 {"ts": "2026-11-29T23:14:18", "event": "published", "headline": "Pedro empata com Viveros na artilharia do Brasileirão", "source": "Agência Brasil, Patos Online e +1", "ig_id": "18126652576900562", "note": ""}
 {"ts": "2026-11-29T23:38:59", "event": "gerado", "headline": "FAB lança foguete sul-coreano SEBIT#2 no Centro de Alcântara", "source": "Agência Brasil, g1", "ig_id": "", "note": ""}
 {"ts": "2026-11-29T23:39:47", "event": "published", "headline": "FAB lança foguete sul-coreano SEBIT#2 no Centro de Alcântara", "source": "Agência Brasil, g1", "ig_id": "18108425594641191", "note": ""}
+{"ts": "2026-11-30T00:04:25", "event": "gerado", "headline": "Partido Popular vence eleições na Espanha com 132 cadeiras", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-11-30T00:04:25", "event": "falha_publicacao", "headline": "Partido Popular vence eleições na Espanha com 132 cadeiras", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
