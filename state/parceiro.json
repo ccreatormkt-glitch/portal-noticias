@@ -1,26 +1,5 @@
 {
  "vistos": {
-  "18187616497423760": {
-   "ts": 1795413253.766374,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18183860464434049": {
-   "ts": 1795413254.295791,
-   "status": "erro",
-   "nota": "não achei a faixa do parceiro na foto"
-  },
-  "18122164339996096": {
-   "ts": 1795413270.9990482,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Mega-Sena acumula e valor chega a R$ 45 milhões para o próxi"
-  },
-  "18143704393617315": {
-   "ts": 1795437253.3316329,
-   "status": "publicado",
-   "nota": "18111800228224807",
-   "categoria": "brasil"
-  },
   "17978251152151802": {
    "ts": 1795437492.1812124,
    "status": "publicado",
@@ -2190,6 +2169,26 @@
    "categoria": "pb",
    "editoria": "ECONOMIA",
    "story": "18141149140633608"
+  },
+  "18103089038431964": {
+   "ts": 1796072586.185362,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18107311511022637": {
+   "ts": 1796072614.5277936,
+   "status": "pulado",
+   "nota": "já está no Instagram:  PM apreende arma e drogas no Bairro dos Ipês em João Pessoa"
+  },
+  "18006464838008843": {
+   "ts": 1796072855.87536,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Morre a leoa Mimi no Parque Zoobotânico da Bica, em João Pe"
+  },
+  "17906470500608109": {
+   "ts": 1796072932.6382754,
+   "status": "na_fila",
+   "nota": ""
   }
  },
  "tentativas": {
@@ -2284,9 +2283,11 @@
   "18030665345866444": 1,
   "18140372227629584": 1,
   "18041443922852283": 1,
-  "18003906284816807": 1
+  "18003906284816807": 1,
+  "18095865344206593": 1,
+  "18094874216703182": 1
  },
  "refazer": {},
- "aguardando": 1796070505.0282798,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }

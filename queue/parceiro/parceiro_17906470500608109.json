@@ -1,0 +1,51 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "servico",
+ "chapeu": "CONCURSO",
+ "titulo": "IBGE encerra hoje prazo para 677 vagas temporárias na Paraíba",
+ "linha_fina": "Salário mensal chega a R$ 2.629 para coleta de dados rurais",
+ "resumo": "Candidatos têm até hoje para se inscrever no processo seletivo. O trabalho é na coleta de dados rurais com salário de R$ 2.629.",
+ "pontos": [
+  "Prazo de inscrição termina nesta segunda-feira",
+  "Paraíba oferece 677 vagas",
+  "Salário mensal é de R$ 2.629"
+ ],
+ "destaques": [
+  "nesta segunda-feira",
+  "R$ 2.629"
+ ],
+ "legenda": "📝 Último dia para se inscrever no processo seletivo do IBGE na Paraíba\n\nO prazo para as 677 vagas temporárias do IBGE na Paraíba termina nesta segunda-feira. Os interessados fazem o cadastro pelo site oficial do instituto.\n\nOs contratados farão a coleta de dados rurais. O salário mensal é de R$ 2.629.\n\nVocê vai se inscrever ou conhece alguém que precisa dessa vaga?",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "paraiba",
+  "ibge",
+  "concurso",
+  "vagas",
+  "emprego"
+ ],
+ "foto_busca": "office desk laptop",
+ "foto_local": "",
+ "imagem_prompt": "modern office desk with a laptop and a notebook, soft natural light, clean and professional look, high quality",
+ "gatilho": "utilidade",
+ "potencial": 5,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "17906470500608109",
+  "permalink": "https://www.instagram.com/p/DgXaC5Ms3vW/",
+  "timestamp": "2026-11-30T12:29:27+0000",
+  "parceiro": "destaques.dodia"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto novo afirma que a inscrição é feita pelo 'site oficial do instituto', enquanto o original especifica que deve ser feita pelo site da 'Fundação Cesgranrio'.",
+  "O texto original informa que o salário inicial é de R$ 1.741 e que pode chegar a R$ 2.629 conforme produtividade, mas o texto novo induz ao erro ao apresentar o valor máximo como se fosse o salário me",
+  "O texto original menciona que o Censo Agropecuário é de 2027, mas não cita a fonte oficial ou o número do edital para conferência da veracidade das datas e valores, o que torna a informação duvidosa."
+ ],
+ "_video": "parceiro_17906470500608109.mp4",
+ "_capa": "parceiro_17906470500608109_capa_reels.jpg"
+}
