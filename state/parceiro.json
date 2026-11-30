@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "18647513179025884": {
-   "ts": 1795393248.8407934,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Suspeitos executam homem de 41 anos a tiros no bairro Tibiri"
-  },
-  "18149943193575259": {
-   "ts": 1795393289.6240702,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Falsos motoboys matam morador de 29 anos no Santo Antônio em"
-  },
-  "17990620671093613": {
-   "ts": 1795393410.4069114,
-   "status": "publicado",
-   "nota": "18126311914937262",
-   "categoria": "cg",
-   "story": "18147938128582843"
-  },
   "18186332782376367": {
    "ts": 1795397562.0335522,
    "status": "publicado",
@@ -2182,6 +2165,23 @@
    "nota": "17889440901623195",
    "categoria": "brasil",
    "editoria": "TRÂNSITO"
+  },
+  "18225315610343760": {
+   "ts": 1796035512.6120887,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18106142741359484": {
+   "ts": 1796035637.8867414,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Um incêndio na fiação paralisou a circulação de trens da Li"
+  },
+  "18169904818493175": {
+   "ts": 1796035970.8629172,
+   "status": "publicado",
+   "nota": "18648791893055442",
+   "categoria": "mundo",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2279,6 +2279,6 @@
   "18003906284816807": 1
  },
  "refazer": {},
- "aguardando": 1796035022.5403454,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
