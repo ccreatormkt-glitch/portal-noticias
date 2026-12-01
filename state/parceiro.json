@@ -1,48 +1,5 @@
 {
  "vistos": {
-  "18428793889159341": {
-   "ts": 1795485781.2004342,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"parceria com\" na legenda)"
-  },
-  "18130936942910393": {
-   "ts": 1795500501.2510366,
-   "status": "publicado",
-   "nota": "18020556152745735",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18345909724278233"
-  },
-  "18123150641000467": {
-   "ts": 1795503670.7089758,
-   "status": "publicado",
-   "nota": "17890151793492856",
-   "categoria": "jp",
-   "editoria": "SAÚDE",
-   "story": "17957957685283297"
-  },
-  "18016388553459135": {
-   "ts": 1795507045.9183588,
-   "status": "publicado",
-   "nota": "17941471620126019",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18102701933544487"
-  },
-  "18117754163029914": {
-   "ts": 1795518810.2871158,
-   "status": "publicado",
-   "nota": "18650215771024304",
-   "categoria": "brasil",
-   "editoria": "BRASIL"
-  },
-  "18222946159346042": {
-   "ts": 1795520731.0593054,
-   "status": "publicado",
-   "nota": "18045870581838766",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
   "17981034621138813": {
    "ts": 1795523481.7816997,
    "status": "publicado",
@@ -2188,6 +2145,39 @@
    "categoria": "pb",
    "editoria": "SAÚDE",
    "story": "18116231512894982"
+  },
+  "18120753830014785": {
+   "ts": 1796152016.6981747,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Carro derruba porta de loja de celulares em Bayeux"
+  },
+  "18101376200402812": {
+   "ts": 1796152141.6888752,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Ataque de abelhas deixa 20 feridos em trilha na região de S"
+  },
+  "18405113314203839": {
+   "ts": 1796152366.0443177,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18020389875002706": {
+   "ts": 1796152881.2801208,
+   "status": "pulado",
+   "nota": "texto quase igual a uma notícia já postada (Servidores de Campina Grande ganham folga na segunda-feira d)"
+  },
+  "18045979973845240": {
+   "ts": 1796152918.1673653,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Três pessoas sobrevivem após queda de helicóptero do Samu e"
+  },
+  "18206006479380471": {
+   "ts": 1796153132.8636775,
+   "status": "publicado",
+   "nota": "17906422074372091",
+   "categoria": "pb",
+   "editoria": "POLÍCIA",
+   "story": "18110844938627780"
   }
  },
  "tentativas": {
@@ -2288,12 +2278,10 @@
   "18110543771344489": 2,
   "18122847812587054": 2,
   "18118467956325951": 1,
-  "18120753830014785": 1,
-  "18101376200402812": 1,
-  "18405113314203839": 1,
-  "17919115032499184": 1
+  "17919115032499184": 1,
+  "18008948915793034": 1
  },
  "refazer": {},
- "aguardando": 1796150455.0135698,
- "ultimo_tipo": "video"
+ "aguardando": 1796153178.9034395,
+ "ultimo_tipo": "imagem"
 }

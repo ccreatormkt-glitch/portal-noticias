@@ -1,0 +1,51 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "o_que_se_sabe",
+ "chapeu": "POLÍCIA",
+ "titulo": "Polícia Federal atende passageiros de voo para João Pessoa após confusão",
+ "linha_fina": "Tripulação reportou conflito durante viagem aérea na madrugada desta terça-feira",
+ "resumo": "A Polícia Federal recebeu passageiros de um voo para João Pessoa nesta terça-feira. O grupo prestou depoimento após um conflito dentro da aeronave.",
+ "pontos": [
+  "Conflito registrado na madrugada desta terça-feira",
+  "Criança autista presente no episódio",
+  "Passageiros encaminhados à Polícia Federal após a aterrissagem"
+ ],
+ "destaques": [
+  "João Pessoa",
+  "Polícia Federal",
+  "madrugada"
+ ],
+ "legenda": "✈️ Polícia Federal atende caso em voo para João Pessoa\n\nA tripulação de um voo para a capital paraibana pediu apoio após um conflito entre passageiros na madrugada desta terça-feira. Uma criança autista estava no local.\n\nEquipes da Polícia Federal ouviram os envolvidos após o desembarque. A polícia investiga o que aconteceu durante o voo.\n\nJá passou por uma situação tensa em viagens de avião?",
+ "cidade": "João Pessoa",
+ "hashtags": [
+  "joaopessoa",
+  "paraiba",
+  "policiafederal",
+  "voo"
+ ],
+ "foto_busca": "airplane interior seats",
+ "foto_local": "Aeroporto Internacional de João Pessoa",
+ "imagem_prompt": "empty airplane cabin with rows of seats, soft cabin lighting, cinematic atmosphere, wide angle shot",
+ "gatilho": "identificacao",
+ "potencial": 4,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18405113314203839",
+  "permalink": "https://www.instagram.com/p/DgaFWIqRI7E/",
+  "timestamp": "2026-12-01T13:26:19+0000",
+  "parceiro": "bombaparaiba_"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original não especifica o número do voo, a companhia aérea responsável, nem a origem da aeronave.",
+  "O texto original não apresenta uma fonte oficial para a confirmação do ocorrido, baseando-se em relatos.",
+  "O texto original não detalha o teor dos depoimentos ou se houve registro formal de ocorrência na Polícia Federal."
+ ],
+ "_video": "parceiro_18405113314203839.mp4",
+ "_capa": "parceiro_18405113314203839_capa_reels.jpg"
+}
