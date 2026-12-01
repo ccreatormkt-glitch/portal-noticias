@@ -1093,3 +1093,5 @@
 {"ts": "2026-12-01T18:39:05", "event": "story", "headline": "Servidores de Campina Grande ganham folga na segunda-feira dia 7 de dezembro", "source": "", "ig_id": "18131299210879792", "note": ""}
 {"ts": "2026-12-01T19:21:32", "event": "gerado", "headline": "Lula presta última homenagem a Eunício Oliveira em Brasília", "source": "Portal CZN, Agência Brasil e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-01T19:22:29", "event": "published", "headline": "Lula presta última homenagem a Eunício Oliveira em Brasília", "source": "Portal CZN, Agência Brasil e +1", "ig_id": "17981487555173187", "note": ""}
+{"ts": "2026-12-01T20:06:13", "event": "gerado", "headline": "IA criada no IAG-USP antecipa trajetória de tempestades em 30 minutos", "source": "BBC News Brasil, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-01T20:06:13", "event": "falha_publicacao", "headline": "IA criada no IAG-USP antecipa trajetória de tempestades em 30 minutos", "source": "BBC News Brasil, g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
