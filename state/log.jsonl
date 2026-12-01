@@ -1080,3 +1080,7 @@
 {"ts": "2026-12-01T16:03:12", "event": "published", "headline": "Brasil registra queda histórica em diagnósticos e mortes por aids", "source": "Agência Brasil, Portal Sertão da Paraíba e +1", "ig_id": "18446746729198867", "note": ""}
 {"ts": "2026-12-01T16:50:50", "event": "gerado", "headline": "Cinco pessoas morrem após bombardeio russo com 40 mísseis em Kiev", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-01T16:51:52", "event": "published", "headline": "Cinco pessoas morrem após bombardeio russo com 40 mísseis em Kiev", "source": "g1", "ig_id": "18119645288033282", "note": ""}
+{"ts": "2026-12-01T17:09:14", "event": "pulado", "headline": "Eisenkot chega a acordo de coalizão com partido político de centro-direita", "source": "", "ig_id": "", "note": "repetida: Gadi Eisenkot assume governo em revezamento proposto por Netanyahu em Israel"}
+{"ts": "2026-12-01T17:09:38", "event": "pulado", "headline": "Técnico Leonardo Jardim acerta saída do Flamengo após Brasileirão", "source": "", "ig_id": "", "note": "mesmo fato já postado: Pedro empata com Viveros na artilharia do Brasileirão"}
+{"ts": "2026-12-01T17:20:30", "event": "gerado", "headline": "Kim Jong-un visita a China e recebe tratamento especial", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-01T17:21:10", "event": "published", "headline": "Kim Jong-un visita a China e recebe tratamento especial", "source": "CNN Brasil", "ig_id": "18106184318056507", "note": ""}
