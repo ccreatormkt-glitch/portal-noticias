@@ -237,3 +237,4 @@ materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/alerta-de-polu
 pixabay-video:67201
 pixabay:488383
 materia:https://i2.wp.com/www.osguedes.com.br/wp-content/uploads/2026/12/Lucas-Ribeiro_2.jpeg?fit=1471%2C916&ssl=1
+pixabay-video:59526
