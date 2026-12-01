@@ -1078,3 +1078,5 @@
 {"ts": "2026-12-01T15:47:38", "event": "pulado", "headline": "Governo de SP usa R$ 4 bi para conter reajuste nas tarifas de água", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
 {"ts": "2026-12-01T16:01:55", "event": "gerado", "headline": "Brasil registra queda histórica em diagnósticos e mortes por aids", "source": "Agência Brasil, Portal Sertão da Paraíba e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-01T16:03:12", "event": "published", "headline": "Brasil registra queda histórica em diagnósticos e mortes por aids", "source": "Agência Brasil, Portal Sertão da Paraíba e +1", "ig_id": "18446746729198867", "note": ""}
+{"ts": "2026-12-01T16:50:50", "event": "gerado", "headline": "Cinco pessoas morrem após bombardeio russo com 40 mísseis em Kiev", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-01T16:51:52", "event": "published", "headline": "Cinco pessoas morrem após bombardeio russo com 40 mísseis em Kiev", "source": "g1", "ig_id": "18119645288033282", "note": ""}
