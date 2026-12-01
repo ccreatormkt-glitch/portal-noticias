@@ -1095,3 +1095,5 @@
 {"ts": "2026-12-01T19:22:29", "event": "published", "headline": "Lula presta última homenagem a Eunício Oliveira em Brasília", "source": "Portal CZN, Agência Brasil e +1", "ig_id": "17981487555173187", "note": ""}
 {"ts": "2026-12-01T20:06:13", "event": "gerado", "headline": "IA criada no IAG-USP antecipa trajetória de tempestades em 30 minutos", "source": "BBC News Brasil, g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-01T20:06:13", "event": "falha_publicacao", "headline": "IA criada no IAG-USP antecipa trajetória de tempestades em 30 minutos", "source": "BBC News Brasil, g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-01T20:16:24", "event": "gerado", "headline": "Pesquisadora da USP cria IA que prevê tempestades com 30 minutos de antecedência", "source": "BBC News Brasil, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-01T20:17:28", "event": "published", "headline": "IA criada no IAG-USP antecipa trajetória de tempestades em 30 minutos", "source": "BBC News Brasil, g1", "ig_id": "17948320914364540", "note": ""}
