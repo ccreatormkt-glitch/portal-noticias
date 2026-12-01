@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18145036150612232": {
-   "ts": 1795474474.6137903,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Caravana Iluminada da Coca-Cola passa por João Pessoa nesta "
-  },
-  "18161564311516904": {
-   "ts": 1795481458.734296,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18428793889159341": {
    "ts": 1795485781.2004342,
    "status": "pulado",
@@ -2185,6 +2175,19 @@
    "categoria": "pb",
    "editoria": "POLÍCIA",
    "story": "18221263597360183"
+  },
+  "18117037190242539": {
+   "ts": 1796149292.6949763,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Carro derruba porta de loja de celulares em Bayeux"
+  },
+  "18122294098785961": {
+   "ts": 1796149485.1293643,
+   "status": "publicado",
+   "nota": "18240630271316882",
+   "categoria": "pb",
+   "editoria": "SAÚDE",
+   "story": "18116231512894982"
   }
  },
  "tentativas": {
@@ -2291,6 +2294,6 @@
   "17919115032499184": 1
  },
  "refazer": {},
- "aguardando": 1796148775.0182645,
- "ultimo_tipo": "imagem"
+ "aguardando": 1796149584.7011704,
+ "ultimo_tipo": "video"
 }
