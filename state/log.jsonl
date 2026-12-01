@@ -1099,3 +1099,6 @@
 {"ts": "2026-12-01T20:17:28", "event": "published", "headline": "IA criada no IAG-USP antecipa trajetória de tempestades em 30 minutos", "source": "BBC News Brasil, g1", "ig_id": "17948320914364540", "note": ""}
 {"ts": "2026-12-01T20:42:05", "event": "gerado", "headline": "Ministério da Saúde registra alta de 63,5% nos diagnósticos de HIV na Paraíba", "source": "CBN Paraíba, g1 Paraíba e +9", "ig_id": "", "note": ""}
 {"ts": "2026-12-01T20:42:05", "event": "falha_publicacao", "headline": "Ministério da Saúde registra alta de 63,5% nos diagnósticos de HIV na Paraíba", "source": "CBN Paraíba, g1 Paraíba e +9", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-01T20:54:05", "event": "gerado", "headline": "Fred Coutinho assume o Governo da Paraíba com viagem de Lucas Ribeiro ao exterior", "source": "Portal Patos, Os Guedes e +11", "ig_id": "", "note": ""}
+{"ts": "2026-12-01T20:54:52", "event": "published", "headline": "Fred Coutinho assume o Governo da Paraíba com viagem de Lucas Ribeiro ao exterior", "source": "Portal Patos, Os Guedes e +11", "ig_id": "18111965357577493", "note": ""}
+{"ts": "2026-12-01T20:55:35", "event": "story", "headline": "Fred Coutinho assume o Governo da Paraíba com viagem de Lucas Ribeiro ao exterior", "source": "", "ig_id": "18131932450848679", "note": ""}
