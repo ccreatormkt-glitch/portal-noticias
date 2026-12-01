@@ -235,3 +235,4 @@ materia:https://portalcorreio.com.br/portalcorreio/storage/2026/03/5921838a1339e
 materia:https://s2-g1.glbimg.com/17FHnW0kSY79PON3CmLxGZdvS1s=/2560x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/V/ixjgIjSh2dyKyssq5aNQ/arrombamento-loja.png
 materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/alerta-de-poluicao-do-ar-comeca-a-ser-usado-em-aldeias-indigenas1796124018.jpg
 pixabay-video:67201
+pixabay:488383
