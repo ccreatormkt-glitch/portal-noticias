@@ -1108,3 +1108,5 @@
 {"ts": "2026-12-01T21:34:13", "event": "pulado", "headline": "Descrito como graduado em filosofia em currículos, Trabuco é formado em história", "source": "", "ig_id": "", "note": "repetida: Lula escolhe Luiz Carlos Trabuco para o Ministério da Fazenda"}
 {"ts": "2026-12-01T21:38:39", "event": "gerado", "headline": "MPF aponta origem criminosa na maioria das queimadas no Pará", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-01T21:38:39", "event": "falha_publicacao", "headline": "MPF aponta origem criminosa na maioria das queimadas no Pará", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-01T21:46:50", "event": "gerado", "headline": "MPF aponta que quase todos os incêndios registrados no Pará são criminosos", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-01T21:47:36", "event": "published", "headline": "MPF aponta origem criminosa na maioria das queimadas no Pará", "source": "CNN Brasil", "ig_id": "18486262627115573", "note": ""}
