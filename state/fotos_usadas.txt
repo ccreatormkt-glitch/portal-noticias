@@ -230,3 +230,4 @@ materia:https://www.portalnoticiaja.com/storage/images/noticias/2026/11/30/fba38
 pixabay:20639
 pixabay:1629975
 pixabay:2202228
+materia:https://opipoco.com.br/wp-content/uploads/2026/11/mpox-no-Brasil.jpg
