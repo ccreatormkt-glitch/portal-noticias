@@ -1,41 +1,5 @@
 {
  "vistos": {
-  "18649214002061934": {
-   "ts": 1795527992.4127688,
-   "status": "publicado",
-   "nota": "18143252644634630",
-   "categoria": "cg",
-   "editoria": "POLÍTICA",
-   "story": "18100403162405669"
-  },
-  "17952453501084458": {
-   "ts": 1795530579.6235962,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17980788627175649": {
-   "ts": 1795530752.3231204,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18419636920087217": {
-   "ts": 1795531087.123959,
-   "status": "publicado",
-   "nota": "18120723929099313",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18120647065823722"
-  },
-  "18130284781812769": {
-   "ts": 1795533590.2871022,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18117085526128949": {
-   "ts": 1795533828.46476,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Suspeitos executam homem de 41 anos a tiros no bairro Tibiri"
-  },
   "17886979617628566": {
    "ts": 1795534123.0468814,
    "status": "erro",
@@ -2178,6 +2142,39 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "17932301877185255"
+  },
+  "17919115032499184": {
+   "ts": 1796160853.3114605,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18444435559176339": {
+   "ts": 1796161085.3587732,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Flávio Dino bloqueia R$ 79 milhões de Flávio Bolsonaro no Or"
+  },
+  "17869721232677782": {
+   "ts": 1796161156.3500724,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18169364881538021": {
+   "ts": 1796161375.8603616,
+   "status": "pulado",
+   "nota": "O material é propaganda comercial de ofertas de supermercado, não constituindo notícia de interesse público ou utilidade social relevante para o portal."
+  },
+  "18206989300382176": {
+   "ts": 1796161654.4125123,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18132145735854782": {
+   "ts": 1796161901.0022633,
+   "status": "publicado",
+   "nota": "18163633126507209",
+   "categoria": "pb",
+   "editoria": "SAÚDE",
+   "story": "17984501211139002"
   }
  },
  "tentativas": {
@@ -2278,10 +2275,10 @@
   "18110543771344489": 2,
   "18122847812587054": 2,
   "18118467956325951": 1,
-  "17919115032499184": 1,
-  "18008948915793034": 1
+  "18008948915793034": 2,
+  "17972449296220393": 1
  },
  "refazer": {},
- "aguardando": 1796155866.8893964,
+ "aguardando": 1796162047.9790194,
  "ultimo_tipo": "video"
 }

@@ -1,0 +1,51 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "noticia",
+ "chapeu": "CIDADE",
+ "titulo": "MPPB pede demolição parcial de prédio em Camboinha por excesso de altura",
+ "linha_fina": "Ação civil pública exige adequação física do empreendimento Porto Marino em Cabedelo",
+ "resumo": "O Ministério Público da Paraíba quer reduzir a altura do Porto Marino. Se a obra não for viável, o órgão pede a demolição total.",
+ "pontos": [
+  "Ação exige adequação física ou demolição parcial",
+  "Pedido foca no excesso de altura da construção",
+  "Demolição total é alternativa caso intervenção seja inviável"
+ ],
+ "destaques": [
+  "MPPB",
+  "Porto Marino",
+  "Cabedelo"
+ ],
+ "legenda": "⚖️ Ministério Público pede mudanças em prédio irregular em Cabedelo\n\nO Ministério Público da Paraíba entrou com uma ação civil pública contra a construtora do Porto Marino. O prédio fica no bairro de Camboinha.\n\nO órgão afirma que a construção ultrapassa o limite de altura permitido.\n\nA Justiça deve decidir sobre a demolição parcial ou outras intervenções no local. Se o ajuste não for possível, o MPPB pede a demolição total do prédio.\n\nO que você acha da decisão do Ministério Público?",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "cabedelo",
+  "paraiba",
+  "mppb",
+  "camboinha",
+  "justica"
+ ],
+ "foto_busca": "construction site crane",
+ "foto_local": "Praia de Camboinha Cabedelo",
+ "imagem_prompt": "modern residential building under construction near the beach, clear blue sky, architectural technical drawing overlay, professional photography style",
+ "gatilho": "debate",
+ "potencial": 4,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18206989300382176",
+  "permalink": "https://www.instagram.com/p/DgZ77B-kbtl/",
+  "timestamp": "2026-12-01T12:03:56+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto novo afirma que o MPPB pede a 'demolição total' caso a intervenção não seja viável, enquanto o texto original especifica que, na inviabilidade técnica, o pedido é de 'indenização por danos urb",
+  "O resumo do texto novo está impreciso ao sugerir que o MPPB quer reduzir a altura do prédio e, como alternativa, a demolição total, invertendo a lógica da ação civil pública apresentada no original."
+ ],
+ "_video": "parceiro_18206989300382176.mp4",
+ "_capa": "parceiro_18206989300382176_capa_reels.jpg"
+}

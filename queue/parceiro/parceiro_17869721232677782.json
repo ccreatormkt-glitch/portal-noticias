@@ -1,0 +1,49 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "o_que_se_sabe",
+ "chapeu": "POLÍCIA",
+ "titulo": "Polícia prende suspeito de furtar rodas e pneus no bairro do Geisel",
+ "linha_fina": "Homem admitiu envolvimento em crimes contra veículos durante abordagem na capital",
+ "resumo": "A Polícia Militar prendeu um homem na segunda-feira no bairro do Geisel. Ele confessou participação no furto de rodas e pneus de carros na região.",
+ "pontos": [
+  "Prisão ocorreu na segunda-feira no Geisel",
+  "Suspeito admitiu furtos de rodas e pneus",
+  "Polícia investiga atuação do grupo na capital"
+ ],
+ "destaques": [
+  "Geisel"
+ ],
+ "legenda": "🚓 Polícia prende suspeito de furtar rodas e pneus na zona sul de João Pessoa\n\nA Polícia Militar deteve um homem na segunda-feira no bairro do Geisel. O suspeito estava em um carro durante a abordagem.\n\nEle admitiu aos policiais que furtava rodas e pneus na capital. As autoridades agora investigam a atuação do grupo criminoso na cidade.\n\nO caso segue sob apuração da polícia.\n\nJá passou por isso no seu bairro?",
+ "cidade": "João Pessoa",
+ "hashtags": [
+  "joaopessoa",
+  "paraiba",
+  "policia",
+  "geisel"
+ ],
+ "foto_busca": "police car lights",
+ "foto_local": "Bairro do Geisel João Pessoa",
+ "imagem_prompt": "a close up of a car wheel on a city street at night, cinematic lighting, dark atmosphere, high quality",
+ "gatilho": "identificacao",
+ "potencial": 4,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "17869721232677782",
+  "permalink": "https://www.instagram.com/p/DgaNK9Os3mO/",
+  "timestamp": "2026-12-01T14:34:41+0000",
+  "parceiro": "destaques.dodia"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto novo omite a informação crucial de que o suspeito indicou uma borracharia em Bayeux e que a polícia foi ao local, mas não encontrou os pneus.",
+  "O texto novo afirma que o suspeito admitiu furtar rodas e pneus na capital, enquanto o original diz que ele confessou ter levado pneus furtados para uma borracharia (o que implica a participação, mas ",
+  "O texto novo menciona 'zona sul de João Pessoa' na legenda, informação que não consta no texto original."
+ ],
+ "_video": "parceiro_17869721232677782.mp4",
+ "_capa": "parceiro_17869721232677782_capa_reels.jpg"
+}

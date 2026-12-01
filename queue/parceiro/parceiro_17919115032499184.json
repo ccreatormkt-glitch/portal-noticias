@@ -1,0 +1,54 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "o_que_se_sabe",
+ "chapeu": "POLÍCIA",
+ "titulo": "Polícia detém suspeito de furtar peças de veículos no Geisel em João Pessoa",
+ "linha_fina": "Homem admitiu que retirava componentes de automóveis estacionados na capital paraibana",
+ "resumo": "Policiais militares prenderam um suspeito na segunda-feira no bairro Geisel. Ele admitiu que retirava peças de veículos parados nas ruas. A polícia investiga se ele cometeu outros crimes na cidade.",
+ "pontos": [
+  "Prisão ocorreu na segunda-feira no Geisel",
+  "Suspeito admitiu retirar peças de veículos",
+  "Polícia investiga outros crimes na capital"
+ ],
+ "destaques": [
+  "Geisel"
+ ],
+ "legenda": "🚔 Polícia detém suspeito de furtar peças de veículos no Geisel em João Pessoa\n\nA Polícia Militar prendeu um homem na segunda-feira no bairro Geisel, em João Pessoa. Ele é suspeito de retirar peças de carros estacionados em várias ruas da cidade.\n\nO homem admitiu o crime durante a abordagem. A polícia agora investiga a atuação dele em outros bairros.\n\nVocê já teve peças do seu carro furtadas no seu bairro?",
+ "cidade": "João Pessoa",
+ "hashtags": [
+  "joaopessoa",
+  "paraiba",
+  "policia",
+  "geisel",
+  "seguranca"
+ ],
+ "foto_busca": [
+  "police car lights",
+  "car tires",
+  "city street night"
+ ],
+ "foto_local": "Busto de Tamandaré João Pessoa",
+ "imagem_prompt": "A close up of a police patrol car light bar flashing blue and red on a dark city street, cinematic lighting, shallow depth of field.",
+ "gatilho": "identificacao",
+ "potencial": 4,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "17919115032499184",
+  "permalink": "https://www.instagram.com/p/DgaJ4oARnrX/",
+  "timestamp": "2026-12-01T14:05:59+0000",
+  "parceiro": "bombaparaiba_"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original especifica que o suspeito furtava 'pneus e rodas', enquanto o texto novo generaliza para 'peças' e 'componentes', o que é impreciso.",
+  "O texto novo afirma que a polícia investiga se ele cometeu outros crimes, mas o texto original não menciona essa investigação em curso, apenas relata que o grupo realizou furtos nos últimos dias e que",
+  "O texto original omite a identificação de quem informou sobre a série de furtos (apenas cita a Polícia Militar de forma genérica) e não especifica o nome da delegacia ou o status legal exato do suspei"
+ ],
+ "_video": "parceiro_17919115032499184.mp4",
+ "_capa": "parceiro_17919115032499184_capa_reels.jpg"
+}
