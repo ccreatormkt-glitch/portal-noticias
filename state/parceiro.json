@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18121320710094767": {
-   "ts": 1795473414.555088,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17985259413130339": {
-   "ts": 1795473432.7957745,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18137163442786647": {
-   "ts": 1795473449.378106,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17890761210486915": {
-   "ts": 1795473465.9186566,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17891016381680781": {
    "ts": 1795473482.4357328,
    "status": "erro",
@@ -2176,6 +2156,29 @@
    "ts": 1796093946.833465,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17961436923330527": {
+   "ts": 1796130928.637854,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.95): PF investiga desvios em licitações de livros e serviços esco"
+  },
+  "18172170736474857": {
+   "ts": 1796131290.1220105,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18115764020265897": {
+   "ts": 1796131409.4898045,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18014675582989533": {
+   "ts": 1796131737.9536946,
+   "status": "publicado",
+   "nota": "18005281418812732",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18204271012383631"
   }
  },
  "tentativas": {
@@ -2274,9 +2277,10 @@
   "18077404028492167": 1,
   "18115722119235605": 1,
   "18110543771344489": 2,
-  "18122847812587054": 2
+  "18122847812587054": 2,
+  "18118467956325951": 1
  },
  "refazer": {},
- "aguardando": 1796130517.4787161,
- "ultimo_tipo": "video"
+ "aguardando": 1796131780.5793889,
+ "ultimo_tipo": "imagem"
 }
