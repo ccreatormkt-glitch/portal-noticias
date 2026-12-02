@@ -1158,3 +1158,5 @@
 {"ts": "2026-12-02T18:30:52", "event": "pulado", "headline": "Ataques russos matam 17 na Ucrânia e atingem área próxima à embaixada da Alemanha em Kiev", "source": "", "ig_id": "", "note": "mesmo fato já postado: Cinco pessoas morrem após bombardeio russo com 40 mísseis em"}
 {"ts": "2026-12-02T19:30:00", "event": "gerado", "headline": "Ministério Público do Paraguai denuncia Letícia Ocampos por crimes financeiros", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-02T19:30:00", "event": "falha_publicacao", "headline": "Ministério Público do Paraguai denuncia Letícia Ocampos por crimes financeiros", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-02T19:40:46", "event": "gerado", "headline": "Promotoria do Paraguai denuncia Letícia Ocampos por lavagem de dinheiro", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-02T19:42:43", "event": "published", "headline": "Ministério Público do Paraguai denuncia Letícia Ocampos por crimes financeiros", "source": "g1", "ig_id": "18166573798500939", "note": ""}
