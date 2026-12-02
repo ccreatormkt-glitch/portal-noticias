@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18120533552016602": {
-   "ts": 1795575151.5841093,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18236424958324202": {
-   "ts": 1795575168.173847,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18652476424061498": {
-   "ts": 1795575184.6909394,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18129902116909830": {
-   "ts": 1795575201.2930999,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18480830263141126": {
    "ts": 1795575217.7306936,
    "status": "erro",
@@ -2163,6 +2143,29 @@
    "nota": "18040738415851867",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "18043034852848585": {
+   "ts": 1796216080.9262776,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.91): PF apura prejuízo de R$ 1 milhão após ataque cibernético a e"
+  },
+  "18383221033245341": {
+   "ts": 1796216480.8572476,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18135859153795020": {
+   "ts": 1796216638.6465914,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem caráter informativo ou fato jornalístico relevante para o portal."
+  },
+  "18081920003725821": {
+   "ts": 1796217177.4044297,
+   "status": "publicado",
+   "nota": "18045955070841790",
+   "categoria": "pb",
+   "editoria": "SAÚDE",
+   "story": "18361812652171662"
   }
  },
  "tentativas": {
@@ -2266,9 +2269,13 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2
+  "17994498377869170": 2,
+  "18459448927122965": 1,
+  "18112607180348704": 1,
+  "18023840891950568": 1,
+  "18092490794701173": 1
  },
  "refazer": {},
- "aguardando": 1796215012.5463164,
+ "aguardando": 1796217260.8496447,
  "ultimo_tipo": "video"
 }
