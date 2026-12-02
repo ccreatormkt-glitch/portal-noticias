@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18121285823081347": {
-   "ts": 1795881089.1523907,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18117734072064388": {
-   "ts": 1795881220.7286358,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18419855809085146": {
-   "ts": 1795881222.2356677,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DgPw-7Ch4my: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
   "18118194908151313": {
    "ts": 1795881352.3658943,
    "status": "publicado",
@@ -2151,6 +2136,21 @@
    "ts": 1796248967.371139,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18013612629005223": {
+   "ts": 1796249876.644969,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18084858248738204": {
+   "ts": 1796249892.258286,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de um supermercado, sem valor jornalístico ou fato de interesse público."
+  },
+  "18647211826058319": {
+   "ts": 1796249908.8611357,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2255,11 +2255,11 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18013612629005223": 2,
-  "18084858248738204": 2,
-  "18647211826058319": 2,
-  "18027224798949146": 1,
-  "18106894082563529": 1
+  "18027224798949146": 2,
+  "18106894082563529": 2,
+  "18085007672727428": 1,
+  "18098342834689951": 1,
+  "18126370757516346": 1
  },
  "refazer": {},
  "aguardando": 0,
