@@ -1,41 +1,5 @@
 {
  "vistos": {
-  "18094745519241491": {
-   "ts": 1795818824.2873163,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
-  "18645156292027724": {
-   "ts": 1795818878.0392585,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Suspeitos executam homem de 41 anos a tiros no bairro Tibiri"
-  },
-  "18110260784299795": {
-   "ts": 1795818901.6592247,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: PF apura furto de máquinas da Codevasf levadas no Conde"
-  },
-  "18080861846437962": {
-   "ts": 1795819072.8498416,
-   "status": "publicado",
-   "nota": "18260802721307902",
-   "categoria": "jp",
-   "editoria": "CONCURSO",
-   "story": "18376604593208682"
-  },
-  "17916777918563955": {
-   "ts": 1795839623.5585353,
-   "status": "publicado",
-   "nota": "18124750763055834",
-   "categoria": "pb",
-   "editoria": "ECONOMIA",
-   "story": "18121134154971994"
-  },
-  "18135658834703271": {
-   "ts": 1795871395.6197643,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"parceria com\" na legenda)"
-  },
   "18119993861023914": {
    "ts": 1795871421.2397087,
    "status": "pulado",
@@ -2163,6 +2127,36 @@
    "nota": "18184255198431137",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "17938747107142369": {
+   "ts": 1796245952.665521,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18155206876540027": {
+   "ts": 1796245971.2627394,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18102743036438712": {
+   "ts": 1796245994.22315,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17903426688610541": {
+   "ts": 1796246070.472475,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17982366525140663": {
+   "ts": 1796246088.0031986,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17938051035146307": {
+   "ts": 1796246194.7566798,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2267,16 +2261,16 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "17938051035146307": 2,
-  "17938747107142369": 2,
-  "18155206876540027": 2,
-  "18102743036438712": 2,
-  "17903426688610541": 2,
-  "17982366525140663": 2,
-  "18113546323933582": 1,
-  "18443874607146051": 1
+  "18113546323933582": 2,
+  "18443874607146051": 2,
+  "18102312488098517": 1,
+  "17980478649157977": 1,
+  "18000216939017791": 1,
+  "18066413498531217": 1,
+  "18112724189251469": 1,
+  "18085479572723197": 1
  },
  "refazer": {},
- "aguardando": 1796244338.7999222,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
