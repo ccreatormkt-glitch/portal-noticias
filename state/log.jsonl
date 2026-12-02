@@ -1160,3 +1160,5 @@
 {"ts": "2026-12-02T19:30:00", "event": "falha_publicacao", "headline": "Ministério Público do Paraguai denuncia Letícia Ocampos por crimes financeiros", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-02T19:40:46", "event": "gerado", "headline": "Promotoria do Paraguai denuncia Letícia Ocampos por lavagem de dinheiro", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-02T19:42:43", "event": "published", "headline": "Ministério Público do Paraguai denuncia Letícia Ocampos por crimes financeiros", "source": "g1", "ig_id": "18166573798500939", "note": ""}
+{"ts": "2026-12-02T21:10:06", "event": "gerado", "headline": "Secretário dos EUA alerta para risco de expansão da guerra na Ucrânia", "source": "Portal Correio, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-02T21:10:06", "event": "falha_publicacao", "headline": "Secretário dos EUA alerta para risco de expansão da guerra na Ucrânia", "source": "Portal Correio, g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
