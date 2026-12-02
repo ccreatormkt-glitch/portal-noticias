@@ -1,0 +1,49 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "o_que_se_sabe",
+ "chapeu": "POLÍCIA",
+ "titulo": "Polícia prende homem que ordenou morte de empresário em Baía Formosa",
+ "linha_fina": "Sérgio Leandro de Almeida Borba teve restos mortais encontrados após sumiço em dezembro de 2025",
+ "resumo": "A polícia prendeu nesta quarta-feira o mentor do crime contra Sérgio Leandro de Almeida Borba. O empresário estava desaparecido desde o final de 2025.",
+ "pontos": [
+  "Prisão ocorreu na manhã desta quarta-feira",
+  "Corpo da vítima foi achado queimado em Baía Formosa",
+  "Buscas começaram após sumiço em dezembro"
+ ],
+ "destaques": [
+  "Baía Formosa"
+ ],
+ "legenda": "🚨 Polícia prende homem por ordenar morte de empresário paraibano\n\nA polícia prendeu nesta quarta-feira, dia 2, o mentor do roubo seguido de morte contra Sérgio Leandro de Almeida Borba. As autoridades encontraram o corpo da vítima queimado em Baía Formosa, no Rio Grande do Norte.\n\nA investigação começou em dezembro de 2025. Naquela época, a família comunicou o sumiço do empresário. A polícia fez buscas e prendeu o suspeito nesta manhã.\n\nVocê acompanha os desdobramentos deste caso aqui no PB Minuto.",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "paraiba",
+  "policia",
+  "investigacao",
+  "baiaformosa"
+ ],
+ "foto_busca": "police tape crime scene",
+ "foto_local": "",
+ "imagem_prompt": "minimalist illustration of a detective notebook and a magnifying glass on a dark wooden table, cinematic lighting, moody atmosphere",
+ "gatilho": "status",
+ "potencial": 4,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18023840891950568",
+  "permalink": "https://www.instagram.com/p/Dgckq-nEW-x/",
+  "timestamp": "2026-12-02T12:38:29+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original afirma que o suspeito (Jeferson) não apenas 'ordenou' ou 'arquitetou', mas que ele mesmo confessou ter aplicado um golpe de mata-leão na vítima, o que contradiz a ideia de que ele ape",
+  "O texto novo omite informações cruciais presentes no original, como o nome do suspeito (Jeferson), o local da prisão (bairro de Mangabeira), as delegacias envolvidas na operação e o fato de que o susp",
+  "O texto original menciona que dois outros suspeitos já haviam sido presos anteriormente em flagrante, informação que foi omitida no texto novo."
+ ],
+ "_video": "parceiro_18023840891950568.mp4",
+ "_capa": "parceiro_18023840891950568_capa_reels.jpg"
+}

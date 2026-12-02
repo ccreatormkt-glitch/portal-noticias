@@ -1,0 +1,49 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "o_que_se_sabe",
+ "chapeu": "POLÍCIA",
+ "titulo": "Dupla é morta a tiros na Rua Santo Antônio em Bayeux",
+ "linha_fina": "Marcas de grupo criminoso aparecem no muro da casa onde ocorreu o ataque",
+ "resumo": "O crime aconteceu nesta terça-feira. Familiares afirmam que as vítimas não tinham envolvimento com crimes.",
+ "pontos": [
+  "Ataque a tiros na Rua Santo Antônio",
+  "Marcas de grupo criminoso no local",
+  "Polícia investiga a autoria do crime"
+ ],
+ "destaques": [
+  "Bayeux"
+ ],
+ "legenda": "🚨 Dupla é assassinada a tiros em Bayeux\n\nDois homens morreram após disparos na Rua Santo Antônio nesta terça-feira. O ataque aconteceu dentro de uma casa.\n\nO muro do imóvel recebeu pichações de um grupo criminoso. Familiares negam que as vítimas tinham envolvimento com crimes na região.\n\nVocê tem informações sobre este caso?",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "bayeux",
+  "paraiba",
+  "policia",
+  "joaopessoa"
+ ],
+ "foto_busca": "police tape crime scene",
+ "foto_local": "",
+ "imagem_prompt": "A street in a residential neighborhood at night, illuminated by distant streetlights, with a focus on a generic brick wall, cinematic lighting, moody atmosphere.",
+ "gatilho": "identificacao",
+ "potencial": 4,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18459448927122965",
+  "permalink": "https://www.instagram.com/p/DgccwKpMJ0V/",
+  "timestamp": "2026-12-02T11:29:19+0000",
+  "parceiro": "destaques.dodia"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto novo afirma que as vítimas eram 'dois homens', enquanto o original menciona apenas 'duas pessoas', sem especificar o gênero.",
+  "O texto novo cita a cidade como 'Paraíba', que é o estado, enquanto o original especifica 'Bayeux, na Região Metropolitana de João Pessoa'.",
+  "O original não informa a fonte da informação sobre a identidade das vítimas ou suspeitos, apenas que não foram divulgadas até o momento da reportagem."
+ ],
+ "_video": "parceiro_18459448927122965.mp4",
+ "_capa": "parceiro_18459448927122965_capa_reels.jpg"
+}
