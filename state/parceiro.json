@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18114898520181313": {
-   "ts": 1795571892.2179832,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "18134732458755350": {
-   "ts": 1795573262.8643775,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17876510052602009": {
    "ts": 1795573279.0958014,
    "status": "erro",
@@ -2159,6 +2149,16 @@
    "ts": 1796177568.868122,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17895092829458457": {
+   "ts": 1796178473.7938397,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DgbYrWYM-Z0: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --coo"
+  },
+  "18112148513459843": {
+   "ts": 1796178505.569797,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2263,11 +2263,9 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "17895092829458457": 2,
-  "18112148513459843": 2,
-  "17884293594544229": 1,
-  "18105027680560371": 1,
-  "17896318059619194": 1
+  "17884293594544229": 2,
+  "18105027680560371": 2,
+  "17896318059619194": 2
  },
  "refazer": {},
  "aguardando": 0,
