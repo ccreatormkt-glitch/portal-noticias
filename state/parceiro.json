@@ -1,51 +1,5 @@
 {
  "vistos": {
-  "18101403932395998": {
-   "ts": 1795871453.9711902,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Sudema aprova banho em 55 praias no litoral da Paraíba"
-  },
-  "18349589794287548": {
-   "ts": 1795871459.8687642,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "18097728893695649": {
-   "ts": 1795871496.853422,
-   "status": "pulado",
-   "nota": "O material recebido é uma propaganda comercial de empresa privada de segurança, sem nenhum fato jornalístico ou notícia."
-  },
-  "18146685652617258": {
-   "ts": 1795871505.52133,
-   "status": "pulado",
-   "nota": "Material incompleto com frase cortada no final e sem anúncio de fato concreto ou medida prática, contendo apenas declarações de articulação política."
-  },
-  "18025359923937342": {
-   "ts": 1795871551.1737347,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: MP-Procon notifica 17 comércios na PB por falhas na Black Fr"
-  },
-  "18129296332922615": {
-   "ts": 1795871946.239567,
-   "status": "publicado",
-   "nota": "18092240171301730",
-   "categoria": "pb",
-   "editoria": "BRASIL",
-   "story": "18615723502066429"
-  },
-  "17889819786628136": {
-   "ts": 1795873778.1593132,
-   "status": "publicado",
-   "nota": "18118369076605684",
-   "categoria": "cg",
-   "editoria": "ECONOMIA",
-   "story": "18113219959915963"
-  },
-  "18101980460217769": {
-   "ts": 1795880823.1205518,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: MP-Procon notifica 17 comércios na PB por falhas na Black Fr"
-  },
   "18121285823081347": {
    "ts": 1795881089.1523907,
    "status": "na_fila",
@@ -2157,6 +2111,46 @@
    "ts": 1796247528.937539,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18102312488098517": {
+   "ts": 1796248662.8919399,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17980478649157977": {
+   "ts": 1796248685.0304348,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18104728238538203": {
+   "ts": 1796248784.9059136,
+   "status": "pulado",
+   "nota": "Sugestão de pauta incompleta e com texto truncado, sem dados suficientes sobre premiados, local ou contexto."
+  },
+  "18000216939017791": {
+   "ts": 1796248811.3641386,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18066413498531217": {
+   "ts": 1796248829.715199,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18112724189251469": {
+   "ts": 1796248846.1896942,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18085479572723197": {
+   "ts": 1796248862.5394824,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18113546323933582": {
+   "ts": 1796248967.371139,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2261,16 +2255,11 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18113546323933582": 2,
-  "18102312488098517": 2,
-  "17980478649157977": 2,
-  "18000216939017791": 2,
-  "18066413498531217": 2,
-  "18112724189251469": 2,
-  "18085479572723197": 2,
-  "18013612629005223": 1,
-  "18084858248738204": 1,
-  "18647211826058319": 1
+  "18013612629005223": 2,
+  "18084858248738204": 2,
+  "18647211826058319": 2,
+  "18027224798949146": 1,
+  "18106894082563529": 1
  },
  "refazer": {},
  "aguardando": 0,
