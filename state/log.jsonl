@@ -1148,3 +1148,5 @@
 {"ts": "2026-12-02T14:10:39", "event": "gerado", "headline": "Polícia prende em Petrolina empresário foragido por fraudes em consórcios na Paraíba", "source": "Política da Paraíba, Portal do Litoral PB e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-02T14:11:38", "event": "published", "headline": "Polícia captura em Petrolina ex-dono do Grupo Rovecol condenado por estelionato", "source": "Resenha Politika, Política da Paraíba e +2", "ig_id": "17898457608432202", "note": ""}
 {"ts": "2026-12-02T14:12:15", "event": "story", "headline": "Polícia prende em Petrolina empresário foragido por fraudes em consórcios na Paraíba", "source": "", "ig_id": "18142957414661994", "note": ""}
+{"ts": "2026-12-02T15:03:06", "event": "gerado", "headline": "Letônia intensifica vigilância em limite territorial com a Rússia", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-02T15:03:06", "event": "falha_publicacao", "headline": "Letônia intensifica vigilância em limite territorial com a Rússia", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
