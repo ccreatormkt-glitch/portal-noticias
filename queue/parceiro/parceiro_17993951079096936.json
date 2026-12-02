@@ -1,0 +1,46 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "format": "noticia",
+ "chapeu": "SAÚDE",
+ "titulo": "Paraíba registra 12.780 ataques de animais peçonhentos até dezembro de 2026",
+ "linha_fina": "Número supera o total acumulado durante todo o ano de 2025",
+ "resumo": "Dados oficiais apontam crescimento de 1,24% nos registros. Escorpiões causam 9.404 dessas ocorrências.",
+ "pontos": [
+  "12.780 casos notificados na Paraíba",
+  "Escorpiões concentram a maioria dos ataques",
+  "Crescimento de 1,24% frente ao ano de 2025"
+ ],
+ "destaques": [],
+ "legenda": "🐍 Ataques de animais peçonhentos crescem na Paraíba em 2026\n\nA Paraíba registrou 12.780 incidentes com animais peçonhentos até o dia 1º de dezembro.\n\nO índice mostra um aumento de 1,24% em relação a 2025. Aquele ano fechou com 12.624 registros.\n\nOs escorpiões causam a maioria dos ferimentos no estado. Foram 9.404 notificações confirmadas.\n\nOs órgãos de saúde pública divulgaram os números nesta terça-feira.\n\nVocê já sabia desse aumento nos casos?",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "paraiba",
+  "saude",
+  "escorpioes",
+  "noticias"
+ ],
+ "foto_busca": "scorpion on dry ground",
+ "foto_local": "",
+ "imagem_prompt": "a close up illustration of a scorpion on a textured sandy ground, soft natural lighting, minimalist style, no text",
+ "gatilho": "status",
+ "potencial": 3,
+ "formato": "noticia",
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "17993951079096936",
+  "permalink": "https://www.instagram.com/p/Dgcb-EEsqWU/",
+  "timestamp": "2026-12-02T11:22:28+0000",
+  "parceiro": "destaques.dodia"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original não especifica qual órgão de saúde pública divulgou os dados, apenas menciona que foram divulgados nesta terça-feira (1º)."
+ ],
+ "_video": "parceiro_17993951079096936.mp4",
+ "_capa": "parceiro_17993951079096936_capa_reels.jpg"
+}
