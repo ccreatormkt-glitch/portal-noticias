@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18099456014455275": {
-   "ts": 1795753456.677973,
-   "status": "publicado",
-   "nota": "17888377521510823",
-   "categoria": "pb",
-   "editoria": "EMPREGO",
-   "story": "18121272554094919"
-  },
-  "18132437209867972": {
-   "ts": 1795788033.4946024,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Pequenos negócios na Paraíba sustentam a economia e criam e"
-  },
   "17898073599525135": {
    "ts": 1795788372.4325464,
    "status": "publicado",
@@ -2167,6 +2154,16 @@
    "ts": 1796240913.2038996,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18109501916633618": {
+   "ts": 1796242092.830266,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DgdKZbHhdFH: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "18134134543693893": {
+   "ts": 1796242123.2074304,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2271,16 +2268,16 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18109501916633618": 2,
-  "18134134543693893": 2,
-  "17938051035146307": 1,
-  "17938747107142369": 1,
-  "18155206876540027": 1,
-  "18102743036438712": 1,
-  "17903426688610541": 1,
-  "17982366525140663": 1
+  "17938051035146307": 2,
+  "17938747107142369": 2,
+  "18155206876540027": 2,
+  "18102743036438712": 2,
+  "17903426688610541": 2,
+  "17982366525140663": 2,
+  "17923608165245788": 1,
+  "18113546323933582": 1
  },
  "refazer": {},
- "aguardando": 1796241260.469028,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
