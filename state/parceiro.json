@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18106288919559361": {
-   "ts": 1795882669.3321674,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18120455768023972": {
-   "ts": 1795882674.9798067,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17935118829164436": {
-   "ts": 1795882676.0132298,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18194033497417470": {
    "ts": 1795882680.846745,
    "status": "erro",
@@ -2148,6 +2133,21 @@
    "ts": 1796251135.4476488,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18085007672727428": {
+   "ts": 1796254157.7190437,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18098342834689951": {
+   "ts": 1796254175.0361388,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18126370757516346": {
+   "ts": 1796254231.1472917,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2252,12 +2252,12 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18085007672727428": 2,
-  "18098342834689951": 2,
-  "18126370757516346": 2,
-  "18466597273124957": 1
+  "18466597273124957": 2,
+  "18130468327918949": 1,
+  "18648612244008329": 1,
+  "18085309355355850": 1
  },
  "refazer": {},
- "aguardando": 1796252642.967641,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
