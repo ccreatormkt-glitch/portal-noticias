@@ -1,0 +1,50 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "entenda",
+ "chapeu": "SAÚDE",
+ "titulo": "Paraíba registra alta de 63,5% nos casos de HIV em uma década",
+ "linha_fina": "Relatório federal aponta salto de 356 para 582 diagnósticos anuais no território paraibano",
+ "resumo": "O Boletim Epidemiológico detalha a evolução das infecções entre 2015 e 2025. A incidência para cada grupo de 100 mil pessoas avançou de 9,1 para 14,0.",
+ "pontos": [
+  "Crescimento de 63,5% nos diagnósticos confirmados",
+  "Elevação de 53,8% na taxa de detecção populacional",
+  "Informações oficiais da pasta federal da Saúde"
+ ],
+ "destaques": [
+  "356 para 582"
+ ],
+ "legenda": "🩺 Diagnósticos de HIV avançam na Paraíba\n\nO Ministério da Saúde apresentou nesta terça-feira (1º) o novo Boletim Epidemiológico de HIV e Aids. O documento mostra que a Paraíba teve um crescimento de 63,5% nas infecções entre 2015 e 2025.\n\nO volume de casos anuais subiu de 356 para 582. A proporção de infectados para cada 100 mil habitantes também apresentou elevação, passando de 9,1 para 14,0.\n\nQuais medidas você considera essenciais para frear esse avanço no estado?",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "paraiba",
+  "saude",
+  "hiv",
+  "ministeriodasaude"
+ ],
+ "foto_busca": "medical laboratory equipment",
+ "foto_local": "",
+ "imagem_prompt": "modern medical clinic interior with soft blue lighting, clean surfaces, abstract representation of health data on a screen in the background, professional and clinical atmosphere",
+ "gatilho": "debate",
+ "potencial": 4,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18190285903423034",
+  "permalink": "https://www.instagram.com/p/DgccWe2sKfG/",
+  "timestamp": "2026-12-02T11:25:49+0000",
+  "parceiro": "destaques.dodia"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original apresenta dados contraditórios e confusos: menciona 'infecções por HIV' e 'notificações de HIV' como categorias distintas com números diferentes, o que gera ambiguidade sobre o que ex",
+  "O texto original cita dados de '2026' (futuro em relação ao período analisado de 2015-2025), o que levanta dúvidas sobre a veracidade ou a digitação correta das datas no boletim fonte.",
+  "O texto original afirma que os diagnósticos de Aids passaram de 549 para 539 casos em 2025 (uma redução), mas o parágrafo anterior chama isso de 'notificações de HIV', criando uma inconsistência termi",
+  "O texto novo omite as informações sobre a redução de 1,8% nas notificações e o aumento de 22,5% nos diagnósticos de Aids, focando apenas no dado de 63,5%."
+ ],
+ "_video": "parceiro_18190285903423034.mp4",
+ "_capa": "parceiro_18190285903423034_capa_reels.jpg"
+}
