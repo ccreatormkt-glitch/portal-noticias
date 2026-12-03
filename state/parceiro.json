@@ -1,66 +1,5 @@
 {
  "vistos": {
-  "17966478936210139": {
-   "ts": 1795924438.0617232,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de uma pizzaria, não constituindo uma notícia de interesse público ou fato jornalístico."
-  },
-  "17885364744652099": {
-   "ts": 1795924839.1026442,
-   "status": "publicado",
-   "nota": "18022066937978167",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18132622192906103"
-  },
-  "18079872194737037": {
-   "ts": 1795928868.780372,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Unifacisa homenageia governador Lucas Ribeiro em Campina Gra"
-  },
-  "17958373500274541": {
-   "ts": 1795928892.55714,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.90): Polícia de João Pessoa prende pais suspeitos de trancar mulh"
-  },
-  "18197600917401473": {
-   "ts": 1795929292.6756213,
-   "status": "publicado",
-   "nota": "17919071241540176",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18113170384923222"
-  },
-  "17999756529052469": {
-   "ts": 1795933048.7752285,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: HTTP 503)"
-  },
-  "17894487873456561": {
-   "ts": 1795933083.686238,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17907157713602807": {
-   "ts": 1795933130.1943326,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: MP-Procon notifica 17 comércios na PB por falhas na Black Fr"
-  },
-  "17915011827487772": {
-   "ts": 1795933797.4220884,
-   "status": "publicado",
-   "nota": "18127819799515977",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "17968418688078931": {
-   "ts": 1795935869.8528473,
-   "status": "publicado",
-   "nota": "17969966439247118",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18060676433813480"
-  },
   "18002969865045717": {
    "ts": 1795938274.7105129,
    "status": "erro",
@@ -2131,6 +2070,56 @@
    "ts": 1796322019.5577662,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18136230919781593": {
+   "ts": 1796322565.7018747,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17915449872576887": {
+   "ts": 1796322726.336302,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17914897803593685": {
+   "ts": 1796322744.5343087,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18061002212585190": {
+   "ts": 1796322852.3347745,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18029299508722053": {
+   "ts": 1796322890.9823668,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18078300785596569": {
+   "ts": 1796322910.2213778,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17918104059488998": {
+   "ts": 1796322942.7512293,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18085335221374419": {
+   "ts": 1796322997.1577976,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17954400210057648": {
+   "ts": 1796323015.158212,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18164538478501428": {
+   "ts": 1796323055.6560342,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2235,19 +2224,12 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18136230919781593": 2,
-  "17915449872576887": 2,
-  "17914897803593685": 2,
-  "18061002212585190": 2,
-  "18029299508722053": 2,
-  "18078300785596569": 2,
-  "17918104059488998": 2,
-  "18085335221374419": 2,
-  "17954400210057648": 2,
-  "18164538478501428": 2,
-  "18478940017190151": 1,
-  "18648553864060521": 1,
-  "18121775702081901": 1
+  "18478940017190151": 2,
+  "18648553864060521": 2,
+  "18121775702081901": 2,
+  "18130108432909948": 1,
+  "18119813528040553": 1,
+  "18173357344464035": 1
  },
  "refazer": {},
  "aguardando": 0,
