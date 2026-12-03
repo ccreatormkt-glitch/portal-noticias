@@ -1,109 +1,5 @@
 {
  "vistos": {
-  "18097312697703392": {
-   "ts": 1795884659.6398554,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Batida entre moto e carreta mata condutor na BR-116 em Cacho"
-  },
-  "18145323379719391": {
-   "ts": 1795884667.7013254,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma peça publicitária de uma hamburgueria, sem qualquer valor jornalístico ou fato de interesse público para o portal."
-  },
-  "17958014250318217": {
-   "ts": 1795884967.0698614,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Adolescente de 15 anos mata o pai após briga no bairro Jatob"
-  },
-  "18024271709952899": {
-   "ts": 1795885147.0642476,
-   "status": "publicado",
-   "nota": "18002742588030711",
-   "categoria": "pb",
-   "editoria": "EDUCAÇÃO",
-   "story": "17918187636473055"
-  },
-  "18120737957059899": {
-   "ts": 1795886645.8658774,
-   "status": "publicado",
-   "nota": "17973614501960860",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
-  "17917491480490961": {
-   "ts": 1795889021.0915976,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: PM prende suspeito de esfaquear homem na zona rural de Serra"
-  },
-  "18122483032988755": {
-   "ts": 1795889049.621246,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: MP-Procon notifica 17 comércios na PB por falhas na Black Fr"
-  },
-  "18042882707889976": {
-   "ts": 1795889304.02268,
-   "status": "publicado",
-   "nota": "18106305248530042",
-   "categoria": "cg",
-   "editoria": "CULTURA",
-   "story": "18239811382323010"
-  },
-  "18046441178836654": {
-   "ts": 1795892069.471478,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Conta de luz continua sem taxa extra em dezembro, diz Aneel"
-  },
-  "18151848805565130": {
-   "ts": 1795892256.7774343,
-   "status": "publicado",
-   "nota": "18125179015979127",
-   "categoria": "jp",
-   "editoria": "CIDADE",
-   "story": "18200027590403022"
-  },
-  "18144187336623681": {
-   "ts": 1795899688.4752872,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Fábio Bernardo celebra 30 anos de carreira na Paraíba. O co"
-  },
-  "18093657101301107": {
-   "ts": 1795899836.1065798,
-   "status": "publicado",
-   "nota": "17903347608611152",
-   "categoria": "brasil",
-   "editoria": "POLÍTICA"
-  },
-  "17879229465584868": {
-   "ts": 1795901218.2187822,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Unifacisa homenageia governador Lucas Ribeiro em Campina Gra"
-  },
-  "18358322950268251": {
-   "ts": 1795901247.7693448,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Unifacisa homenageia governador Lucas Ribeiro em Campina Gra"
-  },
-  "18121754297096615": {
-   "ts": 1795901649.350074,
-   "status": "publicado",
-   "nota": "18085460912343045",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "17979972759175125"
-  },
-  "18103936919411034": {
-   "ts": 1795906084.7923615,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Fala de Lula sobre saúde de FHC gera críticas da Fundação FH"
-  },
-  "18121126511078476": {
-   "ts": 1795906312.0026658,
-   "status": "publicado",
-   "nota": "18405479431202380",
-   "categoria": "cg",
-   "editoria": "POLÍTICA",
-   "story": "18090692183305796"
-  },
   "18077686949768718": {
    "ts": 1795913621.475962,
    "status": "pulado",
@@ -2160,6 +2056,91 @@
    "categoria": "pb",
    "editoria": "CIDADE",
    "story": "18420328075083926"
+  },
+  "18238432033326094": {
+   "ts": 1796319909.4524093,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17948012418367736": {
+   "ts": 1796319926.0713894,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17920888542496771": {
+   "ts": 1796319942.6781163,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18156340285531173": {
+   "ts": 1796319970.3945801,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18118267583611799": {
+   "ts": 1796319987.577346,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17999205621101665": {
+   "ts": 1796320004.3547266,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18459911683122436": {
+   "ts": 1796320190.5861516,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18079130288466730": {
+   "ts": 1796320206.9995108,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17996481900067517": {
+   "ts": 1796320332.6499503,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18157471543532479": {
+   "ts": 1796320572.7385685,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18149838748593716": {
+   "ts": 1796320626.6683676,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18116471657143154": {
+   "ts": 1796320677.003694,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18066986624530425": {
+   "ts": 1796320709.469076,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18104383898646584": {
+   "ts": 1796320764.8050683,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18497290369129958": {
+   "ts": 1796320785.1861875,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18139582936741601": {
+   "ts": 1796321095.2826705,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18101326517668110": {
+   "ts": 1796321143.3251448,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2264,40 +2245,33 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18459911683122436": 2,
-  "18079130288466730": 2,
-  "18238432033326094": 2,
-  "17948012418367736": 2,
-  "17920888542496771": 2,
-  "18156340285531173": 2,
-  "18118267583611799": 2,
-  "17999205621101665": 2,
-  "18124954859287363": 1,
-  "18135478627693833": 1,
-  "18111903125194877": 1,
-  "18132891724885565": 1,
-  "18124127285068142": 1,
-  "18112717070627012": 1,
-  "17889856824623299": 1,
-  "18139582936741601": 2,
-  "18101326517668110": 2,
-  "17996481900067517": 2,
-  "18157471543532479": 2,
-  "18149838748593716": 2,
-  "18116471657143154": 2,
-  "18066986624530425": 2,
-  "18104383898646584": 2,
-  "18497290369129958": 2,
-  "18026247470722010": 1,
-  "18066822920636333": 1,
-  "18078281234771990": 1,
-  "18102162548405619": 1,
-  "18136556866788977": 1,
-  "17942322852122336": 1,
-  "18146932405617346": 1,
-  "17891446329485453": 1
+  "18124954859287363": 2,
+  "18135478627693833": 2,
+  "18111903125194877": 2,
+  "18132891724885565": 2,
+  "18124127285068142": 2,
+  "18112717070627012": 2,
+  "17889856824623299": 2,
+  "18026247470722010": 2,
+  "18066822920636333": 2,
+  "18078281234771990": 2,
+  "18102162548405619": 2,
+  "18136556866788977": 2,
+  "17942322852122336": 2,
+  "18146932405617346": 2,
+  "17891446329485453": 2,
+  "18136230919781593": 1,
+  "17915449872576887": 1,
+  "17914897803593685": 1,
+  "18061002212585190": 1,
+  "18029299508722053": 1,
+  "18078300785596569": 1,
+  "17918104059488998": 1,
+  "18085335221374419": 1,
+  "17954400210057648": 1,
+  "18164538478501428": 1
  },
  "refazer": {},
- "aguardando": 1796317264.713999,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
