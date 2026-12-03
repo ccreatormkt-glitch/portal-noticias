@@ -1164,3 +1164,5 @@
 {"ts": "2026-12-02T21:10:06", "event": "falha_publicacao", "headline": "Secretário dos EUA alerta para risco de expansão da guerra na Ucrânia", "source": "Portal Correio, g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-02T23:01:36", "event": "gerado", "headline": "Condado de Orange retira homenagem a John Wayne de terminal aéreo na Califórnia", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-02T23:02:19", "event": "published", "headline": "Condado de Orange retira homenagem a John Wayne de terminal aéreo na Califórnia", "source": "g1", "ig_id": "18043247990650314", "note": ""}
+{"ts": "2026-12-03T07:51:23", "event": "gerado", "headline": "Treze intensifica treinos para a decisão da Copa Paraíba", "source": "G1, THMais", "ig_id": "", "note": ""}
+{"ts": "2026-12-03T07:51:23", "event": "falha_publicacao", "headline": "Treze intensifica treinos para a decisão da Copa Paraíba", "source": "G1, THMais", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
