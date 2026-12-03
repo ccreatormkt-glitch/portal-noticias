@@ -1,68 +1,5 @@
 {
  "vistos": {
-  "18020897921745453": {
-   "ts": 1795955768.0574,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Terremoto na Califórnia causa arremetida de avião no aeropo"
-  },
-  "17906575242672565": {
-   "ts": 1795956022.7313719,
-   "status": "publicado",
-   "nota": "17984046555146949",
-   "categoria": "brasil",
-   "editoria": "MUNDO"
-  },
-  "17906214585607763": {
-   "ts": 1795962872.2391224,
-   "status": "publicado",
-   "nota": "17918360556505597",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "17916975192560904"
-  },
-  "18081502610413586": {
-   "ts": 1795967738.0517194,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Terremoto na Califórnia causa arremetida de avião no aeropo"
-  },
-  "18143761849528805": {
-   "ts": 1795968123.8666945,
-   "status": "publicado",
-   "nota": "18196630465365674",
-   "categoria": "pb",
-   "editoria": "CIDADE",
-   "story": "17920675578263500"
-  },
-  "18032046182698409": {
-   "ts": 1795975351.9546173,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Treze e Nacional de Patos jogam por vaga na final do torneio"
-  },
-  "18115030208225579": {
-   "ts": 1795975544.1767201,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18099027755149678": {
-   "ts": 1795975649.7803812,
-   "status": "pulado",
-   "nota": "texto ainda parecido com a fonte"
-  },
-  "18146345398614412": {
-   "ts": 1795975668.1004775,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de uma empresa, não contendo fatos jornalísticos ou notícias de interesse público para o portal."
-  },
-  "18124502752939611": {
-   "ts": 1795975752.4899006,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Coronel Jousilene assume Secretaria Executiva da Segurança e"
-  },
-  "18351993058283240": {
-   "ts": 1795975777.5163982,
-   "status": "pulado",
-   "nota": "já está no Instagram:  PM retira armas e drogas de circulação no Castelo Branco em"
-  },
   "18459119038135827": {
    "ts": 1795975908.249416,
    "status": "na_fila",
@@ -2118,6 +2055,61 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18150572050582516"
+  },
+  "18098464652165367": {
+   "ts": 1796337270.9603786,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17933102898426437": {
+   "ts": 1796337287.6109028,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18121315046604151": {
+   "ts": 1796337304.511565,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18086405537417862": {
+   "ts": 1796337320.8542967,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18070720970618598": {
+   "ts": 1796337337.3669314,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18037614341855167": {
+   "ts": 1796337353.6184208,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18119992040330720": {
+   "ts": 1796337369.9722595,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18079266848466706": {
+   "ts": 1796337386.393945,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18184944025435316": {
+   "ts": 1796337402.6881711,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17987616467897806": {
+   "ts": 1796337538.8179252,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17960224989266810": {
+   "ts": 1796337561.45194,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2222,19 +2214,16 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "17987616467897806": 2,
-  "17960224989266810": 2,
-  "18098464652165367": 2,
-  "17933102898426437": 2,
-  "18121315046604151": 2,
-  "18086405537417862": 2,
-  "18070720970618598": 2,
-  "18037614341855167": 2,
-  "18119992040330720": 2,
-  "18079266848466706": 2,
-  "18184944025435316": 2
+  "18072107810685800": 1,
+  "18393484801224258": 1,
+  "18101036594445994": 1,
+  "17897544825684548": 1,
+  "17875552131647284": 1,
+  "18096164735203800": 1,
+  "18395418739230431": 1,
+  "18139665289648195": 1
  },
  "refazer": {},
- "aguardando": 1796335720.6248896,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
