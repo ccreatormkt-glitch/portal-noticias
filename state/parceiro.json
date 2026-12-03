@@ -1,50 +1,5 @@
 {
  "vistos": {
-  "18459119038135827": {
-   "ts": 1795975908.249416,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18118409282163495": {
-   "ts": 1795976138.4364767,
-   "status": "publicado",
-   "nota": "18423573463082966",
-   "categoria": "jp",
-   "editoria": "ECONOMIA",
-   "story": "18404639995162122"
-  },
-  "17915129055664919": {
-   "ts": 1795982175.6924107,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.91): Polícia de João Pessoa prende pais suspeitos de trancar mulh"
-  },
-  "17916859548589974": {
-   "ts": 1795982347.8224642,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18157041334543001": {
-   "ts": 1795982501.1471868,
-   "status": "publicado",
-   "nota": "18140041426722143",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
-  "18105804812549735": {
-   "ts": 1795985950.4921908,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia prende suspeito de espancar e asfixiar companheira e"
-  },
-  "18656470423014512": {
-   "ts": 1795985958.371131,
-   "status": "pulado",
-   "nota": "O material recebido é uma propaganda comercial de uma barbearia, não constituindo uma notícia de interesse público ou fato jornalístico."
-  },
-  "17997283353028072": {
-   "ts": 1795986003.0858462,
-   "status": "pulado",
-   "nota": "já está no Instagram:  PM apreende arma e drogas no Bairro dos Ipês em João Pessoa"
-  },
   "18118232380851903": {
    "ts": 1795986212.7263923,
    "status": "publicado",
@@ -2110,6 +2065,46 @@
    "ts": 1796337561.45194,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18072107810685800": {
+   "ts": 1796339881.7631252,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18393484801224258": {
+   "ts": 1796339901.647207,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18101036594445994": {
+   "ts": 1796339918.3234298,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17897544825684548": {
+   "ts": 1796339934.8009136,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17875552131647284": {
+   "ts": 1796339951.0629914,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18096164735203800": {
+   "ts": 1796339968.3980575,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18395418739230431": {
+   "ts": 1796339993.4362981,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18139665289648195": {
+   "ts": 1796340010.9714186,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2213,15 +2208,7 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2,
-  "18072107810685800": 2,
-  "18393484801224258": 2,
-  "18101036594445994": 2,
-  "17897544825684548": 2,
-  "17875552131647284": 2,
-  "18096164735203800": 2,
-  "18395418739230431": 2,
-  "18139665289648195": 2
+  "17994498377869170": 2
  },
  "refazer": {},
  "aguardando": 0,
