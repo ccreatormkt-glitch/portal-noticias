@@ -265,3 +265,4 @@ pixabay-video:128691
 commons:88025035
 commons:137490287
 materia:https://paraibaonline.com.br/wp-content/uploads/2026/12/IMG_2789.jpeg
+materia:https://www.reporterpb.com.br/og/195316.jpg
