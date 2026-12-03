@@ -1,90 +1,5 @@
 {
  "vistos": {
-  "18077686949768718": {
-   "ts": 1795913621.475962,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Banda Fanfarra e grupo Arte em Movimento se apresentam no Pa"
-  },
-  "17924165661464635": {
-   "ts": 1795913655.103803,
-   "status": "pulado",
-   "nota": "texto ainda parecido com a fonte"
-  },
-  "18159071077521583": {
-   "ts": 1795913655.1039793,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"publicidade\" na legenda)"
-  },
-  "18138360397786880": {
-   "ts": 1795913665.7320123,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
-  },
-  "18052326911819109": {
-   "ts": 1795913909.856547,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
-  },
-  "17965108983000665": {
-   "ts": 1795913930.5435417,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Conta de luz continua sem taxa extra em dezembro, diz Aneel"
-  },
-  "18117730844037742": {
-   "ts": 1795914018.899029,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "17877927048638813": {
-   "ts": 1795914050.2919948,
-   "status": "pulado",
-   "nota": "IA: A transcrição do vídeo não corresponde ao fato narrado na legenda, tratando-se de áudio desconexo e sem relação com a notícia."
-  },
-  "18059479889801539": {
-   "ts": 1795914073.2636175,
-   "status": "pulado",
-   "nota": "IA: O material fornecido contém apenas a legenda e a indicação de reprodução, sem a transcrição ou o conteúdo narrativo do vídeo para basear a reescrita."
-  },
-  "18226303282338660": {
-   "ts": 1795914200.965054,
-   "status": "publicado",
-   "nota": "18123264263009187",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
-  "17916941307501914": {
-   "ts": 1795915630.8965693,
-   "status": "publicado",
-   "nota": "18380497135211609",
-   "categoria": "cg",
-   "editoria": "TRÂNSITO",
-   "story": "18026328806933030"
-  },
-  "18152203456543829": {
-   "ts": 1795917567.449552,
-   "status": "publicado",
-   "nota": "18139603813676449",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "18104785406067552": {
-   "ts": 1795920727.1608462,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18137582263673543": {
-   "ts": 1795920828.5308993,
-   "status": "publicado",
-   "nota": "18112599779209726",
-   "categoria": "pb",
-   "editoria": "POLÍCIA",
-   "story": "18361458145174343"
-  },
-  "17897087892438730": {
-   "ts": 1795922021.0687547,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"publicidade\" na legenda)"
-  },
   "17966478936210139": {
    "ts": 1795924438.0617232,
    "status": "pulado",
@@ -2141,6 +2056,81 @@
    "ts": 1796321143.3251448,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18066822920636333": {
+   "ts": 1796321327.7920876,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18078281234771990": {
+   "ts": 1796321365.979579,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18102162548405619": {
+   "ts": 1796321382.5406964,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18136556866788977": {
+   "ts": 1796321399.0670643,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17942322852122336": {
+   "ts": 1796321415.4541037,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18146932405617346": {
+   "ts": 1796321431.9583976,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18124954859287363": {
+   "ts": 1796321449.6371474,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18135478627693833": {
+   "ts": 1796321465.9893868,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18111903125194877": {
+   "ts": 1796321484.7526262,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18132891724885565": {
+   "ts": 1796321501.1239386,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18124127285068142": {
+   "ts": 1796321518.1761065,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17891446329485453": {
+   "ts": 1796321557.7731154,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18112717070627012": {
+   "ts": 1796321630.8138843,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17889856824623299": {
+   "ts": 1796321653.8576348,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18026247470722010": {
+   "ts": 1796322019.5577662,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2245,31 +2235,19 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18124954859287363": 2,
-  "18135478627693833": 2,
-  "18111903125194877": 2,
-  "18132891724885565": 2,
-  "18124127285068142": 2,
-  "18112717070627012": 2,
-  "17889856824623299": 2,
-  "18026247470722010": 2,
-  "18066822920636333": 2,
-  "18078281234771990": 2,
-  "18102162548405619": 2,
-  "18136556866788977": 2,
-  "17942322852122336": 2,
-  "18146932405617346": 2,
-  "17891446329485453": 2,
-  "18136230919781593": 1,
-  "17915449872576887": 1,
-  "17914897803593685": 1,
-  "18061002212585190": 1,
-  "18029299508722053": 1,
-  "18078300785596569": 1,
-  "17918104059488998": 1,
-  "18085335221374419": 1,
-  "17954400210057648": 1,
-  "18164538478501428": 1
+  "18136230919781593": 2,
+  "17915449872576887": 2,
+  "17914897803593685": 2,
+  "18061002212585190": 2,
+  "18029299508722053": 2,
+  "18078300785596569": 2,
+  "17918104059488998": 2,
+  "18085335221374419": 2,
+  "17954400210057648": 2,
+  "18164538478501428": 2,
+  "18478940017190151": 1,
+  "18648553864060521": 1,
+  "18121775702081901": 1
  },
  "refazer": {},
  "aguardando": 0,
