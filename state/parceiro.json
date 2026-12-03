@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18078520145773141": {
-   "ts": 1795941872.555903,
-   "status": "publicado",
-   "nota": "18134536288770985",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18103173185453420"
-  },
-  "18400228030160870": {
-   "ts": 1795945934.1526897,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
-  },
-  "18608113177068955": {
-   "ts": 1795946130.755252,
-   "status": "publicado",
-   "nota": "18111065177260709",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
   "18114243062180682": {
    "ts": 1795947039.8781755,
    "status": "pulado",
@@ -2120,6 +2100,21 @@
    "ts": 1796324286.7550578,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18130108432909948": {
+   "ts": 1796325349.4642746,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18119813528040553": {
+   "ts": 1796325365.5159693,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18173357344464035": {
+   "ts": 1796325481.911638,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2224,12 +2219,14 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18130108432909948": 2,
-  "18119813528040553": 2,
-  "18173357344464035": 2,
-  "18122466407055768": 1,
-  "17972189385230008": 1,
-  "18436293742149650": 1
+  "18122466407055768": 2,
+  "17972189385230008": 2,
+  "18436293742149650": 2,
+  "17970556854248773": 1,
+  "18080295581762398": 1,
+  "18159746227524374": 1,
+  "18505846942110027": 1,
+  "17941730388403045": 1
  },
  "refazer": {},
  "aguardando": 0,
