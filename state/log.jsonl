@@ -1186,3 +1186,7 @@
 {"ts": "2026-12-03T12:12:13", "event": "published", "headline": "Geraldo Alckmin assume novo ministério após Congresso aprovar emenda", "source": "G1, CNN Brasil", "ig_id": "18027296987715118", "note": ""}
 {"ts": "2026-12-03T12:41:49", "event": "gerado", "headline": "Armadilha digital registra 30 mil ataques hackers contra sistema falso da Itaipu", "source": "Agência Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-03T12:42:45", "event": "published", "headline": "Armadilha digital registra 30 mil ataques hackers contra sistema falso da Itaipu", "source": "Agência Brasil", "ig_id": "18019376438979093", "note": ""}
+{"ts": "2026-12-03T13:27:20", "event": "pulado", "headline": "PF investiga desvio de R$ 2,2 milhões da Caixa e cumpre mandados em duas cidades da Paraíba", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-03T13:35:08", "event": "gerado", "headline": "Agentes capturam quatro integrantes de grupo criminoso durante ação em Bayeux", "source": "Jornal da Paraíba, RotaPB e +14", "ig_id": "", "note": ""}
+{"ts": "2026-12-03T13:36:05", "event": "published", "headline": "Agentes capturam quatro integrantes de grupo criminoso durante ação em Bayeux", "source": "Jornal da Paraíba, RotaPB e +14", "ig_id": "18080404304734520", "note": ""}
+{"ts": "2026-12-03T13:36:42", "event": "story", "headline": "Agentes capturam quatro integrantes de grupo criminoso durante ação em Bayeux", "source": "", "ig_id": "17908995258354462", "note": ""}
