@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "17931300996431187": {
-   "ts": 1795955496.9956307,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18122214074002442": {
-   "ts": 1795955524.7064095,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Adolescente e mãe ajudam FBI a resgatar garota sequestrada a"
-  },
-  "18027141113948288": {
-   "ts": 1795955593.589479,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Sesuma combate cobrança ilegal de vagas no Natal Iluminado d"
-  },
   "18019901945993312": {
    "ts": 1795955614.1685236,
    "status": "pulado",
@@ -2112,6 +2097,24 @@
    "ts": 1796326888.0260587,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17970556854248773": {
+   "ts": 1796328083.3887281,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18080295581762398": {
+   "ts": 1796328140.9598386,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18159746227524374": {
+   "ts": 1796328353.658134,
+   "status": "publicado",
+   "nota": "18183183415434054",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18122384878788338"
   }
  },
  "tentativas": {
@@ -2216,15 +2219,12 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "17970556854248773": 2,
-  "18080295581762398": 2,
-  "18159746227524374": 2,
   "18505846942110027": 2,
   "17941730388403045": 2,
-  "17997629316115891": 1,
+  "17997629316115891": 2,
   "18132543310850544": 1
  },
  "refazer": {},
- "aguardando": 0,
- "ultimo_tipo": "video"
+ "aguardando": 1796328416.473963,
+ "ultimo_tipo": "imagem"
 }
