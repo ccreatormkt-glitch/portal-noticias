@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18145974613612933": {
-   "ts": 1795882717.1251245,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18124796810278743": {
    "ts": 1795882717.91828,
    "status": "erro",
@@ -2148,6 +2143,11 @@
    "ts": 1796262564.522643,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18130237699898129": {
+   "ts": 1796265004.7569525,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2251,8 +2251,7 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2,
-  "18130237699898129": 2
+  "17994498377869170": 2
  },
  "refazer": {},
  "aguardando": 0,
