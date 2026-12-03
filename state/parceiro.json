@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18135349894794873": {
-   "ts": 1795882731.3937347,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18088421279339103": {
-   "ts": 1795882732.2313554,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17923546716465490": {
-   "ts": 1795882733.9931636,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18122659979018539": {
    "ts": 1795882734.814799,
    "status": "erro",
@@ -2156,6 +2141,24 @@
    "ts": 1796308522.738897,
    "status": "pulado",
    "nota": "mesmo fato já postado: Polícia Civil resgata cadela e filhotes em situação de maus-"
+  },
+  "17955385368050408": {
+   "ts": 1796309138.4355967,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18126198230317808": {
+   "ts": 1796309200.8678496,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18080984081771872": {
+   "ts": 1796309637.1876826,
+   "status": "publicado",
+   "nota": "18092565881281153",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18192672394412924"
   }
  },
  "tentativas": {
@@ -2260,9 +2263,6 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "17955385368050408": 2,
-  "18126198230317808": 2,
-  "18080984081771872": 2,
   "18459911683122436": 2,
   "18079130288466730": 2,
   "18238432033326094": 1,
@@ -2285,6 +2285,6 @@
   "18101326517668110": 1
  },
  "refazer": {},
- "aguardando": 0,
- "ultimo_tipo": "video"
+ "aguardando": 1796309676.160692,
+ "ultimo_tipo": "imagem"
 }
