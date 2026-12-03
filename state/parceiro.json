@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18124796810278743": {
-   "ts": 1795882717.91828,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18097299572661566": {
-   "ts": 1795882718.7556167,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18145128094611010": {
    "ts": 1795882719.6786375,
    "status": "erro",
@@ -2148,6 +2138,19 @@
    "ts": 1796265004.7569525,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18431592673159444": {
+   "ts": 1796297326.4588985,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
+  },
+  "18114848063080697": {
+   "ts": 1796297469.5209796,
+   "status": "publicado",
+   "nota": "18232264369336682",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18081042125724117"
   }
  },
  "tentativas": {
@@ -2254,6 +2257,6 @@
   "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796296802.8991363,
- "ultimo_tipo": "video"
+ "aguardando": 1796297511.3304021,
+ "ultimo_tipo": "imagem"
 }
