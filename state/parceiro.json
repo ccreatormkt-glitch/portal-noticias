@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18145128094611010": {
-   "ts": 1795882719.6786375,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18024104069727953": {
    "ts": 1795882720.5680392,
    "status": "erro",
@@ -2151,6 +2146,13 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18081042125724117"
+  },
+  "18476447620143170": {
+   "ts": 1796299633.6793392,
+   "status": "publicado",
+   "nota": "18123837413616092",
+   "categoria": "mundo",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2257,6 +2259,6 @@
   "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796298421.7933552,
- "ultimo_tipo": "imagem"
+ "aguardando": 1796299639.699049,
+ "ultimo_tipo": "video"
 }
