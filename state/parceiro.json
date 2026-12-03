@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18019901945993312": {
-   "ts": 1795955614.1685236,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: MP-Procon notifica 17 comércios na PB por falhas na Black Fr"
-  },
-  "18117576167173172": {
-   "ts": 1795955638.6232214,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Romaria da Penha reúne 600 mil fiéis em João Pessoa nesta no"
-  },
-  "18017609267988844": {
-   "ts": 1795955676.1936266,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Sesuma combate cobrança ilegal de vagas no Natal Iluminado d"
-  },
   "18018339863957749": {
    "ts": 1795955698.7926292,
    "status": "pulado",
@@ -2115,6 +2100,21 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18122384878788338"
+  },
+  "17941730388403045": {
+   "ts": 1796330541.7771058,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17997629316115891": {
+   "ts": 1796330671.95273,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18505846942110027": {
+   "ts": 1796330683.489001,
+   "status": "pulado",
+   "nota": "O material recebido trata-se de propaganda comercial de um estabelecimento, não constituindo uma notícia de interesse público ou fato jornalístico."
   }
  },
  "tentativas": {
@@ -2219,12 +2219,21 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18505846942110027": 2,
-  "17941730388403045": 2,
-  "17997629316115891": 2,
-  "18132543310850544": 1
+  "18132543310850544": 2,
+  "17932745208427342": 1,
+  "17987616467897806": 1,
+  "17960224989266810": 1,
+  "18098464652165367": 1,
+  "17933102898426437": 1,
+  "18121315046604151": 1,
+  "18086405537417862": 1,
+  "18070720970618598": 1,
+  "18037614341855167": 1,
+  "18119992040330720": 1,
+  "18079266848466706": 1,
+  "18184944025435316": 1
  },
  "refazer": {},
- "aguardando": 1796329173.889811,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
