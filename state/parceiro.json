@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18002969865045717": {
-   "ts": 1795938274.7105129,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18128395063901696": {
-   "ts": 1795938293.9883401,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18135422210495152": {
-   "ts": 1795938295.0652552,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DgQ_jUIByPQ: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
   "18078520145773141": {
    "ts": 1795941872.555903,
    "status": "publicado",
@@ -2120,6 +2105,21 @@
    "ts": 1796323055.6560342,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18478940017190151": {
+   "ts": 1796324059.189388,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18648553864060521": {
+   "ts": 1796324139.795684,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18121775702081901": {
+   "ts": 1796324286.7550578,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2224,12 +2224,12 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18478940017190151": 2,
-  "18648553864060521": 2,
-  "18121775702081901": 2,
-  "18130108432909948": 1,
-  "18119813528040553": 1,
-  "18173357344464035": 1
+  "18130108432909948": 2,
+  "18119813528040553": 2,
+  "18173357344464035": 2,
+  "18122466407055768": 1,
+  "17972189385230008": 1,
+  "18436293742149650": 1
  },
  "refazer": {},
  "aguardando": 0,
