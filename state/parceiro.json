@@ -1,50 +1,5 @@
 {
  "vistos": {
-  "18024104069727953": {
-   "ts": 1795882720.5680392,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18122298541770879": {
-   "ts": 1795882721.7115111,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18108696860007655": {
-   "ts": 1795882722.722521,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18099426245480718": {
-   "ts": 1795882723.639352,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18132836986838808": {
-   "ts": 1795882724.5281258,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18164188795514508": {
-   "ts": 1795882725.3680532,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18403365169161366": {
-   "ts": 1795882726.2799149,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17997547296048153": {
-   "ts": 1795882727.1134548,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17934699531164769": {
-   "ts": 1795882728.8516297,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18084543194448834": {
    "ts": 1795882729.4909973,
    "status": "erro",
@@ -2153,6 +2108,54 @@
    "nota": "18123837413616092",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "18123221020956575": {
+   "ts": 1796300825.3840833,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Geilson Salomão Leite morre aos 57 anos em hospital de João "
+  },
+  "18078485033769601": {
+   "ts": 1796301435.7005043,
+   "status": "pulado",
+   "nota": "já está no Instagram:  PF investiga contratos em Esperança e Campina Grande"
+  },
+  "18130494535902197": {
+   "ts": 1796301516.8448098,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "17968638384229418": {
+   "ts": 1796301531.0342581,
+   "status": "pulado",
+   "nota": "O material é uma frase motivacional sem conteúdo jornalístico, fato, data, local ou utilidade pública."
+  },
+  "18153925777547005": {
+   "ts": 1796301958.8378713,
+   "status": "pulado",
+   "nota": "já está no Instagram:  PF investiga contratos em Esperança e Campina Grande"
+  },
+  "18112203302305891": {
+   "ts": 1796302002.783614,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
+  },
+  "17891681640690869": {
+   "ts": 1796302011.6122713,
+   "status": "pulado",
+   "nota": "O material recebido é propaganda de um estabelecimento comercial, não se tratando de uma notícia ou fato de interesse público."
+  },
+  "18030223262876637": {
+   "ts": 1796302126.2267108,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, não contendo fatos jornalísticos de interesse público."
+  },
+  "17992655034104300": {
+   "ts": 1796302252.8918421,
+   "status": "publicado",
+   "nota": "18241414207321885",
+   "categoria": "cg",
+   "editoria": "CLIMA",
+   "story": "18064933310797391"
   }
  },
  "tentativas": {
@@ -2256,9 +2259,14 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2
+  "17994498377869170": 2,
+  "17955385368050408": 1,
+  "18126198230317808": 1,
+  "18080984081771872": 1,
+  "18459911683122436": 1,
+  "18079130288466730": 1
  },
  "refazer": {},
- "aguardando": 1796299639.699049,
+ "aguardando": 1796302290.955675,
  "ultimo_tipo": "video"
 }
