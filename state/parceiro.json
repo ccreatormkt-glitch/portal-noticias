@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "17967979047209927": {
-   "ts": 1795987997.422615,
-   "status": "erro",
-   "nota": "a IA não conseguiu escrever sem repetir o original"
-  },
-  "18233686462326789": {
-   "ts": 1795988012.3950086,
-   "status": "pulado",
-   "nota": "IA: O conteúdo trata de fofoca sobre celebridades sem relevância jornalística para o formato de notícias do PB Minuto, além de apresentar uma fala desconexa e sem sentido no vídeo."
-  },
-  "17888350920512459": {
-   "ts": 1795988041.688526,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Romaria da Penha reúne 600 mil fiéis em João Pessoa nesta no"
-  },
   "17879663733650210": {
    "ts": 1795988446.8003168,
    "status": "publicado",
@@ -2102,6 +2087,21 @@
    "ts": 1796349304.9094467,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18060969566806243": {
+   "ts": 1796353264.439612,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18136679665873793": {
+   "ts": 1796353309.696927,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18119665571129233": {
+   "ts": 1796353353.3891616,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2206,14 +2206,11 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18060969566806243": 2,
-  "18136679665873793": 2,
-  "18119665571129233": 2,
-  "18005869868806605": 1,
-  "18160018840523309": 1,
-  "18123969271999155": 1,
-  "18129012127901370": 1,
-  "18128184775917014": 1
+  "18005869868806605": 2,
+  "18160018840523309": 2,
+  "18123969271999155": 2,
+  "18129012127901370": 2,
+  "18128184775917014": 2
  },
  "refazer": {},
  "aguardando": 0,
