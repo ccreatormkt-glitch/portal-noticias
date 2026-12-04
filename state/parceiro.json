@@ -1,85 +1,5 @@
 {
  "vistos": {
-  "18067162997538995": {
-   "ts": 1796002126.4811602,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18137515084707392": {
-   "ts": 1796002128.1338959,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DgWFVl8haPe: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --coo"
-  },
-  "18226128700347213": {
-   "ts": 1796032022.2618754,
-   "status": "publicado",
-   "nota": "17889440901623195",
-   "categoria": "brasil",
-   "editoria": "TRÂNSITO"
-  },
-  "18225315610343760": {
-   "ts": 1796035512.6120887,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18106142741359484": {
-   "ts": 1796035637.8867414,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Um incêndio na fiação paralisou a circulação de trens da Li"
-  },
-  "18169904818493175": {
-   "ts": 1796035970.8629172,
-   "status": "publicado",
-   "nota": "18648791893055442",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
-  "17998332627110816": {
-   "ts": 1796040176.6525817,
-   "status": "publicado",
-   "nota": "18130330306897017",
-   "categoria": "jp",
-   "editoria": "CIDADE",
-   "story": "18357228697267164"
-  },
-  "17920271082493793": {
-   "ts": 1796044894.6840594,
-   "status": "publicado",
-   "nota": "18233404075335697",
-   "categoria": "cg",
-   "editoria": "ECONOMIA",
-   "story": "17979480957174439"
-  },
-  "18143863264723024": {
-   "ts": 1796051149.1681917,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "17958264921036702": {
-   "ts": 1796051273.3175197,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Cagepa retoma fornecimento de água em Campina Grande nesta s"
-  },
-  "18494925862129428": {
-   "ts": 1796051562.6546192,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia prende suspeito de espancar e asfixiar companheira e"
-  },
-  "18146436805717567": {
-   "ts": 1796051778.9149742,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18093486956701280": {
-   "ts": 1796051950.83616,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Morre a leoa Mimi no Parque Zoobotânico da Bica, em João Pe"
-  },
-  "18125535580942788": {
-   "ts": 1796052187.941206,
-   "status": "na_fila",
-   "nota": ""
-  },
   "18120785075041623": {
    "ts": 1796052523.1006405,
    "status": "publicado",
@@ -2096,6 +2016,78 @@
    "categoria": "pb",
    "editoria": "ECONOMIA",
    "story": "18150687022581985"
+  },
+  "17922830880530392": {
+   "ts": 1796418731.897812,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18119284712153864": {
+   "ts": 1796418755.0070283,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia Civil indicia PM por atacar pai e filho em Campina G"
+  },
+  "17945519817385022": {
+   "ts": 1796418887.3030732,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "17882516649565059": {
+   "ts": 1796419314.5031686,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de uma barbearia privada, sem valor jornalístico, fato de interesse público ou utilidade social."
+  },
+  "17898069933621425": {
+   "ts": 1796419334.682281,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Acidente em João Pessoa termina com apreensão de arma de fo"
+  },
+  "17880463707582071": {
+   "ts": 1796419342.2841244,
+   "status": "pulado",
+   "nota": "O material recebido é uma propaganda comercial de uma empresa privada, sem valor jornalístico ou fato de interesse público."
+  },
+  "18128496638298215": {
+   "ts": 1796419349.4420574,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
+  },
+  "18017815817764231": {
+   "ts": 1796419403.2020872,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia prende suspeito de espancar e asfixiar companheira e"
+  },
+  "18033262547870796": {
+   "ts": 1796419613.7847996,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de uma empresa privada, não constituindo uma notícia de interesse público ou fato jornalístico."
+  },
+  "18113405872922074": {
+   "ts": 1796420323.3668256,
+   "status": "pulado",
+   "nota": "O material recebido é vago, não contém fatos, dados, local, data ou qualquer informação jornalística que possa ser resumida."
+  },
+  "18155841667542657": {
+   "ts": 1796420346.977972,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Morre o ator Michael Caine, ícone do cinema mundial, aos 93"
+  },
+  "17914596864666028": {
+   "ts": 1796420354.5296805,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma postagem promocional de rede social sem fatos noticiosos, dados, datas ou informações de utilidade pública que permitam a construção de uma notícia."
+  },
+  "17918839548507790": {
+   "ts": 1796420435.66334,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18123566314958769": {
+   "ts": 1796420654.3560016,
+   "status": "publicado",
+   "nota": "17951542131072444",
+   "categoria": "brasil",
+   "editoria": "ECONOMIA"
   }
  },
  "tentativas": {
@@ -2200,9 +2192,14 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "17922830880530392": 1
+  "18138894391669266": 1,
+  "17878819239594132": 1,
+  "18403273153165967": 1,
+  "18100309313134451": 1,
+  "17912687070326956": 1,
+  "18183404797453242": 1
  },
  "refazer": {},
- "aguardando": 1796418299.038385,
+ "aguardando": 1796420657.5107763,
  "ultimo_tipo": "video"
 }

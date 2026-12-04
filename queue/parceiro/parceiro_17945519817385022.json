@@ -1,0 +1,50 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "format": "noticia",
+ "chapeu": "POLÍCIA",
+ "titulo": "Homem de 25 anos é preso por roubos de joias em Miramar",
+ "linha_fina": "Polícia Civil prende suspeito de integrar quadrilha em João Pessoa",
+ "resumo": "Agentes prenderam um homem de 25 anos nesta sexta-feira (4). O suspeito morava em Miramar e articulava roubos de joias de ouro.",
+ "pontos": [
+  "Suspeito tem 25 anos",
+  "Prisão ocorreu em Miramar",
+  "Homem é investigado por roubos de joias"
+ ],
+ "destaques": [
+  "25 anos",
+  "Miramar"
+ ],
+ "legenda": "🚨 Polícia prende suspeito de integrar quadrilha de joias em João Pessoa\n\nAgentes prenderam um homem de 25 anos nesta sexta-feira (4) em Miramar. Ele é investigado por participar de uma quadrilha de roubo de joias de ouro.\n\nSegundo a Polícia Civil, o preso articulava o esquema criminoso. A polícia busca agora outros envolvidos no grupo.\n\nVocê se sente seguro no seu bairro?",
+ "cidade": "João Pessoa",
+ "hashtags": [
+  "joaopessoa",
+  "paraiba",
+  "policia",
+  "seguranca"
+ ],
+ "foto_busca": "police tape, handcuffs, gold jewelry",
+ "foto_local": "Busto de Tamandaré João Pessoa",
+ "imagem_prompt": "a pair of handcuffs resting on a wooden table with soft morning light, cinematic composition, high detail",
+ "gatilho": "identificacao",
+ "potencial": 4,
+ "formato": "noticia",
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "17945519817385022",
+  "permalink": "https://www.instagram.com/p/DghnMrpMPqr/",
+  "timestamp": "2026-12-04T11:36:48+0000",
+  "parceiro": "destaques.dodia"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto novo afirma que o suspeito 'morava em Miramar', enquanto o original diz apenas que ele foi 'preso no bairro de Miramar', sem confirmar se ele residia no local.",
+  "O texto novo afirma que o suspeito 'articulava o esquema criminoso', enquanto o original diz que ele ocupava uma 'posição central' e era responsável por identificar vítimas e abordá-las, o que não nec"
+ ],
+ "_video": "parceiro_17945519817385022.mp4",
+ "_capa": "parceiro_17945519817385022_capa_reels.jpg"
+}
