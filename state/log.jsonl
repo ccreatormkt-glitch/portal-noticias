@@ -1194,3 +1194,5 @@
 {"ts": "2026-12-04T08:03:30", "event": "pulado", "headline": "Samuel Lino, do Flamengo, é eleito o craque do Brasileirão 2026", "source": "", "ig_id": "", "note": "mesmo fato já postado: Pedro empata com Viveros na artilharia do Brasileirão"}
 {"ts": "2026-12-04T08:04:43", "event": "gerado", "headline": "Professor agredido no Rio deixa UTI após 18 dias internado", "source": "Portal CZN, Agência Brasil e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-04T08:05:27", "event": "published", "headline": "Professor agredido no Rio deixa UTI após 18 dias internado", "source": "Portal CZN, Agência Brasil e +1", "ig_id": "18237708187324344", "note": ""}
+{"ts": "2026-12-04T08:30:56", "event": "gerado", "headline": "Acidente entre carro e moto mata mulher no Cristo Redentor em João Pessoa", "source": "g1 Paraíba, ParaibaOnline e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-04T08:30:56", "event": "pulado", "headline": "Acidente entre carro e moto mata mulher no Cristo Redentor em João Pessoa", "source": "g1 Paraíba, ParaibaOnline e +3", "ig_id": "", "note": "mesmo fato já postado: Acidente com aeronave do Samu fere três pessoas em zona rura"}
