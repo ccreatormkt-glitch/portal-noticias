@@ -1230,3 +1230,6 @@
 {"ts": "2026-12-04T20:39:45", "event": "gerado", "headline": "STTP intensifica ronda em vagas prioritárias de Campina Grande", "source": "ParaíbaJá, Paraíba Já e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-04T20:41:00", "event": "published", "headline": "STTP intensifica ronda em vagas prioritárias de Campina Grande", "source": "ParaíbaJá, Paraíba Já e +2", "ig_id": "18122676722082610", "note": ""}
 {"ts": "2026-12-04T20:41:46", "event": "story", "headline": "STTP intensifica ronda em vagas prioritárias de Campina Grande", "source": "", "ig_id": "17996454141116544", "note": ""}
+{"ts": "2026-12-04T21:21:07", "event": "pulado", "headline": "Policial militar é indiciado por tripla tentativa de homicídio em Campina Grande", "source": "", "ig_id": "", "note": "mesmo fato já postado: Polícia Civil indicia PM por atacar pai e filho em Campina G"}
+{"ts": "2026-12-04T21:28:34", "event": "gerado", "headline": "MAC de Campina Grande exibe fotos sobre maternidade e saúde da mulher", "source": "83 Agora, MaisPB e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-04T21:28:34", "event": "falha_publicacao", "headline": "MAC de Campina Grande exibe fotos sobre maternidade e saúde da mulher", "source": "83 Agora, MaisPB e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
