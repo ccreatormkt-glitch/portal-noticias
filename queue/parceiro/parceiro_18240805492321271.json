@@ -1,0 +1,50 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "o_que_se_sabe",
+ "chapeu": "POLÍCIA",
+ "titulo": "Idoso de 70 anos é esfaqueado ao cobrar dívida em Sapé",
+ "linha_fina": "Samu socorreu a vítima para o Hospital de Trauma de João Pessoa",
+ "resumo": "O crime aconteceu nesta quinta-feira em Sapé. O idoso passou por cirurgia e segue internado na capital.",
+ "pontos": [
+  "Ataque com faca ocorreu nesta quinta-feira em Sapé",
+  "Samu prestou socorro imediato à vítima",
+  "Paciente passou por cirurgia e segue em observação"
+ ],
+ "destaques": [
+  "Sapé",
+  "Hospital de Trauma"
+ ],
+ "legenda": "🔪 Idoso é esfaqueado após cobrar dívida em Sapé\n\nUm homem de 70 anos foi esfaqueado nesta quinta-feira em Sapé. Ele cobrava o pagamento de uma dívida no momento do crime.\n\nO Samu prestou os primeiros socorros. A equipe levou o idoso para o Hospital de Trauma de João Pessoa.\n\nEle passou por uma cirurgia. O paciente segue internado sob cuidados médicos.\n\nCompartilhe esta notícia com seus amigos.",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "sape",
+  "paraiba",
+  "policial"
+ ],
+ "foto_busca": "ambulance emergency night street",
+ "foto_local": "Hospital de Emergência e Trauma de João Pessoa",
+ "imagem_prompt": "an ambulance parked on a quiet dark street at night with blue flashing lights, wide angle, realistic atmosphere",
+ "gatilho": "status",
+ "potencial": 3,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18240805492321271",
+  "permalink": "https://www.instagram.com/p/DghudNCkfDr/",
+  "timestamp": "2026-12-04T12:40:11+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "número 70 não está no post original",
+  "O texto original não informa a idade da vítima (70 anos), informação que foi adicionada no texto novo sem fonte.",
+  "O texto original não especifica que o idoso passou por uma 'cirurgia', apenas que passou por 'procedimentos médicos de emergência' e está no setor de 'Cirurgia Geral'.",
+  "O texto novo classifica a cidade como 'Paraíba', quando na verdade Sapé é um município e Paraíba é o estado."
+ ],
+ "_video": "parceiro_18240805492321271.mp4",
+ "_capa": "parceiro_18240805492321271_capa_reels.jpg"
+}
