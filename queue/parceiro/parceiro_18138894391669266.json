@@ -1,0 +1,50 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "noticia",
+ "chapeu": "POLÍCIA",
+ "titulo": "Polícia Civil prende integrante da Gangue do Ouro em João Pessoa",
+ "linha_fina": "Homem foi detido nesta sexta-feira. Ele escolhia as vítimas e roubava itens de valor",
+ "resumo": "A Polícia Civil prendeu o investigado durante uma ação em João Pessoa. Ele localizava as pessoas para os ataques e já tinha histórico por roubo.",
+ "pontos": [
+  "Prisão ocorreu nesta sexta-feira",
+  "Suspeito já tem histórico por roubo",
+  "Grupo é investigado por roubo de joias"
+ ],
+ "destaques": [
+  "Gangue do Ouro",
+  "João Pessoa",
+  "Polícia Civil"
+ ],
+ "legenda": "🚨 Polícia Civil prende integrante da Gangue do Ouro em João Pessoa\n\nAgentes da Polícia Civil prenderam mais um homem suspeito de integrar a Gangue do Ouro. A prisão aconteceu na manhã desta sexta-feira, em João Pessoa.\n\nSegundo a investigação, ele escolhia as vítimas, fazia a aproximação e roubava as joias. O suspeito já tinha registros anteriores pelo crime de roubo.\n\nO que você acha da atuação das forças de segurança no combate a esse tipo de crime?",
+ "cidade": "João Pessoa",
+ "hashtags": [
+  "joaopessoa",
+  "paraiba",
+  "policiacivil",
+  "seguranca"
+ ],
+ "foto_busca": "police handcuffs",
+ "foto_local": "Delegacia Geral da Polícia Civil João Pessoa",
+ "imagem_prompt": "close up of metallic handcuffs on a wooden table, soft natural light, professional photography",
+ "gatilho": "debate",
+ "potencial": 4,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18138894391669266",
+  "permalink": "https://www.instagram.com/p/DghvU90ETBN/",
+  "timestamp": "2026-12-04T12:47:48+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O post original menciona que o suspeito rompeu a tornozeleira eletrônica, informação que foi omitida no texto novo.",
+  "O texto novo não menciona a investigação sobre os comerciantes que receptam a mercadoria, ponto citado no original."
+ ],
+ "_video": "parceiro_18138894391669266.mp4",
+ "_capa": "parceiro_18138894391669266_capa_reels.jpg"
+}

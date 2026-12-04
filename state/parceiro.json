@@ -1,36 +1,5 @@
 {
  "vistos": {
-  "18120785075041623": {
-   "ts": 1796052523.1006405,
-   "status": "publicado",
-   "nota": "17946683763383945",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18120852166805086"
-  },
-  "17968904106214441": {
-   "ts": 1796060187.3047879,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Homem é preso em Barrinha após invadir casa e ameaçar mulhe"
-  },
-  "18239378818322345": {
-   "ts": 1796060333.930158,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "17889261129625966": {
-   "ts": 1796060455.458118,
-   "status": "publicado",
-   "nota": "18115309142180201",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "17941785201402691"
-  },
-  "18156604849529857": {
-   "ts": 1796069204.8569508,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DgXRm5HhUKS: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
   "18124029326515857": {
    "ts": 1796069445.836915,
    "status": "publicado",
@@ -2088,6 +2057,34 @@
    "nota": "17951542131072444",
    "categoria": "brasil",
    "editoria": "ECONOMIA"
+  },
+  "18037263812912586": {
+   "ts": 1796424322.6684866,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18110437187324092": {
+   "ts": 1796424346.643229,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.94): PM da Paraíba oferece 30 cargos de oficial com remuneração d"
+  },
+  "18258569464309011": {
+   "ts": 1796424417.962104,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18138894391669266": {
+   "ts": 1796424487.50965,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18022878668972509": {
+   "ts": 1796424599.2919743,
+   "status": "publicado",
+   "nota": "18026381336944400",
+   "categoria": "cg",
+   "editoria": "TRÂNSITO",
+   "story": "18136217740841502"
   }
  },
  "tentativas": {
@@ -2192,14 +2189,19 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18138894391669266": 1,
   "17878819239594132": 1,
   "18403273153165967": 1,
   "18100309313134451": 1,
   "17912687070326956": 1,
-  "18183404797453242": 1
+  "18183404797453242": 1,
+  "18212543872372986": 1,
+  "17908409277599563": 1,
+  "18125777722975287": 1,
+  "18195679492406151": 1,
+  "18122657702085438": 1,
+  "18649128445016650": 1
  },
  "refazer": {},
- "aguardando": 1796423889.0092235,
+ "aguardando": 1796424637.2115614,
  "ultimo_tipo": "video"
 }
