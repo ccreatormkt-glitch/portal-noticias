@@ -1,36 +1,5 @@
 {
  "vistos": {
-  "17879663733650210": {
-   "ts": 1795988446.8003168,
-   "status": "publicado",
-   "nota": "18118512404152659",
-   "categoria": "pb",
-   "editoria": "POLÍCIA",
-   "story": "18068550278632486"
-  },
-  "18023474549736402": {
-   "ts": 1795991057.6413515,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18202438087383617": {
-   "ts": 1795991246.3883467,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18139170784729321": {
-   "ts": 1795991428.6194396,
-   "status": "publicado",
-   "nota": "17920418037514296",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18459028909192144"
-  },
-  "18131187406859273": {
-   "ts": 1795995281.5897188,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Unifacisa homenageia governador Lucas Ribeiro em Campina Gra"
-  },
   "18095105357228510": {
    "ts": 1795995520.4575517,
    "status": "publicado",
@@ -2102,6 +2071,31 @@
    "ts": 1796353353.3891616,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18005869868806605": {
+   "ts": 1796354631.5890605,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18160018840523309": {
+   "ts": 1796354663.624915,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18123969271999155": {
+   "ts": 1796354695.755779,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18129012127901370": {
+   "ts": 1796354724.1891432,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18128184775917014": {
+   "ts": 1796354742.9600117,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2205,12 +2199,7 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2,
-  "18005869868806605": 2,
-  "18160018840523309": 2,
-  "18123969271999155": 2,
-  "18129012127901370": 2,
-  "18128184775917014": 2
+  "17994498377869170": 2
  },
  "refazer": {},
  "aguardando": 0,
