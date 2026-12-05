@@ -1261,3 +1261,5 @@
 {"ts": "2026-12-05T02:18:28", "event": "published", "headline": "Justiça recebe denúncia contra 20 pessoas por fraudes no INSS", "source": "CartaCapital, g1", "ig_id": "18343659829274403", "note": ""}
 {"ts": "2026-12-05T02:45:21", "event": "gerado", "headline": "Incêndio em túnel na China deixa 22 mortos", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T02:45:21", "event": "falha_publicacao", "headline": "Incêndio em túnel na China deixa 22 mortos", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-05T02:52:08", "event": "gerado", "headline": "Incêndio em túnel na China deixa 22 mortos após colisão", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T02:53:04", "event": "published", "headline": "Incêndio em túnel na China deixa 22 mortos", "source": "g1", "ig_id": "17918454048473564", "note": ""}
