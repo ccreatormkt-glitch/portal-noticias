@@ -1,55 +1,5 @@
 {
  "vistos": {
-  "18004407597045588": {
-   "ts": 1796091547.6542914,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18451211773133978": {
-   "ts": 1796091568.5511858,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18141305656639550": {
-   "ts": 1796091589.6138017,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18185485867439878": {
-   "ts": 1796091612.1399677,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17991756894085520": {
-   "ts": 1796091633.89647,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17880483384576590": {
-   "ts": 1796091662.6118793,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18120908786083858": {
-   "ts": 1796091683.9739192,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18117343172600460": {
-   "ts": 1796091710.4224794,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17931327363443182": {
-   "ts": 1796091734.7071466,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18106272662382570": {
-   "ts": 1796091760.2109377,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18049403306831297": {
    "ts": 1796091799.542632,
    "status": "erro",
@@ -2095,6 +2045,56 @@
    "nota": "18110845916195415",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "17958841506037050": {
+   "ts": 1796483051.4333744,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.90): Campina Grande e Patos abrem postos para vacinação neste sáb"
+  },
+  "18129320686932599": {
+   "ts": 1796483051.433569,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
+  },
+  "18085142156739997": {
+   "ts": 1796483293.7721245,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: STTP intensifica ronda em vagas prioritárias de Campina Gran"
+  },
+  "18149481262505045": {
+   "ts": 1796483310.7863593,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: ALPB homenageia Luiz Motta Neto com a comenda Epitácio Pesso"
+  },
+  "18061373234802254": {
+   "ts": 1796483318.5652359,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma propaganda de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
+  },
+  "18124511068987561": {
+   "ts": 1796483340.4284165,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Catolé do Rocha ganha serviço de hemodiálise no hospital reg"
+  },
+  "17950190724390339": {
+   "ts": 1796483348.3205729,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, não constituindo uma notícia de interesse público ou fato jornalístico."
+  },
+  "18100885859666141": {
+   "ts": 1796483385.8666697,
+   "status": "pulado",
+   "nota": "IA: O vídeo enviado contém apenas uma interjeição sem conteúdo informativo ou fato noticioso claro."
+  },
+  "17962793832015535": {
+   "ts": 1796483421.6228771,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia prende suspeito de espancar e asfixiar companheira e"
+  },
+  "18122587141972271": {
+   "ts": 1796483429.1327713,
+   "status": "pulado",
+   "nota": "IA: None"
   }
  },
  "tentativas": {
@@ -2198,9 +2198,12 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2
+  "17994498377869170": 2,
+  "18136496806784587": 1,
+  "17962909821015963": 1,
+  "18434113801150196": 1
  },
  "refazer": {},
- "aguardando": 1796482485.2912686,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
