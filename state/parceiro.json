@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18658057486048031": {
-   "ts": 1796091499.5307882,
-   "status": "pulado",
-   "nota": "O material recebido é apenas propaganda de uma pizzaria, sem valor jornalístico ou fato de interesse público para o portal."
-  },
   "17952963591358414": {
    "ts": 1796091525.3304505,
    "status": "erro",
@@ -2093,6 +2088,11 @@
    "categoria": "pb",
    "editoria": "SAÚDE",
    "story": "18120740227824516"
+  },
+  "18088331324331714": {
+   "ts": 1796473195.4635034,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
   }
  },
  "tentativas": {
