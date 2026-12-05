@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "17914704846304666": {
-   "ts": 1796141512.0735521,
-   "status": "publicado",
-   "nota": "17919086985513297",
-   "categoria": "pb",
-   "editoria": "POLÍCIA",
-   "story": "18221263597360183"
-  },
   "18117037190242539": {
    "ts": 1796149292.6949763,
    "status": "pulado",
@@ -2092,6 +2084,11 @@
    "ts": 1796507633.7548864,
    "status": "na_fila",
    "nota": ""
+  },
+  "18350400184282656": {
+   "ts": 1796510374.7455394,
+   "status": "pulado",
+   "nota": "O material recebido trata-se de uma mensagem de felicitações e não contém um fato noticioso relevante para o portal."
   }
  },
  "tentativas": {
@@ -2195,9 +2192,10 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2
+  "17994498377869170": 2,
+  "17903372211610500": 1
  },
  "refazer": {},
- "aguardando": 1796509878.7036674,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
