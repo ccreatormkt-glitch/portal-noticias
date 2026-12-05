@@ -1360,3 +1360,6 @@
 {"ts": "2026-12-05T20:48:13", "event": "published", "headline": "Ônibus do Manchester United chega ao estádio após protesto de torcedores", "source": "CNN Brasil", "ig_id": "18102730349400036", "note": ""}
 {"ts": "2026-12-05T22:00:00", "event": "gerado", "headline": "Castramóvel faz 250 cirurgias de esterilização em João Pessoa, Aparecida e Jericó", "source": "ClickPB, MaisPB e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T22:00:00", "event": "falha_publicacao", "headline": "Castramóvel faz 250 cirurgias de esterilização em João Pessoa, Aparecida e Jericó", "source": "ClickPB, MaisPB e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-05T22:05:35", "event": "gerado", "headline": "Homem é encontrado morto com marcas de fogo e tecidos em terreno de Bayeux", "source": "WSCOM, ClickPB e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T22:06:23", "event": "published", "headline": "Homem é encontrado morto com marcas de fogo e tecidos em terreno de Bayeux", "source": "WSCOM, ClickPB e +3", "ig_id": "17971655244235122", "note": ""}
+{"ts": "2026-12-05T22:07:02", "event": "story", "headline": "Homem é encontrado morto com marcas de fogo e tecidos em terreno de Bayeux", "source": "", "ig_id": "18105521687184339", "note": ""}
