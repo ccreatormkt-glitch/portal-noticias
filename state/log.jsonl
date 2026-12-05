@@ -1284,3 +1284,5 @@
 {"ts": "2026-12-05T06:38:21", "event": "falha_publicacao", "headline": "Anil Menon completa prova de 42 km no espaço", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-05T06:44:22", "event": "gerado", "headline": "Jato executivo bate recorde mundial de velocidade e entra no Guinness", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T06:45:32", "event": "published", "headline": "Jato Global 8000 entra para o Guinness como a aeronave civil mais rápida do mundo", "source": "g1", "ig_id": "18038420531672018", "note": ""}
+{"ts": "2026-12-05T08:01:45", "event": "gerado", "headline": "El Niño atinge intensidade recorde no planeta, alerta a ONU", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T08:02:38", "event": "published", "headline": "El Niño atinge intensidade recorde no planeta, alerta a ONU", "source": "g1", "ig_id": "18404863552202455", "note": ""}
