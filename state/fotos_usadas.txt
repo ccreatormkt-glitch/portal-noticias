@@ -282,3 +282,4 @@ materia:https://seligapb.com.br/wp-content/uploads/2026/12/frame-031.jpg
 pixabay-video:390146
 commons:30401616
 materia:https://paraibaja.com.br/wp-content/uploads/2026/12/fiscalizacao-de-vagas-especiais-em-campina-gr-1796412109085.webp
+pixabay-video:198888
