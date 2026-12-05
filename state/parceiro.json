@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18106075646367536": {
-   "ts": 1796091472.8625143,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18658057486048031": {
    "ts": 1796091499.5307882,
    "status": "pulado",
@@ -2090,6 +2085,14 @@
    "ts": 1796454699.4183793,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18122689013073467": {
+   "ts": 1796469049.774015,
+   "status": "publicado",
+   "nota": "18446882017179791",
+   "categoria": "pb",
+   "editoria": "SAÚDE",
+   "story": "18120740227824516"
   }
  },
  "tentativas": {
@@ -2196,6 +2199,6 @@
   "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796468588.6598692,
- "ultimo_tipo": "video"
+ "aguardando": 0,
+ "ultimo_tipo": "imagem"
 }
