@@ -1247,3 +1247,5 @@
 {"ts": "2026-12-05T00:01:21", "event": "gerado", "headline": "Justiça anula leis da Câmara de Santa Rita sobre cargos e adicionais", "source": "PB Agora, PB Vale e +14", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T00:02:17", "event": "published", "headline": "Justiça anula leis da Câmara de Santa Rita sobre cargos e adicionais", "source": "PB Agora, PB Vale e +14", "ig_id": "18139554068503090", "note": ""}
 {"ts": "2026-12-05T00:02:58", "event": "story", "headline": "Justiça anula leis da Câmara de Santa Rita sobre cargos e adicionais", "source": "", "ig_id": "18400204279167344", "note": ""}
+{"ts": "2026-12-05T00:45:45", "event": "gerado", "headline": "PM prende homem por espancar e ameaçar mulher com faca em Patos", "source": "Folha Patoense, g1 Paraíba e +13", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T00:45:45", "event": "falha_publicacao", "headline": "PM prende homem por espancar e ameaçar mulher com faca em Patos", "source": "Folha Patoense, g1 Paraíba e +13", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
