@@ -307,3 +307,4 @@ materia:https://portalcorreio.com.br/portalcorreio/storage/2026/12/123bd2d99d389
 pixabay:7566739
 pixabay-video:139650
 materia:https://bigpb.com.br/wp-content/uploads/2024/08/praia.jpg
+materia:https://portalcorreio.com.br/portalcorreio/storage/2026/11/202b0c0f242e387697598d2a7342b4e8.jpg
