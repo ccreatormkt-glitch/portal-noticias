@@ -1271,3 +1271,5 @@
 {"ts": "2026-12-05T03:53:49", "event": "story", "headline": "Botafogo-PB contrata zagueiro Breno Roma e atacante Estevam para temporada 2027", "source": "", "ig_id": "18156435793558099", "note": ""}
 {"ts": "2026-12-05T04:46:25", "event": "gerado", "headline": "Botafogo rescinde contrato com técnico Tite após queda para a Série B", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T04:46:25", "event": "falha_publicacao", "headline": "Botafogo rescinde contrato com técnico Tite após queda para a Série B", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-05T05:32:02", "event": "gerado", "headline": "Botafogo rescinde contrato com técnico Tite após queda para a Série B", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T05:32:02", "event": "falha_publicacao", "headline": "Botafogo rescinde contrato com técnico Tite após queda para a Série B", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
