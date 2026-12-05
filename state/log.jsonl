@@ -1280,3 +1280,5 @@
 {"ts": "2026-12-05T06:17:49", "event": "pulado", "headline": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões", "source": "", "ig_id": "", "note": "repetida: Ministério do Trabalho estabelece normas para jornadas de profissões com regimes"}
 {"ts": "2026-12-05T06:26:17", "event": "gerado", "headline": "Jato Global 8000 entra para o Guinness como a aeronave civil mais rápida do mundo", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T06:26:17", "event": "falha_publicacao", "headline": "Jato Global 8000 entra para o Guinness como a aeronave civil mais rápida do mundo", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-05T06:38:21", "event": "gerado", "headline": "Anil Menon completa prova de 42 km no espaço", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T06:38:21", "event": "falha_publicacao", "headline": "Anil Menon completa prova de 42 km no espaço", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
