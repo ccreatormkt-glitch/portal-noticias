@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18507719374102460": {
-   "ts": 1796091944.115893,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18125979181986286": {
-   "ts": 1796091963.0023904,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18139518961734453": {
-   "ts": 1796092003.3768942,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18117998246151685": {
    "ts": 1796092030.6231306,
    "status": "erro",
@@ -2098,6 +2083,21 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "17971955694212262"
+  },
+  "18348401884259810": {
+   "ts": 1796490708.8824732,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Sesuma combate cobrança ilegal de vagas no Natal Iluminado d"
+  },
+  "18138363739740010": {
+   "ts": 1796490722.0497932,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de uma empresa privada, não constituindo um fato jornalístico de interesse público."
+  },
+  "18135990959493665": {
+   "ts": 1796490736.3265758,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: PM detém suspeito com três armas e drogas no bairro Castelo "
   }
  },
  "tentativas": {
@@ -2202,9 +2202,9 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18434113801150196": 1
+  "18434113801150196": 2
  },
  "refazer": {},
- "aguardando": 1796489467.8362257,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
