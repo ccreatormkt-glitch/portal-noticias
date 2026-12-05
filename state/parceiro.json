@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18117037190242539": {
-   "ts": 1796149292.6949763,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Carro derruba porta de loja de celulares em Bayeux"
-  },
   "18122294098785961": {
    "ts": 1796149485.1293643,
    "status": "publicado",
@@ -2089,6 +2084,14 @@
    "ts": 1796510374.7455394,
    "status": "pulado",
    "nota": "O material recebido trata-se de uma mensagem de felicitações e não contém um fato noticioso relevante para o portal."
+  },
+  "18039504605716171": {
+   "ts": 1796514580.6271586,
+   "status": "publicado",
+   "nota": "18133068829870262",
+   "categoria": "cg",
+   "editoria": "ECONOMIA",
+   "story": "17870245632679789"
   }
  },
  "tentativas": {
@@ -2196,6 +2199,6 @@
   "17903372211610500": 1
  },
  "refazer": {},
- "aguardando": 1796513811.6586506,
- "ultimo_tipo": "imagem"
+ "aguardando": 1796514642.7401488,
+ "ultimo_tipo": "video"
 }
