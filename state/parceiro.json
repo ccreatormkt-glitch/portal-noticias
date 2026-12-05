@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18156296230527259": {
-   "ts": 1796133605.3037183,
-   "status": "publicado",
-   "nota": "17905885377674132",
-   "categoria": "jp",
-   "editoria": "ECONOMIA",
-   "story": "17878613751697076"
-  },
-  "18113450266915963": {
-   "ts": 1796140835.6876447,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.94): Paraíba registra 37 casos de mpox com salto de 68% em cinco "
-  },
   "18113115010900362": {
    "ts": 1796141084.0049143,
    "status": "pulado",
@@ -2095,6 +2082,16 @@
    "ts": 1796503006.1261737,
    "status": "na_fila",
    "nota": ""
+  },
+  "18117092951614154": {
+   "ts": 1796504827.3636208,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
+  },
+  "18061840739567248": {
+   "ts": 1796504947.6587896,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
   }
  },
  "tentativas": {
@@ -2201,6 +2198,6 @@
   "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796504210.1041703,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
