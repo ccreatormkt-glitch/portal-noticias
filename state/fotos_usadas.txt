@@ -314,3 +314,4 @@ materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/paraiba-tem-coleta-
 pixabay-video:202749
 materia:https://s2-g1.glbimg.com/RCamoefpH8Zcp1IXMdhpza2hT1g=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/U/dg7e42Q6AdXRAD0yt5zw/afp-20261203-d9er2cq-v1-midres-guatemalaarchaeologytombsmaya.jpg
 pixabay:1426570
+materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/sus-mais-medicos-especialistas-supera-meta-e-chega-a-2-036-contratos1796492418.jpg

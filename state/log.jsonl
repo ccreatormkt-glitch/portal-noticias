@@ -1351,3 +1351,6 @@
 {"ts": "2026-12-05T19:46:05", "event": "published", "headline": "Equipe encontra câmaras funerárias da elite maia e 90 corpos em La Honradez", "source": "g1", "ig_id": "17949697140362646", "note": ""}
 {"ts": "2026-12-05T20:09:42", "event": "gerado", "headline": "Hadjar conquista a primeira pole position da carreira no GP de Abu Dhabi", "source": "CNN Brasil, UOL", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T20:11:19", "event": "published", "headline": "Hadjar conquista a primeira pole position da carreira no GP de Abu Dhabi", "source": "CNN Brasil, UOL", "ig_id": "18083215727757641", "note": ""}
+{"ts": "2026-12-05T20:29:26", "event": "pulado", "headline": "Moraes pede vista em julgamento sobre escola cívico-militar", "source": "", "ig_id": "", "note": "repetida: STF analisa voto de Moraes sobre validade da Lei da Dosimetria"}
+{"ts": "2026-12-05T20:33:09", "event": "gerado", "headline": "SUS contrata 2.036 especialistas e supera meta do Mais Médicos", "source": "Portal CZN, Portal Sertão da Paraíba e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T20:33:09", "event": "falha_publicacao", "headline": "SUS contrata 2.036 especialistas e supera meta do Mais Médicos", "source": "Portal CZN, Portal Sertão da Paraíba e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
