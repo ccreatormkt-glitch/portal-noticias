@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "18172170736474857": {
-   "ts": 1796131290.1220105,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18115764020265897": {
-   "ts": 1796131409.4898045,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18014675582989533": {
-   "ts": 1796131737.9536946,
-   "status": "publicado",
-   "nota": "18005281418812732",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18204271012383631"
-  },
   "18156296230527259": {
    "ts": 1796133605.3037183,
    "status": "publicado",
@@ -2098,6 +2080,21 @@
    "ts": 1796497213.041632,
    "status": "pulado",
    "nota": "O material recebido é apenas publicidade de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público."
+  },
+  "18124695092027703": {
+   "ts": 1796502903.0614471,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Inmet coloca 137 cidades da Paraíba em aviso amarelo por tem"
+  },
+  "17922828753494825": {
+   "ts": 1796502924.3545554,
+   "status": "pulado",
+   "nota": "Material incompleto e sem detalhes da programação do evento."
+  },
+  "18125490550940232": {
+   "ts": 1796503006.1261737,
+   "status": "na_fila",
+   "nota": ""
   }
  },
  "tentativas": {
@@ -2201,10 +2198,9 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2,
-  "17922828753494825": 1
+  "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796501582.475945,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
