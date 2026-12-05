@@ -1257,3 +1257,5 @@
 {"ts": "2026-12-05T01:47:28", "event": "falha_publicacao", "headline": "Justiça de Hong Kong condena ex-marido e familiares pelo assassinato de Abby Choi", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-05T01:52:38", "event": "gerado", "headline": "China quer evitar vínculos emocionais entre humanos e robôs", "source": "BBC News Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T01:53:27", "event": "published", "headline": "China quer evitar vínculos emocionais entre humanos e robôs", "source": "BBC News Brasil", "ig_id": "18360902287173114", "note": ""}
+{"ts": "2026-12-05T02:17:26", "event": "gerado", "headline": "Justiça recebe denúncia contra 20 pessoas por fraudes no INSS", "source": "CartaCapital, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T02:18:28", "event": "published", "headline": "Justiça recebe denúncia contra 20 pessoas por fraudes no INSS", "source": "CartaCapital, g1", "ig_id": "18343659829274403", "note": ""}
