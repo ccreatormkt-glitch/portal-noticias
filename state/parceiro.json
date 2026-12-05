@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18117998246151685": {
-   "ts": 1796092030.6231306,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18110703275458258": {
-   "ts": 1796092681.1916397,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18115098674223741": {
    "ts": 1796092705.7002842,
    "status": "erro",
@@ -2098,6 +2088,16 @@
    "ts": 1796490736.3265758,
    "status": "pulado",
    "nota": "mesmo fato já postado: PM detém suspeito com três armas e drogas no bairro Castelo "
+  },
+  "18434113801150196": {
+   "ts": 1796495165.9666603,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] Dgkgo3XMB4n: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "18360985639269826": {
+   "ts": 1796495249.225171,
+   "status": "na_fila",
+   "nota": ""
   }
  },
  "tentativas": {
@@ -2201,10 +2201,9 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2,
-  "18434113801150196": 2
+  "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796494855.888584,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }

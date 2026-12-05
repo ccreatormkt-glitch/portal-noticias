@@ -1,0 +1,49 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "noticia",
+ "chapeu": "POLÍCIA",
+ "titulo": "Homem de 24 anos é preso por homicídio e ataques a tiros em Aroeiras",
+ "linha_fina": "Polícia Civil cumpre mandado nesta sexta-feira contra suspeito de crimes na cidade",
+ "resumo": "Policiais civis prenderam um jovem de 24 anos nesta sexta-feira em Aroeiras. Ele responde por um homicídio e dois ataques a tiros.",
+ "pontos": [
+  "Operação teve apoio de policiais de Queimadas",
+  "Equipes de Campina Grande auxiliaram nas buscas",
+  "Crimes ocorreram na última quarta-feira"
+ ],
+ "destaques": [
+  "24 anos",
+  "Aroeiras"
+ ],
+ "legenda": "🚨 Suspeito de homicídio e ataques a tiros é preso em Aroeiras\n\nA Polícia Civil prendeu um homem de 24 anos nesta sexta-feira. Ele é investigado por um homicídio e duas tentativas de assassinato na quarta-feira.\n\nO Grupo Tático Especial de Queimadas coordenou a ação. A delegacia local e unidades de Campina Grande deram suporte. O preso está à disposição da Justiça.\n\nVocê presenciou algum crime na sua região?",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "aroeiras",
+  "paraiba",
+  "policia",
+  "seguranca"
+ ],
+ "foto_busca": "police tape crime scene",
+ "foto_local": "",
+ "imagem_prompt": "police badge and handcuffs on a wooden table, soft dramatic lighting, cinematic composition",
+ "gatilho": "identificacao",
+ "potencial": 3,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18360985639269826",
+  "permalink": "https://www.instagram.com/p/DgkzIfwkYFT/",
+  "timestamp": "2026-12-05T17:18:46+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original não especifica a identidade da vítima fatal (apenas diz que era um homem), nem a relação do suspeito com a vítima, deixando o motivo do crime vago.",
+  "O texto original menciona que o suspeito tinha dois mandados de prisão anteriores, mas não detalha se o crime de quarta-feira (2) foi o motivo da prisão em flagrante ou se houve um novo mandado especí"
+ ],
+ "_video": "parceiro_18360985639269826.mp4",
+ "_capa": "parceiro_18360985639269826_capa_reels.jpg"
+}
