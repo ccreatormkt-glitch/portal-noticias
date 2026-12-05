@@ -1297,3 +1297,8 @@
 {"ts": "2026-12-05T09:36:56", "event": "story", "headline": "Campina Grande e Patos abrem postos para vacinação neste sábado", "source": "", "ig_id": "17921535285283683", "note": ""}
 {"ts": "2026-12-05T10:13:31", "event": "gerado", "headline": "Rio realiza Trem do Samba neste sábado com entrada a 1 kg de alimento", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T10:14:26", "event": "published", "headline": "Rio realiza Trem do Samba neste sábado com entrada a 1 kg de alimento", "source": "g1", "ig_id": "18181419739448282", "note": ""}
+{"ts": "2026-12-05T10:32:19", "event": "pulado", "headline": "Homem é preso suspeito de perseguir e matar capivara em Campina Grande", "source": "", "ig_id": "", "note": "mesmo fato já postado: Polícia Civil detém homem por agressão fatal contra capivara"}
+{"ts": "2026-12-05T10:32:42", "event": "pulado", "headline": "Sine-PB oferece 843 vagas de emprego com oportunidades em Patos, Pombal, São Bento e Princesa Isabel", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): Paraíba abre 4,7 mil postos de trabalho e cargos em seleções"}
+{"ts": "2026-12-05T10:38:19", "event": "gerado", "headline": "Vila do Artesão inicia programação de Natal com decoração temática em Campina Grande", "source": "Blog do Márcio Rangel, G1", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T10:38:59", "event": "published", "headline": "Vila do Artesão inicia programação de Natal com decoração temática em Campina Grande", "source": "Blog do Márcio Rangel, G1", "ig_id": "18119928316832622", "note": ""}
+{"ts": "2026-12-05T10:39:42", "event": "story", "headline": "Vila do Artesão inicia programação de Natal com decoração temática em Campina Grande", "source": "", "ig_id": "17893847817687946", "note": ""}
