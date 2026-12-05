@@ -310,3 +310,4 @@ materia:https://bigpb.com.br/wp-content/uploads/2024/08/praia.jpg
 materia:https://portalcorreio.com.br/portalcorreio/storage/2026/11/202b0c0f242e387697598d2a7342b4e8.jpg
 pixabay-video:263305
 materia:https://s2-g1.glbimg.com/TfnCLqalMXcpJzvBZvfA-Q4KnyQ=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/p/SUaGi1QA6hAw5S4QBmsA/dsc02142.jpg
+materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/paraiba-tem-coleta-seletiva-em-apenas-61-municipio0022310100202612051431.jpg?xid=1245518
