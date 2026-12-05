@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18006464838008843": {
-   "ts": 1796072855.87536,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Morre a leoa Mimi no Parque Zoobotânico da Bica, em João Pe"
-  },
-  "17906470500608109": {
-   "ts": 1796072932.6382754,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "17991531731878619": {
-   "ts": 1796075215.3128755,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"parceria com\" na legenda)"
-  },
   "17948288082363443": {
    "ts": 1796084130.6221614,
    "status": "pulado",
@@ -2085,6 +2070,23 @@
    "categoria": "cg",
    "editoria": "SERVIÇO",
    "story": "18014092676990968"
+  },
+  "18212543872372986": {
+   "ts": 1796438851.0253386,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Tovar Correia Lima projeta disputa contra Romero Rodrigues e"
+  },
+  "17908409277599563": {
+   "ts": 1796438880.8171399,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lula escolhe Luiz Carlos Trabuco para o Ministério da Fazend"
+  },
+  "18125777722975287": {
+   "ts": 1796439111.8550055,
+   "status": "publicado",
+   "nota": "18118090343149868",
+   "categoria": "mundo",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2194,9 +2196,6 @@
   "18100309313134451": 1,
   "17912687070326956": 1,
   "18183404797453242": 1,
-  "18212543872372986": 1,
-  "17908409277599563": 1,
-  "18125777722975287": 1,
   "18195679492406151": 1,
   "18122657702085438": 1,
   "18649128445016650": 1,
@@ -2214,6 +2213,6 @@
   "18135990244704938": 1
  },
  "refazer": {},
- "aguardando": 1796437214.1450086,
- "ultimo_tipo": "imagem"
+ "aguardando": 1796439120.0150604,
+ "ultimo_tipo": "video"
 }
