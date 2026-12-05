@@ -1315,3 +1315,8 @@
 {"ts": "2026-12-05T12:33:06", "event": "story", "headline": "Funesc seleciona atrações infantis em João Pessoa, Campina Grande e Cajazeiras", "source": "", "ig_id": "18135324646698293", "note": ""}
 {"ts": "2026-12-05T13:09:13", "event": "gerado", "headline": "Letalidade policial sobe 244% na Baixada Santista", "source": "Portal CZN, Portal Sertão da Paraíba e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T13:10:15", "event": "published", "headline": "Letalidade policial sobe 244% na Baixada Santista", "source": "Portal CZN, Portal Sertão da Paraíba e +1", "ig_id": "17969152680253879", "note": ""}
+{"ts": "2026-12-05T13:28:37", "event": "pulado", "headline": "Paraíba realiza Dia D de multivacinação neste sábado em 770 postos", "source": "", "ig_id": "", "note": "mesmo link de uma notícia já postada (Campina Grande e Patos abrem postos para vacinação neste sáb)"}
+{"ts": "2026-12-05T13:29:15", "event": "pulado", "headline": "Acidente entre carro e moto deixa tio e sobrinho mortos no Agreste da Paraíba", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-05T13:35:28", "event": "gerado", "headline": "Lionel Messi de 14 anos marca para o Treze em Campina Grande", "source": "Jornal da Paraíba, CBN Paraíba", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T13:37:10", "event": "published", "headline": "Lionel Messi de 14 anos marca para o Treze em Campina Grande", "source": "Jornal da Paraíba, CBN Paraíba", "ig_id": "17935647060422404", "note": ""}
+{"ts": "2026-12-05T13:37:55", "event": "story", "headline": "Lionel Messi de 14 anos marca para o Treze em Campina Grande", "source": "", "ig_id": "18135695029691273", "note": ""}
