@@ -1347,3 +1347,5 @@
 {"ts": "2026-12-05T19:10:37", "event": "published", "headline": "Criptomoedas despencam US$ 242 bilhões após aviso dos EUA sobre cibersegurança", "source": "G1", "ig_id": "18148757971600065", "note": ""}
 {"ts": "2026-12-05T19:37:16", "event": "gerado", "headline": "Equipe encontra câmaras funerárias da elite maia e 90 corpos em La Honradez", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T19:37:16", "event": "falha_publicacao", "headline": "Equipe encontra câmaras funerárias da elite maia e 90 corpos em La Honradez", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-05T19:45:15", "event": "gerado", "headline": "Arqueólogos acham 90 corpos e câmaras da elite maia em La Honradez", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T19:46:05", "event": "published", "headline": "Equipe encontra câmaras funerárias da elite maia e 90 corpos em La Honradez", "source": "g1", "ig_id": "17949697140362646", "note": ""}

@@ -313,3 +313,4 @@ materia:https://s2-g1.glbimg.com/TfnCLqalMXcpJzvBZvfA-Q4KnyQ=/2048x0/filters:for
 materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/paraiba-tem-coleta-seletiva-em-apenas-61-municipio0022310100202612051431.jpg?xid=1245518
 pixabay-video:202749
 materia:https://s2-g1.glbimg.com/RCamoefpH8Zcp1IXMdhpza2hT1g=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/U/dg7e42Q6AdXRAD0yt5zw/afp-20261203-d9er2cq-v1-midres-guatemalaarchaeologytombsmaya.jpg
+pixabay:1426570
