@@ -1,0 +1,51 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "noticia",
+ "chapeu": "POLÍTICA",
+ "titulo": "MPPB investiga gastos da Prefeitura de Cabedelo em evento junino",
+ "linha_fina": "Promotores apuram possíveis falhas no pagamento de empresas e profissionais contratados",
+ "resumo": "O Ministério Público abriu investigação sobre os custos de uma festa junina realizada em julho. A medida apura denúncias de dívidas com fornecedores da prefeitura.",
+ "pontos": [
+  "Abertura de procedimento pelo MPPB",
+  "Análise de custos em evento de Cabedelo",
+  "Verificação de débitos com prestadores de serviço"
+ ],
+ "destaques": [
+  "MPPB",
+  "Prefeitura de Cabedelo"
+ ],
+ "legenda": "⚖️ MPPB investiga gastos da Prefeitura de Cabedelo em evento junino\n\nO Ministério Público abriu investigação sobre os custos de uma festa junina realizada em julho. A medida apura denúncias de dívidas com fornecedores da prefeitura.\n\nA promotoria analisa se a gestão financeira do evento seguiu as normas. O trabalho de apuração continua.\n\nManda para aquele amigo que sempre quer saber primeiro.",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "cabedelo",
+  "paraiba",
+  "mppb",
+  "gestaopublica"
+ ],
+ "foto_busca": "gavel on wooden table",
+ "foto_local": "",
+ "imagem_prompt": "a wooden gavel resting on a document with legal stamps, soft office lighting, professional and neutral atmosphere",
+ "gatilho": "status",
+ "potencial": 4,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18119271413100118",
+  "permalink": "https://www.instagram.com/p/DglO-sGkgKK/",
+  "timestamp": "2026-12-05T21:22:06+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto novo omite o ano do evento (2026), o que é crucial para a veracidade da notícia.",
+  "O texto novo omite a identificação do promotor responsável e o número da portaria, retirando a precisão da fonte oficial.",
+  "O campo 'cidade' no JSON está preenchido com 'Paraíba', que é um estado, e não com 'Cabedelo', que é a cidade citada no texto original.",
+  "O texto novo generaliza 'festa junina realizada em julho', perdendo a informação de que se trata de uma festividade 'fora de época'."
+ ],
+ "_video": "parceiro_18119271413100118.mp4",
+ "_capa": "parceiro_18119271413100118_capa_reels.jpg"
+}
