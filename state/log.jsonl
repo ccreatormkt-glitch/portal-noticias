@@ -1263,3 +1263,6 @@
 {"ts": "2026-12-05T02:45:21", "event": "falha_publicacao", "headline": "Incêndio em túnel na China deixa 22 mortos", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-05T02:52:08", "event": "gerado", "headline": "Incêndio em túnel na China deixa 22 mortos após colisão", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-05T02:53:04", "event": "published", "headline": "Incêndio em túnel na China deixa 22 mortos", "source": "g1", "ig_id": "17918454048473564", "note": ""}
+{"ts": "2026-12-05T03:13:29", "event": "gerado", "headline": "MPPB sugere novos turnos para construção civil no Cabo Branco e Altiplano", "source": "ParaibaOnline, Big PB e +5", "ig_id": "", "note": ""}
+{"ts": "2026-12-05T03:14:32", "event": "published", "headline": "MPPB sugere novos turnos para construção civil no Cabo Branco e Altiplano", "source": "ParaibaOnline, Big PB e +5", "ig_id": "18117485702153709", "note": ""}
+{"ts": "2026-12-05T03:15:09", "event": "story", "headline": "MPPB sugere novos turnos para construção civil no Cabo Branco e Altiplano", "source": "", "ig_id": "18099968495556953", "note": ""}
