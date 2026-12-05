@@ -1,103 +1,5 @@
 {
  "vistos": {
-  "18094874216703182": {
-   "ts": 1796086010.3021445,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18151693585562509": {
-   "ts": 1796086982.0273342,
-   "status": "publicado",
-   "nota": "18116433806335270",
-   "categoria": "pb",
-   "editoria": "CULTURA",
-   "story": "18345195568273890"
-  },
-  "17876713026647923": {
-   "ts": 1796089875.1940498,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18115411901269312": {
-   "ts": 1796089895.6087039,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18023084600974805": {
-   "ts": 1796089916.1452155,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17944785846390147": {
-   "ts": 1796089936.5047085,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18077194058596888": {
-   "ts": 1796089952.7856348,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18121882106105627": {
-   "ts": 1796089972.9400365,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18116913065175660": {
-   "ts": 1796089993.2400367,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18110912930250475": {
-   "ts": 1796090013.5569649,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18143447728552675": {
-   "ts": 1796090033.4635015,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18133993745483737": {
-   "ts": 1796090053.6967556,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17999364866843751": {
-   "ts": 1796090076.6005435,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18133422166698761": {
-   "ts": 1796090077.4549935,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18609991672070199": {
-   "ts": 1796090078.2312315,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18109606163525304": {
-   "ts": 1796090078.9934068,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18162489982508330": {
-   "ts": 1796090079.8572867,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18105764276539149": {
-   "ts": 1796090080.6900587,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18077041853778501": {
-   "ts": 1796090082.0162427,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18116960786152385": {
    "ts": 1796090098.351671,
    "status": "erro",
@@ -2093,6 +1995,101 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18113458384913378"
+  },
+  "17972813463246600": {
+   "ts": 1796452084.1278238,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18105186854420127": {
+   "ts": 1796452107.4981432,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18123335762329004": {
+   "ts": 1796452330.127414,
+   "status": "erro",
+   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
+  },
+  "18142001308651800": {
+   "ts": 1796452387.0736756,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18087800210428937": {
+   "ts": 1796452603.819477,
+   "status": "erro",
+   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
+  },
+  "17882515242635589": {
+   "ts": 1796452620.4530897,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18188293291436889": {
+   "ts": 1796452642.159681,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18152818072665635": {
+   "ts": 1796452644.170905,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18116264933139923": {
+   "ts": 1796452645.0694032,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18109988087371776": {
+   "ts": 1796452646.057638,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18135990244704938": {
+   "ts": 1796452647.032032,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17878819239594132": {
+   "ts": 1796452653.9409175,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18403273153165967": {
+   "ts": 1796452655.0691648,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18100309313134451": {
+   "ts": 1796452661.4726014,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17912687070326956": {
+   "ts": 1796452662.3819046,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18183404797453242": {
+   "ts": 1796452663.3138025,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17934638916427566": {
+   "ts": 1796452715.8798637,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: STTP intensifica ronda em vagas prioritárias de Campina Gran"
+  },
+  "18122657702085438": {
+   "ts": 1796452839.193314,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18649128445016650": {
+   "ts": 1796452865.1714613,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2197,50 +2194,31 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "17878819239594132": 2,
-  "18403273153165967": 2,
-  "18100309313134451": 2,
-  "17912687070326956": 2,
-  "18183404797453242": 2,
-  "18122657702085438": 2,
-  "18649128445016650": 2,
-  "17972813463246600": 2,
-  "18105186854420127": 2,
-  "18123335762329004": 2,
-  "18142001308651800": 2,
-  "18087800210428937": 2,
-  "17882515242635589": 2,
-  "18188293291436889": 2,
-  "18152818072665635": 2,
-  "18116264933139923": 2,
-  "18109988087371776": 2,
-  "18135990244704938": 2,
-  "18164700160510685": 1,
-  "18118879421036017": 1,
-  "18124681654951577": 1,
-  "18029654372949566": 1,
-  "18179144338455422": 1,
-  "18125938438922916": 1,
-  "17934638916427566": 1,
-  "18123854038959662": 1,
-  "18147678562594138": 1,
-  "18459204010193509": 1,
-  "17968867560248748": 1,
-  "18136626628896563": 1,
-  "18139211201503737": 1,
-  "18030355277869399": 1,
-  "17935749471167493": 1,
-  "18118281538842858": 1,
-  "17891728197485458": 1,
-  "18042317099845648": 1,
-  "17958705636036213": 1,
-  "18485411788119894": 1,
-  "18156777715530893": 1,
-  "17891435685652884": 1,
-  "18084696038717472": 1,
-  "17915542494596893": 1
+  "18164700160510685": 2,
+  "18118879421036017": 2,
+  "18124681654951577": 2,
+  "18029654372949566": 2,
+  "18179144338455422": 2,
+  "18125938438922916": 2,
+  "18123854038959662": 2,
+  "18147678562594138": 2,
+  "18459204010193509": 2,
+  "17968867560248748": 2,
+  "18136626628896563": 2,
+  "18139211201503737": 2,
+  "18030355277869399": 2,
+  "17935749471167493": 2,
+  "18118281538842858": 2,
+  "17891728197485458": 2,
+  "18042317099845648": 2,
+  "17958705636036213": 2,
+  "18485411788119894": 2,
+  "18156777715530893": 2,
+  "17891435685652884": 2,
+  "18084696038717472": 2,
+  "17915542494596893": 2
  },
  "refazer": {},
- "aguardando": 1796450201.2628953,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
