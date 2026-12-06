@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18652339411010428": {
-   "ts": 1796173390.5849543,
-   "status": "erro",
-   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
-  },
-  "18447543841182668": {
-   "ts": 1796173409.2979295,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17906488542375735": {
-   "ts": 1796173437.2502098,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18112831298189004": {
-   "ts": 1796173453.7773192,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18084452501534147": {
    "ts": 1796173470.1701243,
    "status": "erro",
@@ -2090,6 +2070,28 @@
    "nota": "18107839238380375",
    "categoria": "brasil",
    "editoria": "POLÍTICA"
+  },
+  "17906485344609059": {
+   "ts": 1796592553.2286363,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de uma empresa privada de segurança, não constituindo uma notícia de interesse público ou fato jornalístico."
+  },
+  "18098452022180812": {
+   "ts": 1796592771.1635323,
+   "status": "pulado",
+   "nota": "O material recebido é vago, não apresenta fatos, dados, locais ou informações jornalísticas que permitam a criação de uma notícia."
+  },
+  "18137422796499652": {
+   "ts": 1796592779.4298925,
+   "status": "pulado",
+   "nota": "O material recebido é apenas publicidade de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público."
+  },
+  "18099903455146937": {
+   "ts": 1796592953.0100896,
+   "status": "publicado",
+   "nota": "17918847282491261",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
@@ -2194,11 +2196,12 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18120221645118827": 1,
-  "17902925358399349": 1,
-  "17961699651294102": 1
+  "18120221645118827": 2,
+  "17902925358399349": 2,
+  "17961699651294102": 2,
+  "18024201845958480": 1
  },
  "refazer": {},
- "aguardando": 1796591590.922885,
+ "aguardando": 1796592954.9200854,
  "ultimo_tipo": "video"
 }
