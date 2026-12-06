@@ -1431,3 +1431,6 @@
 {"ts": "2026-12-06T07:11:50", "event": "falha_publicacao", "headline": "Mau tempo deixa 13 feridos e 23 desalojados na ilha de São Miguel nos Açores", "source": "RTP, Observador", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-06T07:21:55", "event": "gerado", "headline": "Festival Curta Catolé promove debates sobre o cinema nordestino em Patos", "source": "Patos Online", "ig_id": "", "note": ""}
 {"ts": "2026-12-06T07:21:55", "event": "falha_publicacao", "headline": "Festival Curta Catolé promove debates sobre o cinema nordestino em Patos", "source": "Patos Online", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-06T08:13:49", "event": "gerado", "headline": "Treze e Queimadense decidem o título do Estadual Sub-15", "source": "SóEsporte, Howl.Link", "ig_id": "", "note": ""}
+{"ts": "2026-12-06T08:14:32", "event": "published", "headline": "Treze e Queimadense decidem o título do Estadual Sub-15", "source": "SóEsporte, Howl.Link", "ig_id": "17992660898874968", "note": ""}
+{"ts": "2026-12-06T08:15:25", "event": "story", "headline": "Treze e Queimadense decidem o título do Estadual Sub-15", "source": "", "ig_id": "18120436472093858", "note": ""}
