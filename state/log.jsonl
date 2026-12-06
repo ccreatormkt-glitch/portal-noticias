@@ -1465,3 +1465,6 @@
 {"ts": "2026-12-06T14:48:43", "event": "published", "headline": "Novo terminal de Chancay no Peru agiliza transporte de cargas para a Ásia", "source": "Agência Brasil, 83 Agora", "ig_id": "18105121970382232", "note": ""}
 {"ts": "2026-12-06T15:14:21", "event": "gerado", "headline": "Produtores de Rondônia querem ferrovia até o Peru", "source": "Portal CZN, 83 Agora e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-06T15:15:19", "event": "published", "headline": "Produtores de Rondônia querem ferrovia até o Peru", "source": "Portal CZN, 83 Agora e +1", "ig_id": "18082782101418957", "note": ""}
+{"ts": "2026-12-06T15:38:58", "event": "pulado", "headline": "Lula diz que conversará com partidos aliados nesta semana para formar governo", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): Lula mantém ministérios estratégicos em negociações com o Ce"}
+{"ts": "2026-12-06T15:44:19", "event": "gerado", "headline": "Redes estaduais de ensino usam inteligência artificial para resolver problemas locais", "source": "Agência Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-06T15:45:24", "event": "published", "headline": "Redes estaduais de ensino usam inteligência artificial para resolver problemas locais", "source": "Agência Brasil", "ig_id": "18659582734002205", "note": ""}
