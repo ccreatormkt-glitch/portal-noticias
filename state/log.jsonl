@@ -1444,3 +1444,6 @@
 {"ts": "2026-12-06T09:20:21", "event": "story", "headline": "Passagem leva 40 idosos para passeio em João Pessoa", "source": "", "ig_id": "18474895720141651", "note": ""}
 {"ts": "2026-12-06T09:59:22", "event": "gerado", "headline": "Israel elimina líder da ala armada do Hamas na Faixa de Gaza", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-06T10:00:31", "event": "published", "headline": "Israel elimina líder da ala armada do Hamas na Faixa de Gaza", "source": "g1", "ig_id": "18126828529819783", "note": ""}
+{"ts": "2026-12-06T11:57:44", "event": "pulado", "headline": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA", "source": "", "ig_id": "", "note": "mesmo fato já postado: Polícia Federal e Interpol criam grupo contra o crime na Amé"}
+{"ts": "2026-12-06T12:04:01", "event": "gerado", "headline": "PM detém dois suspeitos com arma e drogas no bairro Jeremias em Campina Grande", "source": "Blog do Márcio Rangel", "ig_id": "", "note": ""}
+{"ts": "2026-12-06T12:04:02", "event": "pulado", "headline": "PM detém dois suspeitos com arma e drogas no bairro Jeremias em Campina Grande", "source": "Blog do Márcio Rangel", "ig_id": "", "note": "mesmo fato já postado: PM detém suspeito com três armas e drogas no bairro Castelo "}
