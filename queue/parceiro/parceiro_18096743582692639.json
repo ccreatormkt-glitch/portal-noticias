@@ -1,0 +1,49 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "format": "o_que_se_sabe",
+ "chapeu": "POLÍCIA",
+ "titulo": "Polícia Penal barra duas mulheres com drogas na Penitenciária Sílvio Porto",
+ "linha_fina": "Suspeitas tentavam entrar na unidade prisional de João Pessoa com entorpecentes escondidos no corpo",
+ "resumo": "Duas mulheres foram impedidas de visitar companheiros neste sábado na Penitenciária Sílvio Porto. Elas tentavam entrar no presídio com drogas escondidas no corpo. Uma delas carregava centenas de invólucros no estômago.",
+ "pontos": [
+  "Flagrante ocorreu durante revista de rotina",
+  "Uma das mulheres escondia 245 porções de drogas",
+  "Suspeitas foram encaminhadas para delegacia"
+ ],
+ "destaques": [
+  "Penitenciária Sílvio Porto",
+  "Polícia Penal"
+ ],
+ "legenda": "🚨 Polícia Penal impede entrada de drogas na Penitenciária Sílvio Porto em João Pessoa\n\nDuas mulheres foram barradas neste sábado. Elas tentavam visitar companheiros na unidade prisional.\n\nAgentes da Polícia Penal fizeram a revista. Eles descobriram entorpecentes escondidos no corpo das visitantes.\n\nUma das suspeitas levava 245 invólucros de maconha e cocaína dentro do estômago. A polícia deteve as duas mulheres. Elas foram levadas para a delegacia.\n\nManda para aquele amigo que sempre quer saber primeiro.",
+ "cidade": "João Pessoa",
+ "hashtags": [
+  "joaopessoa",
+  "paraiba",
+  "policia",
+  "seguranca"
+ ],
+ "foto_busca": "police tape restricted area",
+ "foto_local": "Penitenciária Desembargador Sílvio Porto",
+ "imagem_prompt": "abstract illustration of prison bars with soft blue and grey lighting, minimalist style, no people",
+ "gatilho": "status",
+ "potencial": 3,
+ "formato": "noticia",
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18096743582692639",
+  "permalink": "https://www.instagram.com/p/Dgnc7i_BVzw/",
+  "timestamp": "2026-12-06T18:02:32+0000",
+  "parceiro": "bombaparaiba_"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O post original não especifica a cidade da unidade prisional, embora o texto novo tenha adicionado 'João Pessoa' como localização da Penitenciária Sílvio Porto."
+ ],
+ "_video": "parceiro_18096743582692639.mp4",
+ "_capa": "parceiro_18096743582692639_capa_reels.jpg"
+}

@@ -1,0 +1,48 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "noticia",
+ "chapeu": "CIDADE",
+ "titulo": "Morre aos 92 anos Antônio de Caboclo em São Domingos do Cariri",
+ "linha_fina": "O ex-político ajudou a fundar e a administrar a cidade",
+ "resumo": "Antônio Pereira de Lima morreu neste sábado aos 92 anos. Ele participou da emancipação e da gestão de São Domingos do Cariri.",
+ "pontos": [
+  "Atuação decisiva na emancipação da cidade",
+  "Falecimento registrado neste sábado aos 92 anos"
+ ],
+ "destaques": [
+  "Antônio de Caboclo",
+  "92 anos",
+  "São Domingos do Cariri"
+ ],
+ "legenda": "🕯️ São Domingos do Cariri perde Antônio de Caboclo aos 92 anos\n\nAntônio Pereira de Lima morreu neste sábado. Ele tinha 92 anos.\n\nAntônio ajudou a fundar o município. Ele também participou da gestão administrativa da cidade.\n\nA morte causa comoção entre os moradores.\n\nDeixe suas condolências aos familiares e amigos nos comentários.",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "saodomingosdocariri",
+  "paraiba",
+  "luto"
+ ],
+ "foto_busca": "funeral flowers",
+ "foto_local": "",
+ "imagem_prompt": "a peaceful landscape of a small town in the Brazilian interior at sunset, soft warm light, minimalist style, no people",
+ "gatilho": "emocao",
+ "potencial": 3,
+ "_variante": "A",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18053193896817806",
+  "permalink": "https://www.instagram.com/p/Dgm2YbQkcns/",
+  "timestamp": "2026-12-06T12:25:38+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O campo 'cidade' no JSON está preenchido com 'Paraíba', que é um estado, e não com o nome do município correto (São Domingos do Cariri).",
+  "O texto novo omite informações cruciais presentes no original, como o fato de ele ter sido o primeiro vice-prefeito da história da cidade e os detalhes sobre o velório e sepultamento."
+ ],
+ "_video": "parceiro_18053193896817806.mp4",
+ "_capa": "parceiro_18053193896817806_capa_reels.jpg"
+}

@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18198385300399713": {
-   "ts": 1796165946.1167557,
-   "status": "pulado",
-   "nota": "texto ainda parecido com a fonte"
-  },
-  "18008948915793034": {
-   "ts": 1796166410.2198656,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18132779551930992": {
-   "ts": 1796166765.6961899,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de uma empresa privada, sem caráter jornalístico ou fato de interesse público."
-  },
-  "17983230447132200": {
-   "ts": 1796167242.3298955,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma peça publicitária de uma pizzaria, sem valor jornalístico ou fato relevante para a comunidade."
-  },
   "18139121974812158": {
    "ts": 1796167242.3300369,
    "status": "pulado",
@@ -2091,6 +2071,28 @@
    "categoria": "jp",
    "editoria": "CULTURA",
    "story": "18135026363482424"
+  },
+  "18096743582692639": {
+   "ts": 1796581950.3394318,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18053193896817806": {
+   "ts": 1796582311.5063832,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18111264019973328": {
+   "ts": 1796582315.1494472,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DgnK0jaDPgY: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "18223920853344288": {
+   "ts": 1796582509.4845645,
+   "status": "publicado",
+   "nota": "17882801376562149",
+   "categoria": "mundo",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2194,10 +2196,9 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2,
-  "18111264019973328": 2
+  "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796581120.2154124,
+ "aguardando": 1796582510.9446874,
  "ultimo_tipo": "video"
 }
