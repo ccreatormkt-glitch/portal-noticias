@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18104683643533184": {
-   "ts": 1796173656.4194539,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18045767894845139": {
-   "ts": 1796173682.5803118,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18107036021437511": {
-   "ts": 1796173698.8174736,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18138479791834126": {
-   "ts": 1796173724.644203,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18010287063009267": {
    "ts": 1796173750.287067,
    "status": "erro",
@@ -2094,6 +2074,28 @@
    "nota": "18186356248436753",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "18024201845958480": {
+   "ts": 1796599713.395289,
+   "status": "erro",
+   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
+  },
+  "18103339250413233": {
+   "ts": 1796599741.6423862,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Treze derrota Serra Branca no Amigão no primeiro jogo da fin"
+  },
+  "18122383142006099": {
+   "ts": 1796599767.3369067,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Treze derrota Serra Branca no Amigão no primeiro jogo da fin"
+  },
+  "18129490867915822": {
+   "ts": 1796600329.5085814,
+   "status": "publicado",
+   "nota": "18125883079943732",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
@@ -2198,9 +2200,9 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18024201845958480": 2
+  "18117008906126994": 1
  },
  "refazer": {},
- "aguardando": 1796598905.3216,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
