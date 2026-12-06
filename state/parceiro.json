@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "18084452501534147": {
-   "ts": 1796173470.1701243,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18346346500257014": {
-   "ts": 1796173486.9351206,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18050342954827270": {
-   "ts": 1796173503.6953976,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17996000433114302": {
-   "ts": 1796173521.5798774,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18102754730407763": {
-   "ts": 1796173538.000504,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18104683643533184": {
    "ts": 1796173656.4194539,
    "status": "erro",
@@ -2092,6 +2067,33 @@
    "nota": "17918847282491261",
    "categoria": "brasil",
    "editoria": "BRASIL"
+  },
+  "18120221645118827": {
+   "ts": 1796594608.6126668,
+   "status": "erro",
+   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
+  },
+  "17902925358399349": {
+   "ts": 1796594822.5606413,
+   "status": "erro",
+   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
+  },
+  "17961699651294102": {
+   "ts": 1796594896.2922173,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Carro derruba porta de loja de celulares em Bayeux"
+  },
+  "18234447271327393": {
+   "ts": 1796595118.1425333,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
+  },
+  "18032234393699303": {
+   "ts": 1796595337.3301187,
+   "status": "publicado",
+   "nota": "18186356248436753",
+   "categoria": "brasil",
+   "editoria": "POLÍCIA"
   }
  },
  "tentativas": {
@@ -2196,12 +2198,9 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18120221645118827": 2,
-  "17902925358399349": 2,
-  "17961699651294102": 2,
-  "18024201845958480": 1
+  "18024201845958480": 2
  },
  "refazer": {},
- "aguardando": 1796593173.9995558,
+ "aguardando": 1796595338.8091831,
  "ultimo_tipo": "video"
 }
