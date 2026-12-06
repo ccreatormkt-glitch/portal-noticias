@@ -1400,3 +1400,5 @@
 {"ts": "2026-12-06T03:11:50", "event": "published", "headline": "Bombeiros acham deputado José Rocha sem ferimentos após sumiço em Coribe", "source": "g1", "ig_id": "18145967665614956", "note": ""}
 {"ts": "2026-12-06T03:36:38", "event": "gerado", "headline": "Coreia do Norte abre churrascarias em meio à crise alimentar", "source": "BBC News Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-06T03:36:38", "event": "falha_publicacao", "headline": "Coreia do Norte abre churrascarias em meio à crise alimentar", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-06T03:43:16", "event": "gerado", "headline": "Coreia do Norte abre dezenas de churrascarias em meio à desigualdade", "source": "BBC News Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-06T03:43:16", "event": "falha_publicacao", "headline": "Coreia do Norte abre churrascarias em meio à crise alimentar", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
