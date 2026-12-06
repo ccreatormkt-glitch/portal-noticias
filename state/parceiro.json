@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "18122294098785961": {
-   "ts": 1796149485.1293643,
-   "status": "publicado",
-   "nota": "18240630271316882",
-   "categoria": "pb",
-   "editoria": "SAÚDE",
-   "story": "18116231512894982"
-  },
   "18120753830014785": {
    "ts": 1796152016.6981747,
    "status": "pulado",
@@ -2092,6 +2084,11 @@
    "categoria": "cg",
    "editoria": "ECONOMIA",
    "story": "17870245632679789"
+  },
+  "17903372211610500": {
+   "ts": 1796520092.633092,
+   "status": "erro",
+   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
   }
  },
  "tentativas": {
@@ -2195,10 +2192,9 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2,
-  "17903372211610500": 2
+  "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796518204.8912857,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
