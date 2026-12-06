@@ -1487,3 +1487,5 @@
 {"ts": "2026-12-06T19:19:02", "event": "gerado", "headline": "Fabiana Gomes critica postura de professores na Câmara de Campina Grande", "source": "ParaibaOnline", "ig_id": "", "note": ""}
 {"ts": "2026-12-06T19:19:44", "event": "published", "headline": "Fabiana Gomes critica postura de professores na Câmara de Campina Grande", "source": "ParaibaOnline", "ig_id": "18168058156496647", "note": ""}
 {"ts": "2026-12-06T19:20:47", "event": "story", "headline": "Fabiana Gomes critica postura de professores na Câmara de Campina Grande", "source": "", "ig_id": "18114477587258846", "note": ""}
+{"ts": "2026-12-06T19:56:52", "event": "gerado", "headline": "Atiradores matam um homem e ferem dois no bairro Timbó em João Pessoa", "source": "G1, RotaPB e +10", "ig_id": "", "note": ""}
+{"ts": "2026-12-06T19:56:52", "event": "falha_publicacao", "headline": "Atiradores matam um homem e ferem dois no bairro Timbó em João Pessoa", "source": "G1, RotaPB e +10", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
