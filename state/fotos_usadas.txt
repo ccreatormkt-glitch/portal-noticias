@@ -355,3 +355,4 @@ materia:https://www.pbagora.com.br/storage/2026/10/Captura-de-tela-2026-10-30-09
 materia:https://www.clickpb.com.br/wp-content/uploads/2026/12/pauta_cover_1796586330080_36ry5o-1796586484854-g6md.webp
 pixabay-video:238392
 pixabay-video:365995
+pixabay:2824248
