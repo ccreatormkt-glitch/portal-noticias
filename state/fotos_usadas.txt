@@ -343,3 +343,4 @@ commons:31596370
 commons:153302271
 pixabay-video:24255
 pixabay-video:183271
+materia:https://paraibaonline.com.br/wp-content/uploads/2026/09/urna-eletronica.jpg
