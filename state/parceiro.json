@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "18114028310245497": {
-   "ts": 1796155808.687359,
-   "status": "publicado",
-   "nota": "18135567406802056",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "17932301877185255"
-  },
-  "17919115032499184": {
-   "ts": 1796160853.3114605,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18444435559176339": {
-   "ts": 1796161085.3587732,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Flávio Dino bloqueia R$ 79 milhões de Flávio Bolsonaro no Or"
-  },
   "17869721232677782": {
    "ts": 1796161156.3500724,
    "status": "na_fila",
@@ -2091,6 +2073,24 @@
    "nota": "18574197574072307",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "18149668267578535": {
+   "ts": 1796571348.9020586,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Sine Municipal de Campina Grande oferece 868 vagas de empreg"
+  },
+  "18650344747037354": {
+   "ts": 1796571371.0891428,
+   "status": "pulado",
+   "nota": "O material recebido é propaganda comercial e não contém fato jornalístico."
+  },
+  "17984291109009359": {
+   "ts": 1796571509.3548741,
+   "status": "publicado",
+   "nota": "18351708343251721",
+   "categoria": "pb",
+   "editoria": "CONCURSO",
+   "story": "17916122682664135"
   }
  },
  "tentativas": {
@@ -2197,6 +2197,6 @@
   "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796570644.9308715,
- "ultimo_tipo": "video"
+ "aguardando": 1796571548.4739242,
+ "ultimo_tipo": "imagem"
 }
