@@ -1392,3 +1392,6 @@
 {"ts": "2026-12-06T01:45:50", "event": "story", "headline": "Natal Iluminado de Campina Grande traz churros salgados e pastéis temáticos", "source": "", "ig_id": "18157084039557051", "note": ""}
 {"ts": "2026-12-06T02:22:44", "event": "gerado", "headline": "Hospital de Clínicas de Campina Grande adota musicoterapia nas enfermarias", "source": "ParaibaOnline, paraibao.com.br e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-06T02:22:44", "event": "falha_publicacao", "headline": "Hospital de Clínicas de Campina Grande adota musicoterapia nas enfermarias", "source": "ParaibaOnline, paraibao.com.br e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-06T02:34:24", "event": "gerado", "headline": "Trio de forró toca em enfermarias do Hospital de Clínicas de Campina Grande", "source": "ParaibaOnline, paraibao.com.br e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-06T02:35:03", "event": "published", "headline": "Hospital de Clínicas de Campina Grande adota musicoterapia nas enfermarias", "source": "ParaibaOnline, paraibao.com.br e +1", "ig_id": "18118479350127544", "note": ""}
+{"ts": "2026-12-06T02:35:50", "event": "story", "headline": "Trio de forró toca em enfermarias do Hospital de Clínicas de Campina Grande", "source": "", "ig_id": "18122301578047049", "note": ""}
