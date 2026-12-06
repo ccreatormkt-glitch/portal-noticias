@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18101376200402812": {
-   "ts": 1796152141.6888752,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Ataque de abelhas deixa 20 feridos em trilha na região de S"
-  },
   "18405113314203839": {
    "ts": 1796152366.0443177,
    "status": "na_fila",
@@ -2089,6 +2084,14 @@
    "ts": 1796523899.86287,
    "status": "pulado",
    "nota": "IA: O conteúdo trata-se de uma peça publicitária de confraternização entre um blog e uma pizzaria, sem caráter de notícia ou fato de interesse público."
+  },
+  "18019004306977889": {
+   "ts": 1796556446.1557124,
+   "status": "publicado",
+   "nota": "18136722943743662",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18456231784193659"
   }
  },
  "tentativas": {
@@ -2195,6 +2198,6 @@
   "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 0,
- "ultimo_tipo": "video"
+ "aguardando": 1796556545.3907998,
+ "ultimo_tipo": "imagem"
 }
