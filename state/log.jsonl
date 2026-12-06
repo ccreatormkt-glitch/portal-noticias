@@ -1390,3 +1390,5 @@
 {"ts": "2026-12-06T01:44:24", "event": "gerado", "headline": "Natal Iluminado de Campina Grande traz churros salgados e pastéis temáticos", "source": "g1 Paraíba, Portal Sertão da Paraíba e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-06T01:45:12", "event": "published", "headline": "Natal Iluminado de Campina Grande tem batata em espiral e pastel temático", "source": "g1 Paraíba, 83 Agora e +2", "ig_id": "18140645236563071", "note": ""}
 {"ts": "2026-12-06T01:45:50", "event": "story", "headline": "Natal Iluminado de Campina Grande traz churros salgados e pastéis temáticos", "source": "", "ig_id": "18157084039557051", "note": ""}
+{"ts": "2026-12-06T02:22:44", "event": "gerado", "headline": "Hospital de Clínicas de Campina Grande adota musicoterapia nas enfermarias", "source": "ParaibaOnline, paraibao.com.br e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-06T02:22:44", "event": "falha_publicacao", "headline": "Hospital de Clínicas de Campina Grande adota musicoterapia nas enfermarias", "source": "ParaibaOnline, paraibao.com.br e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
