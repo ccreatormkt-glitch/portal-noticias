@@ -1,0 +1,50 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "noticia",
+ "chapeu": "POLÍCIA",
+ "titulo": "PM prende homem com tornozeleira rompida no distrito de Massabiele em Esperança",
+ "linha_fina": "Suspeito estava foragido da Justiça há 30 dias após violar o equipamento",
+ "resumo": "Policiais do 15º BPM localizaram o homem em frente à sua casa durante rondas na noite de sábado. Ele foi detido após a confirmação do mandado.",
+ "pontos": [
+  "Homem rompeu tornozeleira há 30 dias",
+  "Prisão ocorreu no distrito de Massabiele",
+  "Suspeito foi localizado durante rondas da PM"
+ ],
+ "destaques": [
+  "Massabiele",
+  "Esperança",
+  "tornozeleira rompida"
+ ],
+ "legenda": "🚨 Polícia Militar prende homem foragido em Esperança\n\nA Polícia Militar prendeu um homem no distrito de Massabiele, zona rural de Esperança, na noite deste sábado.\n\nEle estava foragido há 30 dias. O suspeito rompeu a tornozeleira eletrônica durante esse período.\n\nOs policiais faziam rondas na região. Eles encontraram o homem em frente à sua casa.\n\nA equipe confirmou o mandado de prisão contra ele. Os policiais levaram o suspeito para a delegacia.\n\nJá passou por alguma situação parecida no seu bairro?",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "esperança",
+  "paraiba",
+  "policiamilitar",
+  "segurancapublica"
+ ],
+ "foto_busca": "police car patrol",
+ "foto_local": "",
+ "imagem_prompt": "police patrol car parked on a rural dirt road at night, soft blue and red emergency lights reflecting on the ground, cinematic atmosphere",
+ "gatilho": "identificacao",
+ "potencial": 3,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18122597933015627",
+  "permalink": "https://www.instagram.com/p/Dgm1dX4kSGM/",
+  "timestamp": "2026-12-06T12:17:35+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original não especifica o nome do suspeito, o que é comum em registros policiais, mas deixa a identificação incompleta.",
+  "O texto original cita 'Jornal Regional' como fonte, mas não detalha se houve consulta a algum boletim oficial ou autoridade específica do 15º BPM."
+ ],
+ "_video": "parceiro_18122597933015627.mp4",
+ "_capa": "parceiro_18122597933015627_capa_reels.jpg"
+}

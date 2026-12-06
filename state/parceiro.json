@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "17869721232677782": {
-   "ts": 1796161156.3500724,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18169364881538021": {
-   "ts": 1796161375.8603616,
-   "status": "pulado",
-   "nota": "O material é propaganda comercial de ofertas de supermercado, não constituindo notícia de interesse público ou utilidade social relevante para o portal."
-  },
-  "18206989300382176": {
-   "ts": 1796161654.4125123,
-   "status": "na_fila",
-   "nota": ""
-  },
   "18132145735854782": {
    "ts": 1796161901.0022633,
    "status": "publicado",
@@ -2091,6 +2076,21 @@
    "categoria": "pb",
    "editoria": "CONCURSO",
    "story": "17916122682664135"
+  },
+  "18183953365451415": {
+   "ts": 1796573096.4613538,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Homem é encontrado morto com marcas de fogo e tecidos em ter"
+  },
+  "18044075330845786": {
+   "ts": 1796573177.8361478,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18122597933015627": {
+   "ts": 1796573243.699595,
+   "status": "na_fila",
+   "nota": ""
   }
  },
  "tentativas": {
@@ -2194,9 +2194,10 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2
+  "17994498377869170": 2,
+  "18111264019973328": 1
  },
  "refazer": {},
- "aguardando": 1796572432.4067461,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
