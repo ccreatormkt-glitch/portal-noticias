@@ -1398,3 +1398,5 @@
 {"ts": "2026-12-06T03:04:13", "event": "pulado", "headline": "Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana", "source": "", "ig_id": "", "note": "mesmo fato já postado: Inmet coloca 137 cidades da Paraíba em aviso amarelo por tem"}
 {"ts": "2026-12-06T03:11:05", "event": "gerado", "headline": "Bombeiros acham deputado José Rocha sem ferimentos após sumiço em Coribe", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-06T03:11:50", "event": "published", "headline": "Bombeiros acham deputado José Rocha sem ferimentos após sumiço em Coribe", "source": "g1", "ig_id": "18145967665614956", "note": ""}
+{"ts": "2026-12-06T03:36:38", "event": "gerado", "headline": "Coreia do Norte abre churrascarias em meio à crise alimentar", "source": "BBC News Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-06T03:36:38", "event": "falha_publicacao", "headline": "Coreia do Norte abre churrascarias em meio à crise alimentar", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
