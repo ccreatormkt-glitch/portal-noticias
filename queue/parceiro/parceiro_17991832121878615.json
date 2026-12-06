@@ -1,0 +1,48 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "cuidado",
+ "formato": "noticia",
+ "chapeu": "POLÍCIA",
+ "titulo": "Homem é preso com doces de maconha em Barra de Santana",
+ "linha_fina": "Força Tática apreende entorpecentes em formato de guloseimas durante ronda no Cariri",
+ "resumo": "A Polícia Militar prendeu um homem com balas de THC na noite de sábado (5). O flagrante ocorreu durante patrulhamento em Barra de Santana.",
+ "pontos": [
+  "Ação policial ocorreu por volta das 22h",
+  "Agentes do 18º BPM realizaram a captura"
+ ],
+ "destaques": [
+  "Barra de Santana"
+ ],
+ "legenda": "🚨 PM prende suspeito com doces de THC em Barra de Santana\n\nA Força Tática do 18º Batalhão de Polícia Militar deteve um homem na noite de sábado (5). O caso aconteceu em Barra de Santana, no Cariri paraibano.\n\nOs policiais faziam rondas quando abordaram o suspeito. Eles encontraram balas com THC com o homem. A equipe apreendeu os produtos e levou o suspeito à delegacia.\n\nManda para aquele amigo que sempre quer saber primeiro.",
+ "cidade": "Paraíba",
+ "hashtags": [
+  "barradesantana",
+  "paraiba",
+  "policia",
+  "trafico"
+ ],
+ "foto_busca": "police patrol car lights",
+ "foto_local": "",
+ "imagem_prompt": "police patrol car lights at night on a dark street, cinematic lighting, shallow depth of field",
+ "gatilho": "status",
+ "potencial": 3,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "17991832121878615",
+  "permalink": "https://www.instagram.com/p/Dgnfm49EUWv/",
+  "timestamp": "2026-12-06T18:25:53+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original não especifica a idade do suspeito nem a identidade do mesmo.",
+  "O texto original não menciona se o suspeito confessou a posse ou se houve resistência à prisão.",
+  "O texto original não detalha a origem das balas de goma (se eram industrializadas ou artesanais)."
+ ],
+ "_video": "parceiro_17991832121878615.mp4",
+ "_capa": "parceiro_17991832121878615_capa_reels.jpg"
+}

@@ -1,55 +1,5 @@
 {
  "vistos": {
-  "18139121974812158": {
-   "ts": 1796167242.3300369,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "18657790756050928": {
-   "ts": 1796168163.7429583,
-   "status": "publicado",
-   "nota": "18648081019022356",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18653612659041367"
-  },
-  "18393719947231150": {
-   "ts": 1796170024.2915344,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Ataque de abelhas deixa 20 feridos em trilha na região de S"
-  },
-  "18152881531550966": {
-   "ts": 1796170206.0026577,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, não se enquadrando como notícia de interesse público ou fato jornalístico para o portal."
-  },
-  "18140354294507390": {
-   "ts": 1796170311.6838522,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem caráter jornalístico ou fato de interesse público."
-  },
-  "18254424019309273": {
-   "ts": 1796170676.7628396,
-   "status": "publicado",
-   "nota": "18019601261752230",
-   "categoria": "brasil",
-   "editoria": "ECONOMIA"
-  },
-  "18494721292128499": {
-   "ts": 1796173113.770497,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17920778730539681": {
-   "ts": 1796173142.758813,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18125987539930731": {
-   "ts": 1796173160.0399911,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18652339411010428": {
    "ts": 1796173390.5849543,
    "status": "erro",
@@ -2093,6 +2043,53 @@
    "nota": "17882801376562149",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "17977852602192049": {
+   "ts": 1796587155.0781164,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.93): PM prende mulher por agredir a própria irmã na zona oeste de"
+  },
+  "18043686659840376": {
+   "ts": 1796587176.4029245,
+   "status": "pulado",
+   "nota": "texto ainda parecido com a fonte"
+  },
+  "18150866179580178": {
+   "ts": 1796587188.2958639,
+   "status": "pulado",
+   "nota": "O material é propaganda de supermercado sem fato jornalístico, números ou informações úteis."
+  },
+  "17991652178882849": {
+   "ts": 1796587404.8867295,
+   "status": "pulado",
+   "nota": "O material recebido é apenas propaganda de um estabelecimento comercial, não contendo fatos jornalísticos ou notícias de interesse público para o portal."
+  },
+  "18242213749320460": {
+   "ts": 1796587870.0600002,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
+  },
+  "17948463975085347": {
+   "ts": 1796587870.060142,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
+  },
+  "17991832121878615": {
+   "ts": 1796588049.324129,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18126683329915634": {
+   "ts": 1796588074.6650915,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Ilham Aliyev presenteia Donald Trump com tapete persa que ex"
+  },
+  "17955208344343166": {
+   "ts": 1796588435.1278794,
+   "status": "publicado",
+   "nota": "18107839238380375",
+   "categoria": "brasil",
+   "editoria": "POLÍTICA"
   }
  },
  "tentativas": {
@@ -2196,9 +2193,12 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2
+  "17994498377869170": 2,
+  "18120221645118827": 1,
+  "17902925358399349": 1,
+  "17961699651294102": 1
  },
  "refazer": {},
- "aguardando": 1796585450.0574048,
+ "aguardando": 1796588436.947198,
  "ultimo_tipo": "video"
 }
