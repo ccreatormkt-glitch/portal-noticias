@@ -1,0 +1,51 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "noticia",
+ "chapeu": "CIDADE",
+ "titulo": "Vendedores ambulantes bloqueiam calçadão na orla de João Pessoa neste sábado",
+ "linha_fina": "Excesso de barracas impede a passagem de pedestres em Cabo Branco e Tambaú",
+ "resumo": "Pedestres enfrentaram dificuldades nas praias de Cabo Branco e Tambaú neste sábado. O excesso de vendedores informais ocupou o passeio público e travou o fluxo de pessoas.",
+ "pontos": [
+  "Vendedores ocupam o passeio público",
+  "Pedestres têm dificuldade para transitar",
+  "Fluxo intenso gera reclamações na orla"
+ ],
+ "destaques": [
+  "orla de João Pessoa",
+  "Cabo Branco e Tambaú"
+ ],
+ "legenda": "🚶‍♂️ Pedestres tentam desviar de barracas no passeio público em João Pessoa.\n\nO excesso de vendedores informais ocupou o calçadão nas praias de Cabo Branco e Tambaú neste sábado. A quantidade de barracas travou o fluxo de pedestres durante a noite.\n\nMoradores e visitantes reclamaram da falta de espaço para caminhar. O acúmulo de estruturas e o movimento intenso complicaram o lazer na região.\n\nVocê também encontrou problemas ao caminhar pela orla hoje?",
+ "cidade": "João Pessoa",
+ "hashtags": [
+  "joaopessoa",
+  "paraiba",
+  "orla",
+  "cabobranco",
+  "tambau"
+ ],
+ "foto_busca": "crowded beach promenade",
+ "foto_local": "Busto de Tamandaré João Pessoa",
+ "imagem_prompt": "wide angle view of a beach promenade at night with blurred city lights, empty sidewalk space, cinematic lighting",
+ "gatilho": "identificacao",
+ "potencial": 5,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "18115486862267213",
+  "permalink": "https://www.instagram.com/p/Dgmtf-4ETnC/",
+  "timestamp": "2026-12-06T11:08:02+0000",
+  "parceiro": "noticiacertapb"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original menciona problemas adicionais graves como 'fedentina', 'cheiro de urina e óleo' e 'eventos musicais', que foram omitidos no texto novo.",
+  "O texto original cita a ineficácia do Termo de Ajustamento de Conduta (TAC) e a recorrência do problema, informações que não constam no novo texto.",
+  "O texto original cita a fonte da informação (Maúrilio Júnior), o que foi omitido no novo texto."
+ ],
+ "_video": "parceiro_18115486862267213.mp4",
+ "_capa": "parceiro_18115486862267213_capa_reels.jpg"
+}
