@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18120753830014785": {
-   "ts": 1796152016.6981747,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Carro derruba porta de loja de celulares em Bayeux"
-  },
   "18101376200402812": {
    "ts": 1796152141.6888752,
    "status": "pulado",
@@ -2089,6 +2084,11 @@
    "ts": 1796520092.633092,
    "status": "erro",
    "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
+  },
+  "18123377449994100": {
+   "ts": 1796523899.86287,
+   "status": "pulado",
+   "nota": "IA: O conteúdo trata-se de uma peça publicitária de confraternização entre um blog e uma pizzaria, sem caráter de notícia ou fato de interesse público."
   }
  },
  "tentativas": {
@@ -2195,6 +2195,6 @@
   "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796522353.7517068,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
