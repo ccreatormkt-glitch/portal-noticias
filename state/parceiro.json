@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18137731351708288": {
-   "ts": 1796165920.2790923,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Projeto em Campina Grande auxilia bichos desamparados com p"
-  },
   "18198385300399713": {
    "ts": 1796165946.1167557,
    "status": "pulado",
@@ -2088,6 +2083,14 @@
    "ts": 1796575704.7615914,
    "status": "pulado",
    "nota": "tema proibido (filtro fixo)"
+  },
+  "17965410993250296": {
+   "ts": 1796578756.6337695,
+   "status": "publicado",
+   "nota": "17921581206494325",
+   "categoria": "jp",
+   "editoria": "CULTURA",
+   "story": "18135026363482424"
   }
  },
  "tentativas": {
@@ -2192,9 +2195,9 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18111264019973328": 1
+  "18111264019973328": 2
  },
  "refazer": {},
- "aguardando": 1796578365.18302,
- "ultimo_tipo": "imagem"
+ "aguardando": 1796578797.5564532,
+ "ultimo_tipo": "video"
 }
