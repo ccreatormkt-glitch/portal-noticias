@@ -1427,3 +1427,5 @@
 {"ts": "2026-12-06T06:27:09", "event": "story", "headline": "Escolas municipais de Campina Grande adotam livro da EDUEPB como material didático", "source": "", "ig_id": "18113104799214335", "note": ""}
 {"ts": "2026-12-06T07:03:58", "event": "gerado", "headline": "Mau tempo deixa 13 feridos e 23 desalojados na ilha de São Miguel nos Açores", "source": "RTP, Observador", "ig_id": "", "note": ""}
 {"ts": "2026-12-06T07:03:58", "event": "falha_publicacao", "headline": "Mau tempo deixa 13 feridos e 23 desalojados na ilha de São Miguel nos Açores", "source": "RTP, Observador", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-06T07:11:50", "event": "gerado", "headline": "Chuva forte deixa 13 feridos e 23 desalojados nos Açores", "source": "RTP, Observador", "ig_id": "", "note": ""}
+{"ts": "2026-12-06T07:11:50", "event": "falha_publicacao", "headline": "Mau tempo deixa 13 feridos e 23 desalojados na ilha de São Miguel nos Açores", "source": "RTP, Observador", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
