@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "18132145735854782": {
-   "ts": 1796161901.0022633,
-   "status": "publicado",
-   "nota": "18163633126507209",
-   "categoria": "pb",
-   "editoria": "SAÚDE",
-   "story": "17984501211139002"
-  },
   "18137731351708288": {
    "ts": 1796165920.2790923,
    "status": "pulado",
@@ -2091,6 +2083,11 @@
    "ts": 1796573243.699595,
    "status": "na_fila",
    "nota": ""
+  },
+  "18155794342548931": {
+   "ts": 1796575704.7615914,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
   }
  },
  "tentativas": {
@@ -2198,6 +2195,6 @@
   "18111264019973328": 1
  },
  "refazer": {},
- "aguardando": 1796574310.458658,
+ "aguardando": 1796575706.541157,
  "ultimo_tipo": "imagem"
 }
