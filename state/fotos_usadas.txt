@@ -326,3 +326,4 @@ materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/jair-bolsonaro
 commons:119752445
 pixabay:6962414
 materia:https://www.resenhapolitika.com.br/wp-content/uploads/2026/12/IMG_9635.jpeg
+commons:2501214
