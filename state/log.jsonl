@@ -1555,3 +1555,7 @@
 {"ts": "2026-12-07T08:08:00", "event": "story", "headline": "Polícia Penal prende duas mulheres com drogas na Penitenciária Sílvio Porto", "source": "", "ig_id": "18030458486866009", "note": ""}
 {"ts": "2026-12-07T08:50:18", "event": "gerado", "headline": "Banco do Brasil recebe nota A em ranking global de sustentabilidade de 2026", "source": "Portal CZN, Agência Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-07T08:51:03", "event": "published", "headline": "Banco do Brasil recebe nota A em ranking global de sustentabilidade de 2026", "source": "Portal CZN, Agência Brasil", "ig_id": "18101477900113881", "note": ""}
+{"ts": "2026-12-07T09:11:20", "event": "pulado", "headline": "PROCON-PR multa Copel em mais de R$ 186 mil por falhas no fornecimento de energia em Campina Grande do Sul", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-07T09:20:08", "event": "gerado", "headline": "Parentes pedem sangue O- para paciente de Patos internado em Campina Grande", "source": "Patos Online", "ig_id": "", "note": ""}
+{"ts": "2026-12-07T09:21:48", "event": "published", "headline": "Parentes pedem sangue O- para paciente de Patos internado em Campina Grande", "source": "Patos Online", "ig_id": "17916547746567526", "note": ""}
+{"ts": "2026-12-07T09:22:25", "event": "story", "headline": "Parentes pedem sangue O- para paciente de Patos internado em Campina Grande", "source": "", "ig_id": "18181300276452235", "note": ""}
