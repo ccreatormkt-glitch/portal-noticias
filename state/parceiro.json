@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17884293594544229": {
-   "ts": 1796179768.422545,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18105027680560371": {
-   "ts": 1796179790.1144505,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17896318059619194": {
    "ts": 1796179806.710085,
    "status": "erro",
@@ -2113,6 +2103,18 @@
    "ts": 1796650936.1159728,
    "status": "pulado",
    "nota": "tema proibido (filtro fixo)"
+  },
+  "17915118246304758": {
+   "ts": 1796651411.8075836,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Polícia Civil apura suspeitas de fraude em concursos públic"
+  },
+  "17970556335232948": {
+   "ts": 1796651976.5947943,
+   "status": "publicado",
+   "nota": "18141403127506532",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
@@ -2218,9 +2220,8 @@
   "17916481515486286": 1,
   "17994498377869170": 2,
   "18037362971857498": 2,
-  "18191289721421898": 1,
-  "18120639229815605": 1,
-  "17970556335232948": 1,
+  "18191289721421898": 2,
+  "18120639229815605": 2,
   "17883994110631731": 1,
   "18203097763388220": 1,
   "18118360889140183": 1,
@@ -2239,6 +2240,6 @@
   "18049439006839681": 1
  },
  "refazer": {},
- "aguardando": 0,
- "ultimo_tipo": "imagem"
+ "aguardando": 1796651983.6405418,
+ "ultimo_tipo": "video"
 }
