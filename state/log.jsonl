@@ -1519,3 +1519,7 @@
 {"ts": "2026-12-06T23:37:38", "event": "published", "headline": "Gadi Eisenkot viabiliza coalizão para substituir Netanyahu em Israel", "source": "BBC News Brasil, g1 e +1", "ig_id": "18632783902035645", "note": ""}
 {"ts": "2026-12-07T00:06:01", "event": "gerado", "headline": "Exército dos EUA executa por fuzilamento autor de massacre em base militar", "source": "Agência Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-07T00:06:01", "event": "falha_publicacao", "headline": "Exército dos EUA executa por fuzilamento autor de massacre em base militar", "source": "Agência Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-07T00:09:05", "event": "pulado", "headline": "Le Pen defende aliança entre França, Itália e Espanha para reforma na UE", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-07T00:10:20", "event": "pulado", "headline": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar", "source": "", "ig_id": "", "note": "já está no Instagram:  Mercado cripto sofre baixa bilionária após comunicado dos E"}
+{"ts": "2026-12-07T00:28:37", "event": "gerado", "headline": "Lula rebate Macron sobre carne brasileira e ataca submissão no Mercosul", "source": "G1, CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-07T00:29:22", "event": "published", "headline": "Lula rebate Macron sobre carne brasileira e ataca submissão no Mercosul", "source": "G1, CNN Brasil", "ig_id": "18091550552323561", "note": ""}
