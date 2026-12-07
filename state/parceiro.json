@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17959913730270252": {
-   "ts": 1796175828.5685425,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18105296483432023": {
-   "ts": 1796175866.250383,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DgaG1lxjAng: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
   "17979079242157146": {
    "ts": 1796175898.5370464,
    "status": "erro",
@@ -2105,6 +2095,19 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18137134846669775"
+  },
+  "18114187223353272": {
+   "ts": 1796612311.009646,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Justiça anula leis da Câmara de Santa Rita sobre cargos e ad"
+  },
+  "18131453078474508": {
+   "ts": 1796612473.6892736,
+   "status": "publicado",
+   "nota": "18152276728495438",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18112170163964201"
   }
  },
  "tentativas": {
@@ -2209,9 +2212,19 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18115557032220254": 1
+  "18115557032220254": 2,
+  "17979727806155302": 1,
+  "18106485107565958": 1,
+  "18035682005681970": 1,
+  "18075409265790398": 1,
+  "17917968444490086": 1,
+  "18121515940821527": 1,
+  "18117816929613676": 1,
+  "18104521694090169": 1,
+  "18352637728282337": 1,
+  "18584603257072360": 1
  },
  "refazer": {},
- "aguardando": 1796609991.8519363,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
