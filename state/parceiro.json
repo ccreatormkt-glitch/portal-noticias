@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18030099665704271": {
-   "ts": 1796173852.7753365,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DgauF9tTDmg: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
-  "18137004377497748": {
-   "ts": 1796173882.923107,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18145425154612165": {
    "ts": 1796173919.1957657,
    "status": "erro",
@@ -2100,6 +2090,18 @@
    "nota": "18458739691126270",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "18504297022105232": {
+   "ts": 1796606872.45302,
+   "status": "pulado",
+   "nota": "já está no Instagram:  A prefeitura de Salinópolis recolhe lixo descartado de form"
+  },
+  "18124710979748986": {
+   "ts": 1796607215.91442,
+   "status": "publicado",
+   "nota": "18157254544554258",
+   "categoria": "mundo",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2206,6 +2208,6 @@
   "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796605222.0267756,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
