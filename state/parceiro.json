@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "17995326285111523": {
-   "ts": 1796177215.6147335,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de uma loja privada, sem valor jornalístico ou interesse público para o portal."
-  },
-  "17895080568455616": {
-   "ts": 1796177231.8415534,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18111275506950371": {
-   "ts": 1796177445.3015893,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18173530450463238": {
-   "ts": 1796177490.841326,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17940000711409157": {
-   "ts": 1796177511.128821,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17917833786507406": {
-   "ts": 1796177552.6107602,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18032850581925828": {
    "ts": 1796177568.868122,
    "status": "erro",
@@ -2108,6 +2078,38 @@
    "ts": 1796618043.9996092,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17930680584441089": {
+   "ts": 1796643119.582217,
+   "status": "pulado",
+   "nota": "Texto truncado no final e sobre política estadual de Alagoas, sem relevância direta para a Paraíba ou impacto nacional."
+  },
+  "17914709946308888": {
+   "ts": 1796643179.0234919,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Carro derruba porta de loja de celulares em Bayeux"
+  },
+  "18121947616798009": {
+   "ts": 1796643236.7342682,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Acidente em Sousa deixa uma pessoa morta e feridos na BR-23"
+  },
+  "17962980561296861": {
+   "ts": 1796643275.143158,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.95): Estudantes da rede estadual da Paraíba iniciam cadastro para"
+  },
+  "17969627484212643": {
+   "ts": 1796643541.8562713,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "18126836782913312": {
+   "ts": 1796644007.0355318,
+   "status": "publicado",
+   "nota": "18044854268846997",
+   "categoria": "mundo",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2214,6 +2216,6 @@
   "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796642710.7883499,
+ "aguardando": 1796644008.957522,
  "ultimo_tipo": "video"
 }
