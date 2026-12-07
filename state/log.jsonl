@@ -1517,3 +1517,5 @@
 {"ts": "2026-12-06T22:50:09", "event": "story", "headline": "Obra sobre morte de jovem na Bica ganha lançamento em João Pessoa", "source": "", "ig_id": "18139111453736812", "note": ""}
 {"ts": "2026-12-06T23:36:49", "event": "gerado", "headline": "Gadi Eisenkot viabiliza coalizão para substituir Netanyahu em Israel", "source": "BBC News Brasil, g1 e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-06T23:37:38", "event": "published", "headline": "Gadi Eisenkot viabiliza coalizão para substituir Netanyahu em Israel", "source": "BBC News Brasil, g1 e +1", "ig_id": "18632783902035645", "note": ""}
+{"ts": "2026-12-07T00:06:01", "event": "gerado", "headline": "Exército dos EUA executa por fuzilamento autor de massacre em base militar", "source": "Agência Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-07T00:06:01", "event": "falha_publicacao", "headline": "Exército dos EUA executa por fuzilamento autor de massacre em base militar", "source": "Agência Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
