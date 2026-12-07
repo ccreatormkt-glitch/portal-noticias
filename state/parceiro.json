@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "17978098137161054": {
-   "ts": 1796176252.6850848,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17891709891622444": {
-   "ts": 1796176291.3068318,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18141232282680682": {
-   "ts": 1796176348.5983822,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18404090566201723": {
-   "ts": 1796176481.495682,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18110800337627780": {
-   "ts": 1796176505.5837724,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17995326285111523": {
    "ts": 1796177215.6147335,
    "status": "pulado",
@@ -2108,6 +2083,31 @@
    "ts": 1796616773.5562859,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18443890471198200": {
+   "ts": 1796617923.7374985,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17984822433153001": {
+   "ts": 1796617962.051194,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17927177901219599": {
+   "ts": 1796617982.3257465,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17957140419341948": {
+   "ts": 1796618023.8762271,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18032791550874026": {
+   "ts": 1796618043.9996092,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2211,12 +2211,7 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2,
-  "18443890471198200": 2,
-  "17984822433153001": 2,
-  "17927177901219599": 2,
-  "17957140419341948": 2,
-  "18032791550874026": 2
+  "17994498377869170": 2
  },
  "refazer": {},
  "aguardando": 0,
