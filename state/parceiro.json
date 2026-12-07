@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18010287063009267": {
-   "ts": 1796173750.287067,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17960542827315186": {
-   "ts": 1796173767.0146284,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18021521081747985": {
    "ts": 1796173783.3770134,
    "status": "erro",
@@ -2096,6 +2086,18 @@
    "nota": "18125883079943732",
    "categoria": "brasil",
    "editoria": "BRASIL"
+  },
+  "18117008906126994": {
+   "ts": 1796602304.7472456,
+   "status": "na_fila",
+   "nota": ""
+  },
+  "17990307956888156": {
+   "ts": 1796602458.0655735,
+   "status": "publicado",
+   "nota": "18110501381209624",
+   "categoria": "brasil",
+   "editoria": "CIDADE"
   }
  },
  "tentativas": {
@@ -2199,10 +2201,9 @@
   "17972449296220393": 1,
   "18103189748410604": 1,
   "17916481515486286": 1,
-  "17994498377869170": 2,
-  "18117008906126994": 1
+  "17994498377869170": 2
  },
  "refazer": {},
- "aguardando": 1796600486.2320578,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
