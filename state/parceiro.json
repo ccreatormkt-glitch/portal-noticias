@@ -1,57 +1,5 @@
 {
  "vistos": {
-  "18166837384537874": {
-   "ts": 1796211841.0981033,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.93): PF apura prejuízo de R$ 1 milhão após ataque cibernético a e"
-  },
-  "18136497535687708": {
-   "ts": 1796211882.2429976,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
-  },
-  "18647236549038864": {
-   "ts": 1796211894.1705246,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
-  },
-  "18012219096008115": {
-   "ts": 1796212138.6761842,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18098037647280340": {
-   "ts": 1796212360.723059,
-   "status": "publicado",
-   "nota": "18139828450660737",
-   "categoria": "brasil",
-   "editoria": "BRASIL"
-  },
-  "18193314454413248": {
-   "ts": 1796214351.6276877,
-   "status": "pulado",
-   "nota": "texto ainda parecido com a fonte"
-  },
-  "18190285903423034": {
-   "ts": 1796214502.4099846,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18094874711703650": {
-   "ts": 1796214662.9327166,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Ataque de abelhas deixa 20 feridos em trilha na região de S"
-  },
-  "18113187950220785": {
-   "ts": 1796214710.987762,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma frase de propaganda de um serviço de segurança, sem qualquer fato noticioso, evento, serviço público ou informação de interesse coletivo para a população."
-  },
-  "18418835050094674": {
-   "ts": 1796214891.5727005,
-   "status": "na_fila",
-   "nota": ""
-  },
   "17918556387510244": {
    "ts": 1796215009.6361217,
    "status": "publicado",
@@ -2117,6 +2065,56 @@
    "nota": "18136643254758946",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "18583461220075976": {
+   "ts": 1796657397.042197,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18657063646049893": {
+   "ts": 1796657477.9642923,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18157352590521933": {
+   "ts": 1796657759.0152392,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18363236842218920": {
+   "ts": 1796657824.2633271,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17910449028671729": {
+   "ts": 1796657968.086641,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
+  },
+  "17942694519122761": {
+   "ts": 1796658031.074797,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18126018248469574": {
+   "ts": 1796658047.4107935,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18111078995342597": {
+   "ts": 1796658073.8380206,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18239267557323967": {
+   "ts": 1796658098.807601,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18049439006839681": {
+   "ts": 1796658115.2243307,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2221,32 +2219,32 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "17883994110631731": 1,
-  "18203097763388220": 1,
-  "18118360889140183": 1,
-  "17902732089682446": 1,
-  "18116948885271933": 1,
-  "18145271785722269": 1,
-  "18109584017374641": 1,
-  "18583461220075976": 2,
-  "18657063646049893": 2,
-  "18157352590521933": 2,
-  "18363236842218920": 2,
-  "17942694519122761": 2,
-  "18126018248469574": 2,
-  "18111078995342597": 2,
-  "18239267557323967": 2,
-  "18049439006839681": 2,
-  "18655445581009903": 1,
-  "17928074286243379": 1,
-  "18122369831090262": 1,
-  "18152214934606788": 1,
-  "18608414686065775": 1,
-  "17885605164651925": 1,
-  "18116942798133866": 1,
-  "17960664312275091": 1
+  "17883994110631731": 2,
+  "18203097763388220": 2,
+  "18118360889140183": 2,
+  "17902732089682446": 2,
+  "18116948885271933": 2,
+  "18145271785722269": 2,
+  "18109584017374641": 2,
+  "18655445581009903": 2,
+  "17928074286243379": 2,
+  "18122369831090262": 2,
+  "18152214934606788": 2,
+  "18608414686065775": 2,
+  "17885605164651925": 2,
+  "18116942798133866": 2,
+  "17960664312275091": 2,
+  "18171535021422410": 1,
+  "18128169631710437": 1,
+  "18354983173253735": 1,
+  "17924832393244703": 1,
+  "18084367865417152": 1,
+  "18087186026725398": 1,
+  "18204661261387162": 1,
+  "18138707299666013": 1,
+  "18103244336536915": 1
  },
  "refazer": {},
- "aguardando": 1796655961.7848375,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
