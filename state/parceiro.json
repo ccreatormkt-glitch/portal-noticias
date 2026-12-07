@@ -1,50 +1,5 @@
 {
  "vistos": {
-  "17986102529908023": {
-   "ts": 1796234109.415333,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18092490794701173": {
-   "ts": 1796234356.4380438,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17999158776081095": {
-   "ts": 1796235348.0406828,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18120633572148107": {
-   "ts": 1796235351.5306168,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18459148612130186": {
-   "ts": 1796235371.795814,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18114779921240471": {
-   "ts": 1796235456.7332432,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17926546569225437": {
-   "ts": 1796235473.2927334,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18112813721262262": {
-   "ts": 1796235489.953408,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18122755304056457": {
-   "ts": 1796235506.4617953,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18034032818687977": {
    "ts": 1796235523.1306396,
    "status": "erro",
@@ -2099,6 +2054,51 @@
    "ts": 1796662114.0025804,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18171535021422410": {
+   "ts": 1796662785.5709777,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18128169631710437": {
+   "ts": 1796662854.6059356,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18354983173253735": {
+   "ts": 1796662943.9079251,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17924832393244703": {
+   "ts": 1796662970.9649155,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18084367865417152": {
+   "ts": 1796663023.865096,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18087186026725398": {
+   "ts": 1796663056.5573597,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18204661261387162": {
+   "ts": 1796663121.4869564,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18138707299666013": {
+   "ts": 1796663137.8942692,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18103244336536915": {
+   "ts": 1796663170.1777215,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2203,17 +2203,8 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18171535021422410": 2,
-  "18128169631710437": 2,
-  "18354983173253735": 2,
-  "17924832393244703": 2,
-  "18084367865417152": 2,
-  "18087186026725398": 2,
-  "18204661261387162": 2,
-  "18138707299666013": 2,
-  "18103244336536915": 2,
-  "18023553764948704": 1,
-  "17915350164575571": 1
+  "18023553764948704": 2,
+  "17915350164575571": 2
  },
  "refazer": {},
  "aguardando": 0,
