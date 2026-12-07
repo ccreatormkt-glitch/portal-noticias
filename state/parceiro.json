@@ -1,96 +1,5 @@
 {
  "vistos": {
-  "17918556387510244": {
-   "ts": 1796215009.6361217,
-   "status": "publicado",
-   "nota": "18040738415851867",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "18043034852848585": {
-   "ts": 1796216080.9262776,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.91): PF apura prejuízo de R$ 1 milhão após ataque cibernético a e"
-  },
-  "18383221033245341": {
-   "ts": 1796216480.8572476,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18135859153795020": {
-   "ts": 1796216638.6465914,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem caráter informativo ou fato jornalístico relevante para o portal."
-  },
-  "18081920003725821": {
-   "ts": 1796217177.4044297,
-   "status": "publicado",
-   "nota": "18045955070841790",
-   "categoria": "pb",
-   "editoria": "SAÚDE",
-   "story": "18361812652171662"
-  },
-  "18459448927122965": {
-   "ts": 1796220413.593642,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18023840891950568": {
-   "ts": 1796220567.02525,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "17913917757577745": {
-   "ts": 1796220829.7338972,
-   "status": "publicado",
-   "nota": "18138960292582280",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "17946581190384299"
-  },
-  "18656240251036566": {
-   "ts": 1796224068.9895895,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Projeto em Campina Grande auxilia bichos desamparados com p"
-  },
-  "18112607180348704": {
-   "ts": 1796224344.0866024,
-   "status": "publicado",
-   "nota": "18387141373232855",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18357956482255335"
-  },
-  "17916946194558603": {
-   "ts": 1796227847.4625902,
-   "status": "publicado",
-   "nota": "18135693235799945",
-   "categoria": "pb",
-   "editoria": "POLÍTICA",
-   "story": "18202907260388345"
-  },
-  "17897611227435608": {
-   "ts": 1796232117.8913112,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
-  },
-  "18119603240027734": {
-   "ts": 1796232436.2340915,
-   "status": "publicado",
-   "nota": "18644778319004472",
-   "categoria": "brasil",
-   "editoria": "POLÍTICA"
-  },
-  "18125114041943908": {
-   "ts": 1796234085.6395745,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Tovar Correia Lima projeta disputa contra Romero Rodrigues e"
-  },
-  "17995226093862279": {
-   "ts": 1796234107.7224104,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17986102529908023": {
    "ts": 1796234109.415333,
    "status": "erro",
@@ -2115,6 +2024,81 @@
    "ts": 1796658115.2243307,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18655445581009903": {
+   "ts": 1796661300.6572323,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17928074286243379": {
+   "ts": 1796661322.4363995,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18122369831090262": {
+   "ts": 1796661472.0710397,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18152214934606788": {
+   "ts": 1796661488.587935,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18608414686065775": {
+   "ts": 1796661524.7844238,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17885605164651925": {
+   "ts": 1796661550.5849183,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18116942798133866": {
+   "ts": 1796661604.596192,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17960664312275091": {
+   "ts": 1796661626.372053,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17883994110631731": {
+   "ts": 1796661714.8820152,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18203097763388220": {
+   "ts": 1796661821.2740467,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18118360889140183": {
+   "ts": 1796661973.2526257,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17902732089682446": {
+   "ts": 1796662032.9515514,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18116948885271933": {
+   "ts": 1796662052.2267132,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18145271785722269": {
+   "ts": 1796662093.1287107,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18109584017374641": {
+   "ts": 1796662114.0025804,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2219,32 +2203,19 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "17883994110631731": 2,
-  "18203097763388220": 2,
-  "18118360889140183": 2,
-  "17902732089682446": 2,
-  "18116948885271933": 2,
-  "18145271785722269": 2,
-  "18109584017374641": 2,
-  "18655445581009903": 2,
-  "17928074286243379": 2,
-  "18122369831090262": 2,
-  "18152214934606788": 2,
-  "18608414686065775": 2,
-  "17885605164651925": 2,
-  "18116942798133866": 2,
-  "17960664312275091": 2,
-  "18171535021422410": 1,
-  "18128169631710437": 1,
-  "18354983173253735": 1,
-  "17924832393244703": 1,
-  "18084367865417152": 1,
-  "18087186026725398": 1,
-  "18204661261387162": 1,
-  "18138707299666013": 1,
-  "18103244336536915": 1
+  "18171535021422410": 2,
+  "18128169631710437": 2,
+  "18354983173253735": 2,
+  "17924832393244703": 2,
+  "18084367865417152": 2,
+  "18087186026725398": 2,
+  "18204661261387162": 2,
+  "18138707299666013": 2,
+  "18103244336536915": 2,
+  "18023553764948704": 1,
+  "17915350164575571": 1
  },
  "refazer": {},
- "aguardando": 1796660862.1255083,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
