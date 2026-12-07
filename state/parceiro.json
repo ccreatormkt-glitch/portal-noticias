@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17895092829458457": {
-   "ts": 1796178473.7938397,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DgbYrWYM-Z0: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --coo"
-  },
-  "18112148513459843": {
-   "ts": 1796178505.569797,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17884293594544229": {
    "ts": 1796179768.422545,
    "status": "erro",
@@ -2113,6 +2103,16 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18123147221047494"
+  },
+  "18000681459049492": {
+   "ts": 1796650464.744366,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lionel Messi de 14 anos marca para o Treze em Campina Grande"
+  },
+  "18429397831152494": {
+   "ts": 1796650936.1159728,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
   }
  },
  "tentativas": {
@@ -2217,10 +2217,28 @@
   "18103189748410604": 1,
   "17916481515486286": 1,
   "17994498377869170": 2,
-  "18037362971857498": 1,
-  "18000681459049492": 1
+  "18037362971857498": 2,
+  "18191289721421898": 1,
+  "18120639229815605": 1,
+  "17970556335232948": 1,
+  "17883994110631731": 1,
+  "18203097763388220": 1,
+  "18118360889140183": 1,
+  "17902732089682446": 1,
+  "18116948885271933": 1,
+  "18145271785722269": 1,
+  "18109584017374641": 1,
+  "18583461220075976": 1,
+  "18657063646049893": 1,
+  "18157352590521933": 1,
+  "18363236842218920": 1,
+  "17942694519122761": 1,
+  "18126018248469574": 1,
+  "18111078995342597": 1,
+  "18239267557323967": 1,
+  "18049439006839681": 1
  },
  "refazer": {},
- "aguardando": 1796649004.7725706,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
