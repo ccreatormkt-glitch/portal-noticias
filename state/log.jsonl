@@ -1642,3 +1642,5 @@
 {"ts": "2026-12-08T20:35:40", "event": "pulado", "headline": "Corinthians e Napoli avançam em negociação por André", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
 {"ts": "2026-12-08T20:40:06", "event": "gerado", "headline": "Homem é preso após ameaçar explosão na Esplanada dos Ministérios", "source": "Portal CZN, ParaibaOnline e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-08T20:40:06", "event": "falha_publicacao", "headline": "Homem é preso após ameaçar explosão na Esplanada dos Ministérios", "source": "Portal CZN, ParaibaOnline e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-08T20:44:37", "event": "gerado", "headline": "Polícia detém homem que ameaçava explodir carro no Itamaraty em Brasília", "source": "MaisPB, Agência Brasil e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-08T20:45:54", "event": "published", "headline": "Polícia detém homem que ameaçava explodir carro no Itamaraty em Brasília", "source": "MaisPB, Agência Brasil e +1", "ig_id": "18113169215575627", "note": ""}
