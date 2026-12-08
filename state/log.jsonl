@@ -1590,3 +1590,8 @@
 {"ts": "2026-12-08T02:16:42", "event": "published", "headline": "EUA planejam cortar ajuda à Ucrânia se governo entrar em paralisação", "source": "g1", "ig_id": "17974286616195376", "note": ""}
 {"ts": "2026-12-08T08:04:34", "event": "gerado", "headline": "Avanço da ultradireita na Alemanha gera debate sobre o passado nazista", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-08T08:05:28", "event": "published", "headline": "Avanço da ultradireita na Alemanha gera debate sobre o passado nazista", "source": "g1", "ig_id": "18220703326361474", "note": ""}
+{"ts": "2026-12-08T08:25:49", "event": "pulado", "headline": "Paraíba chega a 50 casos de Mpox em 2026 e João Pessoa concentra maioria dos registros", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.93): Paraíba registra 37 casos de mpox com salto de 68% em cinco "}
+{"ts": "2026-12-08T08:32:15", "event": "pulado", "headline": "Corpos de irmãos que morreram afogados no Rio Paraíba são sepultados em Cruz do Espírito Santo", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-08T08:34:36", "event": "gerado", "headline": "João Pessoa fica em 5º lugar entre destinos mais procurados para férias", "source": "CBN Paraíba, Blog do Didi e +6", "ig_id": "", "note": ""}
+{"ts": "2026-12-08T08:35:17", "event": "published", "headline": "João Pessoa fica em 5º lugar entre destinos mais procurados para férias", "source": "CBN Paraíba, Blog do Didi e +6", "ig_id": "18481404781188353", "note": ""}
+{"ts": "2026-12-08T08:35:55", "event": "story", "headline": "João Pessoa fica em 5º lugar entre destinos mais procurados para férias", "source": "", "ig_id": "18113416961219174", "note": ""}
