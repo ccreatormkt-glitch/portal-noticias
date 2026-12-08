@@ -380,3 +380,4 @@ commons:140249778
 pixabay-video:213804
 pixabay:2098513
 materia:https://paraibaonline.com.br/wp-content/uploads/2026/05/comercio.jpg
+materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/conheca-zanara-mascote-oficial-da-copa-do-mundo-fe0022315000202612071941.webp?xid=1245722
