@@ -1290,7 +1290,7 @@ def revisar_fidelidade(card: dict, legenda: str) -> list:
 def _rodada_imagens(p: dict, est: dict, modo: str, limite: int, so_ids: set = None) -> int:
     """Post de imagem de parceiro -> Reels do PB Minuto: recorta a foto da moldura, reescreve com as
     regras das notícias (editor.make_card), confere fidelidade e repetição, monta vídeo e capa e
-    publica. Dúvida de informação vai para a fila de aprovação."""
+    publica (no modo auto, mesmo com dúvida de fidelidade; no review, vai tudo para a fila)."""
     import requests
     import editor
     import illustrate
@@ -1392,7 +1392,9 @@ def _rodada_imagens(p: dict, est: dict, modo: str, limite: int, so_ids: set = No
                                                             indent=1), encoding="utf-8")
             feitos += 1
             continue
-        if modo == "auto" and not duvidas:
+        # pedido do Arthur (08/12/2026): no modo auto publica mesmo com dúvida de fidelidade
+        # (as dúvidas ficam no log); só PARCEIRO_MODO = review segura na fila
+        if modo == "auto":
             try:
                 mid = _publicar(card, video, capa_jpg)
                 _marcar(est, m["id"], "publicado", mid)
