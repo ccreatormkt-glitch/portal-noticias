@@ -1639,3 +1639,6 @@
 {"ts": "2026-12-08T20:05:10", "event": "gerado", "headline": "PRF retira criança de 8 anos de ônibus na Bahia após viagem sozinha vinda do Rio", "source": "PB Agora, CBN Paraíba e +4", "ig_id": "", "note": ""}
 {"ts": "2026-12-08T20:05:53", "event": "published", "headline": "PRF retira criança de 8 anos de ônibus na Bahia após viagem sozinha vinda do Rio", "source": "PB Agora, CBN Paraíba e +4", "ig_id": "18131815639657120", "note": ""}
 {"ts": "2026-12-08T20:06:39", "event": "story", "headline": "PRF retira criança de 8 anos de ônibus na Bahia após viagem sozinha vinda do Rio", "source": "", "ig_id": "17962664448016350", "note": ""}
+{"ts": "2026-12-08T20:35:40", "event": "pulado", "headline": "Corinthians e Napoli avançam em negociação por André", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-08T20:40:06", "event": "gerado", "headline": "Homem é preso após ameaçar explosão na Esplanada dos Ministérios", "source": "Portal CZN, ParaibaOnline e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-08T20:40:06", "event": "falha_publicacao", "headline": "Homem é preso após ameaçar explosão na Esplanada dos Ministérios", "source": "Portal CZN, ParaibaOnline e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
