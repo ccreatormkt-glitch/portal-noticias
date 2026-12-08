@@ -1,0 +1,49 @@
+{
+ "skip": false,
+ "motivo": "",
+ "risco": "ok",
+ "formato": "noticia",
+ "chapeu": "CULTURA",
+ "titulo": "Estudantes da Prefeitura de Campina Grande exibem talentos no Teatro Municipal",
+ "linha_fina": "Mostra cultural celebra o encerramento das oficinas de Arte-Educação",
+ "resumo": "A Secretaria Municipal de Cultura realizou quatro dias de espetáculos. Alunos exibiram o trabalho das oficinas no Teatro Municipal Severino Cabral na primeira semana de dezembro.",
+ "pontos": [
+  "Mostra cultural durou quatro dias",
+  "Espetáculos ocorreram no Teatro Municipal Severino Cabral",
+  "Alunos de todas as faixas etárias subiram ao palco"
+ ],
+ "destaques": [
+  "Teatro Municipal",
+  "quatro dias",
+  "Arte-Educação"
+ ],
+ "legenda": "🎭 Estudantes da Prefeitura de Campina Grande exibem talentos no Teatro Municipal\n\nO Teatro Municipal Severino Cabral recebeu as mostras finais das oficinas de Arte-Educação. A Secretaria Municipal de Cultura organizou o evento na primeira semana de dezembro.\n\nO público viu o resultado do trabalho dos estudantes. A programação reuniu alunos de várias idades e níveis de aprendizado. As apresentações marcaram o fim do ciclo anual de atividades.\n\nMarca alguém de Campina Grande que gosta de acompanhar as artes na cidade.",
+ "cidade": "Campina Grande",
+ "hashtags": [
+  "campinagrande",
+  "paraiba",
+  "cultura",
+  "arteeducacao"
+ ],
+ "foto_busca": "theatrical stage lights",
+ "foto_local": "Teatro Municipal Severino Cabral",
+ "imagem_prompt": "empty theater stage with warm spotlight and velvet curtains, cinematic lighting, wide angle",
+ "gatilho": "emocao",
+ "potencial": 3,
+ "_variante": "B",
+ "original": true,
+ "humanizado": true,
+ "_origem": {
+  "id": "17947782747091071",
+  "permalink": "https://www.instagram.com/p/DgrCs9UhaiM/",
+  "timestamp": "2026-12-08T03:30:19+0000",
+  "parceiro": "bombaparaiba_"
+ },
+ "_credito": "",
+ "_ilustrativa": false,
+ "_revisar": [
+  "O texto original termina de forma abrupta na última frase, deixando a fala do diretor Bruno Gledson incompleta."
+ ],
+ "_video": "parceiro_17947782747091071.mp4",
+ "_capa": "parceiro_17947782747091071_capa_reels.jpg"
+}
