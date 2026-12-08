@@ -1,197 +1,5 @@
 {
  "vistos": {
-  "17980847651928949": {
-   "ts": 1796240658.5501466,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18026940515947775": {
-   "ts": 1796240707.1218126,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18080456888776591": {
-   "ts": 1796240759.2446198,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18095289467221767": {
-   "ts": 1796240789.823819,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18114497630092995": {
-   "ts": 1796240815.728562,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18029782718925081": {
-   "ts": 1796240896.3088074,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17958655635341688": {
-   "ts": 1796240913.2038996,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18109501916633618": {
-   "ts": 1796242092.830266,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DgdKZbHhdFH: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
-  "18134134543693893": {
-   "ts": 1796242123.2074304,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17923608165245788": {
-   "ts": 1796244160.1684053,
-   "status": "publicado",
-   "nota": "18184255198431137",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "17938747107142369": {
-   "ts": 1796245952.665521,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18155206876540027": {
-   "ts": 1796245971.2627394,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18102743036438712": {
-   "ts": 1796245994.22315,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17903426688610541": {
-   "ts": 1796246070.472475,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17982366525140663": {
-   "ts": 1796246088.0031986,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17938051035146307": {
-   "ts": 1796246194.7566798,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18443874607146051": {
-   "ts": 1796247528.937539,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18102312488098517": {
-   "ts": 1796248662.8919399,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17980478649157977": {
-   "ts": 1796248685.0304348,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18104728238538203": {
-   "ts": 1796248784.9059136,
-   "status": "pulado",
-   "nota": "Sugestão de pauta incompleta e com texto truncado, sem dados suficientes sobre premiados, local ou contexto."
-  },
-  "18000216939017791": {
-   "ts": 1796248811.3641386,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18066413498531217": {
-   "ts": 1796248829.715199,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18112724189251469": {
-   "ts": 1796248846.1896942,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18085479572723197": {
-   "ts": 1796248862.5394824,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18113546323933582": {
-   "ts": 1796248967.371139,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18013612629005223": {
-   "ts": 1796249876.644969,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18084858248738204": {
-   "ts": 1796249892.258286,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de um supermercado, sem valor jornalístico ou fato de interesse público."
-  },
-  "18647211826058319": {
-   "ts": 1796249908.8611357,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18027224798949146": {
-   "ts": 1796251118.7027152,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18106894082563529": {
-   "ts": 1796251135.4476488,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18085007672727428": {
-   "ts": 1796254157.7190437,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18098342834689951": {
-   "ts": 1796254175.0361388,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18126370757516346": {
-   "ts": 1796254231.1472917,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18466597273124957": {
-   "ts": 1796255580.0114937,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18130468327918949": {
-   "ts": 1796257061.7306075,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18648612244008329": {
-   "ts": 1796257083.3642814,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18085309355355850": {
-   "ts": 1796257100.2932446,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18004407749816969": {
-   "ts": 1796257860.7386298,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18132914224864523": {
    "ts": 1796257877.3117096,
    "status": "erro",
@@ -251,11 +59,6 @@
    "ts": 1796301435.7005043,
    "status": "pulado",
    "nota": "já está no Instagram:  PF investiga contratos em Esperança e Campina Grande"
-  },
-  "18130494535902197": {
-   "ts": 1796738948.0191808,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
   "17968638384229418": {
    "ts": 1796301531.0342581,
@@ -782,11 +585,6 @@
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   },
-  "18031162625871734": {
-   "ts": 1796738948.0148072,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18078749468775887": {
    "ts": 1796381819.7761388,
    "status": "publicado",
@@ -805,21 +603,6 @@
    "status": "pulado",
    "nota": "mesmo fato já postado (sentido 0.90): Polícia Civil indicia PM por atacar pai e filho em Campina G"
   },
-  "17967747894251788": {
-   "ts": 1796738948.0131943,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18177343708458581": {
-   "ts": 1796738948.0205011,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18240805492321271": {
-   "ts": 1796738948.022202,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "17894818557458510": {
    "ts": 1796403717.8596127,
    "status": "publicado",
@@ -828,20 +611,10 @@
    "editoria": "ECONOMIA",
    "story": "18150687022581985"
   },
-  "17922830880530392": {
-   "ts": 1796738948.0119019,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18119284712153864": {
    "ts": 1796418755.0070283,
    "status": "pulado",
    "nota": "mesmo fato já postado: Polícia Civil indicia PM por atacar pai e filho em Campina G"
-  },
-  "17945519817385022": {
-   "ts": 1796738948.0124705,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
   "17882516649565059": {
    "ts": 1796419314.5031686,
@@ -888,11 +661,6 @@
    "status": "pulado",
    "nota": "O material recebido é apenas uma postagem promocional de rede social sem fatos noticiosos, dados, datas ou informações de utilidade pública que permitam a construção de uma notícia."
   },
-  "17918839548507790": {
-   "ts": 1796738948.01139,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18123566314958769": {
    "ts": 1796420654.3560016,
    "status": "publicado",
@@ -900,25 +668,10 @@
    "categoria": "brasil",
    "editoria": "ECONOMIA"
   },
-  "18037263812912586": {
-   "ts": 1796738948.0153291,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18110437187324092": {
    "ts": 1796424346.643229,
    "status": "pulado",
    "nota": "mesmo fato já postado (sentido 0.94): PM da Paraíba oferece 30 cargos de oficial com remuneração d"
-  },
-  "18258569464309011": {
-   "ts": 1796738948.0224605,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18138894391669266": {
-   "ts": 1796738948.0194318,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
   "18022878668972509": {
    "ts": 1796424599.2919743,
@@ -1264,11 +1017,6 @@
    "status": "pulado",
    "nota": "mesmo fato já postado: Sudema libera 60 praias e proíbe banho em dois pontos de Joã"
   },
-  "17962909821015963": {
-   "ts": 1796738948.0128858,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18476897989187192": {
    "ts": 1796488428.2201364,
    "status": "pulado",
@@ -1301,11 +1049,6 @@
    "ts": 1796495165.9666603,
    "status": "erro",
    "nota": "ERROR: [Instagram] Dgkgo3XMB4n: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
-  "18360985639269826": {
-   "ts": 1796738948.0232277,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
   "18119074457030337": {
    "ts": 1796497155.407889,
@@ -1342,11 +1085,6 @@
    "status": "pulado",
    "nota": "Material incompleto e sem detalhes da programação do evento."
   },
-  "18125490550940232": {
-   "ts": 1796738948.0186386,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18117092951614154": {
    "ts": 1796504827.3636208,
    "status": "pulado",
@@ -1356,16 +1094,6 @@
    "ts": 1796504947.6587896,
    "status": "pulado",
    "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
-  },
-  "18116730488143332": {
-   "ts": 1796738948.0169075,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18119271413100118": {
-   "ts": 1796738948.0177517,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
   "18350400184282656": {
    "ts": 1796510374.7455394,
@@ -1408,11 +1136,6 @@
    "status": "pulado",
    "nota": "mesmo fato já postado: Jair Bolsonaro deixa unidade de saúde em Brasília depois de "
   },
-  "18115486862267213": {
-   "ts": 1796560918.5290098,
-   "status": "na_fila",
-   "nota": ""
-  },
   "18121501622517307": {
    "ts": 1796569488.1894603,
    "status": "publicado",
@@ -1443,16 +1166,6 @@
    "status": "pulado",
    "nota": "mesmo fato já postado: Homem é encontrado morto com marcas de fogo e tecidos em ter"
   },
-  "18044075330845786": {
-   "ts": 1796573177.8361478,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18122597933015627": {
-   "ts": 1796573243.699595,
-   "status": "na_fila",
-   "nota": ""
-  },
   "18155794342548931": {
    "ts": 1796575704.7615914,
    "status": "pulado",
@@ -1465,16 +1178,6 @@
    "categoria": "jp",
    "editoria": "CULTURA",
    "story": "18135026363482424"
-  },
-  "18096743582692639": {
-   "ts": 1796581950.3394318,
-   "status": "na_fila",
-   "nota": ""
-  },
-  "18053193896817806": {
-   "ts": 1796582311.5063832,
-   "status": "na_fila",
-   "nota": ""
   },
   "18111264019973328": {
    "ts": 1796582315.1494472,
@@ -1517,11 +1220,6 @@
    "ts": 1796587870.060142,
    "status": "pulado",
    "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "17991832121878615": {
-   "ts": 1796588049.324129,
-   "status": "na_fila",
-   "nota": ""
   },
   "18126683329915634": {
    "ts": 1796588074.6650915,
@@ -1605,11 +1303,6 @@
    "nota": "18125883079943732",
    "categoria": "brasil",
    "editoria": "BRASIL"
-  },
-  "18117008906126994": {
-   "ts": 1796602304.7472456,
-   "status": "na_fila",
-   "nota": ""
   },
   "17990307956888156": {
    "ts": 1796602458.0655735,
@@ -1757,11 +1450,6 @@
    "ts": 1796643275.143158,
    "status": "pulado",
    "nota": "mesmo fato já postado (sentido 0.95): Estudantes da rede estadual da Paraíba iniciam cadastro para"
-  },
-  "17969627484212643": {
-   "ts": 1796643541.8562713,
-   "status": "na_fila",
-   "nota": ""
   },
   "18126836782913312": {
    "ts": 1796644007.0355318,
@@ -2042,11 +1730,6 @@
    "status": "pulado",
    "nota": "mesmo fato já postado: Justiça anula leis da Câmara de Santa Rita sobre cargos e ad"
   },
-  "17947782747091071": {
-   "ts": 1796726426.506351,
-   "status": "na_fila",
-   "nota": ""
-  },
   "18152509456535521": {
    "ts": 1796726429.284494,
    "status": "erro",
@@ -2061,11 +1744,6 @@
    "ts": 1796726430.758749,
    "status": "erro",
    "nota": "post sem texto ou antigo demais"
-  },
-  "17884711809548836": {
-   "ts": 1796738948.0104945,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
   "17981822355138168": {
    "ts": 1796726586.831035,
@@ -2105,6 +1783,11 @@
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
+  "17884711809548836": {
+   "ts": 1796738948.0104945,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
   "17906470500608109": {
    "ts": 1796738948.01081,
    "status": "descartado",
@@ -2115,13 +1798,38 @@
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
+  "17918839548507790": {
+   "ts": 1796738948.01139,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
   "17919115032499184": {
    "ts": 1796738948.0116282,
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
+  "17922830880530392": {
+   "ts": 1796738948.0119019,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
   "17931300996431187": {
    "ts": 1796738948.0121994,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "17945519817385022": {
+   "ts": 1796738948.0124705,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "17962909821015963": {
+   "ts": 1796738948.0128858,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "17967747894251788": {
+   "ts": 1796738948.0131943,
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
@@ -2150,8 +1858,18 @@
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
+  "18031162625871734": {
+   "ts": 1796738948.0148072,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
   "18033664097919229": {
    "ts": 1796738948.0150812,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "18037263812912586": {
+   "ts": 1796738948.0153291,
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
@@ -2180,6 +1898,11 @@
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
+  "18116730488143332": {
+   "ts": 1796738948.0169075,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
   "18117730844037742": {
    "ts": 1796738948.0171661,
    "status": "descartado",
@@ -2187,6 +1910,11 @@
   },
   "18117734072064388": {
    "ts": 1796738948.0175114,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "18119271413100118": {
+   "ts": 1796738948.0177517,
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
@@ -2200,8 +1928,23 @@
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
+  "18125490550940232": {
+   "ts": 1796738948.0186386,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
   "18125535580942788": {
    "ts": 1796738948.0188968,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "18130494535902197": {
+   "ts": 1796738948.0191808,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "18138894391669266": {
+   "ts": 1796738948.0194318,
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
@@ -2217,6 +1960,11 @@
   },
   "18172170736474857": {
    "ts": 1796738948.020235,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "18177343708458581": {
+   "ts": 1796738948.0205011,
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
@@ -2245,6 +1993,16 @@
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
+  "18240805492321271": {
+   "ts": 1796738948.022202,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "18258569464309011": {
+   "ts": 1796738948.0224605,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
   "18274917370307301": {
    "ts": 1796738948.0227177,
    "status": "descartado",
@@ -2252,6 +2010,11 @@
   },
   "18359582542267658": {
    "ts": 1796738948.023014,
+   "status": "descartado",
+   "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "18360985639269826": {
+   "ts": 1796738948.0232277,
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
   },
@@ -2289,6 +2052,78 @@
    "ts": 1796738948.0253825,
    "status": "descartado",
    "nota": "antigo/repetido (pedido do Arthur 08/12)"
+  },
+  "17947782747091071": {
+   "ts": 1796739170.7861853,
+   "status": "publicado",
+   "nota": "17961771624268444",
+   "categoria": "cg",
+   "editoria": "CULTURA",
+   "story": "18219818347361455"
+  },
+  "17969627484212643": {
+   "ts": 1796739255.0607498,
+   "status": "publicado",
+   "nota": "18172102522433910",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18106398569565293"
+  },
+  "17991832121878615": {
+   "ts": 1796739337.3607597,
+   "status": "publicado",
+   "nota": "18187203409430827",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "17921622015468543"
+  },
+  "18044075330845786": {
+   "ts": 1796739448.2250764,
+   "status": "publicado",
+   "nota": "18119426771110312",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18134267806916808"
+  },
+  "18053193896817806": {
+   "ts": 1796739545.6771486,
+   "status": "publicado",
+   "nota": "18472331008187405",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18006047172042975"
+  },
+  "18096743582692639": {
+   "ts": 1796739675.7555223,
+   "status": "publicado",
+   "nota": "17921754063524424",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "17901597747614015"
+  },
+  "18115486862267213": {
+   "ts": 1796739748.9719963,
+   "status": "publicado",
+   "nota": "18158101624549318",
+   "categoria": "jp",
+   "editoria": "CIDADE",
+   "story": "18156373603535911"
+  },
+  "18117008906126994": {
+   "ts": 1796739822.9681003,
+   "status": "publicado",
+   "nota": "17960851851297788",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18089576561520179"
+  },
+  "18122597933015627": {
+   "ts": 1796739925.0541706,
+   "status": "publicado",
+   "nota": "18114733622218799",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18135441778836124"
   }
  },
  "tentativas": {
