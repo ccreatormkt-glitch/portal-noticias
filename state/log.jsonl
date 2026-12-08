@@ -1646,3 +1646,6 @@
 {"ts": "2026-12-08T20:45:54", "event": "published", "headline": "Polícia detém homem que ameaçava explodir carro no Itamaraty em Brasília", "source": "MaisPB, Agência Brasil e +1", "ig_id": "18113169215575627", "note": ""}
 {"ts": "2026-12-08T21:10:11", "event": "gerado", "headline": "Jato oficial dos EUA pousa na Rússia duas vezes em 72 horas", "source": "g1, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-08T21:11:11", "event": "published", "headline": "Jato oficial dos EUA pousa na Rússia duas vezes em 72 horas", "source": "g1, CNN Brasil", "ig_id": "18021295427744202", "note": ""}
+{"ts": "2026-12-08T21:26:43", "event": "pulado", "headline": "Comissão especial da Câmara aprova redução da maioridade penal para 16 anos; tema vai a Plenário", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-08T21:31:29", "event": "gerado", "headline": "Ulrich Siegmund eleito na Saxônia-Anhalt marca volta da extrema direita ao poder na Alemanha", "source": "G1, BBC News Brasil e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-08T21:31:29", "event": "falha_publicacao", "headline": "Ulrich Siegmund eleito na Saxônia-Anhalt marca volta da extrema direita ao poder na Alemanha", "source": "G1, BBC News Brasil e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
