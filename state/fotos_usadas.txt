@@ -375,3 +375,4 @@ materia:https://s2-g1.glbimg.com/vI9NGUtR6mX8ZXNa7Db3KcPh3Us=/6221x0/filters:for
 materia:https://bigpb.com.br/wp-content/uploads/2025/06/emprego.webp
 commons:119752449
 materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia1796689271.jpg
+pixabay-video:166364
