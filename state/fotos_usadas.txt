@@ -390,3 +390,4 @@ pixabay:4910243
 materia:https://s2-g1.glbimg.com/yhf4dg4fS-mr58Y0uUIRmodQdAk=/1300x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/V/2TzMFARLA0amwhfBnr8A/fachada-ufcg-nova.jpg
 pixabay-video:90907
 pixabay:3670144
+materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/baleia-cachalote-de-mais-de-9-metros-encalha-em-pi0022316500202612081323-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Fbaleia-cachalote-de-mais-de-9-metros-encalha-em-pi0022316500202612081323.jpg%3Fxid%3D
