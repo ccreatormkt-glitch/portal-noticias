@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18056091518602664": {
-   "ts": 1796262564.522643,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18130237699898129": {
    "ts": 1796265004.7569525,
    "status": "erro",
@@ -2129,6 +2124,11 @@
    "nota": "18122939488975446",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "17916295377570233": {
+   "ts": 1796853670.1684635,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
   }
  },
  "tentativas": {
@@ -2252,6 +2252,6 @@
   "18185429023436212": 2
  },
  "refazer": {},
- "aguardando": 1796799178.3001523,
+ "aguardando": 1796853673.554937,
  "ultimo_tipo": "video"
 }
