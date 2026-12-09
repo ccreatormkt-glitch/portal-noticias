@@ -420,3 +420,4 @@ materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/comissao-do-se
 materia:https://uploads.polemicaparaiba.com.br/2026/12/social-miniisterio-publico-interdita-unidade-de-fast-food-750430-1219109.jpg
 commons:143734215
 pixabay-video:170300
+pixabay-video:199788

@@ -1776,3 +1776,6 @@
 {"ts": "2026-12-09T22:36:27", "event": "published", "headline": "Palmeiras vence Toluca e avança na Copa Intercontinental", "source": "CNN Brasil, Patos Online e +3", "ig_id": "17984465985159337", "note": ""}
 {"ts": "2026-12-09T23:00:06", "event": "gerado", "headline": "Helicóptero da comitiva do presidente Abelardo de la Espriella sofre ataque na Colômbia", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-09T23:00:52", "event": "published", "headline": "Helicóptero da comitiva do presidente Abelardo de la Espriella sofre ataque na Colômbia", "source": "g1", "ig_id": "18004362327015838", "note": ""}
+{"ts": "2026-12-09T23:19:01", "event": "pulado", "headline": "Copom mantém taxa básica de juros da economia em 13,75% ao ano", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-09T23:24:43", "event": "gerado", "headline": "Indústria nacional corta vagas pelo terceiro mês consecutivo", "source": "Paraíba Business, Agência Brasil e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-09T23:25:29", "event": "published", "headline": "Indústria nacional corta vagas pelo terceiro mês consecutivo", "source": "Paraíba Business, Agência Brasil e +2", "ig_id": "18048082802836965", "note": ""}
