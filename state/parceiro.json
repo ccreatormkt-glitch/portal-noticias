@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18137350327705445": {
-   "ts": 1796259805.5883725,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18056091518602664": {
    "ts": 1796262564.522643,
    "status": "erro",
@@ -2127,6 +2122,13 @@
    "categoria": "pb",
    "editoria": "CIDADE",
    "story": "17937451395416082"
+  },
+  "18048375680835651": {
+   "ts": 1796799172.9253206,
+   "status": "publicado",
+   "nota": "18122939488975446",
+   "categoria": "mundo",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2247,9 +2249,9 @@
   "17918778447510479": 2,
   "18084678449384562": 1,
   "17965873211995958": 1,
-  "18185429023436212": 1
+  "18185429023436212": 2
  },
  "refazer": {},
- "aguardando": 1796767723.6057847,
- "ultimo_tipo": "imagem"
+ "aguardando": 1796799178.3001523,
+ "ultimo_tipo": "video"
 }
