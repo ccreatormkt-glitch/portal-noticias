@@ -407,3 +407,4 @@ pixabay:6867678
 materia:https://www.clickpb.com.br/wp-content/uploads/2026/12/radar_cover_1796816606923_e7szru-1796816699335-b0s8.webp
 pixabay-video:224206
 pixabay:5043172
+materia:https://s2-g1.glbimg.com/exl_BELouHPye-MxfRbCLW917rw=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/B/YXR2sdSBKh6JMur4hM0w/whatsapp-image-2026-12-09-at-10.43.13.jpeg
