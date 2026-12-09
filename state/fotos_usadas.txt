@@ -394,3 +394,4 @@ materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/baleia-cachal
 materia:https://s2-g1.glbimg.com/dD_c7B_k7xHeFfseXW7sChJT9YU=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/E/xC0BaLQu2YCKTW3sSTWw/morto-em-santa-rita.png
 commons:110072569
 commons:110072573
+commons:54189371
