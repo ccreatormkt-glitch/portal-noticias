@@ -1743,3 +1743,5 @@
 {"ts": "2026-12-09T17:23:55", "event": "gerado", "headline": "Campinense contrata o meia Carlos Vitor para a temporada", "source": "ge, SóEsporte", "ig_id": "", "note": ""}
 {"ts": "2026-12-09T17:24:58", "event": "published", "headline": "Campinense contrata o meia Carlos Vitor para a temporada", "source": "ge, SóEsporte", "ig_id": "18347666431257138", "note": ""}
 {"ts": "2026-12-09T17:26:34", "event": "story", "headline": "Campinense contrata o meia Carlos Vitor para a temporada", "source": "", "ig_id": "18126096998094046", "note": ""}
+{"ts": "2026-12-09T18:03:00", "event": "gerado", "headline": "Leo Bezerra e MPPB definem limites para construções perto do mar em João Pessoa", "source": "Blog do Marcelo José, ParaibaOnline e +10", "ig_id": "", "note": ""}
+{"ts": "2026-12-09T18:03:00", "event": "falha_publicacao", "headline": "Leo Bezerra e MPPB definem limites para construções perto do mar em João Pessoa", "source": "Blog do Marcelo José, ParaibaOnline e +10", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
