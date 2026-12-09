@@ -1668,3 +1668,5 @@
 {"ts": "2026-12-09T00:28:26", "event": "gerado", "headline": "Campinense contrata volante Rodolfo Potiguar para temporada 2027", "source": "Portal Correio, ge e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-09T00:29:18", "event": "published", "headline": "Campinense contrata volante Rodolfo Potiguar para temporada 2027", "source": "Portal Correio, ge e +1", "ig_id": "18070721771537716", "note": ""}
 {"ts": "2026-12-09T00:29:57", "event": "story", "headline": "Campinense contrata volante Rodolfo Potiguar para temporada 2027", "source": "", "ig_id": "18120310711830925", "note": ""}
+{"ts": "2026-12-09T01:10:16", "event": "gerado", "headline": "Serviços e repartições mudam horários na Paraíba pelo feriado de Nossa Senhora da Conceição", "source": "Big PB, BigPB e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-09T01:10:16", "event": "falha_publicacao", "headline": "Serviços e repartições mudam horários na Paraíba pelo feriado de Nossa Senhora da Conceição", "source": "Big PB, BigPB e +3", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
