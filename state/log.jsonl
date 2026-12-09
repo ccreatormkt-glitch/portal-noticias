@@ -1772,3 +1772,5 @@
 {"ts": "2026-12-09T21:52:34", "event": "story", "headline": "Fast food é interditado e seis lojas são autuadas em shopping de João Pessoa", "source": "", "ig_id": "18256302586311874", "note": ""}
 {"ts": "2026-12-09T22:29:01", "event": "gerado", "headline": "Palmeiras vence Toluca e avança na Copa Intercontinental", "source": "CNN Brasil, Patos Online e +3", "ig_id": "", "note": ""}
 {"ts": "2026-12-09T22:29:01", "event": "falha_publicacao", "headline": "Palmeiras vence Toluca e avança na Copa Intercontinental", "source": "CNN Brasil, Patos Online e +3", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-09T22:35:18", "event": "gerado", "headline": "Palmeiras elimina Toluca no Catar e garante vaga entre os quatro melhores do torneio", "source": "CNN Brasil, Patos Online e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-09T22:36:27", "event": "published", "headline": "Palmeiras vence Toluca e avança na Copa Intercontinental", "source": "CNN Brasil, Patos Online e +3", "ig_id": "17984465985159337", "note": ""}
