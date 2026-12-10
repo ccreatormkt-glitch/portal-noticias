@@ -424,3 +424,4 @@ pixabay-video:199788
 materia:https://paraibaonline.com.br/wp-content/uploads/2025/10/vacina.jpeg
 pixabay-video:65550
 pixabay-video:65549
+materia:https://novo.catolenews.com.br/images/noticias/64162/4fdced8b0ce1d4a396e3002ca1fbcd46.webp

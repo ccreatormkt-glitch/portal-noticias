@@ -1791,3 +1791,6 @@
 {"ts": "2026-12-10T00:28:26", "event": "gerado", "headline": "Saúde de Campina Grande mantém vacinação contra mpox para grupos específicos", "source": "Prefeitura de Campina Grande, ParaibaOnline", "ig_id": "", "note": ""}
 {"ts": "2026-12-10T00:29:27", "event": "published", "headline": "Campina Grande mantém vacina contra mpox para grupos de risco", "source": "Prefeitura de Campina Grande, ParaibaOnline", "ig_id": "17891731401492267", "note": ""}
 {"ts": "2026-12-10T00:30:01", "event": "story", "headline": "Saúde de Campina Grande mantém vacinação contra mpox para grupos específicos", "source": "", "ig_id": "18143900590710968", "note": ""}
+{"ts": "2026-12-10T00:58:14", "event": "pulado", "headline": "Senado aprova alíquota de referência de 10,5% para a CBS em 2027", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-10T01:02:00", "event": "gerado", "headline": "Copom mantém taxa Selic em 13,75% em Brasília", "source": "Catolé News, g1 e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-10T01:02:00", "event": "falha_publicacao", "headline": "Copom mantém taxa Selic em 13,75% em Brasília", "source": "Catolé News, g1 e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
