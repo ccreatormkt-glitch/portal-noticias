@@ -1828,3 +1828,5 @@
 {"ts": "2026-12-10T03:37:01", "event": "gerado", "headline": "Polícia do Equador salva crocodilos mantidos por facção para eliminar restos mortais", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-10T03:37:01", "event": "falha_publicacao", "headline": "Polícia do Equador resgata dez crocodilos mantidos por bando para sumir com cadáveres", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-10T03:40:59", "event": "pulado", "headline": "Bombardeio militar mata 10 suspeitos de integrar grupo criminoso na Colômbia", "source": "", "ig_id": "", "note": "repetida: Ataque huti ao prédio Kingdom Centre deixa 13 feridos em Riad"}
+{"ts": "2026-12-10T03:53:16", "event": "gerado", "headline": "Itamaraty envia convites para posse de Lula e deixa Milei de fora", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-10T03:53:16", "event": "falha_publicacao", "headline": "Itamaraty envia convites para posse de Lula e deixa Milei de fora", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
