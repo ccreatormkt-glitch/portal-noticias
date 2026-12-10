@@ -444,3 +444,4 @@ materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/camara-aprova-
 materia:https://uploads.polemicaparaiba.com.br/2026/12/SaveClip.App_945735739_18656801257033007_4386375311640392487_n.jpg
 commons:82239059
 commons:74950380
+commons:24215924
