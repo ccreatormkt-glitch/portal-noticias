@@ -1841,3 +1841,5 @@
 {"ts": "2026-12-10T07:02:15", "event": "story", "headline": "Câmara de CG analisa regras para descarte de baterias de carros elétricos", "source": "", "ig_id": "17945115543394190", "note": ""}
 {"ts": "2026-12-10T07:59:38", "event": "gerado", "headline": "Banco Central mantém Selic em 13,75% e atrai críticas de entidades", "source": "Agência Brasil, 83 Agora e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-10T07:59:38", "event": "falha_publicacao", "headline": "Banco Central mantém Selic em 13,75% e atrai críticas de entidades", "source": "Agência Brasil, 83 Agora e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-10T08:03:42", "event": "gerado", "headline": "Câmara aprova aumento de impostos sobre bancos e plataformas digitais", "source": "Agência Brasil, G1 e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-10T08:04:31", "event": "published", "headline": "Câmara aprova aumento de impostos sobre bancos e plataformas digitais", "source": "Agência Brasil, G1 e +2", "ig_id": "18398966002206319", "note": ""}
