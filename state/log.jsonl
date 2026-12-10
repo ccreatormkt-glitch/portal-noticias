@@ -1796,3 +1796,6 @@
 {"ts": "2026-12-10T01:02:00", "event": "falha_publicacao", "headline": "Copom mantém taxa Selic em 13,75% em Brasília", "source": "Catolé News, g1 e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-10T01:11:01", "event": "gerado", "headline": "Inmet coloca cinco estados em alerta vermelho por calor intenso", "source": "Agência Brasil, G1", "ig_id": "", "note": ""}
 {"ts": "2026-12-10T01:11:44", "event": "published", "headline": "Inmet coloca cinco estados em alerta vermelho por calor intenso", "source": "Agência Brasil, G1", "ig_id": "18113375984223105", "note": ""}
+{"ts": "2026-12-10T01:29:36", "event": "pulado", "headline": "Estados Unidos planejam testar interceptor espacial do Domo de Ouro em 2027", "source": "", "ig_id": "", "note": "já está no Instagram:  Um crocodilo foi visto escalando uma cerca na Flórida, nos "}
+{"ts": "2026-12-10T01:33:19", "event": "gerado", "headline": "Senado americano barra medida que impedia paralisação da máquina pública", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-10T01:33:19", "event": "falha_publicacao", "headline": "Senado americano barra medida que impedia paralisação da máquina pública", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
