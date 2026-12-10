@@ -435,3 +435,4 @@ pixabay:6511878
 commons:47644812
 pixabay:9846341
 pixabay-video:139119
+materia:https://s2-g1.glbimg.com/uCCUiIE4XsGDNpYHqXdzvs6Watw=/2200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/A/Z9GfDrRhiLZ1eve2QWWg/afp-20261209-e2268zq-v1-highres-ecuadoranimalcrime.jpg
