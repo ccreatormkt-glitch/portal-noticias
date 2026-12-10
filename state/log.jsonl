@@ -1830,3 +1830,5 @@
 {"ts": "2026-12-10T03:40:59", "event": "pulado", "headline": "Bombardeio militar mata 10 suspeitos de integrar grupo criminoso na Colômbia", "source": "", "ig_id": "", "note": "repetida: Ataque huti ao prédio Kingdom Centre deixa 13 feridos em Riad"}
 {"ts": "2026-12-10T03:53:16", "event": "gerado", "headline": "Itamaraty envia convites para posse de Lula e deixa Milei de fora", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-10T03:53:16", "event": "falha_publicacao", "headline": "Itamaraty envia convites para posse de Lula e deixa Milei de fora", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-10T04:04:52", "event": "gerado", "headline": "Pane técnica na Amadeus suspende 116 voos domésticos no Japão", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-10T04:05:36", "event": "published", "headline": "Pane técnica na Amadeus suspende 116 voos domésticos no Japão", "source": "g1", "ig_id": "18136877755666626", "note": ""}
