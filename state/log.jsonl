@@ -1805,3 +1805,5 @@
 {"ts": "2026-12-10T02:05:31", "event": "falha_publicacao", "headline": "Senado americano barra medida que impedia paralisação da máquina pública", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-10T02:14:20", "event": "gerado", "headline": "Senado dos EUA trava orçamento e ameaça parar serviços públicos", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-10T02:14:20", "event": "falha_publicacao", "headline": "Senado americano barra medida que impedia paralisação da máquina pública", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-10T02:20:58", "event": "gerado", "headline": "Polícia francesa revista 268 passageiros de voo vindo de Guarulhos", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-10T02:20:58", "event": "falha_publicacao", "headline": "Polícia francesa revista 268 passageiros de voo vindo de Guarulhos", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
