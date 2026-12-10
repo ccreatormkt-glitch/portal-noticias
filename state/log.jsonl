@@ -1839,3 +1839,5 @@
 {"ts": "2026-12-10T07:00:14", "event": "gerado", "headline": "Câmara de CG analisa regras para descarte de baterias de carros elétricos", "source": "Página 1 PB, Blog do Max Silva", "ig_id": "", "note": ""}
 {"ts": "2026-12-10T07:01:37", "event": "published", "headline": "Câmara de CG analisa regras para descarte de baterias de carros elétricos", "source": "Página 1 PB, Blog do Max Silva", "ig_id": "18139652494806321", "note": ""}
 {"ts": "2026-12-10T07:02:15", "event": "story", "headline": "Câmara de CG analisa regras para descarte de baterias de carros elétricos", "source": "", "ig_id": "17945115543394190", "note": ""}
+{"ts": "2026-12-10T07:59:38", "event": "gerado", "headline": "Banco Central mantém Selic em 13,75% e atrai críticas de entidades", "source": "Agência Brasil, 83 Agora e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-10T07:59:38", "event": "falha_publicacao", "headline": "Banco Central mantém Selic em 13,75% e atrai críticas de entidades", "source": "Agência Brasil, 83 Agora e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
