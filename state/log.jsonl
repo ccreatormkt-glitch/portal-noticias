@@ -1801,3 +1801,5 @@
 {"ts": "2026-12-10T01:33:19", "event": "falha_publicacao", "headline": "Senado americano barra medida que impedia paralisação da máquina pública", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-10T01:37:52", "event": "gerado", "headline": "Polícia de Portugal prende dois brasileiros com 3 toneladas de cocaína", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-10T01:38:42", "event": "published", "headline": "Polícia de Portugal prende dois brasileiros com 3 toneladas de cocaína", "source": "g1", "ig_id": "18118547597579377", "note": ""}
+{"ts": "2026-12-10T02:05:31", "event": "gerado", "headline": "Senado dos EUA barra medida que manteria serviços federais ativos", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-10T02:05:31", "event": "falha_publicacao", "headline": "Senado americano barra medida que impedia paralisação da máquina pública", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
