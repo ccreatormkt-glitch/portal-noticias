@@ -1832,3 +1832,4 @@
 {"ts": "2026-12-10T03:53:16", "event": "falha_publicacao", "headline": "Itamaraty envia convites para posse de Lula e deixa Milei de fora", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-10T04:04:52", "event": "gerado", "headline": "Pane técnica na Amadeus suspende 116 voos domésticos no Japão", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-10T04:05:36", "event": "published", "headline": "Pane técnica na Amadeus suspende 116 voos domésticos no Japão", "source": "g1", "ig_id": "18136877755666626", "note": ""}
+{"ts": "2026-12-10T04:38:58", "event": "pulado", "headline": "Inscrições para estágio no TRE-PB terminam nesta quinta-feira; bolsas chegam a R$ 2 mil", "source": "", "ig_id": "", "note": "repetida: Candidatos têm até esta quarta para se inscrever no concurso da Prefeitura de Pa"}
