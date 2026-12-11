@@ -1958,3 +1958,6 @@
 {"ts": "2026-12-11T18:15:48", "event": "published", "headline": "SBT encerra gravações de A Praça é Nossa após saída de Carlos Alberto de Nóbrega", "source": "g1, ClickPB e +1", "ig_id": "18396301531228350", "note": ""}
 {"ts": "2026-12-11T18:51:33", "event": "gerado", "headline": "EUA restringem teor de THC em vaporizadores, bebidas e gomas", "source": "BBC News Brasil, g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-11T18:52:43", "event": "published", "headline": "EUA restringem teor de THC em vaporizadores, bebidas e gomas", "source": "BBC News Brasil, g1", "ig_id": "18259603807307972", "note": ""}
+{"ts": "2026-12-11T19:11:10", "event": "pulado", "headline": "Netanyahu convoca protesto contra novo governo de Israel", "source": "", "ig_id": "", "note": "repetida: Gadi Eisenkot viabiliza coalizão para substituir Netanyahu em Israel"}
+{"ts": "2026-12-11T19:12:30", "event": "gerado", "headline": "Possível mudança de governo na Espanha gera incerteza sobre a Lei dos Netos", "source": "BBC News Brasil, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-11T19:13:30", "event": "published", "headline": "Possível mudança de governo na Espanha gera incerteza sobre a Lei dos Netos", "source": "BBC News Brasil, g1", "ig_id": "18027188585942166", "note": ""}
