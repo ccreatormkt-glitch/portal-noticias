@@ -1924,3 +1924,7 @@
 {"ts": "2026-12-11T12:38:05", "event": "story", "headline": "Leo Bezerra retira quatro vereadores de cargos na Prefeitura de João Pessoa", "source": "", "ig_id": "18446997058180899", "note": ""}
 {"ts": "2026-12-11T13:12:18", "event": "gerado", "headline": "Morre macaco Punch, famoso por abraçar pelúcia após rejeição da mãe no Japão", "source": "BBC News Brasil, g1 e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-11T13:14:07", "event": "published", "headline": "Morre macaco Punch, famoso por abraçar pelúcia após rejeição da mãe no Japão", "source": "BBC News Brasil, g1 e +1", "ig_id": "18129657493906958", "note": ""}
+{"ts": "2026-12-11T13:28:02", "event": "pulado", "headline": "Dezembro Vermelho: saiba onde fazer teste de HIV gratuitamente na Paraíba", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.91): HUAC oferece exames de HIV para a população de Campina Grand"}
+{"ts": "2026-12-11T13:30:28", "event": "gerado", "headline": "Parque das Mangueiras recebe festa de 20 anos do Catolé News neste domingo", "source": "Catolé News", "ig_id": "", "note": ""}
+{"ts": "2026-12-11T13:31:21", "event": "published", "headline": "Parque das Mangueiras recebe festa de 20 anos do Catolé News neste domingo", "source": "Catolé News", "ig_id": "18114441899248149", "note": ""}
+{"ts": "2026-12-11T13:31:57", "event": "story", "headline": "Parque das Mangueiras recebe festa de 20 anos do Catolé News neste domingo", "source": "", "ig_id": "17999799111068390", "note": ""}
