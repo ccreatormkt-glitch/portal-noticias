@@ -1934,3 +1934,6 @@
 {"ts": "2026-12-11T14:38:00", "event": "pulado", "headline": "Câmara conclui votação de projeto que taxa big techs, bancos e investimentos", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.94): Câmara aprova aumento de impostos sobre bancos e plataformas"}
 {"ts": "2026-12-11T14:43:26", "event": "gerado", "headline": "STF retoma julgamento sobre regras da escala 5x2 na segunda-feira", "source": "Agência Brasil, Jornal da Paraíba e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-11T14:44:09", "event": "published", "headline": "STF retoma julgamento sobre regras da escala 5x2 na segunda-feira", "source": "Agência Brasil, Jornal da Paraíba e +1", "ig_id": "18104846621553955", "note": ""}
+{"ts": "2026-12-11T15:13:42", "event": "gerado", "headline": "Vizinho mata homem com estilete após discussão no Alto do Mateus em João Pessoa", "source": "CBN Paraíba, g1 Paraíba e +7", "ig_id": "", "note": ""}
+{"ts": "2026-12-11T15:15:17", "event": "published", "headline": "Vizinho mata homem com estilete após discussão no Alto do Mateus em João Pessoa", "source": "CBN Paraíba, g1 Paraíba e +7", "ig_id": "18120252049834728", "note": ""}
+{"ts": "2026-12-11T15:15:52", "event": "story", "headline": "Vizinho mata homem com estilete após discussão no Alto do Mateus em João Pessoa", "source": "", "ig_id": "18193433293423874", "note": ""}
