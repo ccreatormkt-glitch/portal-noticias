@@ -1878,3 +1878,6 @@
 {"ts": "2026-12-11T03:59:28", "event": "gerado", "headline": "Justiça suspende provas da Prefeitura de Campina Grande e marca nova data para 2027", "source": "Patos Online, ClickPB e +5", "ig_id": "", "note": ""}
 {"ts": "2026-12-11T04:00:24", "event": "published", "headline": "Justiça suspende provas da Prefeitura de Campina Grande e marca nova data para 2027", "source": "Patos Online, ClickPB e +5", "ig_id": "17997822606061805", "note": ""}
 {"ts": "2026-12-11T04:01:40", "event": "story", "headline": "Justiça suspende provas da Prefeitura de Campina Grande e marca nova data para 2027", "source": "", "ig_id": "18108473363009599", "note": ""}
+{"ts": "2026-12-11T04:29:58", "event": "pulado", "headline": "Autoridade Palestina espera que Eisenkot seja um aliado para a paz", "source": "", "ig_id": "", "note": "repetida: Gadi Eisenkot viabiliza coalizão para substituir Netanyahu em Israel"}
+{"ts": "2026-12-11T04:35:28", "event": "gerado", "headline": "Parlamento de Israel aprova novo governo e retira Netanyahu do poder", "source": "BBC News Brasil, g1 e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-11T04:36:06", "event": "published", "headline": "Parlamento de Israel aprova novo governo e retira Netanyahu do poder", "source": "BBC News Brasil, g1 e +1", "ig_id": "18186825685438276", "note": ""}
