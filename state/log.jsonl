@@ -1890,3 +1890,8 @@
 {"ts": "2026-12-11T05:55:01", "event": "story", "headline": "Primeira Câmara do TCE valida balanço da Secretaria de Saúde de Campina Grande de 2024", "source": "", "ig_id": "17903155722398101", "note": ""}
 {"ts": "2026-12-11T06:34:55", "event": "gerado", "headline": "Quiz ajuda a identificar seu perfil nas festas de fim de ano", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-11T06:35:36", "event": "published", "headline": "Quiz ajuda a identificar seu perfil nas festas de fim de ano", "source": "g1", "ig_id": "17879912313637795", "note": ""}
+{"ts": "2026-12-11T08:00:37", "event": "pulado", "headline": "Com direito a espumante, israelenses comemoram fim do governo Netanyahu", "source": "", "ig_id": "", "note": "repetida: Parlamento de Israel aprova novo governo e retira Netanyahu do poder"}
+{"ts": "2026-12-11T08:00:56", "event": "pulado", "headline": "O avião de combate que pode ser o último modelo ainda pilotado por humanos", "source": "", "ig_id": "", "note": "mesmo fato já postado: Reino Unido veta perfis de menores de 16 anos em redes socia"}
+{"ts": "2026-12-11T08:01:21", "event": "pulado", "headline": "Netanyahu pode ser preso? Ex-premiê enfrenta na Justiça três processos por corrupção em Israel", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.92): Parlamento de Israel aprova novo governo e retira Netanyahu "}
+{"ts": "2026-12-11T08:07:11", "event": "gerado", "headline": "Museu de Santiago arremata traje preto da princesa Diana por R$ 33 milhões", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-11T08:07:52", "event": "published", "headline": "Museu de Santiago arremata traje preto da princesa Diana por R$ 33 milhões", "source": "g1", "ig_id": "18354461815286120", "note": ""}
