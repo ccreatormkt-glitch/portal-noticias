@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "18123221020956575": {
-   "ts": 1796300825.3840833,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Geilson Salomão Leite morre aos 57 anos em hospital de João "
-  },
-  "18078485033769601": {
-   "ts": 1796301435.7005043,
-   "status": "pulado",
-   "nota": "já está no Instagram:  PF investiga contratos em Esperança e Campina Grande"
-  },
-  "17968638384229418": {
-   "ts": 1796301531.0342581,
-   "status": "pulado",
-   "nota": "O material é uma frase motivacional sem conteúdo jornalístico, fato, data, local ou utilidade pública."
-  },
-  "18153925777547005": {
-   "ts": 1796301958.8378713,
-   "status": "pulado",
-   "nota": "já está no Instagram:  PF investiga contratos em Esperança e Campina Grande"
-  },
-  "18112203302305891": {
-   "ts": 1796302002.783614,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
-  },
-  "17891681640690869": {
-   "ts": 1796302011.6122713,
-   "status": "pulado",
-   "nota": "O material recebido é propaganda de um estabelecimento comercial, não se tratando de uma notícia ou fato de interesse público."
-  },
   "18030223262876637": {
    "ts": 1796302126.2267108,
    "status": "pulado",
@@ -2126,6 +2096,39 @@
    "nota": "18365803747222761",
    "categoria": "brasil",
    "editoria": "CULTURA"
+  },
+  "18114583349229494": {
+   "ts": 1797019535.1062582,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"parceria com\" na legenda)"
+  },
+  "18104999177440765": {
+   "ts": 1797019568.7115247,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Justiça anula leis da Câmara de Santa Rita sobre cargos e ad"
+  },
+  "17917837242488102": {
+   "ts": 1797019590.310406,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Flávio Brasileiro segue na ALPB após TSE negar pedido de Din"
+  },
+  "17922847197521320": {
+   "ts": 1797019590.3106194,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
+  },
+  "18252690796311784": {
+   "ts": 1797019604.6413786,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Inmet coloca 135 municípios da Paraíba em alerta por tempo s"
+  },
+  "18113475989272446": {
+   "ts": 1797019826.7235107,
+   "status": "publicado",
+   "nota": "18163269919508702",
+   "categoria": "pb",
+   "editoria": "POLÍTICA",
+   "story": "18212576821326317"
   }
  },
  "tentativas": {
@@ -2307,9 +2310,15 @@
   "18124023496984400": 1,
   "17947161690383677": 1,
   "18128714308899318": 1,
-  "17967865017240434": 1
+  "17967865017240434": 1,
+  "17959209786318317": 1,
+  "18122586127782133": 1,
+  "18111509666201234": 1,
+  "18123932852055552": 1,
+  "17945131575407899": 1,
+  "18120391439191325": 1
  },
  "refazer": {},
- "aguardando": 1796960204.5815518,
- "ultimo_tipo": "video"
+ "aguardando": 1797019870.005062,
+ "ultimo_tipo": "imagem"
 }
