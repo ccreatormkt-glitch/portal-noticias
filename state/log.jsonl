@@ -2065,3 +2065,7 @@
 {"ts": "2026-12-12T13:04:22", "event": "gerado", "headline": "Alunos de Campina Grande se apresentam em três noites do Natal da Educação", "source": "Prefeitura de Campina Grande", "ig_id": "", "note": ""}
 {"ts": "2026-12-12T13:05:04", "event": "published", "headline": "Alunos de Campina Grande se apresentam em três noites do Natal da Educação", "source": "Prefeitura de Campina Grande", "ig_id": "18158318143540529", "note": ""}
 {"ts": "2026-12-12T13:05:41", "event": "story", "headline": "Alunos de Campina Grande se apresentam em três noites do Natal da Educação", "source": "", "ig_id": "18099830156155277", "note": ""}
+{"ts": "2026-12-12T13:36:16", "event": "pulado", "headline": "Paraíba tem somente um trecho de praia impróprio para banho", "source": "", "ig_id": "", "note": "repetida: Sudema libera 60 praias e proíbe banho em dois pontos de João Pessoa"}
+{"ts": "2026-12-12T13:42:32", "event": "gerado", "headline": "Pescador de João Pessoa desaparece após naufrágio de barco no Rio Grande do Sul", "source": "g1 Paraíba, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-12T13:43:20", "event": "published", "headline": "Pescador de João Pessoa desaparece após naufrágio de barco no Rio Grande do Sul", "source": "g1 Paraíba, g1", "ig_id": "18099573431172749", "note": ""}
+{"ts": "2026-12-12T13:44:02", "event": "story", "headline": "Pescador de João Pessoa desaparece após naufrágio de barco no Rio Grande do Sul", "source": "", "ig_id": "17903163897682264", "note": ""}
