@@ -475,3 +475,4 @@ materia:https://www.resenhapolitika.com.br/wp-content/uploads/2026/12/bd50fa38-e
 materia:https://s2-g1.glbimg.com/7vq5uvYgmmbMF9egH9CnrX4T4UI=/2200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/y/1o16tmQAmElxAof5ORFg/2026-12-11t210409z-894854907-rc2p5pazhqmj-rtrmadp-3-usa-shooting-milwaukee.jpg
 commons:140249777
 pixabay:701294
+commons:106099742
