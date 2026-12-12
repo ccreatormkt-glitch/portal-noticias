@@ -2043,3 +2043,6 @@
 {"ts": "2026-12-12T08:59:40", "event": "story", "headline": "Prefeitura de Patos leva mutirão de serviços ao bairro Bivar Olinto", "source": "", "ig_id": "18399904144165085", "note": ""}
 {"ts": "2026-12-12T09:38:33", "event": "gerado", "headline": "Ministério do Trabalho publica regras para a escala 5 por 2", "source": "CBN Paraíba, Agência Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-12T09:39:13", "event": "published", "headline": "Ministério do Trabalho publica regras para a escala 5 por 2", "source": "CBN Paraíba, Agência Brasil", "ig_id": "18128261212932624", "note": ""}
+{"ts": "2026-12-12T09:57:01", "event": "pulado", "headline": "Explosões em complexo industrial na Sérvia deixam 700 feridos; moradores foram evacuados", "source": "", "ig_id": "", "note": "repetida: Acidente entre motocicletas causa duas mortes na PB-148 em Queimadas"}
+{"ts": "2026-12-12T10:04:29", "event": "gerado", "headline": "Irã afirma ter capturado três drones americanos no sul do país", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-12T10:05:32", "event": "published", "headline": "Irã afirma ter capturado três drones americanos no sul do país", "source": "g1", "ig_id": "18124410517973812", "note": ""}
