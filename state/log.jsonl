@@ -2034,3 +2034,5 @@
 {"ts": "2026-12-12T05:17:34", "event": "falha_publicacao", "headline": "Censo da Capes aponta negros em 35% das vagas na pós-graduação brasileira", "source": "Portal Sertão da Paraíba, Agência Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-12T08:07:56", "event": "gerado", "headline": "PGR pede ao STF para adiar inicio da nova escala 5x2 de trabalho", "source": "Patos Online, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-12T08:08:37", "event": "published", "headline": "PGR pede ao STF para adiar inicio da nova escala 5x2 de trabalho", "source": "Patos Online, CNN Brasil", "ig_id": "18041953478884509", "note": ""}
+{"ts": "2026-12-12T08:27:45", "event": "gerado", "headline": "Capes mostra que pretos e pardos somam 35% em mestrados e doutorados no Brasil", "source": "Portal Sertão da Paraíba, Agência Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-12T08:29:22", "event": "published", "headline": "Censo da Capes aponta negros em 35% das vagas na pós-graduação brasileira", "source": "Portal Sertão da Paraíba, Agência Brasil", "ig_id": "18086062961417712", "note": ""}
