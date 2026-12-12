@@ -487,3 +487,4 @@ materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/presenca-de-ne
 pixabay-video:284568
 pixabay:662751
 materia:https://www.clickpb.com.br/wp-content/uploads/2026/12/carreta-carregada-de-areia-tomba-na-br-230-1797071052624-4qi1.webp
+commons:96885373
