@@ -2116,3 +2116,7 @@
 {"ts": "2026-12-12T21:17:58", "event": "falha_publicacao", "headline": "Venezuela registra dívida pública de 242% do PIB em relatório oficial", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-12T21:22:08", "event": "gerado", "headline": "Venezuela registra dívida pública de 242% do PIB", "source": "BBC News Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-12T21:23:55", "event": "published", "headline": "Venezuela registra dívida pública de 242% do PIB em relatório oficial", "source": "BBC News Brasil", "ig_id": "18025107863728594", "note": ""}
+{"ts": "2026-12-12T21:41:20", "event": "pulado", "headline": "Campina: servidor manda vereadora procurar cabeleireiro, e ela vai à delegacia por injúria racial", "source": "", "ig_id": "", "note": "mesmo fato já postado: Fabiana Gomes critica postura de professores na Câmara de Ca"}
+{"ts": "2026-12-12T21:47:06", "event": "gerado", "headline": "Polícia prende suspeito de matar investigador em Três Lagoas", "source": "Blog do Márcio Rangel, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-12T21:47:51", "event": "published", "headline": "Polícia prende suspeito de matar investigador em Três Lagoas", "source": "Blog do Márcio Rangel, g1", "ig_id": "17959753692325844", "note": ""}
+{"ts": "2026-12-12T21:48:28", "event": "story", "headline": "Polícia prende suspeito de matar investigador em Três Lagoas", "source": "", "ig_id": "18110898287370625", "note": ""}
