@@ -1993,3 +1993,5 @@
 {"ts": "2026-12-11T23:34:09", "event": "story", "headline": "Força Tática retira drogas e munições de circulação em Itabaiana", "source": "", "ig_id": "17921945946258701", "note": ""}
 {"ts": "2026-12-12T00:05:07", "event": "gerado", "headline": "Atirador com símbolo nazista mata uma pessoa em mesquita de Milwaukee", "source": "g1, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-12T00:05:49", "event": "published", "headline": "Atirador com símbolo nazista mata uma pessoa em mesquita de Milwaukee", "source": "g1, CNN Brasil", "ig_id": "18137418739666381", "note": ""}
+{"ts": "2026-12-12T00:31:39", "event": "gerado", "headline": "Lagoa Seca e Campina Grande celebram Dia do Forró com shows", "source": "G1, Blog do Márcio Rangel", "ig_id": "", "note": ""}
+{"ts": "2026-12-12T00:31:39", "event": "falha_publicacao", "headline": "Lagoa Seca e Campina Grande celebram Dia do Forró com shows", "source": "G1, Blog do Márcio Rangel", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
