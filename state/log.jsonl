@@ -2069,3 +2069,6 @@
 {"ts": "2026-12-12T13:42:32", "event": "gerado", "headline": "Pescador de João Pessoa desaparece após naufrágio de barco no Rio Grande do Sul", "source": "g1 Paraíba, g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-12T13:43:20", "event": "published", "headline": "Pescador de João Pessoa desaparece após naufrágio de barco no Rio Grande do Sul", "source": "g1 Paraíba, g1", "ig_id": "18099573431172749", "note": ""}
 {"ts": "2026-12-12T13:44:02", "event": "story", "headline": "Pescador de João Pessoa desaparece após naufrágio de barco no Rio Grande do Sul", "source": "", "ig_id": "17903163897682264", "note": ""}
+{"ts": "2026-12-12T14:12:38", "event": "pulado", "headline": "Entenda o que muda com o pacote de ajuste fiscal", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.91): Plano fiscal do governo federal reduz emendas em 30% e trava"}
+{"ts": "2026-12-12T14:14:05", "event": "gerado", "headline": "Prefeitura do Rio mobiliza 2 mil agentes em praias durante o verão", "source": "Agência Brasil, Portal Sertão da Paraíba", "ig_id": "", "note": ""}
+{"ts": "2026-12-12T14:14:51", "event": "published", "headline": "Prefeitura do Rio mobiliza 2 mil agentes em praias durante o verão", "source": "Agência Brasil, Portal Sertão da Paraíba", "ig_id": "18006686771806165", "note": ""}
