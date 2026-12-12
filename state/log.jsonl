@@ -2114,3 +2114,5 @@
 {"ts": "2026-12-12T20:52:50", "event": "published", "headline": "Ethel Caterham falece em Surrey aos 117 anos", "source": "Agência Brasil, CNN Brasil", "ig_id": "18140417873496535", "note": ""}
 {"ts": "2026-12-12T21:17:58", "event": "gerado", "headline": "Venezuela registra dívida pública de 242% do PIB em relatório oficial", "source": "BBC News Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-12T21:17:58", "event": "falha_publicacao", "headline": "Venezuela registra dívida pública de 242% do PIB em relatório oficial", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-12T21:22:08", "event": "gerado", "headline": "Venezuela registra dívida pública de 242% do PIB", "source": "BBC News Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-12T21:23:55", "event": "published", "headline": "Venezuela registra dívida pública de 242% do PIB em relatório oficial", "source": "BBC News Brasil", "ig_id": "18025107863728594", "note": ""}
