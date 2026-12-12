@@ -490,3 +490,4 @@ materia:https://www.clickpb.com.br/wp-content/uploads/2026/12/carreta-carregada-
 commons:96885373
 pixabay:466512
 commons:83709454
+commons:119752442
