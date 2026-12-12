@@ -2028,3 +2028,5 @@
 {"ts": "2026-12-12T04:26:21", "event": "falha_publicacao", "headline": "EUA preparam plano para operação militar em Cuba antes do Ano Novo", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-12T04:37:19", "event": "gerado", "headline": "Forças Armadas dos EUA preparam plano de operação militar em Cuba", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-12T04:37:19", "event": "falha_publicacao", "headline": "EUA preparam plano para operação militar em Cuba antes do Ano Novo", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-12T04:51:23", "event": "gerado", "headline": "Ministra da Cultura rebate críticas de artistas sobre gestão da pasta", "source": "BBC News Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-12T04:52:00", "event": "published", "headline": "Ministra da Cultura rebate críticas de artistas sobre gestão da pasta", "source": "BBC News Brasil", "ig_id": "17908820583605903", "note": ""}
