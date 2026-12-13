@@ -2160,3 +2160,7 @@
 {"ts": "2026-12-13T01:48:22", "event": "story", "headline": "João Pessoa instala ponto de hidratação gratuito para pessoas e pets no Aeroclube", "source": "", "ig_id": "18085651250422768", "note": ""}
 {"ts": "2026-12-13T02:26:05", "event": "gerado", "headline": "Governo projeta salário mínimo de R$ 1.743 para 2027", "source": "Radar Sertanejo, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-13T02:26:05", "event": "falha_publicacao", "headline": "Governo projeta salário mínimo de R$ 1.743 para 2027", "source": "Radar Sertanejo, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-13T02:39:42", "event": "pulado", "headline": "Polícia apreende arma, munições e drogas na madrugada em João Pessoa", "source": "", "ig_id": "", "note": "repetida: Força Tática retira drogas e munições de circulação em Itabaiana"}
+{"ts": "2026-12-13T02:43:16", "event": "gerado", "headline": "Idosas do Cras de Gramame recebem certificado de curso digital em João Pessoa", "source": "83 Agora, Portal Sertão da Paraíba", "ig_id": "", "note": ""}
+{"ts": "2026-12-13T02:44:12", "event": "published", "headline": "Idosas do Cras de Gramame recebem certificado de curso digital em João Pessoa", "source": "83 Agora, Portal Sertão da Paraíba", "ig_id": "17913266055606328", "note": ""}
+{"ts": "2026-12-13T02:44:51", "event": "story", "headline": "Idosas do Cras de Gramame recebem certificado de curso digital em João Pessoa", "source": "", "ig_id": "18144460666615700", "note": ""}
