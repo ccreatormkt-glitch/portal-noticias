@@ -2179,3 +2179,5 @@
 {"ts": "2026-12-13T04:27:48", "event": "falha_publicacao", "headline": "Roubo da Mona Lisa em 1911 torna pintura a obra mais famosa do mundo", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-13T04:35:06", "event": "gerado", "headline": "Trump descarta ação militar imediata contra Cuba mas cita cenário grave", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-13T04:35:06", "event": "falha_publicacao", "headline": "Trump descarta ação militar imediata contra Cuba mas cita cenário grave", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-13T05:32:45", "event": "gerado", "headline": "Governo dos EUA descarta ação militar imediata em Cuba, afirma Trump", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-13T05:32:45", "event": "falha_publicacao", "headline": "Trump descarta ação militar imediata contra Cuba mas cita cenário grave", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
