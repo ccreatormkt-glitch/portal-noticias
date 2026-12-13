@@ -2183,3 +2183,5 @@
 {"ts": "2026-12-13T05:32:45", "event": "falha_publicacao", "headline": "Trump descarta ação militar imediata contra Cuba mas cita cenário grave", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-13T05:50:07", "event": "gerado", "headline": "Donald Trump descarta ação militar imediata em Cuba mas cita situação grave", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-13T05:50:07", "event": "falha_publicacao", "headline": "Trump descarta ação militar imediata contra Cuba mas cita cenário grave", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-13T07:05:57", "event": "gerado", "headline": "Líderes de EUA e China marcam quarto encontro em sete meses, diz imprensa", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-13T07:06:38", "event": "published", "headline": "Líderes de EUA e China marcam quarto encontro em sete meses, diz imprensa", "source": "g1", "ig_id": "17919289170481129", "note": ""}
