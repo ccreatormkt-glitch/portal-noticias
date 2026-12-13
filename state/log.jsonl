@@ -2272,3 +2272,6 @@
 {"ts": "2026-12-13T20:27:43", "event": "published", "headline": "Novo chanceler de Israel anuncia mudanças drásticas na política externa", "source": "CNN Brasil", "ig_id": "18100860401674825", "note": ""}
 {"ts": "2026-12-13T20:53:29", "event": "gerado", "headline": "Baía da Traição lidera ranking de segregação racial na Paraíba", "source": "CBN Paraíba, G1 e +5", "ig_id": "", "note": ""}
 {"ts": "2026-12-13T20:53:29", "event": "falha_publicacao", "headline": "Baía da Traição lidera ranking de segregação racial na Paraíba", "source": "CBN Paraíba, G1 e +5", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-13T20:59:21", "event": "gerado", "headline": "Baía da Traição lidera ranking de desigualdade racial na Paraíba", "source": "CBN Paraíba, G1 e +5", "ig_id": "", "note": ""}
+{"ts": "2026-12-13T21:01:48", "event": "published", "headline": "Baía da Traição lidera ranking de segregação racial na Paraíba", "source": "CBN Paraíba, G1 e +5", "ig_id": "17983240805921124", "note": ""}
+{"ts": "2026-12-13T21:02:30", "event": "story", "headline": "Baía da Traição lidera ranking de desigualdade racial na Paraíba", "source": "", "ig_id": "17933637183463601", "note": ""}
