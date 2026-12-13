@@ -2270,3 +2270,5 @@
 {"ts": "2026-12-13T20:23:37", "event": "falha_publicacao", "headline": "Hugo Calderano conquista título inédito no WTT Finals de tênis de mesa", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-13T20:27:00", "event": "gerado", "headline": "Novo chanceler de Israel anuncia mudanças drásticas na política externa", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-13T20:27:43", "event": "published", "headline": "Novo chanceler de Israel anuncia mudanças drásticas na política externa", "source": "CNN Brasil", "ig_id": "18100860401674825", "note": ""}
+{"ts": "2026-12-13T20:53:29", "event": "gerado", "headline": "Baía da Traição lidera ranking de segregação racial na Paraíba", "source": "CBN Paraíba, G1 e +5", "ig_id": "", "note": ""}
+{"ts": "2026-12-13T20:53:29", "event": "falha_publicacao", "headline": "Baía da Traição lidera ranking de segregação racial na Paraíba", "source": "CBN Paraíba, G1 e +5", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
