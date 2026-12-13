@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "18030223262876637": {
-   "ts": 1796302126.2267108,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, não contendo fatos jornalísticos de interesse público."
-  },
-  "17992655034104300": {
-   "ts": 1796302252.8918421,
-   "status": "publicado",
-   "nota": "18241414207321885",
-   "categoria": "cg",
-   "editoria": "CLIMA",
-   "story": "18064933310797391"
-  },
-  "18060859640573847": {
-   "ts": 1796306920.373504,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Jones Manoel critica política econômica do governo Lula e ci"
-  },
   "18107208968643564": {
    "ts": 1796308522.738897,
    "status": "pulado",
@@ -2129,6 +2111,23 @@
    "categoria": "pb",
    "editoria": "POLÍTICA",
    "story": "18212576821326317"
+  },
+  "17999763072065747": {
+   "ts": 1797128345.921508,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lula quer acabar com apostas on-line no Brasil para aumentar"
+  },
+  "17974346625195749": {
+   "ts": 1797128589.8983073,
+   "status": "publicado",
+   "nota": "18141963034636795",
+   "categoria": "brasil",
+   "editoria": "SAÚDE"
+  },
+  "18038148686674670": {
+   "ts": 1797128592.9455307,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
   }
  },
  "tentativas": {
@@ -2319,6 +2318,6 @@
   "18120391439191325": 1
  },
  "refazer": {},
- "aguardando": 1797071804.1437752,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797128593.6847792,
+ "ultimo_tipo": "video"
 }
