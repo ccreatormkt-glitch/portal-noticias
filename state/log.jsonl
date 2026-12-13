@@ -2264,3 +2264,5 @@
 {"ts": "2026-12-13T19:39:56", "event": "gerado", "headline": "Campina Grande sedia seminário internacional sobre mudanças climáticas e recursos hídricos", "source": "THMais", "ig_id": "", "note": ""}
 {"ts": "2026-12-13T19:41:20", "event": "published", "headline": "Campina Grande sedia seminário internacional sobre mudanças climáticas e recursos hídricos", "source": "THMais", "ig_id": "17870648043679433", "note": ""}
 {"ts": "2026-12-13T19:42:05", "event": "story", "headline": "Campina Grande sedia seminário internacional sobre mudanças climáticas e recursos hídricos", "source": "", "ig_id": "18105931049562659", "note": ""}
+{"ts": "2026-12-13T20:16:50", "event": "gerado", "headline": "Hugo Calderano conquista título inédito no WTT Finals de tênis de mesa", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-13T20:16:50", "event": "falha_publicacao", "headline": "Hugo Calderano conquista título inédito no WTT Finals de tênis de mesa", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
