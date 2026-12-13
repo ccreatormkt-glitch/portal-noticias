@@ -2181,3 +2181,5 @@
 {"ts": "2026-12-13T04:35:06", "event": "falha_publicacao", "headline": "Trump descarta ação militar imediata contra Cuba mas cita cenário grave", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-13T05:32:45", "event": "gerado", "headline": "Governo dos EUA descarta ação militar imediata em Cuba, afirma Trump", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-13T05:32:45", "event": "falha_publicacao", "headline": "Trump descarta ação militar imediata contra Cuba mas cita cenário grave", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-13T05:50:07", "event": "gerado", "headline": "Donald Trump descarta ação militar imediata em Cuba mas cita situação grave", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-13T05:50:07", "event": "falha_publicacao", "headline": "Trump descarta ação militar imediata contra Cuba mas cita cenário grave", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
