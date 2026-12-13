@@ -2164,3 +2164,5 @@
 {"ts": "2026-12-13T02:43:16", "event": "gerado", "headline": "Idosas do Cras de Gramame recebem certificado de curso digital em João Pessoa", "source": "83 Agora, Portal Sertão da Paraíba", "ig_id": "", "note": ""}
 {"ts": "2026-12-13T02:44:12", "event": "published", "headline": "Idosas do Cras de Gramame recebem certificado de curso digital em João Pessoa", "source": "83 Agora, Portal Sertão da Paraíba", "ig_id": "17913266055606328", "note": ""}
 {"ts": "2026-12-13T02:44:51", "event": "story", "headline": "Idosas do Cras de Gramame recebem certificado de curso digital em João Pessoa", "source": "", "ig_id": "18144460666615700", "note": ""}
+{"ts": "2026-12-13T03:21:14", "event": "gerado", "headline": "Roubo da Mona Lisa em 1911 torna pintura a obra mais famosa do mundo", "source": "BBC News Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-13T03:21:14", "event": "falha_publicacao", "headline": "Roubo da Mona Lisa em 1911 torna pintura a obra mais famosa do mundo", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
