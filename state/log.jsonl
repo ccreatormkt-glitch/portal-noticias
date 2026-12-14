@@ -2328,3 +2328,5 @@
 {"ts": "2026-12-14T03:25:52", "event": "pulado", "headline": "China habilita mais sete frigoríficos brasileiros para exportação", "source": "", "ig_id": "", "note": "mesmo link de uma notícia já postada (China libera sete plantas brasileiras para vender proteína a)"}
 {"ts": "2026-12-14T03:34:11", "event": "gerado", "headline": "Esquema de agiotagem gota a gota ameaça vítimas e autoridades no Brasil", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-14T03:34:11", "event": "falha_publicacao", "headline": "Agiotas colombianos aplicam golpe de empréstimos com juros abusivos no Brasil", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-14T03:43:53", "event": "gerado", "headline": "Funcionário da PF facilita compra ilegal de 83 fuzis no Rio", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T03:43:53", "event": "falha_publicacao", "headline": "Funcionário da PF facilita compra ilegal de 83 fuzis no Rio", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
