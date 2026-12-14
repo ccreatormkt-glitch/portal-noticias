@@ -2310,3 +2310,5 @@
 {"ts": "2026-12-14T01:36:39", "event": "story", "headline": "Jô Oliveira denuncia injúria racial contra assessor da Prefeitura de Campina", "source": "", "ig_id": "18136437433695327", "note": ""}
 {"ts": "2026-12-14T02:12:04", "event": "gerado", "headline": "Clãs dominam cargos públicos na Paraíba há décadas", "source": "Polêmica Paraíba, 83 Agora", "ig_id": "", "note": ""}
 {"ts": "2026-12-14T02:12:04", "event": "falha_publicacao", "headline": "Clãs dominam cargos públicos na Paraíba há décadas", "source": "Polêmica Paraíba, 83 Agora", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-14T02:18:39", "event": "gerado", "headline": "Clãs dominam cargos públicos e perpetuam poder na Paraíba", "source": "Polêmica Paraíba, 83 Agora", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T02:18:39", "event": "falha_publicacao", "headline": "Clãs dominam cargos públicos na Paraíba há décadas", "source": "Polêmica Paraíba, 83 Agora", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
