@@ -2352,3 +2352,5 @@
 {"ts": "2026-12-14T05:56:18", "event": "falha_publicacao", "headline": "Especialistas ensinam técnicas para retirar bolinhas de roupas sem rasgar tecido", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-14T06:15:07", "event": "gerado", "headline": "Fábrica de Lagoa dos Gatos vende panelas em feiras e ganha R$ 165 mil mensais", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-14T06:15:07", "event": "falha_publicacao", "headline": "Vendas em feiras livres garantem receita mensal de R$ 165 mil para fábrica", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-14T07:11:24", "event": "gerado", "headline": "Participar de amigo secreto na empresa é opcional e não gera punição profissional", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T07:12:11", "event": "published", "headline": "Amigo secreto na empresa não é obrigatório e funcionário pode recusar convite", "source": "g1", "ig_id": "17996403407861026", "note": ""}
