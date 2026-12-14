@@ -2330,3 +2330,5 @@
 {"ts": "2026-12-14T03:34:11", "event": "falha_publicacao", "headline": "Agiotas colombianos aplicam golpe de empréstimos com juros abusivos no Brasil", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-14T03:43:53", "event": "gerado", "headline": "Funcionário da PF facilita compra ilegal de 83 fuzis no Rio", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-14T03:43:53", "event": "falha_publicacao", "headline": "Funcionário da PF facilita compra ilegal de 83 fuzis no Rio", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-14T03:50:26", "event": "gerado", "headline": "Miguel Lago propõe criação de Ministério do Tempo Livre no Brasil", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T03:50:26", "event": "falha_publicacao", "headline": "Miguel Lago propõe criação de Ministério do Tempo Livre no Brasil", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
