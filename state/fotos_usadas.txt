@@ -547,3 +547,4 @@ pixabay:2852332
 materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano1797180067.jpg
 pixabay-video:163116
 pixabay-video:240531
+pixabay-video:381248
