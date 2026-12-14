@@ -2416,3 +2416,6 @@
 {"ts": "2026-12-14T16:25:04", "event": "published", "headline": "Microsoft e Meta enfrentam apagão global e serviços voltam a funcionar", "source": "CNN Brasil", "ig_id": "18459522775130498", "note": ""}
 {"ts": "2026-12-14T16:49:52", "event": "gerado", "headline": "Israel busca reaproximação diplomática com o Brasil após troca de comando", "source": "g1, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-14T16:52:55", "event": "published", "headline": "Israel busca reaproximação diplomática com o Brasil após troca de comando", "source": "g1, CNN Brasil", "ig_id": "18121383014113377", "note": ""}
+{"ts": "2026-12-14T17:05:18", "event": "pulado", "headline": "Por que a Rússia pode estar por trás de ciberataque ao Reino Unido, segundo o governo britânico", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.94): Londres aponta hackers russos em sistema de energia britânic"}
+{"ts": "2026-12-14T17:06:32", "event": "gerado", "headline": "Lula evita hotel de Trump durante o G20 nos EUA", "source": "BBC News Brasil, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T17:07:35", "event": "published", "headline": "Lula evita hotel de Trump durante o G20 nos EUA", "source": "BBC News Brasil, g1", "ig_id": "17945815710406162", "note": ""}
