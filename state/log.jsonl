@@ -2314,3 +2314,6 @@
 {"ts": "2026-12-14T02:18:39", "event": "falha_publicacao", "headline": "Clãs dominam cargos públicos na Paraíba há décadas", "source": "Polêmica Paraíba, 83 Agora", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-14T02:24:46", "event": "gerado", "headline": "Sobrenomes dominam cargos públicos e perpetuam poder na Paraíba", "source": "Polêmica Paraíba, 83 Agora", "ig_id": "", "note": ""}
 {"ts": "2026-12-14T02:24:46", "event": "falha_publicacao", "headline": "Clãs dominam cargos públicos na Paraíba há décadas", "source": "Polêmica Paraíba, 83 Agora", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-14T02:29:45", "event": "gerado", "headline": "Treze é o clube com mais vitórias na Paraíba no século 21", "source": "SóEsporte", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T02:31:22", "event": "published", "headline": "Treze é o clube com mais vitórias na Paraíba no século 21", "source": "SóEsporte", "ig_id": "17895733746457080", "note": ""}
+{"ts": "2026-12-14T02:32:05", "event": "story", "headline": "Treze é o clube com mais vitórias na Paraíba no século 21", "source": "", "ig_id": "18120812180028903", "note": ""}
