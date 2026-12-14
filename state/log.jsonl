@@ -2317,3 +2317,6 @@
 {"ts": "2026-12-14T02:29:45", "event": "gerado", "headline": "Treze é o clube com mais vitórias na Paraíba no século 21", "source": "SóEsporte", "ig_id": "", "note": ""}
 {"ts": "2026-12-14T02:31:22", "event": "published", "headline": "Treze é o clube com mais vitórias na Paraíba no século 21", "source": "SóEsporte", "ig_id": "17895733746457080", "note": ""}
 {"ts": "2026-12-14T02:32:05", "event": "story", "headline": "Treze é o clube com mais vitórias na Paraíba no século 21", "source": "", "ig_id": "18120812180028903", "note": ""}
+{"ts": "2026-12-14T03:00:07", "event": "pulado", "headline": "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.93): Prefeitura do Rio mobiliza 2 mil agentes em praias durante o"}
+{"ts": "2026-12-14T03:09:56", "event": "gerado", "headline": "Agiotas colombianos aplicam golpe de empréstimos com juros abusivos no Brasil", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T03:09:56", "event": "falha_publicacao", "headline": "Agiotas colombianos aplicam golpe de empréstimos com juros abusivos no Brasil", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
