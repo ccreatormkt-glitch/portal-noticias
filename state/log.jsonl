@@ -2412,3 +2412,5 @@
 {"ts": "2026-12-14T15:40:50", "event": "story", "headline": "Campinense contrata meias Cauê Ribas e Bryan Gabriel para 2027", "source": "", "ig_id": "18129161494941593", "note": ""}
 {"ts": "2026-12-14T16:17:49", "event": "gerado", "headline": "Seedorf aponta desafios de Memphis Depay no Corinthians", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-14T16:17:49", "event": "falha_publicacao", "headline": "Seedorf aponta desafios de Memphis Depay no Corinthians", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-14T16:22:57", "event": "gerado", "headline": "Microsoft e Meta enfrentam apagão global e serviços voltam a funcionar", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T16:25:04", "event": "published", "headline": "Microsoft e Meta enfrentam apagão global e serviços voltam a funcionar", "source": "CNN Brasil", "ig_id": "18459522775130498", "note": ""}
