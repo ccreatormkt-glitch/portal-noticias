@@ -2295,3 +2295,5 @@
 {"ts": "2026-12-13T23:24:29", "event": "gerado", "headline": "Ex-mototaxista morre após guarda-roupa cair sobre ele em Santa Luzia", "source": "Portal Correio, Diário do Sertão e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-13T23:25:44", "event": "published", "headline": "Ex-mototaxista morre após guarda-roupa cair sobre ele em Santa Luzia", "source": "Portal Correio, Diário do Sertão e +2", "ig_id": "17996297937096772", "note": ""}
 {"ts": "2026-12-13T23:26:27", "event": "story", "headline": "Ex-mototaxista morre após guarda-roupa cair sobre ele em Santa Luzia", "source": "", "ig_id": "18242090884321593", "note": ""}
+{"ts": "2026-12-14T00:00:58", "event": "gerado", "headline": "China libera sete plantas frigoríficas do Brasil para vender proteínas", "source": "Agência Brasil, 83 Agora", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T00:00:58", "event": "falha_publicacao", "headline": "China libera sete plantas frigoríficas do Brasil para vender proteínas", "source": "Agência Brasil, 83 Agora", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
