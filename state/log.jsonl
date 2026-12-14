@@ -2414,3 +2414,5 @@
 {"ts": "2026-12-14T16:17:49", "event": "falha_publicacao", "headline": "Seedorf aponta desafios de Memphis Depay no Corinthians", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-14T16:22:57", "event": "gerado", "headline": "Microsoft e Meta enfrentam apagão global e serviços voltam a funcionar", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-14T16:25:04", "event": "published", "headline": "Microsoft e Meta enfrentam apagão global e serviços voltam a funcionar", "source": "CNN Brasil", "ig_id": "18459522775130498", "note": ""}
+{"ts": "2026-12-14T16:49:52", "event": "gerado", "headline": "Israel busca reaproximação diplomática com o Brasil após troca de comando", "source": "g1, CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T16:52:55", "event": "published", "headline": "Israel busca reaproximação diplomática com o Brasil após troca de comando", "source": "g1, CNN Brasil", "ig_id": "18121383014113377", "note": ""}

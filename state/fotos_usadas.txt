@@ -570,3 +570,4 @@ pixabay:7895181
 materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/defesa-civil-de-sp-comeca-a-avaliar-imoveis-afetados-por-incendio1797258078.jpg
 pixabay:5749290
 pixabay-video:47158
+pixabay-video:130438
