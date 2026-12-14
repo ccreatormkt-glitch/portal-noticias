@@ -2354,3 +2354,6 @@
 {"ts": "2026-12-14T06:15:07", "event": "falha_publicacao", "headline": "Vendas em feiras livres garantem receita mensal de R$ 165 mil para fábrica", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-14T07:11:24", "event": "gerado", "headline": "Participar de amigo secreto na empresa é opcional e não gera punição profissional", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-14T07:12:11", "event": "published", "headline": "Amigo secreto na empresa não é obrigatório e funcionário pode recusar convite", "source": "g1", "ig_id": "17996403407861026", "note": ""}
+{"ts": "2026-12-14T08:02:02", "event": "gerado", "headline": "Moradores do Mussumagro montam vila natalina artesanal em sala de casa em JP", "source": "G1, g1 Paraíba e +4", "ig_id": "", "note": ""}
+{"ts": "2026-12-14T08:03:10", "event": "published", "headline": "Moradores do Mussumagro montam vila natalina artesanal em sala de casa em JP", "source": "G1, g1 Paraíba e +4", "ig_id": "18099937163692279", "note": ""}
+{"ts": "2026-12-14T08:03:45", "event": "story", "headline": "Moradores do Mussumagro montam vila natalina artesanal em sala de casa em JP", "source": "", "ig_id": "18666642322050848", "note": ""}
