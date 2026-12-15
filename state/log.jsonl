@@ -2587,3 +2587,5 @@
 {"ts": "2026-12-15T19:50:24", "event": "pulado", "headline": "Brasil, México e Canadá anunciam cooperação e aumento do comércio", "source": "", "ig_id": "", "note": "repetida: Cúpula do PT se reúne com Ricardo Coutinho em Brasília sobre 2028"}
 {"ts": "2026-12-15T19:56:16", "event": "gerado", "headline": "Lula defende no G20 que energia não seja usada para coerção", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-15T19:56:57", "event": "published", "headline": "Lula defende no G20 que energia não seja usada para coerção", "source": "g1", "ig_id": "18135441781696167", "note": ""}
+{"ts": "2026-12-15T20:35:15", "event": "gerado", "headline": "Adolescentes atacam chef chinês em metrô de Nova York", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-15T20:35:15", "event": "falha_publicacao", "headline": "Adolescentes atacam chef chinês em metrô de Nova York", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
