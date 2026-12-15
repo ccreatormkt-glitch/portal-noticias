@@ -2475,3 +2475,6 @@
 {"ts": "2026-12-15T00:41:44", "event": "story", "headline": "Justiça de João Pessoa impõe pena de 34 anos a advogado por mortes na orla", "source": "", "ig_id": "17914209411598272", "note": ""}
 {"ts": "2026-12-15T01:17:05", "event": "gerado", "headline": "Paraíba registra 115 mortes por síndrome respiratória grave em 2026", "source": "Repórter PB, Blog do Maurílio Júnior e +9", "ig_id": "", "note": ""}
 {"ts": "2026-12-15T01:17:05", "event": "falha_publicacao", "headline": "Paraíba registra 115 mortes por síndrome respiratória grave em 2026", "source": "Repórter PB, Blog do Maurílio Júnior e +9", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-15T01:21:51", "event": "gerado", "headline": "Paraíba registra 115 mortes por doenças respiratórias graves em 2026", "source": "Repórter PB, Blog do Maurílio Júnior e +10", "ig_id": "", "note": ""}
+{"ts": "2026-12-15T01:22:46", "event": "published", "headline": "Paraíba registra 115 mortes por síndrome respiratória grave em 2026", "source": "Repórter PB, Blog do Maurílio Júnior e +9", "ig_id": "18110854937150294", "note": ""}
+{"ts": "2026-12-15T01:23:50", "event": "story", "headline": "Paraíba registra 115 mortes por doenças respiratórias graves em 2026", "source": "", "ig_id": "18141780070642181", "note": ""}
