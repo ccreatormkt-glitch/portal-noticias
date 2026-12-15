@@ -2538,3 +2538,7 @@
 {"ts": "2026-12-15T12:31:57", "event": "gerado", "headline": "Polícia Militar captura jovem por disparo contra familiar em São José do Sabugi", "source": "83 Agora, Portal Ponto PB e +8", "ig_id": "", "note": ""}
 {"ts": "2026-12-15T12:32:45", "event": "published", "headline": "Polícia Militar captura jovem por disparo contra familiar em São José do Sabugi", "source": "83 Agora, Portal Ponto PB e +8", "ig_id": "18122959361122715", "note": ""}
 {"ts": "2026-12-15T12:34:17", "event": "story", "headline": "Polícia Militar captura jovem por disparo contra familiar em São José do Sabugi", "source": "", "ig_id": "18082151864737758", "note": ""}
+{"ts": "2026-12-15T13:02:56", "event": "pulado", "headline": "Duas mulheres morrem em enxurrada em São Paulo", "source": "", "ig_id": "", "note": "repetida: Defesa Civil vistoria sete prédios após incêndio no centro de São Paulo"}
+{"ts": "2026-12-15T13:03:15", "event": "pulado", "headline": "Incêndio na região da 25 de Março segue ativo após mais de 30 horas", "source": "", "ig_id": "", "note": "O material recebido traz apenas uma manchete repetida sem detalhes suficientes para construir o resumo, pontos e legenda sem acrescentar dados ausentes no texto."}
+{"ts": "2026-12-15T13:07:04", "event": "gerado", "headline": "Conab reduz estimativa de exportação de soja do Brasil", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-15T13:08:08", "event": "published", "headline": "Conab reduz estimativa de exportação de soja do Brasil", "source": "g1", "ig_id": "18578935096078271", "note": ""}
