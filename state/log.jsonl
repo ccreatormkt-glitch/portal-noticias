@@ -2480,3 +2480,5 @@
 {"ts": "2026-12-15T01:23:50", "event": "story", "headline": "Paraíba registra 115 mortes por doenças respiratórias graves em 2026", "source": "", "ig_id": "18141780070642181", "note": ""}
 {"ts": "2026-12-15T01:59:03", "event": "gerado", "headline": "Argentina inclui PCC e Comando Vermelho em lista de grupos terroristas", "source": "RotaPB, g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-15T01:59:03", "event": "falha_publicacao", "headline": "Argentina inclui PCC e Comando Vermelho em lista de grupos terroristas", "source": "RotaPB, g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-15T02:04:01", "event": "gerado", "headline": "Músico infectado com HIV por sangue contaminado na infância recebe cuidados paliativos", "source": "BBC News Brasil, BBC", "ig_id": "", "note": ""}
+{"ts": "2026-12-15T02:04:52", "event": "published", "headline": "Músico infectado com HIV por sangue contaminado na infância recebe cuidados paliativos", "source": "BBC News Brasil, BBC", "ig_id": "17895663960687851", "note": ""}
