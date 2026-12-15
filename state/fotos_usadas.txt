@@ -613,3 +613,4 @@ pixabay:7651882
 pixabay:9596810
 materia:https://s2-g1.glbimg.com/oERCABUt04CNUQYS5JxBwyYhG38=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/s/EJuph8R7iNU0D0B68SEw/torneira-2.jpg
 commons:54189217
+materia:https://www.politicaetc.com.br/wp-content/uploads/2021/09/Gas-de-Cozinha.jpg
