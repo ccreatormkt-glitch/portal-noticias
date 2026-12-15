@@ -2484,3 +2484,5 @@
 {"ts": "2026-12-15T02:04:52", "event": "published", "headline": "Músico infectado com HIV por sangue contaminado na infância recebe cuidados paliativos", "source": "BBC News Brasil, BBC", "ig_id": "17895663960687851", "note": ""}
 {"ts": "2026-12-15T02:29:02", "event": "gerado", "headline": "Governo brasileiro pede perdão a sobreviventes do crime na Candelária no Rio", "source": "Polêmica Paraíba, Agência Brasil e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-15T02:31:33", "event": "published", "headline": "Governo brasileiro pede perdão a sobreviventes do crime na Candelária no Rio", "source": "Polêmica Paraíba, Agência Brasil e +1", "ig_id": "18033455324870812", "note": ""}
+{"ts": "2026-12-15T03:01:15", "event": "gerado", "headline": "Mpox causa encefalomielite e leva cineasta Caio Vieira à morte aos 30 anos", "source": "g1, Portal Ponto PB", "ig_id": "", "note": ""}
+{"ts": "2026-12-15T03:01:15", "event": "falha_publicacao", "headline": "Mpox causa encefalomielite e leva cineasta Caio Vieira à morte aos 30 anos", "source": "g1, Portal Ponto PB", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
