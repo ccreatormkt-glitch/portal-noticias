@@ -2589,3 +2589,5 @@
 {"ts": "2026-12-15T19:56:57", "event": "published", "headline": "Lula defende no G20 que energia não seja usada para coerção", "source": "g1", "ig_id": "18135441781696167", "note": ""}
 {"ts": "2026-12-15T20:35:15", "event": "gerado", "headline": "Adolescentes atacam chef chinês em metrô de Nova York", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-15T20:35:15", "event": "falha_publicacao", "headline": "Adolescentes atacam chef chinês em metrô de Nova York", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-15T20:44:58", "event": "gerado", "headline": "Justiça de Nova York exibe gravação de ataque contra chef chinês em metrô", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-15T20:44:58", "event": "falha_publicacao", "headline": "Adolescentes atacam chef chinês em metrô de Nova York", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
