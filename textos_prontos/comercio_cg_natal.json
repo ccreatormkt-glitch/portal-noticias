@@ -1,0 +1,16 @@
+{
+ "titulo": "Comerciantes de Campina Grande veem movimento fraco a menos de duas semanas do Natal",
+ "chapeu": "ECONOMIA",
+ "linha_fina": "Lojistas dizem que a situação preocupa.",
+ "resumo": "A menos de duas semanas do Natal, o movimento no comércio de Campina Grande é muito baixo. Comerciantes dizem que a situação preocupa. As lojas já estão decoradas para a data.",
+ "pontos": ["Movimento muito baixo no comércio", "Lojistas dizem que a situação preocupa", "Faltam menos de duas semanas para o Natal"],
+ "destaques": ["duas semanas"],
+ "legenda": "🎄 O comércio de Campina Grande vive um Natal de pouco movimento.\n\nA menos de duas semanas da data, lojistas dizem que a situação preocupa. As lojas já estão decoradas, mas o movimento de clientes é muito baixo.\n\nComo está o movimento onde você compra? Conte nos comentários.",
+ "cidade": "Campina Grande",
+ "hashtags": ["campinagrande", "natal", "comercio", "paraiba", "lojistas"],
+ "formato": "noticia",
+ "gatilho": "utilidade",
+ "potencial": 4,
+ "risco": "ok",
+ "categoria": "cg"
+}

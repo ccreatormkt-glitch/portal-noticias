@@ -29,6 +29,10 @@ on:
         description: "crédito da foto (opcional)"
         required: false
         default: ""
+      card_pronto:
+        description: "texto já escrito (caminho de um .json no repositório, ex.: queue/texto_pronto/x.json); usa com pauta e foto"
+        required: false
+        default: ""
       refazer:
         description: "postar de novo mesmo se a notícia já saiu (ex.: trocar a foto)"
         type: boolean
@@ -142,6 +146,7 @@ jobs:
           FOTO: ${{ github.event.inputs.foto }}
           CREDITO: ${{ github.event.inputs.credito }}
           REFAZER: ${{ github.event.inputs.refazer }}
+          CARD_PRONTO: ${{ github.event.inputs.card_pronto }}
         run: |
           if [ "$(date -u +%M)" -lt 10 ]; then python main.py insights || echo "métricas indisponíveis nesta rodada"; python main.py vigiar || true; fi  # métricas e vigia de comentários 1x por hora
           if [ "$MODO" = "dry" ]; then

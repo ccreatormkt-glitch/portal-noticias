@@ -12,6 +12,8 @@
   python main.py historico            últimos posts com as fontes de cada notícia
 """
 import argparse
+import hashlib
+import re
 import os
 import socket
 import json
@@ -295,6 +297,20 @@ def _candidatos(clusters, quantos, mode) -> list:
     return cards
 
 
+def _card_pronto(caminho: str) -> dict:
+    """Carrega um post com o texto já escrito (pedido do Arthur), sem buscar notícia nem reescrever."""
+    import editor
+    card = editor.validate(json.loads(Path(caminho).read_text(encoding="utf-8")))
+    base = " ".join([card["titulo"], card.get("cidade", "")])
+    fp = hashlib.sha1(base.encode("utf-8")).hexdigest()[:16]
+    stems = sorted({w.lower() for w in re.findall(r"[\wÀ-ÿ]{5,}", card["titulo"])})
+    cat = card.get("categoria") or "cg"
+    card.update(fp=fp, stems=stems, source_line=card.get("source_line", "PB Minuto"),
+                titulo_fonte=card["titulo"], regiao=cat, categoria=cat, links=[], cluster_score=0,
+                _ts=time.time(), _variante="A", _nota=5.0)
+    return card
+
+
 def _categoria_do_cache(card: dict) -> str:
     """Categoria de um candidato guardado antes do mix existir."""
     import sources
@@ -415,7 +431,8 @@ def cmd_run(args):
         limit = min(limit, config.MAX_POSTS_PER_DAY - done_today, restante if restante > 0 else limit)
 
     pauta = (getattr(args, "pauta", None) or os.environ.get("PAUTA") or "").strip()
-    clusters = sources.build_clusters(pauta) if pauta else sources.build_clusters()
+    card_pronto = os.environ.get("CARD_PRONTO", "").strip()   # texto já escrito pelo Arthur (arquivo .json no repositório)
+    clusters = [] if card_pronto else (sources.build_clusters(pauta) if pauta else sources.build_clusters())
     if pauta:
         print(f"[run] pauta pedida: \"{pauta}\" ({len(clusters)} grupo(s) de notícia sobre o assunto)")
         limit = 1
@@ -430,7 +447,11 @@ def cmd_run(args):
         if _PAUTA["refazer"]:
             print("[run] refazendo um post a pedido: sem bloqueio de repetição")
     print(f"[run] {len(clusters)} assuntos encontrados, modo={mode}")
-    cards = _candidatos(clusters, max(config.CANDIDATOS, limit), mode)
+    if card_pronto:
+        cards = [_card_pronto(card_pronto)]
+        print(f"[run] texto pronto do Arthur: {cards[0]['titulo']}")
+    else:
+        cards = _candidatos(clusters, max(config.CANDIDATOS, limit), mode)
     for c in cards:
         print(f"  candidato {c['_nota']:5.2f} | pot {c['potencial']} | {c['gatilho']:<13} | {c['titulo'][:70]}")
 
