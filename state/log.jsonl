@@ -2591,3 +2591,5 @@
 {"ts": "2026-12-15T20:35:15", "event": "falha_publicacao", "headline": "Adolescentes atacam chef chinês em metrô de Nova York", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-15T20:44:58", "event": "gerado", "headline": "Justiça de Nova York exibe gravação de ataque contra chef chinês em metrô", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-15T20:44:58", "event": "falha_publicacao", "headline": "Adolescentes atacam chef chinês em metrô de Nova York", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-15T20:50:54", "event": "gerado", "headline": "Adolescentes atacam e matam chef chinês dentro de metrô em Nova York", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-15T20:51:57", "event": "published", "headline": "Adolescentes atacam chef chinês em metrô de Nova York", "source": "g1", "ig_id": "17920721874501981", "note": ""}
