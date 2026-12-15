@@ -2489,3 +2489,6 @@
 {"ts": "2026-12-15T03:03:49", "event": "pulado", "headline": "Caso Caio Vieira: entenda a complicação neurológica rara da mpox que pode levar à morte", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
 {"ts": "2026-12-15T03:08:10", "event": "gerado", "headline": "Lula convida Marcos Pereira para o Ministério de Portos e Aeroportos", "source": "Poder360, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-15T03:08:10", "event": "falha_publicacao", "headline": "Lula convida Marcos Pereira para o Ministério de Portos e Aeroportos", "source": "Poder360, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-15T03:10:59", "event": "pulado", "headline": "Sting lamenta morte do cacique Raoni e presta homenagem: 'Jamais será esquecido'", "source": "", "ig_id": "", "note": "repetida: Cacique Raoni Metuktire morre aos 94 anos em Mato Grosso"}
+{"ts": "2026-12-15T03:21:16", "event": "gerado", "headline": "Lula convida Marcos Pereira para o Ministério de Portos e Aeroportos", "source": "Poder360, CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-15T03:21:57", "event": "published", "headline": "Lula convida Marcos Pereira para o Ministério de Portos e Aeroportos", "source": "Poder360, CNN Brasil", "ig_id": "18142520626650436", "note": ""}
