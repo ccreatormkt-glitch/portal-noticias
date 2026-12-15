@@ -2604,3 +2604,5 @@
 {"ts": "2026-12-15T21:55:24", "event": "story", "headline": "Lucas Ribeiro viabiliza R$ 200 milhões do BNDES para a Paraíba", "source": "", "ig_id": "18054820361822937", "note": ""}
 {"ts": "2026-12-15T22:29:13", "event": "gerado", "headline": "Justiça suspende rescisão de contrato de Yuri Alberto com o Corinthians", "source": "CNN Brasil, ge", "ig_id": "", "note": ""}
 {"ts": "2026-12-15T22:29:56", "event": "published", "headline": "Justiça suspende rescisão de contrato de Yuri Alberto com o Corinthians", "source": "CNN Brasil, ge", "ig_id": "17993412948120562", "note": ""}
+{"ts": "2026-12-15T22:56:06", "event": "gerado", "headline": "Polícia captura homem que ordenou roubo e sequestro de antigo empregador em João Pessoa", "source": "ParaíbaJá, 83 Agora e +7", "ig_id": "", "note": ""}
+{"ts": "2026-12-15T22:56:06", "event": "falha_publicacao", "headline": "Polícia captura homem que ordenou roubo e sequestro de antigo empregador em João Pessoa", "source": "ParaíbaJá, 83 Agora e +7", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
