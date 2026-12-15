@@ -600,3 +600,4 @@ pixabay:947207
 pixabay-video:34091
 materia:https://bigpb.com.br/wp-content/uploads/2026/12/Screenshot_20261215_091918_WhatsApp.jpg
 materia:https://s2-g1.glbimg.com/DFPazWUYe9MBmflShHWsWC1r3v4=/3000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/U/b/oOYsHuRwuYL4iKAlYAsQ/colheitasoja-014.jpg
+materia:https://mauriliojunior.com/wp-content/uploads/2026/06/letreiroJoaoPessoa_foto_dayseeuzebio-11-1536x1024-1.jpg

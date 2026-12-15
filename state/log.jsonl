@@ -2542,3 +2542,7 @@
 {"ts": "2026-12-15T13:03:15", "event": "pulado", "headline": "Incêndio na região da 25 de Março segue ativo após mais de 30 horas", "source": "", "ig_id": "", "note": "O material recebido traz apenas uma manchete repetida sem detalhes suficientes para construir o resumo, pontos e legenda sem acrescentar dados ausentes no texto."}
 {"ts": "2026-12-15T13:07:04", "event": "gerado", "headline": "Conab reduz estimativa de exportação de soja do Brasil", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-15T13:08:08", "event": "published", "headline": "Conab reduz estimativa de exportação de soja do Brasil", "source": "g1", "ig_id": "18578935096078271", "note": ""}
+{"ts": "2026-12-15T13:26:31", "event": "pulado", "headline": "Mpox na Paraíba: casos confirmados chegam a 83; João Pessoa concentra quase 75% das infecções", "source": "", "ig_id": "", "note": "mesmo link de uma notícia já postada (Casos de Mpox chegam a 83 na Paraíba após aumento semanal)"}
+{"ts": "2026-12-15T13:28:29", "event": "gerado", "headline": "Sedurb nega privatização da orla de João Pessoa", "source": "Blog do Maurílio Júnior, Polêmica Paraíba e +5", "ig_id": "", "note": ""}
+{"ts": "2026-12-15T13:29:34", "event": "published", "headline": "Sedurb nega privatização da orla de João Pessoa", "source": "Blog do Maurílio Júnior, Polêmica Paraíba e +5", "ig_id": "18190330933424977", "note": ""}
+{"ts": "2026-12-15T13:31:08", "event": "story", "headline": "Sedurb nega privatização da orla de João Pessoa", "source": "", "ig_id": "18138465289666261", "note": ""}
