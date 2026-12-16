@@ -2674,3 +2674,7 @@
 {"ts": "2026-12-16T09:44:31", "event": "gerado", "headline": "Campina Grande tem concerto gratuito de Agnes Nunes com 140 estudantes", "source": "Portal Ponto PB", "ig_id": "", "note": ""}
 {"ts": "2026-12-16T09:45:15", "event": "published", "headline": "Campina Grande tem concerto gratuito de Agnes Nunes com 140 estudantes", "source": "Portal Ponto PB", "ig_id": "17974854453196131", "note": ""}
 {"ts": "2026-12-16T09:45:50", "event": "story", "headline": "Campina Grande tem concerto gratuito de Agnes Nunes com 140 estudantes", "source": "", "ig_id": "18028067312931284", "note": ""}
+{"ts": "2026-12-16T10:14:52", "event": "pulado", "headline": "Nova morte ligada à mpox: o que se sabe sobre o surto no Brasil e quem pode se vacinar", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.92): Ministério da Saúde contabiliza 2.932 infecções por mpox no "}
+{"ts": "2026-12-16T10:15:33", "event": "pulado", "headline": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): Lula não saúda Donald Trump durante cúpula do G20"}
+{"ts": "2026-12-16T10:20:57", "event": "gerado", "headline": "CEO da Nvidia admite novos casos extraconjugais em depoimento ao Congresso dos EUA", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-16T10:21:42", "event": "published", "headline": "CEO da Nvidia admite novos casos extraconjugais em depoimento ao Congresso dos EUA", "source": "g1", "ig_id": "18086256158356707", "note": ""}
