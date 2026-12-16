@@ -2622,3 +2622,5 @@
 {"ts": "2026-12-16T00:54:22", "event": "pulado", "headline": "Escala 5x2: veja o que muda na jornada de trabalho a partir de amanhã", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.92): Ministério do Trabalho publica regras para a escala 5 por 2"}
 {"ts": "2026-12-16T00:58:02", "event": "gerado", "headline": "INSS reduz prazo de resposta para 21 dias no Brasil", "source": "83 Agora, Agência Brasil e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-16T00:58:02", "event": "falha_publicacao", "headline": "INSS reduz prazo de resposta para 21 dias no Brasil", "source": "83 Agora, Agência Brasil e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-16T01:06:03", "event": "gerado", "headline": "INSS reduz prazo de resposta para 21 dias no fechamento de dezembro", "source": "83 Agora, Agência Brasil e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-16T01:07:04", "event": "published", "headline": "INSS reduz prazo de resposta para 21 dias no Brasil", "source": "83 Agora, Agência Brasil e +1", "ig_id": "18656972659047875", "note": ""}
