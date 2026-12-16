@@ -2762,3 +2762,5 @@
 {"ts": "2026-12-16T23:16:15", "event": "story", "headline": "Natal Iluminado de Campina Grande tem atrações culturais gratuitas neste fim de semana", "source": "", "ig_id": "17909469207606763", "note": ""}
 {"ts": "2026-12-16T23:48:29", "event": "gerado", "headline": "Prefeitura de São Paulo suspende rodízio de veículos após fortes chuvas", "source": "CNN Brasil, Catolé News e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-16T23:48:29", "event": "falha_publicacao", "headline": "Prefeitura de São Paulo suspende rodízio de veículos após fortes chuvas", "source": "CNN Brasil, Catolé News e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-16T23:56:13", "event": "gerado", "headline": "Prefeitura de São Paulo suspende rodízio de veículos após fortes chuvas", "source": "Folha de S.Paulo, Big PB e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-16T23:56:52", "event": "published", "headline": "Prefeitura de São Paulo suspende rodízio de veículos após fortes chuvas", "source": "Folha de S.Paulo, Big PB e +2", "ig_id": "17918158023593071", "note": ""}
