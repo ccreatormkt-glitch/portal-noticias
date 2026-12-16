@@ -617,3 +617,4 @@ materia:https://www.politicaetc.com.br/wp-content/uploads/2021/09/Gas-de-Cozinha
 pixabay-video:75534
 pixabay:4964903
 materia:https://s2-g1.glbimg.com/XAPXbpknqcBolLEDl2BsNRmUxI4=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/P/OJVNRRTI2mqzZrugb3rA/imagem-oleo-mario.jfif
+materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro1797373216.jpg
