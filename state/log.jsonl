@@ -2743,3 +2743,6 @@
 {"ts": "2026-12-16T20:49:13", "event": "story", "headline": "Hospital de Trauma de Campina Grande faz 47 captações de órgãos em 2026", "source": "", "ig_id": "18665684047022997", "note": ""}
 {"ts": "2026-12-16T21:22:02", "event": "gerado", "headline": "António Guterres cita Tancredo Neves em despedida da ONU", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-16T21:22:35", "event": "published", "headline": "António Guterres cita Tancredo Neves em despedida da ONU", "source": "g1", "ig_id": "18044583266850555", "note": ""}
+{"ts": "2026-12-16T21:41:07", "event": "pulado", "headline": "Venda exclusiva para o prêmio de R$ 1 bi da Mega da Virada começa hoje", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-16T21:48:13", "event": "gerado", "headline": "Biblioteca Nacional cede 3 milhões de arquivos para treinar IA brasileira", "source": "83 Agora, Agência Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-16T21:48:13", "event": "falha_publicacao", "headline": "Biblioteca Nacional cede 3 milhões de arquivos para treinar IA brasileira", "source": "83 Agora, Agência Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
