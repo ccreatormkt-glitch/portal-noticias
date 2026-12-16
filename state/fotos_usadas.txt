@@ -632,3 +632,4 @@ materia:https://www.radarsertanejo.com/wp-content/uploads/2026/12/adriano-galdin
 pixabay:1868064
 pixabay:1486358
 materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/metro-inicia-venda-de-passaportes-para-o-reveillon-em-copacabana1797416476.jpg
+pixabay-video:94468
