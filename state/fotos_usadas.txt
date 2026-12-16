@@ -635,3 +635,4 @@ materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/metro-inicia-v
 pixabay-video:94468
 commons:1821726
 materia:https://www.reporterpb.com.br/og/195874.jpg
+materia:https://s2-g1.glbimg.com/VGB6zy5-DuxryyJ07tDkk4Yk6Hw=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/G/mqiPQ2Q9umFV1J22qgqA/design-sem-nome-2026-12-16t075822.536.jpg
