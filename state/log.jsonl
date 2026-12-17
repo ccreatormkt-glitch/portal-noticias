@@ -2809,3 +2809,5 @@
 {"ts": "2026-12-17T05:32:00", "event": "gerado", "headline": "Adriano Galdino planeja voltar à presidência da Assembleia em 2028", "source": "Resenha Politika, Cariri Ligado e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T05:32:48", "event": "published", "headline": "Adriano Galdino planeja voltar à presidência da Assembleia em 2028", "source": "Resenha Politika, Cariri Ligado e +1", "ig_id": "18137677957769729", "note": ""}
 {"ts": "2026-12-17T05:33:24", "event": "story", "headline": "Adriano Galdino planeja voltar à presidência da Assembleia em 2028", "source": "", "ig_id": "18042294383653928", "note": ""}
+{"ts": "2026-12-17T06:09:07", "event": "gerado", "headline": "Gecex elimina taxa de compra externa de itens de saúde e modelos de treino", "source": "Agência Brasil, 83 Agora", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T06:09:07", "event": "falha_publicacao", "headline": "Gecex elimina taxa de compra externa de itens de saúde e modelos de treino", "source": "Agência Brasil, 83 Agora", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
