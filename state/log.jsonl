@@ -2857,3 +2857,6 @@
 {"ts": "2026-12-17T14:18:21", "event": "published", "headline": "Trump barra abertura de documentos sobre Jeffrey Epstein nos EUA", "source": "BBC News Brasil, BBC e +1", "ig_id": "18124129969972377", "note": ""}
 {"ts": "2026-12-17T14:44:01", "event": "gerado", "headline": "OMC investiga sobretaxas dos EUA contra produtos brasileiros", "source": "CNN Brasil, g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T14:44:48", "event": "published", "headline": "OMC investiga sobretaxas dos EUA contra produtos brasileiros", "source": "CNN Brasil, g1", "ig_id": "18111909070976048", "note": ""}
+{"ts": "2026-12-17T15:41:06", "event": "pulado", "headline": "Julgamento de ministros do STF: Fachin estipula prazo para PGR dar parecer", "source": "", "ig_id": "", "note": "mesmo fato já postado: STF retoma julgamento sobre regras da escala 5x2 na segunda-"}
+{"ts": "2026-12-17T15:49:32", "event": "gerado", "headline": "Estudantes vencem todas as categorias do 32º Prêmio Jovem Cientista em Brasília", "source": "Agência Brasil, ParaibaOnline", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T15:49:33", "event": "pulado", "headline": "Estudantes vencem todas as categorias do 32º Prêmio Jovem Cientista em Brasília", "source": "Agência Brasil, ParaibaOnline", "ig_id": "", "note": "mesmo fato já postado: Estudantes da UFCG vencem torneio nacional do STF"}
