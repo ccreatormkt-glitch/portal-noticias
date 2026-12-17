@@ -2768,3 +2768,5 @@
 {"ts": "2026-12-17T00:15:25", "event": "pulado", "headline": "Congresso da Argentina aprova suspensão das eleições primárias em vitória para Milei", "source": "", "ig_id": "", "note": "mesmo fato já postado: Crise social na Argentina fecha 32 empresas e tira 490 empre"}
 {"ts": "2026-12-17T00:22:38", "event": "gerado", "headline": "Pilotos ignoram avisos de tempestade e Learjet cai na Flórida", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T00:22:38", "event": "falha_publicacao", "headline": "Pilotos ignoram avisos de tempestade e Learjet cai na Flórida", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-17T00:28:56", "event": "gerado", "headline": "Relatório diz que avião ignorou alertas de tempestade antes de cair na Flórida", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T00:28:56", "event": "falha_publicacao", "headline": "Pilotos ignoram avisos de tempestade e Learjet cai na Flórida", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
