@@ -2883,3 +2883,6 @@
 {"ts": "2026-12-17T20:04:43", "event": "pulado", "headline": "Deputado argentino veterano da guerra das Malvinas rasga bandeira britânica", "source": "", "ig_id": "", "note": "já está no Instagram:  Reino Unido anuncia reforma política e novos investimentos "}
 {"ts": "2026-12-17T20:11:40", "event": "gerado", "headline": "Cursos de Medicina na Paraíba sobem nota no Enamed 2026", "source": "Portal Patos, O Pipoco", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T20:11:40", "event": "falha_publicacao", "headline": "Cursos de Medicina na Paraíba sobem nota no Enamed 2026", "source": "Portal Patos, O Pipoco", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-17T20:16:49", "event": "gerado", "headline": "Faculdades de Medicina da Paraíba têm novos conceitos no Enamed 2026", "source": "Portal Patos, O Pipoco", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T20:17:31", "event": "published", "headline": "Cursos de Medicina na Paraíba sobem nota no Enamed 2026", "source": "Portal Patos, O Pipoco", "ig_id": "17983893927156928", "note": ""}
+{"ts": "2026-12-17T20:18:56", "event": "story", "headline": "Faculdades de Medicina da Paraíba têm novos conceitos no Enamed 2026", "source": "", "ig_id": "18119732588619839", "note": ""}
