@@ -2774,3 +2774,5 @@
 {"ts": "2026-12-17T00:34:52", "event": "falha_publicacao", "headline": "Pilotos ignoram avisos de tempestade e Learjet cai na Flórida", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-17T00:40:10", "event": "gerado", "headline": "Trabalhadores chineses de obra da BYD na Bahia são localizados em Sergipe", "source": "BBC News Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T00:41:16", "event": "published", "headline": "Trabalhadores chineses de obra da BYD na Bahia são localizados em Sergipe", "source": "BBC News Brasil", "ig_id": "17973304521215433", "note": ""}
+{"ts": "2026-12-17T01:00:32", "event": "gerado", "headline": "Israel autoriza construção de 3 mil casas na Cisjordânia", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T01:01:12", "event": "published", "headline": "Israel autoriza construção de 3 mil casas na Cisjordânia", "source": "g1", "ig_id": "18101507837398895", "note": ""}
