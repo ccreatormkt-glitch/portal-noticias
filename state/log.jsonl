@@ -2772,3 +2772,5 @@
 {"ts": "2026-12-17T00:28:56", "event": "falha_publicacao", "headline": "Pilotos ignoram avisos de tempestade e Learjet cai na Flórida", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-17T00:34:52", "event": "gerado", "headline": "Pilotos ignoram alertas de tempestade e avião cai com 9 pessoas na Flórida", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T00:34:52", "event": "falha_publicacao", "headline": "Pilotos ignoram avisos de tempestade e Learjet cai na Flórida", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-17T00:40:10", "event": "gerado", "headline": "Trabalhadores chineses de obra da BYD na Bahia são localizados em Sergipe", "source": "BBC News Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T00:41:16", "event": "published", "headline": "Trabalhadores chineses de obra da BYD na Bahia são localizados em Sergipe", "source": "BBC News Brasil", "ig_id": "17973304521215433", "note": ""}
