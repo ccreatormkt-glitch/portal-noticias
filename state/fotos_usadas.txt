@@ -664,3 +664,4 @@ materia:https://www.reporterpb.com.br/og/195910.jpg
 materia:https://uploads.polemicaparaiba.com.br/2026/12/social-img20250924142327297-768473-1220643.jpg
 pixabay:3150730
 materia:https://s2-g1.glbimg.com/g1vgddWR85UG6sJHnkd1i9sjNPE=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/V/IS6HHATy635au8reZFng/whatsapp-image-2026-12-07-at-17.07.50.jpeg
+pixabay:180339
