@@ -678,3 +678,4 @@ pixabay-video:133898
 pixabay:592544
 materia:https://paraibabusiness.com.br/atual/wp-content/uploads/2026/12/0d99b9a2b6d804674355bba6e1a6ac37.webp
 materia:https://s2-g1.glbimg.com/Wu24uyOuTWiEawVeFQaCpZbIWXE=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/F/2lQdAYSQqVBe8ZPxZ9aQ/boneca.jpg
+pixabay:6809719
