@@ -2865,3 +2865,5 @@
 {"ts": "2026-12-17T16:18:10", "event": "gerado", "headline": "Polícia prende em Recife homem que assediava criança de 9 anos", "source": "MaisPB, Folha Patoense e +11", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T16:18:52", "event": "published", "headline": "Polícia prende em Recife homem que assediava criança de 9 anos", "source": "MaisPB, Folha Patoense e +11", "ig_id": "18148637176716749", "note": ""}
 {"ts": "2026-12-17T16:19:31", "event": "story", "headline": "Polícia prende em Recife homem que assediava criança de 9 anos", "source": "", "ig_id": "18086387366381434", "note": ""}
+{"ts": "2026-12-17T16:57:33", "event": "gerado", "headline": "INMET emite alerta de baixa umidade para 106 cidades da Paraíba nesta quinta", "source": "Patos Online, Brasil 61 e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T16:57:34", "event": "falha_publicacao", "headline": "INMET emite alerta de baixa umidade para 106 cidades da Paraíba nesta quinta", "source": "Patos Online, Brasil 61 e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
