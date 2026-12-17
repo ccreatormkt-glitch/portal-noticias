@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18157471543532479": {
-   "ts": 1796320572.7385685,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18149838748593716": {
-   "ts": 1796320626.6683676,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18116471657143154": {
    "ts": 1796320677.003694,
    "status": "erro",
@@ -2142,6 +2132,18 @@
    "categoria": "pb",
    "editoria": "POLÍCIA",
    "story": "18353414239253727"
+  },
+  "18130618345681431": {
+   "ts": 1797530872.160361,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Aquário de João Pessoa registra nascimento inédito de pingui"
+  },
+  "18443783065199217": {
+   "ts": 1797531008.5715864,
+   "status": "publicado",
+   "nota": "18102591596396826",
+   "categoria": "brasil",
+   "editoria": "POLÍCIA"
   }
  },
  "tentativas": {
@@ -2427,6 +2429,6 @@
   "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 1797530560.8722148,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797531014.0403943,
+ "ultimo_tipo": "video"
 }
