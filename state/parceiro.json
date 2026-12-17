@@ -1,28 +1,5 @@
 {
  "vistos": {
-  "18107208968643564": {
-   "ts": 1796308522.738897,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia Civil resgata cadela e filhotes em situação de maus-"
-  },
-  "17955385368050408": {
-   "ts": 1796309138.4355967,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18126198230317808": {
-   "ts": 1796309200.8678496,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18080984081771872": {
-   "ts": 1796309637.1876826,
-   "status": "publicado",
-   "nota": "18092565881281153",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18192672394412924"
-  },
   "17920742931265491": {
    "ts": 1796314809.355548,
    "status": "erro",
@@ -2128,6 +2105,29 @@
    "ts": 1797128592.9455307,
    "status": "pulado",
    "nota": "tema proibido (filtro fixo)"
+  },
+  "18085241702394093": {
+   "ts": 1797470259.6847112,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
+  },
+  "17913083943327541": {
+   "ts": 1797470710.023102,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Defesa Civil vistoria sete prédios após incêndio no centro d"
+  },
+  "17962872981297629": {
+   "ts": 1797470710.0234468,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
+  },
+  "18659755492060793": {
+   "ts": 1797470909.7498844,
+   "status": "publicado",
+   "nota": "18112801766249681",
+   "categoria": "cg",
+   "editoria": "POLÍTICA",
+   "story": "18033356795871503"
   }
  },
  "tentativas": {
@@ -2397,9 +2397,11 @@
   "18114652790233821": 1,
   "18129563963513243": 1,
   "17904575553611901": 1,
-  "18093132524280546": 1
+  "18093132524280546": 1,
+  "17957632803276211": 1,
+  "18588164452076160": 1
  },
  "refazer": {},
- "aguardando": 1797450463.4933999,
- "ultimo_tipo": "video"
+ "aguardando": 1797470954.6721573,
+ "ultimo_tipo": "imagem"
 }
