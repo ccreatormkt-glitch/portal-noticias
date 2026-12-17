@@ -2867,3 +2867,6 @@
 {"ts": "2026-12-17T16:19:31", "event": "story", "headline": "Polícia prende em Recife homem que assediava criança de 9 anos", "source": "", "ig_id": "18086387366381434", "note": ""}
 {"ts": "2026-12-17T16:57:33", "event": "gerado", "headline": "INMET emite alerta de baixa umidade para 106 cidades da Paraíba nesta quinta", "source": "Patos Online, Brasil 61 e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T16:57:34", "event": "falha_publicacao", "headline": "INMET emite alerta de baixa umidade para 106 cidades da Paraíba nesta quinta", "source": "Patos Online, Brasil 61 e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-17T17:04:16", "event": "gerado", "headline": "Sesc abre 30 vagas para ensino médio técnico noturno em Campina Grande", "source": "Big PB, G1 e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T17:04:57", "event": "published", "headline": "Sesc abre 30 vagas para ensino médio técnico noturno em Campina Grande", "source": "Big PB, G1 e +2", "ig_id": "18242249548320290", "note": ""}
+{"ts": "2026-12-17T17:05:35", "event": "story", "headline": "Sesc abre 30 vagas para ensino médio técnico noturno em Campina Grande", "source": "", "ig_id": "18033021551870094", "note": ""}
