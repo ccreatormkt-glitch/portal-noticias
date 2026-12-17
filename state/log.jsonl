@@ -2797,3 +2797,6 @@
 {"ts": "2026-12-17T03:50:25", "event": "gerado", "headline": "Aquário registra nascimento inédito de filhote de pinguim em João Pessoa", "source": "CBN Paraíba, g1 Paraíba e +4", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T03:50:25", "event": "falha_publicacao", "headline": "Aquário registra nascimento inédito de filhote de pinguim em João Pessoa", "source": "CBN Paraíba, g1 Paraíba e +4", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-17T03:54:06", "event": "pulado", "headline": "Manchas de óleo no Litoral da Paraíba: o que se sabe sobre o caso", "source": "", "ig_id": "", "note": "repetida: Resíduos de petróleo surgem em praias de João Pessoa e mais cinco cidades da Par"}
+{"ts": "2026-12-17T04:03:20", "event": "gerado", "headline": "Aquário de João Pessoa registra nascimento inédito de pinguim", "source": "CBN Paraíba, g1 Paraíba e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T04:04:58", "event": "published", "headline": "Aquário registra nascimento inédito de filhote de pinguim em João Pessoa", "source": "CBN Paraíba, g1 Paraíba e +4", "ig_id": "18081794246746681", "note": ""}
+{"ts": "2026-12-17T04:05:34", "event": "story", "headline": "Aquário de João Pessoa registra nascimento inédito de pinguim", "source": "", "ig_id": "18134458132869895", "note": ""}
