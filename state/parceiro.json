@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "17891446329485453": {
-   "ts": 1796321557.7731154,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18112717070627012": {
-   "ts": 1796321630.8138843,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17889856824623299": {
-   "ts": 1796321653.8576348,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18026247470722010": {
    "ts": 1796322019.5577662,
    "status": "erro",
@@ -2159,6 +2144,24 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "17969068884254028"
+  },
+  "18224644513343551": {
+   "ts": 1797547467.3335683,
+   "status": "pulado",
+   "nota": "IA: O conteúdo da fala do vídeo é composto apenas por repetições sem sentido, não apresentando uma notícia clara ou coerente para ser processada."
+  },
+  "18040117703854010": {
+   "ts": 1797547493.5369716,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Ataque a tiros mata jovem e fere duas pessoas em Alagoa Nova"
+  },
+  "18142638922684655": {
+   "ts": 1797547690.1548223,
+   "status": "publicado",
+   "nota": "18083110190412728",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "17976927258192174"
   }
  },
  "tentativas": {
@@ -2445,6 +2448,6 @@
   "17908210365655827": 1
  },
  "refazer": {},
- "aguardando": 1797546819.4668963,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797547768.6766787,
+ "ultimo_tipo": "video"
 }
