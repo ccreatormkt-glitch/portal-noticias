@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18124954859287363": {
-   "ts": 1796321449.6371474,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18135478627693833": {
    "ts": 1796321465.9893868,
    "status": "erro",
@@ -2153,6 +2148,14 @@
    "categoria": "jp",
    "editoria": "ECONOMIA",
    "story": "18093439073278055"
+  },
+  "18380418436211365": {
+   "ts": 1797543217.1276617,
+   "status": "publicado",
+   "nota": "18063159635596358",
+   "categoria": "jp",
+   "editoria": "POLÍTICA",
+   "story": "18138274051826527"
   }
  },
  "tentativas": {
@@ -2438,6 +2441,6 @@
   "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 1797541539.0401785,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797543295.3762183,
+ "ultimo_tipo": "video"
 }
