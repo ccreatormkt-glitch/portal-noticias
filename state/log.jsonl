@@ -2814,3 +2814,5 @@
 {"ts": "2026-12-17T06:17:04", "event": "gerado", "headline": "Gecex elimina taxa de compra externa de simuladores médicos e preservativos femininos", "source": "Agência Brasil, 83 Agora", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T06:17:04", "event": "falha_publicacao", "headline": "Gecex elimina taxa de compra externa de itens de saúde e modelos de treino", "source": "Agência Brasil, 83 Agora", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-17T06:45:41", "event": "pulado", "headline": "Tarifas de preservativos femininos e simuladores médicos são zeradas", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-17T08:20:03", "event": "gerado", "headline": "Ibovespa subiu 0,7% e atingiu 163 mil pontos na B3", "source": "Paraíba Business, Agência Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T08:21:20", "event": "published", "headline": "Ibovespa subiu 0,7% e atingiu 163 mil pontos na B3", "source": "Paraíba Business, Agência Brasil", "ig_id": "18429587164158898", "note": ""}
