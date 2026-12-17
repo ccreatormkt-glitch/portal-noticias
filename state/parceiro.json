@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "18118267583611799": {
-   "ts": 1796319987.577346,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17999205621101665": {
-   "ts": 1796320004.3547266,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18459911683122436": {
-   "ts": 1796320190.5861516,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18079130288466730": {
-   "ts": 1796320206.9995108,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17996481900067517": {
-   "ts": 1796320332.6499503,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18157471543532479": {
    "ts": 1796320572.7385685,
    "status": "erro",
@@ -2139,6 +2114,34 @@
    "nota": "18032443361698802",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "18010830443791616": {
+   "ts": 1797526748.165392,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17924296431245699": {
+   "ts": 1797526748.906042,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17966303457258588": {
+   "ts": 1797526749.6056066,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18078522347604384": {
+   "ts": 1797526775.5922236,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.94): TRE marca diplomação dos eleitos na Paraíba para 17 de dezem"
+  },
+  "17923776366539693": {
+   "ts": 1797526933.0085018,
+   "status": "publicado",
+   "nota": "18164724787508112",
+   "categoria": "pb",
+   "editoria": "POLÍCIA",
+   "story": "18353414239253727"
   }
  },
  "tentativas": {
@@ -2421,12 +2424,9 @@
   "17992039274886754": 1,
   "18458478061125311": 1,
   "18021093194973686": 1,
-  "18489345094188246": 1,
-  "18010830443791616": 2,
-  "17924296431245699": 2,
-  "17966303457258588": 2
+  "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 1797525264.4631016,
- "ultimo_tipo": "video"
+ "aguardando": 1797526975.8466163,
+ "ultimo_tipo": "imagem"
 }
