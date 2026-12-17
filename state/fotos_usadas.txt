@@ -695,3 +695,4 @@ pixabay-video:144034
 pixabay:219983
 materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes1797538865.jpg
 pixabay:5139530
+materia:https://portalpatos.com/arquivos/imagens1/pp_20261217_171833_6b244399f33ee.webp
