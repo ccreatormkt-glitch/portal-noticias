@@ -1,55 +1,5 @@
 {
  "vistos": {
-  "18066986624530425": {
-   "ts": 1796320709.469076,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18104383898646584": {
-   "ts": 1796320764.8050683,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18497290369129958": {
-   "ts": 1796320785.1861875,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18139582936741601": {
-   "ts": 1796321095.2826705,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18101326517668110": {
-   "ts": 1796321143.3251448,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18066822920636333": {
-   "ts": 1796321327.7920876,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18078281234771990": {
-   "ts": 1796321365.979579,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18102162548405619": {
-   "ts": 1796321382.5406964,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18136556866788977": {
-   "ts": 1796321399.0670643,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17942322852122336": {
-   "ts": 1796321415.4541037,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18146932405617346": {
    "ts": 1796321431.9583976,
    "status": "erro",
@@ -2147,6 +2097,59 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17955558630054306"
+  },
+  "18142633336680832": {
+   "ts": 1797538434.6025786,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Hugo Motta lança candidatura ao comando da Câmara e isola PL"
+  },
+  "18158836417538531": {
+   "ts": 1797538456.7452962,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Festival do Brasil escala 38 artistas para a cerimônia de Lu"
+  },
+  "17949167349089994": {
+   "ts": 1797538567.4129324,
+   "status": "pulado",
+   "nota": "IA: O conteúdo é uma peça publicitária de uma empresa privada, não se tratando de uma notícia de interesse público."
+  },
+  "18101461943410111": {
+   "ts": 1797538598.5207992,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Operação Rodovida intensifica fiscalização de trânsito em Ca"
+  },
+  "18114016502363531": {
+   "ts": 1797538633.2567163,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Operação Rodovida intensifica fiscalização de trânsito em Ca"
+  },
+  "18207212815390972": {
+   "ts": 1797538656.2128456,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Operação Rodovida intensifica fiscalização de trânsito em Ca"
+  },
+  "17936516664163774": {
+   "ts": 1797538695.1272266,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Aquário de João Pessoa registra nascimento inédito de pingui"
+  },
+  "17960606721322733": {
+   "ts": 1797538717.8805752,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Aquário de João Pessoa registra nascimento inédito de pingui"
+  },
+  "18119485250615038": {
+   "ts": 1797538732.537921,
+   "status": "pulado",
+   "nota": "IA: O conteúdo é uma peça publicitária de uma loja de materiais de construção, não configurando uma notícia."
+  },
+  "18135239212804530": {
+   "ts": 1797538961.089748,
+   "status": "publicado",
+   "nota": "18102170501408462",
+   "categoria": "cg",
+   "editoria": "ECONOMIA",
+   "story": "18105263846074305"
   }
  },
  "tentativas": {
@@ -2432,6 +2435,6 @@
   "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 1797536977.989231,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797539034.0383108,
+ "ultimo_tipo": "video"
 }
