@@ -2906,3 +2906,5 @@
 {"ts": "2026-12-17T22:48:41", "event": "pulado", "headline": "É #FAKE que vídeo de protesto em Cuba foi gravado após Trump pressionar líderes de Cuba a saírem da ilha; cena ocorreu em 2021", "source": "", "ig_id": "", "note": "repetida: Lula não saúda Donald Trump durante cúpula do G20"}
 {"ts": "2026-12-17T22:55:44", "event": "gerado", "headline": "The Economist nomeia Hungria como a nação de maior destaque em 2026", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T22:55:44", "event": "falha_publicacao", "headline": "The Economist nomeia Hungria como a nação de maior destaque em 2026", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-17T23:24:21", "event": "gerado", "headline": "The Economist elege Hungria como nação de destaque em 2026", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T23:25:01", "event": "published", "headline": "The Economist nomeia Hungria como a nação de maior destaque em 2026", "source": "g1", "ig_id": "17961743646299827", "note": ""}
