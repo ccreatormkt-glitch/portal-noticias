@@ -2784,3 +2784,5 @@
 {"ts": "2026-12-17T02:08:05", "event": "gerado", "headline": "PM prende homem com 1 kg de drogas na comunidade B13 em João Pessoa", "source": "Blog do Márcio Rangel, Repórter PB e +3", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T02:08:47", "event": "published", "headline": "PM detém homem com 1kg de entorpecentes em Mangabeira", "source": "Blog do Márcio Rangel, Repórter PB e +3", "ig_id": "18137905526494132", "note": ""}
 {"ts": "2026-12-17T02:10:06", "event": "story", "headline": "PM prende homem com 1 kg de drogas na comunidade B13 em João Pessoa", "source": "", "ig_id": "17997997446096191", "note": ""}
+{"ts": "2026-12-17T02:41:48", "event": "gerado", "headline": "Câmara veta restrição de serviços bancários para políticos e parentes", "source": "Polêmica Paraíba, Agência Brasil e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-17T02:41:48", "event": "falha_publicacao", "headline": "Câmara veta restrição de serviços bancários para políticos e parentes", "source": "Polêmica Paraíba, Agência Brasil e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
