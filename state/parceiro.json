@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18122657702085438": {
-   "ts": 1796452839.193314,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18649128445016650": {
-   "ts": 1796452865.1714613,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18164700160510685": {
    "ts": 1796454242.8823977,
    "status": "erro",
@@ -2174,6 +2164,18 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18357543841251235"
+  },
+  "17885030931554661": {
+   "ts": 1797634413.9394271,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lula defende no G20 que energia não seja usada para coerção"
+  },
+  "18114491606265149": {
+   "ts": 1797634609.7058713,
+   "status": "publicado",
+   "nota": "17887025013651812",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
@@ -2464,6 +2466,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797633452.0411267,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797634618.4378426,
+ "ultimo_tipo": "video"
 }
