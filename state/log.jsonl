@@ -2983,3 +2983,5 @@
 {"ts": "2026-12-18T18:21:47", "event": "falha_publicacao", "headline": "Câmara dos EUA veta entrada de veículos chineses por 15 anos", "source": "g1, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-18T18:31:50", "event": "gerado", "headline": "Câmara dos EUA veta entrada de veículos chineses por 15 anos", "source": "g1, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-18T18:31:50", "event": "falha_publicacao", "headline": "Câmara dos EUA veta entrada de veículos chineses por 15 anos", "source": "g1, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-18T18:39:28", "event": "gerado", "headline": "Coreia do Norte critica nova doutrina militar do Japão e cita risco de guerra", "source": "CNN Brasil, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-18T18:40:16", "event": "published", "headline": "Coreia do Norte critica nova doutrina militar do Japão e cita risco de guerra", "source": "CNN Brasil, g1", "ig_id": "17877557580641142", "note": ""}
