@@ -1,31 +1,5 @@
 {
  "vistos": {
-  "18022878668972509": {
-   "ts": 1796424599.2919743,
-   "status": "publicado",
-   "nota": "18026381336944400",
-   "categoria": "cg",
-   "editoria": "TRÂNSITO",
-   "story": "18136217740841502"
-  },
-  "17978372787178319": {
-   "ts": 1796431182.6137946,
-   "status": "pulado",
-   "nota": "texto ainda parecido com a fonte"
-  },
-  "18131070992477689": {
-   "ts": 1796431649.0539842,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Justiça anula leis da Câmara de Santa Rita sobre cargos e ad"
-  },
-  "18123700066954782": {
-   "ts": 1796432902.0020502,
-   "status": "publicado",
-   "nota": "18146118208628078",
-   "categoria": "cg",
-   "editoria": "SERVIÇO",
-   "story": "18014092676990968"
-  },
   "18212543872372986": {
    "ts": 1796438851.0253386,
    "status": "pulado",
@@ -2162,6 +2136,29 @@
    "ts": 1797571611.5925272,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18138566597490736": {
+   "ts": 1797592424.9033961,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: FICCO mira liderança de grupo criminoso em João Pessoa e Cam"
+  },
+  "18138833902676127": {
+   "ts": 1797592448.0486138,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Choque elétrico mata morador de 43 anos em Santa Rita"
+  },
+  "18121994519591166": {
+   "ts": 1797592471.468549,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: FICCO mira liderança de grupo criminoso em João Pessoa e Cam"
+  },
+  "18114576593307008": {
+   "ts": 1797592573.7439365,
+   "status": "publicado",
+   "nota": "17960476083278717",
+   "categoria": "pb",
+   "editoria": "POLÍTICA",
+   "story": "18582572623072939"
   }
  },
  "tentativas": {
@@ -2447,6 +2444,6 @@
   "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 1797592109.9514258,
- "ultimo_tipo": "video"
+ "aguardando": 0,
+ "ultimo_tipo": "imagem"
 }
