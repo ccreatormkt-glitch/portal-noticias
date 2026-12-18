@@ -2992,3 +2992,6 @@
 {"ts": "2026-12-18T19:31:27", "event": "pulado", "headline": "Congresso dos EUA aprova proibição da importação de carros chineses", "source": "", "ig_id": "", "note": "repetida: Líderes de EUA e China marcam quarto encontro em sete meses, diz imprensa"}
 {"ts": "2026-12-18T19:36:39", "event": "gerado", "headline": "Krill antártico sustenta a cadeia alimentar global e equilibra o mar", "source": "BBC News Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-18T19:37:31", "event": "published", "headline": "Krill antártico sustenta a cadeia alimentar global e equilibra o mar", "source": "BBC News Brasil", "ig_id": "18123631750990739", "note": ""}
+{"ts": "2026-12-18T20:27:21", "event": "pulado", "headline": "Terremoto de magnitude 7,2 atinge costa do Japão", "source": "", "ig_id": "", "note": "já está no Instagram:  Terremoto de magnitude superior a 7 atinge a costa leste do"}
+{"ts": "2026-12-18T20:35:02", "event": "gerado", "headline": "Gustavo Petro discursa protegido por estrutura blindada na Colômbia", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-18T20:35:02", "event": "falha_publicacao", "headline": "Gustavo Petro discursa protegido por estrutura blindada na Colômbia", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
