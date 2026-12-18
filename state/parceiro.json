@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18087800210428937": {
-   "ts": 1796452603.819477,
-   "status": "erro",
-   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
-  },
   "17882515242635589": {
    "ts": 1796452620.4530897,
    "status": "erro",
@@ -2159,6 +2154,11 @@
    "categoria": "jp",
    "editoria": "EDUCAÇÃO",
    "story": "17919550911510647"
+  },
+  "17917168095568627": {
+   "ts": 1797606537.445658,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
   }
  },
  "tentativas": {
@@ -2444,6 +2444,6 @@
   "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 1797605484.1561513,
+ "aguardando": 1797606538.9823244,
  "ultimo_tipo": "imagem"
 }
