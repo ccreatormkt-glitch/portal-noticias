@@ -2979,3 +2979,5 @@
 {"ts": "2026-12-18T17:10:29", "event": "gerado", "headline": "Marinha investiga origem de resíduos poluentes no litoral da Paraíba", "source": "G1, Jornal da Paraíba e +4", "ig_id": "", "note": ""}
 {"ts": "2026-12-18T17:11:25", "event": "published", "headline": "Marinha investiga origem de resíduos poluentes no litoral da Paraíba", "source": "G1, Jornal da Paraíba e +4", "ig_id": "18142401182497735", "note": ""}
 {"ts": "2026-12-18T17:12:04", "event": "story", "headline": "Marinha investiga origem de resíduos poluentes no litoral da Paraíba", "source": "", "ig_id": "18117945197129428", "note": ""}
+{"ts": "2026-12-18T18:21:47", "event": "gerado", "headline": "Câmara dos EUA veta entrada de veículos chineses por 15 anos", "source": "g1, CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-18T18:21:47", "event": "falha_publicacao", "headline": "Câmara dos EUA veta entrada de veículos chineses por 15 anos", "source": "g1, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
