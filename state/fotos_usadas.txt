@@ -721,3 +721,4 @@ pixabay-video:87050
 pixabay-video:388008
 materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/justica-federal-manda-uniao-fornecer-remedio-de-r-0022342600202612181353-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Fjustica-federal-manda-uniao-fornecer-remedio-de-r-0022342600202612181353.png%3Fxid%3D
 materia:https://seligapb.com.br/wp-content/uploads/2026/12/zolgensma-oglobo.jpg
+materia:https://patosonline.com/images/noticias/283154/db266b5c8f8f7cd201ffd1fa1acacdba.webp
