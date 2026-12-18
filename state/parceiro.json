@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17934638916427566": {
-   "ts": 1796452715.8798637,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: STTP intensifica ronda em vagas prioritárias de Campina Gran"
-  },
   "18122657702085438": {
    "ts": 1796452839.193314,
    "status": "erro",
@@ -2171,6 +2166,14 @@
    "nota": "18152199712497798",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "18590158291075235": {
+   "ts": 1797632384.5456471,
+   "status": "publicado",
+   "nota": "18082835231608740",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18357543841251235"
   }
  },
  "tentativas": {
@@ -2454,7 +2457,6 @@
   "18458478061125311": 1,
   "18021093194973686": 1,
   "18489345094188246": 1,
-  "18590158291075235": 1,
   "18151788787496938": 1,
   "18105251543420290": 1,
   "18143902870712377": 1,
@@ -2462,6 +2464,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797631899.5412369,
- "ultimo_tipo": "video"
+ "aguardando": 1797632435.7554805,
+ "ultimo_tipo": "imagem"
 }
