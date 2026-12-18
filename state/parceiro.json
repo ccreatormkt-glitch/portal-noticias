@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18183404797453242": {
-   "ts": 1796452663.3138025,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "17934638916427566": {
    "ts": 1796452715.8798637,
    "status": "pulado",
@@ -2169,6 +2164,13 @@
    "categoria": "pb",
    "editoria": "SAÚDE",
    "story": "18021429062991627"
+  },
+  "18006236643014933": {
+   "ts": 1797626434.4240272,
+   "status": "publicado",
+   "nota": "18152199712497798",
+   "categoria": "mundo",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2460,6 +2462,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797624352.6075895,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797626439.4342368,
+ "ultimo_tipo": "video"
 }
