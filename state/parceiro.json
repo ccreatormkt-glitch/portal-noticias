@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18116264933139923": {
-   "ts": 1796452645.0694032,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18109988087371776": {
    "ts": 1796452646.057638,
    "status": "erro",
@@ -2164,6 +2159,13 @@
    "categoria": "pb",
    "editoria": "CLIMA",
    "story": "18226014007344368"
+  },
+  "18355307593285503": {
+   "ts": 1797619190.559717,
+   "status": "publicado",
+   "nota": "18141072286630657",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
@@ -2449,6 +2451,6 @@
   "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 1797617259.639742,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797619197.8081155,
+ "ultimo_tipo": "video"
 }
