@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "18109988087371776": {
-   "ts": 1796452646.057638,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18135990244704938": {
-   "ts": 1796452647.032032,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17878819239594132": {
-   "ts": 1796452653.9409175,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18403273153165967": {
-   "ts": 1796452655.0691648,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18100309313134451": {
-   "ts": 1796452661.4726014,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17912687070326956": {
-   "ts": 1796452662.3819046,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18183404797453242": {
    "ts": 1796452663.3138025,
    "status": "erro",
@@ -2166,6 +2136,39 @@
    "nota": "18141072286630657",
    "categoria": "brasil",
    "editoria": "BRASIL"
+  },
+  "18405290707166170": {
+   "ts": 1797622459.2601628,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lucas Ribeiro inaugura Agrovila Águas de Acauã com 100 morad"
+  },
+  "17901637314414602": {
+   "ts": 1797622475.543928,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.92): TRE marca diplomação dos eleitos na Paraíba para 17 de dezem"
+  },
+  "18143616283723321": {
+   "ts": 1797622497.7324765,
+   "status": "pulado",
+   "nota": "texto ainda parecido com a fonte"
+  },
+  "18125800033978539": {
+   "ts": 1797622941.666469,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Homem é esfaqueado após briga em bar na cidade de Sobrado"
+  },
+  "18133201519874204": {
+   "ts": 1797623367.903317,
+   "status": "pulado",
+   "nota": "O material recebido é vago, trata-se de propaganda de um grupo de alertas sem fatos noticiosos, nomes, locais ou acontecimentos específicos para relatar."
+  },
+  "17917702461588576": {
+   "ts": 1797623607.002041,
+   "status": "publicado",
+   "nota": "18138402967743569",
+   "categoria": "pb",
+   "editoria": "SAÚDE",
+   "story": "18021429062991627"
   }
  },
  "tentativas": {
@@ -2448,9 +2451,15 @@
   "17992039274886754": 1,
   "18458478061125311": 1,
   "18021093194973686": 1,
-  "18489345094188246": 1
+  "18489345094188246": 1,
+  "18590158291075235": 1,
+  "18151788787496938": 1,
+  "18105251543420290": 1,
+  "18143902870712377": 1,
+  "18118846340612276": 1,
+  "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797621381.4434106,
- "ultimo_tipo": "video"
+ "aguardando": 1797623648.8652766,
+ "ultimo_tipo": "imagem"
 }
