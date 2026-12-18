@@ -2985,3 +2985,7 @@
 {"ts": "2026-12-18T18:31:50", "event": "falha_publicacao", "headline": "Câmara dos EUA veta entrada de veículos chineses por 15 anos", "source": "g1, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-18T18:39:28", "event": "gerado", "headline": "Coreia do Norte critica nova doutrina militar do Japão e cita risco de guerra", "source": "CNN Brasil, g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-18T18:40:16", "event": "published", "headline": "Coreia do Norte critica nova doutrina militar do Japão e cita risco de guerra", "source": "CNN Brasil, g1", "ig_id": "17877557580641142", "note": ""}
+{"ts": "2026-12-18T18:58:41", "event": "pulado", "headline": "Fachin ameaça atuar no caso Deltan se TSE não decidir já", "source": "", "ig_id": "", "note": "repetida: STF trava posse de Deltan Dallagnol no Senado pelo Paraná"}
+{"ts": "2026-12-18T18:58:50", "event": "pulado", "headline": "Em crítica indireta, Milei fala em \"remover\" Lula do continente", "source": "", "ig_id": "", "note": "mesmo fato já postado: Lula entrega proposta para limitar vencimentos acima do teto"}
+{"ts": "2026-12-18T19:06:04", "event": "gerado", "headline": "Cármen Lúcia apresenta proposta de Código de Ética para o TSE", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-18T19:06:52", "event": "published", "headline": "Cármen Lúcia apresenta proposta de Código de Ética para o TSE", "source": "CNN Brasil", "ig_id": "18125216656961509", "note": ""}

@@ -717,3 +717,4 @@ materia:https://paraibaja.com.br/wp-content/uploads/2026/12/manchas-de-oleo-em-p
 materia:https://s2-g1.glbimg.com/T-Hef3vWauM3NawvO-KcKcV2k0k=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/N/35y43hSvejc7tH3pX4AQ/whatsapp-image-2026-04-17-at-12.46.50.jpeg
 pixabay-video:245026
 pixabay:3755371
+pixabay-video:87050
