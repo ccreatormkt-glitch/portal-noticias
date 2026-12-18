@@ -1,33 +1,5 @@
 {
  "vistos": {
-  "17908409277599563": {
-   "ts": 1796438880.8171399,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Lula escolhe Luiz Carlos Trabuco para o Ministério da Fazend"
-  },
-  "18125777722975287": {
-   "ts": 1796439111.8550055,
-   "status": "publicado",
-   "nota": "18118090343149868",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
-  "18119595692137852": {
-   "ts": 1796446543.062472,
-   "status": "publicado",
-   "nota": "18123801143085628",
-   "categoria": "pb",
-   "editoria": "BRASIL",
-   "story": "18119950586017915"
-  },
-  "18195679492406151": {
-   "ts": 1796449097.8256485,
-   "status": "publicado",
-   "nota": "17902289319396537",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18113458384913378"
-  },
   "17972813463246600": {
    "ts": 1796452084.1278238,
    "status": "erro",
@@ -2159,6 +2131,29 @@
    "ts": 1797593715.3373947,
    "status": "pulado",
    "nota": "tema proibido (filtro fixo)"
+  },
+  "18004714080018953": {
+   "ts": 1797596898.9112587,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.92): TRE marca diplomação dos eleitos na Paraíba para 17 de dezem"
+  },
+  "18294137560288064": {
+   "ts": 1797596929.2800953,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Choque elétrico mata morador de 43 anos em Santa Rita"
+  },
+  "18138734006509166": {
+   "ts": 1797596958.52844,
+   "status": "pulado",
+   "nota": "texto ainda parecido com a fonte"
+  },
+  "17957286270300978": {
+   "ts": 1797597058.111051,
+   "status": "publicado",
+   "nota": "18123559052081739",
+   "categoria": "pb",
+   "editoria": "ECONOMIA",
+   "story": "18097992674693347"
   }
  },
  "tentativas": {
@@ -2444,6 +2439,6 @@
   "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 1797596480.8322964,
+ "aguardando": 1797597095.073087,
  "ultimo_tipo": "imagem"
 }
