@@ -712,3 +712,4 @@ commons:32118259
 pixabay-video:143884
 pixabay:6712755
 materia:https://s2-g1.glbimg.com/skhY8di9L8kNeWZDBBeEGnj-NoE=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/F/YsbR7DQwCXaAAHbb7GBQ/edicao-imagens-g1-20-.png
+materia:https://paraibaonline.com.br/wp-content/uploads/2026/11/receita-federal.jpg
