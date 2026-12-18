@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17882515242635589": {
-   "ts": 1796452620.4530897,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18188293291436889": {
-   "ts": 1796452642.159681,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18152818072665635": {
    "ts": 1796452644.170905,
    "status": "erro",
@@ -2159,6 +2149,18 @@
    "ts": 1797606537.445658,
    "status": "pulado",
    "nota": "tema proibido (filtro fixo)"
+  },
+  "18019981713005281": {
+   "ts": 1797611243.9086974,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Tâmisa volta a ter vida em Londres enquanto Tietê acumula dé"
+  },
+  "18057440663816434": {
+   "ts": 1797611356.5793948,
+   "status": "publicado",
+   "nota": "18209111461377441",
+   "categoria": "brasil",
+   "editoria": "CIDADE"
   }
  },
  "tentativas": {
@@ -2444,6 +2446,6 @@
   "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 1797610879.6086886,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797611362.1535027,
+ "ultimo_tipo": "video"
 }
