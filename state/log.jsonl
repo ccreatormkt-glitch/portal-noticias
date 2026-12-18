@@ -2925,3 +2925,5 @@
 {"ts": "2026-12-18T02:02:15", "event": "pulado", "headline": "Comissão aprova Orçamento de 2027 com recorde de emendas", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
 {"ts": "2026-12-18T02:17:12", "event": "gerado", "headline": "EUA preparam plano militar para eventual operação em Cuba segundo fontes", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-18T02:17:12", "event": "falha_publicacao", "headline": "EUA preparam plano militar para eventual operação em Cuba segundo fontes", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-18T02:47:19", "event": "gerado", "headline": "Trump elogia possível chapa entre Vance e Rubio para 2028", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-18T02:47:19", "event": "falha_publicacao", "headline": "Trump elogia possível chapa entre Vance e Rubio para 2028", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
