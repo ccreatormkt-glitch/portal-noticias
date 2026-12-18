@@ -704,3 +704,4 @@ commons:107554084
 materia:https://s2-g1.glbimg.com/DHqQo24A-ZP7HDCPesrSfaBOPX0=/4176x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/P/I/MtVOiVTlGpdVAlCMidCw/45734985075-f30a90631e-o.jpg
 pixabay:79519
 commons:158184120
+materia:https://s2-g1.glbimg.com/yy8SbdhmHIL5ReUM5xDX08p-aew=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/n/B8QYSbRUGckkMDYUzmFg/design-sem-nome-2026-12-18t071214.465.jpg
