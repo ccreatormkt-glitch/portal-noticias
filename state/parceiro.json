@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18212543872372986": {
-   "ts": 1796438851.0253386,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Tovar Correia Lima projeta disputa contra Romero Rodrigues e"
-  },
   "17908409277599563": {
    "ts": 1796438880.8171399,
    "status": "pulado",
@@ -2159,6 +2154,11 @@
    "categoria": "pb",
    "editoria": "POLÍTICA",
    "story": "18582572623072939"
+  },
+  "18138631855739703": {
+   "ts": 1797593715.3373947,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
   }
  },
  "tentativas": {
@@ -2444,6 +2444,6 @@
   "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 0,
+ "aguardando": 1797593716.836321,
  "ultimo_tipo": "imagem"
 }
