@@ -2943,3 +2943,7 @@
 {"ts": "2026-12-18T10:02:03", "event": "published", "headline": "Deputada questiona supersalários no Judiciário em debate sobre ajuste fiscal", "source": "BBC News Brasil", "ig_id": "18460818406122608", "note": ""}
 {"ts": "2026-12-18T10:20:44", "event": "gerado", "headline": "Deslizamento de terra no Peru deixa 19 mortos e 13 desaparecidos", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-18T10:22:07", "event": "published", "headline": "Deslizamento de terra no Peru deixa 19 mortos e 13 desaparecidos", "source": "g1", "ig_id": "17896282425619981", "note": ""}
+{"ts": "2026-12-18T10:40:22", "event": "pulado", "headline": "Polícia mira suposto chefão de facção criminosa e tenta sufocar o crime organizado na Paraíba", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.92): Operação policial prende 13 suspeitos de integrar facções cr"}
+{"ts": "2026-12-18T10:42:02", "event": "gerado", "headline": "FICCO mira liderança de grupo criminoso em João Pessoa e Campina Grande", "source": "ParaibaOnline, Big PB e +4", "ig_id": "", "note": ""}
+{"ts": "2026-12-18T10:43:49", "event": "published", "headline": "FICCO mira liderança de grupo criminoso em João Pessoa e Campina Grande", "source": "ParaibaOnline, Big PB e +4", "ig_id": "17925205254466834", "note": ""}
+{"ts": "2026-12-18T10:44:29", "event": "story", "headline": "FICCO mira liderança de grupo criminoso em João Pessoa e Campina Grande", "source": "", "ig_id": "18081846047756412", "note": ""}
