@@ -2910,3 +2910,5 @@
 {"ts": "2026-12-17T23:25:01", "event": "published", "headline": "The Economist nomeia Hungria como a nação de maior destaque em 2026", "source": "g1", "ig_id": "17961743646299827", "note": ""}
 {"ts": "2026-12-17T23:50:09", "event": "gerado", "headline": "Ministério da Saúde restringe vacina contra mpox a grupos prioritários", "source": "BBC News Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-17T23:50:09", "event": "falha_publicacao", "headline": "Ministério da Saúde restringe vacina contra mpox a grupos prioritários", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-18T00:20:13", "event": "gerado", "headline": "Ministério da Saúde define grupos prioritários para vacina contra mpox", "source": "BBC News Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-18T00:20:13", "event": "falha_publicacao", "headline": "Ministério da Saúde restringe vacina contra mpox a grupos prioritários", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
