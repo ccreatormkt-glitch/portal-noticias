@@ -2929,3 +2929,4 @@
 {"ts": "2026-12-18T02:47:19", "event": "falha_publicacao", "headline": "Trump elogia possível chapa entre Vance e Rubio para 2028", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-18T04:45:18", "event": "gerado", "headline": "Governo de Cuba acusa militares dos EUA de monitorar defesas com drones", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-18T04:45:18", "event": "falha_publicacao", "headline": "Governo de Cuba acusa militares dos EUA de monitorar defesas com drones", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-18T06:30:40", "event": "pulado", "headline": "Chef brutalmente espancado e morto por jovens no metrô de NY será enterrado nesta sexta", "source": "", "ig_id": "", "note": "repetida: Adolescentes atacam e matam chef chinês dentro de metrô em Nova York"}
