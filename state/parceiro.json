@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "17972813463246600": {
-   "ts": 1796452084.1278238,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18105186854420127": {
-   "ts": 1796452107.4981432,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18123335762329004": {
-   "ts": 1796452330.127414,
-   "status": "erro",
-   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
-  },
   "18142001308651800": {
    "ts": 1796452387.0736756,
    "status": "erro",
@@ -2154,6 +2139,23 @@
    "categoria": "pb",
    "editoria": "ECONOMIA",
    "story": "18097992674693347"
+  },
+  "18124573307060852": {
+   "ts": 1797600709.2940412,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: UFPB condecora o senador eleito João Azevêdo com maior honra"
+  },
+  "18114843191340073": {
+   "ts": 1797600731.3004925,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Veneziano Vital do Rêgo recebeu o diploma de senador pela P"
+  },
+  "17907628737376845": {
+   "ts": 1797601021.8977761,
+   "status": "publicado",
+   "nota": "18121167683032259",
+   "categoria": "brasil",
+   "editoria": "ESPORTE"
   }
  },
  "tentativas": {
@@ -2439,6 +2441,6 @@
   "18489345094188246": 1
  },
  "refazer": {},
- "aguardando": 1797599532.76178,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797601034.5830235,
+ "ultimo_tipo": "video"
 }
