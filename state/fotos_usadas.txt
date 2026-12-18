@@ -709,3 +709,4 @@ materia:https://paraibaonline.com.br/wp-content/uploads/2026/12/pf-operacao-cons
 materia:https://s2-g1.glbimg.com/EFMs7EBEVSYMbjTOaN3exKIFarU=/5184x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/j/U/6F5WouR0qrhRGeVjog4Q/img-1439.jpg
 pixabay-video:276817
 commons:32118259
+pixabay-video:143884
