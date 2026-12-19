@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17955099420302465": {
-   "ts": 1796560837.116705,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Jair Bolsonaro deixa unidade de saúde em Brasília depois de "
-  },
   "18121501622517307": {
    "ts": 1796569488.1894603,
    "status": "publicado",
@@ -2189,6 +2184,14 @@
    "categoria": "pb",
    "editoria": "POLÍCIA",
    "story": "17982844212156149"
+  },
+  "18395536228237392": {
+   "ts": 1797702457.3019557,
+   "status": "publicado",
+   "nota": "18103671479441438",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18144863371547620"
   }
  },
  "tentativas": {
@@ -2476,6 +2479,6 @@
   "17921823699513390": 1
  },
  "refazer": {},
- "aguardando": 1797701981.4129975,
- "ultimo_tipo": "video"
+ "aguardando": 1797702500.3435142,
+ "ultimo_tipo": "imagem"
 }
