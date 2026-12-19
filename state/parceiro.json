@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18019004306977889": {
-   "ts": 1796556446.1557124,
-   "status": "publicado",
-   "nota": "18136722943743662",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18456231784193659"
-  },
-  "18514435192101564": {
-   "ts": 1796560818.3929887,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Sesuma, Defesa Civil e Energisa planejam organizar cabos nos"
-  },
   "17955099420302465": {
    "ts": 1796560837.116705,
    "status": "pulado",
@@ -2189,6 +2176,19 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18003686411823089"
+  },
+  "18151509886596528": {
+   "ts": 1797698190.9636152,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Adolescentes atacam e matam chef chinês dentro de metrô em N"
+  },
+  "18151206574720158": {
+   "ts": 1797698279.6563005,
+   "status": "publicado",
+   "nota": "18108138488647052",
+   "categoria": "pb",
+   "editoria": "POLÍCIA",
+   "story": "17982844212156149"
   }
  },
  "tentativas": {
@@ -2472,9 +2472,10 @@
   "18458478061125311": 1,
   "18021093194973686": 1,
   "18489345094188246": 1,
-  "17981448224935977": 1
+  "17981448224935977": 1,
+  "17921823699513390": 1
  },
  "refazer": {},
- "aguardando": 1797696849.9033942,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797698321.788057,
+ "ultimo_tipo": "video"
 }
