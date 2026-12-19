@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17922828753494825": {
-   "ts": 1796502924.3545554,
-   "status": "pulado",
-   "nota": "Material incompleto e sem detalhes da programação do evento."
-  },
   "18117092951614154": {
    "ts": 1796504827.3636208,
    "status": "pulado",
@@ -2184,6 +2179,14 @@
    "ts": 1797678973.9559424,
    "status": "pulado",
    "nota": "mesmo fato já postado: Caravana do Lojão Rio do Peixe entrega bicicletas em Catolé "
+  },
+  "18118307375273518": {
+   "ts": 1797684677.5427017,
+   "status": "publicado",
+   "nota": "18096717308221523",
+   "categoria": "jp",
+   "editoria": "CIDADE",
+   "story": "17888429085526585"
   }
  },
  "tentativas": {
@@ -2470,6 +2473,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797684259.6166792,
- "ultimo_tipo": "video"
+ "aguardando": 1797684721.8536139,
+ "ultimo_tipo": "imagem"
 }
