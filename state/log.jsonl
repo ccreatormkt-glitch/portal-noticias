@@ -3017,3 +3017,6 @@
 {"ts": "2026-12-18T23:23:38", "event": "gerado", "headline": "DRACCO prende suspeito com R$ 150 mil em skunk no Cristo Redentor", "source": "Patos Verdade, Portal Correio e +3", "ig_id": "", "note": ""}
 {"ts": "2026-12-18T23:24:43", "event": "published", "headline": "DRACCO prende suspeito com R$ 150 mil em skunk no Cristo Redentor", "source": "Patos Verdade, Portal Correio e +3", "ig_id": "18007593254806480", "note": ""}
 {"ts": "2026-12-18T23:25:20", "event": "story", "headline": "DRACCO prende suspeito com R$ 150 mil em skunk no Cristo Redentor", "source": "", "ig_id": "18114200911936129", "note": ""}
+{"ts": "2026-12-18T23:59:14", "event": "pulado", "headline": "Sudema recomenda evitar banho de mar em Pitimbu após aparecimento de manchas de óleo", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-19T00:06:51", "event": "gerado", "headline": "Wilson Filho tem votos para assumir comando da Assembleia Legislativa da Paraíba", "source": "Resenha Politika, Cariri Ligado e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-19T00:06:51", "event": "falha_publicacao", "headline": "Wilson Filho tem votos para assumir comando da Assembleia Legislativa da Paraíba", "source": "Resenha Politika, Cariri Ligado e +3", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
