@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "18099903455146937": {
-   "ts": 1796592953.0100896,
-   "status": "publicado",
-   "nota": "17918847282491261",
-   "categoria": "brasil",
-   "editoria": "BRASIL"
-  },
   "18120221645118827": {
    "ts": 1796594608.6126668,
    "status": "erro",
@@ -2192,6 +2185,14 @@
    "categoria": "sertao",
    "editoria": "POLÍCIA",
    "story": "18153685801562421"
+  },
+  "18106421192475215": {
+   "ts": 1797718328.1234934,
+   "status": "publicado",
+   "nota": "17963144064269536",
+   "categoria": "pb",
+   "editoria": "POLÍTICA",
+   "story": "18026054237955981"
   }
  },
  "tentativas": {
@@ -2478,6 +2479,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797716679.4836025,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797718369.6195798,
+ "ultimo_tipo": "video"
 }
