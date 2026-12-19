@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18117092951614154": {
-   "ts": 1796504827.3636208,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
-  },
-  "18061840739567248": {
-   "ts": 1796504947.6587896,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia apura homicídios de dois homens em João Pessoa e Bay"
-  },
   "18350400184282656": {
    "ts": 1796510374.7455394,
    "status": "pulado",
@@ -2187,6 +2177,18 @@
    "categoria": "jp",
    "editoria": "CIDADE",
    "story": "17888429085526585"
+  },
+  "18131201845918956": {
+   "ts": 1797690513.7320883,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lula critica R$ 68,7 bilhões aprovados pelo Congresso para e"
+  },
+  "18010443549031784": {
+   "ts": 1797690700.5254834,
+   "status": "publicado",
+   "nota": "18122948825102209",
+   "categoria": "brasil",
+   "editoria": "TRÂNSITO"
   }
  },
  "tentativas": {
@@ -2473,6 +2475,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797690175.3654234,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797690707.5216496,
+ "ultimo_tipo": "video"
 }
