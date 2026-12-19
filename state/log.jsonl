@@ -3114,3 +3114,5 @@
 {"ts": "2026-12-19T22:47:49", "event": "published", "headline": "Engenheiro do Google pede demissão por preocupação com avanço da inteligência artificial", "source": "CNN Brasil", "ig_id": "18102780791395992", "note": ""}
 {"ts": "2026-12-19T23:12:36", "event": "gerado", "headline": "IA Artex facilita ataques hackers contra empresas e órgãos públicos", "source": "BBC News Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-19T23:12:36", "event": "falha_publicacao", "headline": "IA Artex facilita ataques hackers contra empresas e órgãos públicos", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-19T23:18:34", "event": "gerado", "headline": "IA chamada Artex facilita ataques hackers contra empresas e órgãos públicos", "source": "BBC News Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-19T23:18:34", "event": "falha_publicacao", "headline": "IA Artex facilita ataques hackers contra empresas e órgãos públicos", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
