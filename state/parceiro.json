@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "18121501622517307": {
-   "ts": 1796569488.1894603,
-   "status": "publicado",
-   "nota": "18574197574072307",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
-  "18149668267578535": {
-   "ts": 1796571348.9020586,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Sine Municipal de Campina Grande oferece 868 vagas de empreg"
-  },
-  "18650344747037354": {
-   "ts": 1796571371.0891428,
-   "status": "pulado",
-   "nota": "O material recebido é propaganda comercial e não contém fato jornalístico."
-  },
   "17984291109009359": {
    "ts": 1796571509.3548741,
    "status": "publicado",
@@ -2192,6 +2175,24 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18144863371547620"
+  },
+  "18037154414884739": {
+   "ts": 1797704182.2337017,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: World Travel Awards premia Rio de Janeiro como principal loc"
+  },
+  "18133378321861876": {
+   "ts": 1797704201.5849562,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Polícia captura suspeita de aplicar golpes com Pix forjados"
+  },
+  "18040769012895888": {
+   "ts": 1797704379.926238,
+   "status": "publicado",
+   "nota": "18124108949102125",
+   "categoria": "cg",
+   "editoria": "CULTURA",
+   "story": "18135052402877459"
   }
  },
  "tentativas": {
@@ -2476,9 +2477,9 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "17921823699513390": 1
+  "17921823699513390": 2
  },
  "refazer": {},
- "aguardando": 1797702802.6621919,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797704451.168948,
+ "ultimo_tipo": "video"
 }
