@@ -1,28 +1,5 @@
 {
  "vistos": {
-  "18350400184282656": {
-   "ts": 1796510374.7455394,
-   "status": "pulado",
-   "nota": "O material recebido trata-se de uma mensagem de felicitações e não contém um fato noticioso relevante para o portal."
-  },
-  "18039504605716171": {
-   "ts": 1796514580.6271586,
-   "status": "publicado",
-   "nota": "18133068829870262",
-   "categoria": "cg",
-   "editoria": "ECONOMIA",
-   "story": "17870245632679789"
-  },
-  "17903372211610500": {
-   "ts": 1796520092.633092,
-   "status": "erro",
-   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
-  },
-  "18123377449994100": {
-   "ts": 1796523899.86287,
-   "status": "pulado",
-   "nota": "IA: O conteúdo trata-se de uma peça publicitária de confraternização entre um blog e uma pizzaria, sem caráter de notícia ou fato de interesse público."
-  },
   "18019004306977889": {
    "ts": 1796556446.1557124,
    "status": "publicado",
@@ -2189,6 +2166,29 @@
    "nota": "18122948825102209",
    "categoria": "brasil",
    "editoria": "TRÂNSITO"
+  },
+  "18066047438546763": {
+   "ts": 1797693779.076992,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Campina Grande tem concerto gratuito de Agnes Nunes com 140 "
+  },
+  "17981679932935710": {
+   "ts": 1797693800.6793568,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Carro atinge poste e trava trânsito na via Dinamérica em Cam"
+  },
+  "18356434942280356": {
+   "ts": 1797693824.8368962,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lucas Ribeiro inaugura Agrovila Águas de Acauã com 100 morad"
+  },
+  "17948022492391058": {
+   "ts": 1797693933.8584795,
+   "status": "publicado",
+   "nota": "18026133254728464",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18003686411823089"
   }
  },
  "tentativas": {
@@ -2475,6 +2475,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797693419.4783554,
- "ultimo_tipo": "video"
+ "aguardando": 1797693985.547512,
+ "ultimo_tipo": "imagem"
 }
