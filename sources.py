@@ -116,11 +116,11 @@ FEEDS = {
     "folhapatoense": "https://folhapatoense.com/feed/",
     "patosonline": "https://patosonline.com/rss.xml",
     "portalpatos": "https://portalpatos.com/rss.php",
-    "pabhlo": "https://pabhlonoticias.com/rss.xml",
-    "portalczn": "https://portalczn.com.br/rss.xml",
+    "pabhlo": "https://pabhlonoticias.com/feed.xml",   # endereço certo (teste de 19/12)
+    # Portal CZN e Jornal Patoense não têm RSS (teste de 19/12/2026): entram pelo Google Notícias
+    "gn_sertao_sites": gnews("site:portalczn.com.br OR site:jornalpatoense.com.br"),
     "radarsertanejo": "https://www.radarsertanejo.com/feed/",
     "patosverdade": "https://patosverdade.com.br/rss.xml",
-    "jornalpatoense": "https://jornalpatoense.com.br/rss.xml",
     "catolenews": "https://catolenews.com.br/rss.xml",
     "pref_pombal": "https://www.pombal.pb.gov.br/feed/",
     "pref_cajazeiras": "https://cajazeiras.pb.gov.br/rss",
@@ -574,7 +574,7 @@ CG_REGIAO = ["queimadas", "lagoa seca", "puxinana", "massaranduba", "boa vista",
 # que cita cidade do Sertão sem citar CG ou JP, conta como "sertao".
 FEEDS_SERTAO = {"diariodosertao", "sertaodaparaiba", "folhapatoense", "patosonline", "portalpatos", "pabhlo",
                 "portalczn", "radarsertanejo", "patosverdade", "jornalpatoense", "catolenews", "pref_pombal",
-                "pref_cajazeiras", "gn_sertao"}
+                "pref_cajazeiras", "gn_sertao", "gn_sertao_sites"}
 # "patos" e "sousa" sozinhos confundem (ave, sobrenome): só com preposição ou gentílico
 SERTAO_CIDADE = [" em patos", " de patos", " patos-pb", " patos (pb)", "patoense", " em sousa", " de sousa-pb",
                  " sousa-pb", " sousa (pb)", "cidade de sousa", "sousense", "cajazeiras", "pombal", "catole do rocha",
