@@ -734,3 +734,4 @@ pixabay-video:74718
 commons:40645110
 pixabay-video:168347
 materia:https://uploads.polemicaparaiba.com.br/2026/12/social-pzzb9874-1221165.jpg
+materia:https://s2-g1.glbimg.com/pLBiQSFruDo8qFtfG7YWesZdEZc=/3970x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/O/u/qAMsrOQU2V5BuyVmKXsA/2022-03-01t223515z-1032719589-rc2xts90ljcl-rtrmadp-3-ukraine-crisis-un.jpg
