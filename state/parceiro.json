@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "17984291109009359": {
-   "ts": 1796571509.3548741,
-   "status": "publicado",
-   "nota": "18351708343251721",
-   "categoria": "pb",
-   "editoria": "CONCURSO",
-   "story": "17916122682664135"
-  },
   "18183953365451415": {
    "ts": 1796573096.4613538,
    "status": "pulado",
@@ -2193,6 +2185,14 @@
    "categoria": "cg",
    "editoria": "CULTURA",
    "story": "18135052402877459"
+  },
+  "18658944556047430": {
+   "ts": 1797708819.2997317,
+   "status": "publicado",
+   "nota": "18176152150481870",
+   "categoria": "sertao",
+   "editoria": "POLÍCIA",
+   "story": "18190740376422182"
   }
  },
  "tentativas": {
@@ -2480,6 +2480,6 @@
   "17921823699513390": 2
  },
  "refazer": {},
- "aguardando": 1797708363.3110328,
- "ultimo_tipo": "video"
+ "aguardando": 1797708867.5087783,
+ "ultimo_tipo": "imagem"
 }
