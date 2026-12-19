@@ -3059,3 +3059,7 @@
 {"ts": "2026-12-19T09:52:53", "event": "published", "headline": "Justiça recebe ação da AGU contra Meta e TikTok por publicidade de bets", "source": "Polêmica Paraíba, Agência Brasil e +1", "ig_id": "17919464964490800", "note": ""}
 {"ts": "2026-12-19T10:19:45", "event": "gerado", "headline": "Conselho de Segurança da ONU avalia gestão provisória por falta de consenso", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-19T10:20:24", "event": "published", "headline": "Conselho de Segurança da ONU avalia gestão provisória por falta de consenso", "source": "g1", "ig_id": "18030120563875583", "note": ""}
+{"ts": "2026-12-19T10:38:31", "event": "pulado", "headline": "Sine-PB divulga mais de 730 vagas de trabalho em Patos e mais nove municípios", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): Campina Grande e João Pessoa ofertam mais de 1,5 mil vagas d"}
+{"ts": "2026-12-19T10:45:20", "event": "gerado", "headline": "Alunos da UEPB fazem rifa para ir ao Campus Mobile 2027 em São Paulo", "source": "Patos Online", "ig_id": "", "note": ""}
+{"ts": "2026-12-19T10:46:21", "event": "published", "headline": "Alunos da UEPB fazem rifa para ir ao Campus Mobile 2027 em São Paulo", "source": "Patos Online", "ig_id": "18117853031628728", "note": ""}
+{"ts": "2026-12-19T10:47:04", "event": "story", "headline": "Alunos da UEPB fazem rifa para ir ao Campus Mobile 2027 em São Paulo", "source": "", "ig_id": "18117605225578070", "note": ""}
