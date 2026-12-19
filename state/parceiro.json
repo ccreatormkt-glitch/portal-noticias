@@ -1,32 +1,5 @@
 {
  "vistos": {
-  "18120221645118827": {
-   "ts": 1796594608.6126668,
-   "status": "erro",
-   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
-  },
-  "17902925358399349": {
-   "ts": 1796594822.5606413,
-   "status": "erro",
-   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
-  },
-  "17961699651294102": {
-   "ts": 1796594896.2922173,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Carro derruba porta de loja de celulares em Bayeux"
-  },
-  "18234447271327393": {
-   "ts": 1796595118.1425333,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
-  },
-  "18032234393699303": {
-   "ts": 1796595337.3301187,
-   "status": "publicado",
-   "nota": "18186356248436753",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
   "18024201845958480": {
    "ts": 1796599713.395289,
    "status": "erro",
@@ -2193,6 +2166,34 @@
    "categoria": "pb",
    "editoria": "POLÍTICA",
    "story": "18026054237955981"
+  },
+  "18138750697813296": {
+   "ts": 1797722078.7167513,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Hospital de Trauma de Campina Grande faz 47 captações de órg"
+  },
+  "17882776317634268": {
+   "ts": 1797722091.3052244,
+   "status": "pulado",
+   "nota": "O material é uma enquete de opinião sem fatos noticiosos, configurando conteúdo de engajamento vago e não uma notícia factual."
+  },
+  "18213631525373292": {
+   "ts": 1797722108.6191573,
+   "status": "pulado",
+   "nota": "IA: O material é uma peça publicitária de uma empresa de locação de veículos, não constituindo uma notícia ou fato de interesse público."
+  },
+  "17888048385533855": {
+   "ts": 1797722142.2175674,
+   "status": "pulado",
+   "nota": "IA: O vídeo enviado não contém conteúdo informativo ou narração, apenas repetição de letras, impossibilitando a produção de uma notícia."
+  },
+  "17900018559426697": {
+   "ts": 1797722306.9404242,
+   "status": "publicado",
+   "nota": "18462164917123136",
+   "categoria": "jp",
+   "editoria": "CIDADE",
+   "story": "17939235255142289"
   }
  },
  "tentativas": {
@@ -2479,6 +2480,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797720644.730839,
+ "aguardando": 1797722403.4080577,
  "ultimo_tipo": "video"
 }
