@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "18183953365451415": {
-   "ts": 1796573096.4613538,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Homem é encontrado morto com marcas de fogo e tecidos em ter"
-  },
-  "18155794342548931": {
-   "ts": 1796575704.7615914,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
-  "17965410993250296": {
-   "ts": 1796578756.6337695,
-   "status": "publicado",
-   "nota": "17921581206494325",
-   "categoria": "jp",
-   "editoria": "CULTURA",
-   "story": "18135026363482424"
-  },
-  "18111264019973328": {
-   "ts": 1796582315.1494472,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DgnK0jaDPgY: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
-  "18223920853344288": {
-   "ts": 1796582509.4845645,
-   "status": "publicado",
-   "nota": "17882801376562149",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
   "17977852602192049": {
    "ts": 1796587155.0781164,
    "status": "pulado",
@@ -2193,6 +2163,34 @@
    "categoria": "sertao",
    "editoria": "POLÍCIA",
    "story": "18190740376422182"
+  },
+  "18003621497824210": {
+   "ts": 1797711977.6130044,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Incêndio em Boqueirão atinge casa na Rua Félix Araújo na no"
+  },
+  "18226547782351405": {
+   "ts": 1797712014.7266366,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Incêndio em Boqueirão atinge casa na Rua Félix Araújo na no"
+  },
+  "17921823699513390": {
+   "ts": 1797712018.06037,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DhIQ_PYOS_H: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "18400530499161061": {
+   "ts": 1797712061.14709,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Ataque a tiros mata jovem e fere duas pessoas em Alagoa Nova"
+  },
+  "18104197511421485": {
+   "ts": 1797712239.1394875,
+   "status": "publicado",
+   "nota": "18102939047406270",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18155274220568781"
   }
  },
  "tentativas": {
@@ -2476,10 +2474,9 @@
   "18458478061125311": 1,
   "18021093194973686": 1,
   "18489345094188246": 1,
-  "17981448224935977": 1,
-  "17921823699513390": 2
+  "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797711674.1608982,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797712281.2126136,
+ "ultimo_tipo": "video"
 }
