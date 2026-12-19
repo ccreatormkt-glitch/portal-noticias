@@ -1,62 +1,5 @@
 {
  "vistos": {
-  "17977852602192049": {
-   "ts": 1796587155.0781164,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.93): PM prende mulher por agredir a própria irmã na zona oeste de"
-  },
-  "18043686659840376": {
-   "ts": 1796587176.4029245,
-   "status": "pulado",
-   "nota": "texto ainda parecido com a fonte"
-  },
-  "18150866179580178": {
-   "ts": 1796587188.2958639,
-   "status": "pulado",
-   "nota": "O material é propaganda de supermercado sem fato jornalístico, números ou informações úteis."
-  },
-  "17991652178882849": {
-   "ts": 1796587404.8867295,
-   "status": "pulado",
-   "nota": "O material recebido é apenas propaganda de um estabelecimento comercial, não contendo fatos jornalísticos ou notícias de interesse público para o portal."
-  },
-  "18242213749320460": {
-   "ts": 1796587870.0600002,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
-  "17948463975085347": {
-   "ts": 1796587870.060142,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "18126683329915634": {
-   "ts": 1796588074.6650915,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Ilham Aliyev presenteia Donald Trump com tapete persa que ex"
-  },
-  "17955208344343166": {
-   "ts": 1796588435.1278794,
-   "status": "publicado",
-   "nota": "18107839238380375",
-   "categoria": "brasil",
-   "editoria": "POLÍTICA"
-  },
-  "17906485344609059": {
-   "ts": 1796592553.2286363,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de uma empresa privada de segurança, não constituindo uma notícia de interesse público ou fato jornalístico."
-  },
-  "18098452022180812": {
-   "ts": 1796592771.1635323,
-   "status": "pulado",
-   "nota": "O material recebido é vago, não apresenta fatos, dados, locais ou informações jornalísticas que permitam a criação de uma notícia."
-  },
-  "18137422796499652": {
-   "ts": 1796592779.4298925,
-   "status": "pulado",
-   "nota": "O material recebido é apenas publicidade de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público."
-  },
   "18099903455146937": {
    "ts": 1796592953.0100896,
    "status": "publicado",
@@ -2191,6 +2134,64 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18155274220568781"
+  },
+  "18105379418542977": {
+   "ts": 1797715514.7889805,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Caravana do Lojão Rio do Peixe entrega bicicletas em Catolé "
+  },
+  "17914111938598633": {
+   "ts": 1797715522.8813176,
+   "status": "pulado",
+   "nota": "O material é propaganda comercial sem valor jornalístico ou fato de interesse público."
+  },
+  "18359191066266947": {
+   "ts": 1797715536.827914,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Carro atinge poste e trava trânsito na via Dinamérica em Cam"
+  },
+  "18116764274166247": {
+   "ts": 1797715557.9741259,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Polícia captura suspeita de aplicar golpes com Pix forjados"
+  },
+  "18064236752556546": {
+   "ts": 1797715578.8820186,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Afogamento de criança de 2 anos termina em morte no bairro M"
+  },
+  "17984672250153302": {
+   "ts": 1797715585.663748,
+   "status": "pulado",
+   "nota": "O material recebido é apenas propaganda comercial de um estabelecimento, sem valor jornalístico ou fato de interesse público."
+  },
+  "18028703313453389": {
+   "ts": 1797715606.280741,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Sudema proíbe banho em três áreas do litoral da Paraíba"
+  },
+  "17925170883463107": {
+   "ts": 1797715626.9398832,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia Militar captura jovem por disparo contra familiar em"
+  },
+  "18109220201669450": {
+   "ts": 1797715647.7679665,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Ataque a tiros mata jovem e fere duas pessoas em Alagoa Nova"
+  },
+  "18067378655658262": {
+   "ts": 1797715654.8596594,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma peça publicitária de uma pizzaria, sem qualquer valor jornalístico ou fato de interesse público para o portal."
+  },
+  "18145447990652240": {
+   "ts": 1797715766.9685297,
+   "status": "publicado",
+   "nota": "18138389797814966",
+   "categoria": "sertao",
+   "editoria": "POLÍCIA",
+   "story": "18153685801562421"
   }
  },
  "tentativas": {
@@ -2477,6 +2478,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797714830.7275527,
- "ultimo_tipo": "video"
+ "aguardando": 1797715822.6151369,
+ "ultimo_tipo": "imagem"
 }
