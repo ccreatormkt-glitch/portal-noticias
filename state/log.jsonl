@@ -3108,3 +3108,5 @@
 {"ts": "2026-12-19T21:36:49", "event": "falha_publicacao", "headline": "Engenheiro do Google pede demissão por preocupação com avanço da inteligência artificial", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-19T22:07:15", "event": "gerado", "headline": "Piloto sobrevive após avião de publicidade cair no mar em Ipanema", "source": "Agência Brasil, G1", "ig_id": "", "note": ""}
 {"ts": "2026-12-19T22:07:15", "event": "falha_publicacao", "headline": "Piloto sobrevive após avião de publicidade cair no mar em Ipanema", "source": "Agência Brasil, G1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-19T22:11:31", "event": "gerado", "headline": "Piloto sobrevive após aeronave com banner publicitário mergulhar no mar de Ipanema", "source": "Agência Brasil, G1", "ig_id": "", "note": ""}
+{"ts": "2026-12-19T22:12:58", "event": "published", "headline": "Piloto sobrevive após avião de publicidade cair no mar em Ipanema", "source": "Agência Brasil, G1", "ig_id": "18148120927521098", "note": ""}
