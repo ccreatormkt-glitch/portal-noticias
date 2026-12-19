@@ -3106,3 +3106,5 @@
 {"ts": "2026-12-19T21:05:49", "event": "published", "headline": "Forças de segurança detêm 662 manifestantes em atos sobre inflação na França", "source": "g1", "ig_id": "18403872736166265", "note": ""}
 {"ts": "2026-12-19T21:36:49", "event": "gerado", "headline": "Engenheiro do Google pede demissão por preocupação com avanço da inteligência artificial", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-19T21:36:49", "event": "falha_publicacao", "headline": "Engenheiro do Google pede demissão por preocupação com avanço da inteligência artificial", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-19T22:07:15", "event": "gerado", "headline": "Piloto sobrevive após avião de publicidade cair no mar em Ipanema", "source": "Agência Brasil, G1", "ig_id": "", "note": ""}
+{"ts": "2026-12-19T22:07:15", "event": "falha_publicacao", "headline": "Piloto sobrevive após avião de publicidade cair no mar em Ipanema", "source": "Agência Brasil, G1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
