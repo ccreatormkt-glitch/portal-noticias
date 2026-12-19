@@ -3028,3 +3028,5 @@
 {"ts": "2026-12-19T00:41:12", "event": "gerado", "headline": "DNIT entrega último viaduto da triplicação na rota João Pessoa-Cabedelo", "source": "ClickPB, Paraíba dia a dia e +3", "ig_id": "", "note": ""}
 {"ts": "2026-12-19T00:42:11", "event": "published", "headline": "DNIT libera último viaduto da BR-230 na Paraíba", "source": "ClickPB, PB Agora e +3", "ig_id": "18353136460281830", "note": ""}
 {"ts": "2026-12-19T00:42:47", "event": "story", "headline": "DNIT entrega último viaduto da triplicação na rota João Pessoa-Cabedelo", "source": "", "ig_id": "18117583979234588", "note": ""}
+{"ts": "2026-12-19T01:19:06", "event": "gerado", "headline": "Lucas Ribeiro convoca 846 docentes aprovados em concurso na Paraíba", "source": "Fonte 83, Política Etc e +4", "ig_id": "", "note": ""}
+{"ts": "2026-12-19T01:19:06", "event": "falha_publicacao", "headline": "Lucas Ribeiro convoca 846 docentes aprovados em concurso na Paraíba", "source": "Fonte 83, Política Etc e +4", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
