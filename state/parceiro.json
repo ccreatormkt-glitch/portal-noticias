@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18147678562594138": {
-   "ts": 1796454299.0025778,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18459204010193509": {
-   "ts": 1796454315.530335,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17968867560248748": {
    "ts": 1796454332.0580883,
    "status": "erro",
@@ -2189,6 +2179,19 @@
    "ts": 1797650808.4614496,
    "status": "pulado",
    "nota": "tema proibido (filtro fixo)"
+  },
+  "18022700306969109": {
+   "ts": 1797651507.2609248,
+   "status": "pulado",
+   "nota": "IA: O conteúdo aborda caso de crime sexual e abuso de menores"
+  },
+  "18076173032505933": {
+   "ts": 1797651691.4720116,
+   "status": "publicado",
+   "nota": "18223368853352510",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18119081311864927"
   }
  },
  "tentativas": {
@@ -2478,10 +2481,8 @@
   "17981448224935977": 1,
   "18020871776750625": 2,
   "17979554535180282": 2,
-  "18147378304612500": 1,
-  "18022700306969109": 1,
-  "17999395686096757": 1,
-  "18076173032505933": 1,
+  "18147378304612500": 2,
+  "17999395686096757": 2,
   "18015452585990302": 1,
   "18113889908218681": 1,
   "18153285223581523": 1,
@@ -2516,6 +2517,6 @@
   "18153491419599050": 1
  },
  "refazer": {},
- "aguardando": 0,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797651736.959414,
+ "ultimo_tipo": "video"
 }
