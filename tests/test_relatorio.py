@@ -24,7 +24,8 @@ def test_relatorio_mediana_e_recomendacoes():
     assert "13 posts medidos" in texto
     assert "| Campina Grande | 6 | 300 |" in texto          # mediana não é puxada pelo viral
     assert "## 3 recomendações" in texto and texto.count("\n1. **") == 1
-    assert "Mix:** mudar" in texto and "cg:40" in texto     # CG rende 3x: sobe 10 pontos (teto semanal)
+    cg_atual = round(config.MIX["cg"] * 100)
+    assert "Mix:** mudar" in texto and f"cg:{cg_atual + 10}" in texto   # CG rende 3x: sobe 10 pontos (teto semanal)
 
 
 def test_relatorio_sem_dados_avisa_em_vez_de_inventar():

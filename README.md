@@ -48,7 +48,7 @@ No repositório: **Settings > Secrets and variables > Actions**.
 | `POST_MODE` | `auto` | `auto` publica sozinho; `review` deixa na fila |
 | `MAX_POSTS_PER_DAY` | `95` | teto de publicações em 24h (Stories contam) |
 | `INTERVALO_POSTS_MIN` | ~14 | minutos entre publicações (calculado do teto) |
-| `MIX` | `cg:30,jp:20,brasil:30,mundo:20` | divisão das publicações por categoria |
+| `MIX` | `cg:20,jp:25,sertao:25,brasil:20,mundo:10` | divisão das publicações por categoria |
 | `STORIES` | `paraiba` | `paraiba`, `todos` ou `nenhum` |
 | `SENSITIVE_MODE` | `careful` | `careful` publica polícia com cuidado; `skip` não publica |
 | `IMAGE_MODE` | `none` | `gemini` gera ilustração de fundo por IA quando não há foto |

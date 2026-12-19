@@ -19,7 +19,7 @@ import sources
 
 FUSO = timezone(timedelta(hours=-3))          # horário de Campina Grande / João Pessoa
 AMOSTRA_MIN = 5                               # grupos menores que isso não decidem nada
-NOMES_CAT = {"cg": "Campina Grande", "jp": "João Pessoa", "brasil": "Brasil", "mundo": "Mundo",
+NOMES_CAT = {"cg": "Campina Grande", "jp": "João Pessoa", "sertao": "Sertão", "brasil": "Brasil", "mundo": "Mundo",
              "pb": "Paraíba (outras)", "": "sem categoria"}
 FAIXAS = [(0, 6, "madrugada (0h–6h)"), (6, 12, "manhã (6h–12h)"), (12, 18, "tarde (12h–18h)"),
           (18, 24, "noite (18h–24h)")]

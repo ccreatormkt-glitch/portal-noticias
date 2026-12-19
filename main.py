@@ -314,7 +314,7 @@ def _card_pronto(caminho: str) -> dict:
 def _categoria_do_cache(card: dict) -> str:
     """Categoria de um candidato guardado antes do mix existir."""
     import sources
-    if card.get("regiao") in ("cg", "jp", "brasil", "mundo"):
+    if card.get("regiao") in ("cg", "jp", "sertao", "brasil", "mundo"):
         return card["regiao"]
     if card.get("regiao") == "brasil" or card.get("cidade") == "Brasil":
         return "brasil"

@@ -62,11 +62,16 @@ Valem para tudo o que o sistema produz. Cada regra tem um teste que falha se ela
 - Teste: `tests/test_fluxo.py::test_sem_video_de_parceiro_sai_noticia`.
 
 ## 7. Mix de publicações (pedido do Arthur, 22/11/2026)
-- Meta nos últimos 20 posts (notícias + vídeos de parceiro): **Campina Grande 30%, João Pessoa 20%,
-  Brasil 30%, Mundo 20%**. Muda pela variável `MIX` (ex.: `cg:30,jp:20,brasil:30,mundo:20`).
-- O público que importa é o de Campina Grande e João Pessoa: notícia que cita a cidade vem antes. O
-  interior (Agreste, Brejo, Cariri, Curimataú, Sertão) entra na cota de Campina; litoral e Grande João
-  Pessoa, na de João Pessoa; notícia do estado todo completa a que estiver mais atrasada.
+- Meta nos últimos 20 posts (notícias + vídeos de parceiro), desde 19/12/2026: **Campina Grande 20%,
+  João Pessoa 25%, Sertão 25%, Brasil 20%, Mundo 10%**. Muda pela variável `MIX`
+  (ex.: `cg:20,jp:25,sertao:25,brasil:20,mundo:10`).
+- Sertão (pedido do Arthur, 19/12/2026): cota própria. Entra nela a notícia dos portais Diário do Sertão,
+  Portal Sertão da Paraíba, Folha Patoense, Patos Online, Portal Patos, Pabhlo Rhuan Notícias, Portal CZN,
+  Radar Sertanejo, Patos Verdade, Jornal Patoense e Catolé News (e prefeituras de Pombal e Cajazeiras),
+  ou que cita cidade do Sertão sem citar CG ou JP (`sources.FEEDS_SERTAO`, `sources.SERTAO_CIDADE`).
+  Post do Sertão também vai para os Stories.
+- O resto do interior (Agreste, Brejo, Cariri, Curimataú) entra na cota de Campina; litoral e Grande
+  João Pessoa, na de João Pessoa; notícia do estado todo completa a que estiver mais atrasada.
 - Cada rodada escolhe a categoria mais atrasada; sem notícia nova confirmada nela, passa para a
   próxima (regra 6: o perfil nunca fica parado).
 - Vídeos de parceiro contam pela cidade do fato (a IA marca a abrangência: Paraíba, Brasil ou Mundo).

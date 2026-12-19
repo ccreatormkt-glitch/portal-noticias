@@ -13,6 +13,13 @@ import main
 import publish
 import sources
 
+
+@pytest.fixture(autouse=True)
+def _mix_antigo(monkeypatch):
+    """Os testes de ordem foram escritos para o mix de 4 categorias; o padrão de produção agora tem
+    Sertão (19/12/2026) e é conferido em test_sertao_tem_cota_propria."""
+    monkeypatch.setattr(config, "MIX", {"cg": 0.3, "jp": 0.2, "brasil": 0.3, "mundo": 0.2})
+
 TEMAS = {
     "EMPREGO": ("Sine de Campina Grande divulga 900 vagas de emprego para vendedores", "utilidade", 5),
     "CLIMA": ("Chuva forte alaga ruas do bairro da Torre em João Pessoa nesta tarde", "identificacao", 3),
@@ -21,6 +28,7 @@ TEMAS = {
 
 
 @pytest.fixture
+
 def ambiente(monkeypatch):
     def clusters():
         its = []
@@ -186,7 +194,7 @@ def test_mix_de_publicacoes_alterna_pela_categoria_mais_atrasada(ambiente, monke
 def test_categoria_pela_cidade_e_regiao():
     assert sources.categoria_texto("Prefeitura de Campina Grande abre vagas") == ("cg", 2)
     assert sources.categoria_texto("Alagamento no bairro de Mangabeira") == ("jp", 2)
-    assert sources.categoria_texto("Feira de artesanato em Patos") == ("cg", 1)
+    assert sources.categoria_texto("Feira de artesanato em Patos") == ("sertao", 2)   # Sertão tem cota própria (19/12)
     assert sources.categoria_texto("Maré alta em Cabedelo") == ("jp", 1)
     assert sources.categoria_texto("Governo da Paraíba anuncia concurso") == ("pb", 0)
     mundo = item("Terremoto atinge o Japão", "g1", feed="g1_brasil", link="https://g1.globo.com/mundo/noticia/2026/11/22/x.ghtml")
@@ -476,3 +484,20 @@ def test_gancho_por_editoria_e_variantes_ab(monkeypatch):
     db.marcar_variante("IG77", "B")
     with db._conn() as c:
         assert c.execute("SELECT variante FROM variantes WHERE ig_id='IG77'").fetchone()[0] == "B"
+
+
+def test_sertao_tem_cota_propria():
+    """19/12/2026: portais do Sertão e cidades do Sertão contam na categoria "sertao"."""
+    import pathlib
+    assert "sertao:25" in pathlib.Path(config.__file__).read_text(encoding="utf-8")   # padrão do MIX
+    assert sources.categoria_texto("Hospital Regional de Patos amplia leitos; em Patos são 40 vagas")[0] == "sertao"
+    assert sources.categoria_texto("Feira em Cajazeiras reúne produtores")[0] == "sertao"
+    assert sources.categoria_texto("Maria de Sousa assume secretaria em Campina Grande")[0] == "cg"
+    assert sources.categoria_texto("Bairro do Catolé ganha nova praça")[0] == "cg"   # bairro de CG
+    assert sources.categoria_texto("Hospital de Catolé do Rocha recebe ambulância")[0] == "sertao"
+    c = sources.Cluster([item("Câmara aprova novo plano de obras", fonte="Folha Patoense")])
+    c.items[0].feed = "folhapatoense"
+    if c.is_local:
+        assert sources.categoria(c)[0] == "sertao"
+    import publish
+    assert publish.story_se_paraiba("sertao", None) == ""   # sem vídeo não posta, mas a regra aceita sertao

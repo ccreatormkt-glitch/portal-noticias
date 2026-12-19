@@ -192,7 +192,7 @@ def categorias_recentes(n: int = 20) -> list:
                          "WHERE p.status='published' ORDER BY p.ts DESC LIMIT ?", (n,)).fetchall()
     out = []
     for ts, reg, titulo in rows:
-        if reg in ("cg", "jp", "brasil", "mundo", "pb"):
+        if reg in ("cg", "jp", "sertao", "brasil", "mundo", "pb"):
             out.append((ts, reg))
         else:
             out.append((ts, sources.categoria_texto(titulo or "")[0]))

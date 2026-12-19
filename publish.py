@@ -252,10 +252,10 @@ def post_story(video_path: Path) -> str:
 
 
 def story_se_paraiba(categoria: str, video_path) -> str:
-    """Regra dos Stories: post da Paraíba (cg, jp, pb) vai também para os Stories; Brasil e Mundo não.
+    """Regra dos Stories: post da Paraíba (cg, jp, sertao, pb) vai também para os Stories; Brasil e Mundo não.
     Falha no Story não derruba o post do feed. Devolve o id do Story ou ''."""
     from config import STORIES
-    if not video_path or STORIES == "nenhum" or (STORIES == "paraiba" and categoria not in ("cg", "jp", "pb")):
+    if not video_path or STORIES == "nenhum" or (STORIES == "paraiba" and categoria not in ("cg", "jp", "sertao", "pb")):
         return ""
     try:
         if quota_left() == 0:

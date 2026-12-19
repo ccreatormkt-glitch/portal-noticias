@@ -570,16 +570,30 @@ CG_REGIAO = ["queimadas", "lagoa seca", "puxinana", "massaranduba", "boa vista",
              "sertao", "curimatau", "agreste", "pombal", "itaporanga", "picui", "cuite", "solanea", "bananeiras",
              "alagoa grande", "sume", "serra branca", "princesa isabel", "pianco", "catole do rocha", "itabaiana",
              "remigio", "aroeiras", "alagoa nova", "juazeirinho", "soledade", "taperoa"]
-CATEGORIAS = ("cg", "jp", "brasil", "mundo")
+# Sertão (pedido do Arthur, 19/12/2026): categoria própria no mix. Notícia vinda destes portais, ou
+# que cita cidade do Sertão sem citar CG ou JP, conta como "sertao".
+FEEDS_SERTAO = {"diariodosertao", "sertaodaparaiba", "folhapatoense", "patosonline", "portalpatos", "pabhlo",
+                "portalczn", "radarsertanejo", "patosverdade", "jornalpatoense", "catolenews", "pref_pombal",
+                "pref_cajazeiras", "gn_sertao"}
+# "patos" e "sousa" sozinhos confundem (ave, sobrenome): só com preposição ou gentílico
+SERTAO_CIDADE = [" em patos", " de patos", " patos-pb", " patos (pb)", "patoense", " em sousa", " de sousa-pb",
+                 " sousa-pb", " sousa (pb)", "cidade de sousa", "sousense", "cajazeiras", "pombal", "catole do rocha",
+                 "itaporanga", "princesa isabel", "pianco", "coremas", "sao bento", "conceicao (pb)", "uirauna",
+                 "sao jose de piranhas", "teixeira", "santa luzia", "sao mamede", "brejo do cruz", "malta",
+                 "marizopolis", "aparecida (pb)", "bonito de santa fe", "sertao", "sertanejo", "sertaneja"]
+CATEGORIAS = ("cg", "jp", "sertao", "brasil", "mundo")
 
 
 def categoria_texto(texto: str) -> tuple:
     """(categoria, prioridade) de um texto da Paraíba: cidade citada = 2, região = 1, estado = 0."""
     t = " " + fold(texto) + " "
+    t = t.replace("catole do rocha", "cidade-c-do-rocha sertao")   # a cidade do Sertão não é o bairro do Catolé (CG)
     cg = sum(t.count(x) for x in CG_CIDADE)
     jp = sum(t.count(x) for x in JP_CIDADE)
     if cg or jp:
         return ("cg", 2) if cg >= jp else ("jp", 2)
+    if any(x in t for x in SERTAO_CIDADE):
+        return ("sertao", 2)
     if any(x in t for x in JP_REGIAO):
         return ("jp", 1)
     if any(x in t for x in CG_REGIAO):
@@ -598,7 +612,10 @@ def eh_mundo(item) -> bool:
 def categoria(cluster) -> tuple:
     """(categoria, prioridade) de um grupo de notícias para o mix; categoria None = fora do mix."""
     if cluster.is_local:
-        return categoria_texto(" ".join(f"{i.title} {i.summary}" for i in cluster.items))
+        cat = categoria_texto(" ".join(f"{i.title} {i.summary}" for i in cluster.items))
+        if cat[0] in ("cg", "pb") and cat[1] < 2 and any(i.feed in FEEDS_SERTAO for i in cluster.items):
+            return ("sertao", 2)   # portal do Sertão e nada de CG/JP no texto: é do Sertão
+        return cat
     if any(eh_mundo(i) for i in cluster.items):
         return ("mundo", 0)
     if any(nacional(i) for i in cluster.items):
