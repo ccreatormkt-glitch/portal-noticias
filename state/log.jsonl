@@ -3104,3 +3104,5 @@
 {"ts": "2026-12-19T21:02:45", "event": "pulado", "headline": "'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento", "source": "", "ig_id": "", "note": "repetida: Adolescentes atacam e matam chef chinês dentro de metrô em Nova York"}
 {"ts": "2026-12-19T21:04:44", "event": "gerado", "headline": "Forças de segurança detêm 662 manifestantes em atos sobre inflação na França", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-19T21:05:49", "event": "published", "headline": "Forças de segurança detêm 662 manifestantes em atos sobre inflação na França", "source": "g1", "ig_id": "18403872736166265", "note": ""}
+{"ts": "2026-12-19T21:36:49", "event": "gerado", "headline": "Engenheiro do Google pede demissão por preocupação com avanço da inteligência artificial", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-19T21:36:49", "event": "falha_publicacao", "headline": "Engenheiro do Google pede demissão por preocupação com avanço da inteligência artificial", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
