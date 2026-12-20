@@ -3146,3 +3146,5 @@
 {"ts": "2026-12-20T03:34:05", "event": "falha_publicacao", "headline": "Aposta única leva R$ 1,6 milhão na Lotofácil neste sábado", "source": "g1, Brasil 61", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-20T03:46:07", "event": "gerado", "headline": "Pioneiro da Embrapa, Eliseu Alves morre aos 95 anos em Brasília", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-20T03:46:07", "event": "falha_publicacao", "headline": "Eliseu Alves morre em Brasília aos 95 anos após legado na Embrapa", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-20T04:22:02", "event": "gerado", "headline": "Aliadas de Janja ganham força para assumir cargos no governo Lula", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-20T04:22:02", "event": "falha_publicacao", "headline": "Aliadas de Janja ganham força para assumir cargos no governo Lula", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
