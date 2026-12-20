@@ -3187,3 +3187,5 @@
 {"ts": "2026-12-20T09:34:20", "event": "gerado", "headline": "Tribunal de João Pessoa leva deputado e dois réus a júri por homicídio", "source": "83 Agora, Portal Sertão da Paraíba e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-20T09:35:18", "event": "published", "headline": "Tribunal de João Pessoa leva deputado e dois réus a júri por homicídio", "source": "83 Agora, Portal Sertão da Paraíba e +1", "ig_id": "17895897627459055", "note": ""}
 {"ts": "2026-12-20T09:35:53", "event": "story", "headline": "Tribunal de João Pessoa leva deputado e dois réus a júri por homicídio", "source": "", "ig_id": "18136064965832369", "note": ""}
+{"ts": "2026-12-20T10:12:14", "event": "gerado", "headline": "Romênia acusa Rússia de ataques a navios cargueiros no mar Negro", "source": "BBC News Brasil, BBC", "ig_id": "", "note": ""}
+{"ts": "2026-12-20T10:12:15", "event": "pulado", "headline": "Romênia acusa Rússia de ataques a navios cargueiros no mar Negro", "source": "BBC News Brasil, BBC", "ig_id": "", "note": "mesmo fato já postado: Londres aponta hackers russos em sistema de energia britânic"}
