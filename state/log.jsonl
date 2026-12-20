@@ -3140,3 +3140,5 @@
 {"ts": "2026-12-20T03:07:40", "event": "falha_publicacao", "headline": "Antonio Carlos Secchin lidera a Academia Brasileira de Letras", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-20T03:14:09", "event": "gerado", "headline": "Eliseu Alves morre em Brasília aos 95 anos após legado na Embrapa", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-20T03:14:09", "event": "falha_publicacao", "headline": "Eliseu Alves morre em Brasília aos 95 anos após legado na Embrapa", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-20T03:27:31", "event": "gerado", "headline": "Eliseu Alves morre em Brasília e deixa legado na criação da Embrapa", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-20T03:27:31", "event": "falha_publicacao", "headline": "Eliseu Alves morre em Brasília aos 95 anos após legado na Embrapa", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
