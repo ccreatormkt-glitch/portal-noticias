@@ -3120,3 +3120,6 @@
 {"ts": "2026-12-19T23:24:22", "event": "falha_publicacao", "headline": "IA Artex facilita ataques hackers contra empresas e órgãos públicos", "source": "BBC News Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-19T23:49:18", "event": "gerado", "headline": "Inteligência dos EUA aponta agência russa em explosão de fábrica na Sérvia", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-19T23:50:16", "event": "published", "headline": "Inteligência dos EUA aponta agência russa em explosão de fábrica na Sérvia", "source": "g1", "ig_id": "18120329288332251", "note": ""}
+{"ts": "2026-12-20T00:10:12", "event": "gerado", "headline": "Governo pede ao STF novo prazo para reforma tributária", "source": "Patos Online, MaisPB e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-20T00:10:58", "event": "published", "headline": "Governo pede ao STF novo prazo para reforma tributária", "source": "Patos Online, MaisPB e +3", "ig_id": "18159604255532957", "note": ""}
+{"ts": "2026-12-20T00:12:21", "event": "story", "headline": "Governo pede ao STF novo prazo para reforma tributária", "source": "", "ig_id": "18088339484575912", "note": ""}
