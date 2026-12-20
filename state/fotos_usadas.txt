@@ -772,3 +772,4 @@ pixabay:3733892
 materia:https://s2-g1.glbimg.com/t1piDoOT8xj2nXW5q49216hXmwQ=/1462x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/L/Q5m65jRZS9lqUWoO6kUg/captura-de-tela-2026-12-20-094942.jpg
 pixabay:9826220
 materia:https://paraibaja.com.br/wp-content/uploads/2026/01/trabalho.jpeg
+materia:https://portalcorreio.com.br/portalcorreio/storage/2026/12/77e5f9b837c8d803af8e4cdd7df8fdcf.jpg
