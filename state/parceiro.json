@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18122383142006099": {
-   "ts": 1796599767.3369067,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Treze derrota Serra Branca no Amigão no primeiro jogo da fin"
-  },
   "18129490867915822": {
    "ts": 1796600329.5085814,
    "status": "publicado",
@@ -2197,6 +2192,14 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18114014150576429"
+  },
+  "18078223895488418": {
+   "ts": 1797727942.6707463,
+   "status": "publicado",
+   "nota": "18120656657104408",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18118024937174392"
   }
  },
  "tentativas": {
@@ -2480,9 +2483,11 @@
   "18458478061125311": 1,
   "18021093194973686": 1,
   "18489345094188246": 1,
-  "17981448224935977": 1
+  "17981448224935977": 1,
+  "17992001807948303": 1,
+  "18580424008072432": 1
  },
  "refazer": {},
- "aguardando": 1797726317.0266728,
+ "aguardando": 1797727980.8631208,
  "ultimo_tipo": "video"
 }
