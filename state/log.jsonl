@@ -3165,3 +3165,6 @@
 {"ts": "2026-12-20T05:43:02", "event": "falha_publicacao", "headline": "Malvinas em CG recebe obra de policlínica de R$ 14 milhões", "source": "Página 1 PB", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-20T05:55:33", "event": "gerado", "headline": "Projeto quer levar Canal de Bodocongó até a Alça Sudoeste em Campina Grande", "source": "Página 1 PB", "ig_id": "", "note": ""}
 {"ts": "2026-12-20T05:55:33", "event": "falha_publicacao", "headline": "Projeto quer levar Canal de Bodocongó até a Alça Sudoeste em Campina Grande", "source": "Página 1 PB", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-20T06:14:19", "event": "gerado", "headline": "Lateral Andrezinho reforça elenco do Campinense para nova temporada", "source": "SóEsporte, - PB Esportes", "ig_id": "", "note": ""}
+{"ts": "2026-12-20T06:14:59", "event": "published", "headline": "Lateral Andrezinho reforça elenco do Campinense para nova temporada", "source": "SóEsporte, - PB Esportes", "ig_id": "18118328165237916", "note": ""}
+{"ts": "2026-12-20T06:15:37", "event": "story", "headline": "Lateral Andrezinho reforça elenco do Campinense para nova temporada", "source": "", "ig_id": "18081948275759694", "note": ""}
