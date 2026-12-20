@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18121947616798009": {
-   "ts": 1796643236.7342682,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Acidente em Sousa deixa uma pessoa morta e feridos na BR-23"
-  },
   "17962980561296861": {
    "ts": 1796643275.143158,
    "status": "pulado",
@@ -2212,6 +2207,14 @@
    "nota": "18094035707280992",
    "categoria": "brasil",
    "editoria": "ESPORTE"
+  },
+  "17873436825692618": {
+   "ts": 1797807164.6615267,
+   "status": "publicado",
+   "nota": "18254822842313204",
+   "categoria": "pb",
+   "editoria": "ECONOMIA",
+   "story": "18084785006732127"
   }
  },
  "tentativas": {
@@ -2498,6 +2501,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797804349.263738,
- "ultimo_tipo": "video"
+ "aguardando": 1797807236.1586483,
+ "ultimo_tipo": "imagem"
 }
