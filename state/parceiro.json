@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18121515940821527": {
-   "ts": 1796616642.4598002,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18117816929613676": {
-   "ts": 1796616664.182888,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18104521694090169": {
-   "ts": 1796616702.5593414,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18352637728282337": {
    "ts": 1796616749.9452972,
    "status": "erro",
@@ -2204,6 +2189,24 @@
    "categoria": "cg",
    "editoria": "POLÍTICA",
    "story": "18225181582343819"
+  },
+  "18105139691662010": {
+   "ts": 1797777240.2448878,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.90): Sine-JP abre 714 vagas de emprego com salários de até R$ 3,6"
+  },
+  "18357513925253266": {
+   "ts": 1797777275.6049242,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Velório de Francisca de Lourdes Leitão ocorre nesta segunda "
+  },
+  "18173436994484505": {
+   "ts": 1797777377.7749481,
+   "status": "publicado",
+   "nota": "18152383522674555",
+   "categoria": "cg",
+   "editoria": "CULTURA",
+   "story": "18648440077012049"
   }
  },
  "tentativas": {
@@ -2491,6 +2494,6 @@
   "18033976679874721": 1
  },
  "refazer": {},
- "aguardando": 1797776896.9429445,
- "ultimo_tipo": "video"
+ "aguardando": 1797777422.7542393,
+ "ultimo_tipo": "imagem"
 }
