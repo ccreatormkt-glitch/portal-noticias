@@ -769,3 +769,4 @@ pixabay-video:177426
 pixabay:3817079
 materia:https://s2-g1.glbimg.com/4oTUTHczM3GcCgvEG_E4kzwhHuU=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/2/lCg38NSyOVjiEYujP0sQ/fotos-g1-1920-x-1080-px-3-.png
 pixabay:3733892
+materia:https://s2-g1.glbimg.com/t1piDoOT8xj2nXW5q49216hXmwQ=/1462x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/L/Q5m65jRZS9lqUWoO6kUg/captura-de-tela-2026-12-20-094942.jpg

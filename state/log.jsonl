@@ -3204,3 +3204,7 @@
 {"ts": "2026-12-20T12:24:40", "event": "published", "headline": "Vencedores do Prêmio Jabuti indicam livros para presentear neste Natal", "source": "Agência Brasil", "ig_id": "18139160032803611", "note": ""}
 {"ts": "2026-12-20T12:54:52", "event": "gerado", "headline": "Rússia recruta adolescentes para envenenar e matar soldados ucranianos", "source": "g1, BBC News Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-20T12:55:39", "event": "published", "headline": "Rússia recruta adolescentes para envenenar e matar soldados ucranianos", "source": "g1, BBC News Brasil", "ig_id": "17959004544338821", "note": ""}
+{"ts": "2026-12-20T13:19:40", "event": "pulado", "headline": "Após 44 prisões, Lucas Ribeiro alinha novas ações contra o crime organizado em Cabedelo", "source": "", "ig_id": "", "note": "repetida: Polícia Civil ocupa bairros de Cabedelo contra facções"}
+{"ts": "2026-12-20T13:21:29", "event": "gerado", "headline": "Suspeito mata companheira a facadas no bairro Gramame em João Pessoa", "source": "g1 Paraíba, Jornal da Paraíba e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-20T13:22:17", "event": "published", "headline": "Suspeito mata companheira a facadas no bairro Gramame em João Pessoa", "source": "g1 Paraíba, Jornal da Paraíba e +3", "ig_id": "17905231239681346", "note": ""}
+{"ts": "2026-12-20T13:22:55", "event": "story", "headline": "Suspeito mata companheira a facadas no bairro Gramame em João Pessoa", "source": "", "ig_id": "18009783114038640", "note": ""}
