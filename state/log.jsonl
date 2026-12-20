@@ -3155,3 +3155,5 @@
 {"ts": "2026-12-20T04:38:44", "event": "falha_publicacao", "headline": "Fachin cria grupo para barrar pagamentos suspeitos de precatórios no Brasil", "source": "Agência Brasil, Portal CZN e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-20T04:49:38", "event": "gerado", "headline": "Notificações de malária no país devem atingir menor patamar em 48 anos", "source": "Agência Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-20T04:49:38", "event": "falha_publicacao", "headline": "Notificações de malária no país devem atingir menor patamar em 48 anos", "source": "Agência Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-20T04:59:00", "event": "gerado", "headline": "Brasil alcança menor índice de infecções por malária em quase cinco décadas", "source": "Agência Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-20T05:00:55", "event": "published", "headline": "Notificações de malária no país devem atingir menor patamar em 48 anos", "source": "Agência Brasil", "ig_id": "18003725313111392", "note": ""}
