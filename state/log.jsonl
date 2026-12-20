@@ -3142,3 +3142,5 @@
 {"ts": "2026-12-20T03:14:09", "event": "falha_publicacao", "headline": "Eliseu Alves morre em Brasília aos 95 anos após legado na Embrapa", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-20T03:27:31", "event": "gerado", "headline": "Eliseu Alves morre em Brasília e deixa legado na criação da Embrapa", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-20T03:27:31", "event": "falha_publicacao", "headline": "Eliseu Alves morre em Brasília aos 95 anos após legado na Embrapa", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-20T03:34:05", "event": "gerado", "headline": "Aposta única leva R$ 1,6 milhão na Lotofácil neste sábado", "source": "g1, Brasil 61", "ig_id": "", "note": ""}
+{"ts": "2026-12-20T03:34:05", "event": "falha_publicacao", "headline": "Aposta única leva R$ 1,6 milhão na Lotofácil neste sábado", "source": "g1, Brasil 61", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
