@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "17979727806155302": {
-   "ts": 1796616477.736514,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18106485107565958": {
-   "ts": 1796616512.2993057,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18035682005681970": {
-   "ts": 1796616542.8984008,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18075409265790398": {
    "ts": 1796616591.963377,
    "status": "erro",
@@ -2198,6 +2183,21 @@
    "categoria": "pb",
    "editoria": "CLIMA",
    "story": "18138318451600158"
+  },
+  "18042412976852294": {
+   "ts": 1797768742.2502022,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Presidente de Cuba admite falhas na economia e projeta ano d"
+  },
+  "18086623025437840": {
+   "ts": 1797768756.6805892,
+   "status": "pulado",
+   "nota": "O material é propaganda comercial de uma loja, não contendo fatos jornalísticos ou utilidade pública."
+  },
+  "18086791322432108": {
+   "ts": 1797768779.2481847,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.92): Faculdades de Medicina da Paraíba têm novos conceitos no Ena"
   }
  },
  "tentativas": {
@@ -2484,6 +2484,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797767641.0684977,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
