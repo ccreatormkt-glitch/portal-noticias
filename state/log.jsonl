@@ -3161,3 +3161,5 @@
 {"ts": "2026-12-20T05:19:10", "event": "pulado", "headline": "Bastidores: a profecia de Adriano sobre o destino de Romero", "source": "", "ig_id": "", "note": "repetida: Adriano Galdino recebe imprensa para café da manhã em João Pessoa"}
 {"ts": "2026-12-20T05:33:52", "event": "gerado", "headline": "Malvinas em CG recebe obra de policlínica de R$ 14 milhões", "source": "Página 1 PB", "ig_id": "", "note": ""}
 {"ts": "2026-12-20T05:33:52", "event": "falha_publicacao", "headline": "Malvinas em CG recebe obra de policlínica de R$ 14 milhões", "source": "Página 1 PB", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-20T05:43:02", "event": "gerado", "headline": "Campina Grande libera obra de R$ 14 milhões para saúde e reforça frota rural", "source": "Página 1 PB", "ig_id": "", "note": ""}
+{"ts": "2026-12-20T05:43:02", "event": "falha_publicacao", "headline": "Malvinas em CG recebe obra de policlínica de R$ 14 milhões", "source": "Página 1 PB", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
