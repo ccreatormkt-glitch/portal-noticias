@@ -776,3 +776,4 @@ materia:https://portalcorreio.com.br/portalcorreio/storage/2026/12/77e5f9b837c8d
 pixabay-video:369817
 pixabay:2676151
 commons:75456628
+materia:https://patosonline.com/images/noticias/283205/d245d80602dfd954bb42bcede6dbf69b.webp
