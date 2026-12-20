@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18024201845958480": {
-   "ts": 1796599713.395289,
-   "status": "erro",
-   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
-  },
-  "18103339250413233": {
-   "ts": 1796599741.6423862,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Treze derrota Serra Branca no Amigão no primeiro jogo da fin"
-  },
   "18122383142006099": {
    "ts": 1796599767.3369067,
    "status": "pulado",
@@ -2194,6 +2184,19 @@
    "categoria": "jp",
    "editoria": "CIDADE",
    "story": "17939235255142289"
+  },
+  "18135174565813062": {
+   "ts": 1797725083.336053,
+   "status": "pulado",
+   "nota": "O material é uma enquete de opinião sem fatos noticiosos, configurando conteúdo de engajamento vazio e não uma notícia."
+  },
+  "17950292145382702": {
+   "ts": 1797725906.6244948,
+   "status": "publicado",
+   "nota": "17981911809152072",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18114014150576429"
   }
  },
  "tentativas": {
@@ -2480,6 +2483,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797723866.7608047,
+ "aguardando": 1797725989.9511342,
  "ultimo_tipo": "video"
 }
