@@ -788,3 +788,4 @@ materia:https://www.radarsertanejo.com/wp-content/uploads/2026/12/policia-milita
 materia:https://folhapatoense.com/wp-content/uploads/folha-social/2026/12/folha-og-438044-2fe5a61193f3.jpg
 pixabay:4792189
 commons:41568100
+materia:https://novo.catolenews.com.br/images/noticias/64203/299930d0eeba831eb75be3af92ed4078.webp
