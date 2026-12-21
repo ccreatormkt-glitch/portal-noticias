@@ -3356,3 +3356,6 @@
 {"ts": "2026-12-21T18:29:40", "event": "gerado", "headline": "Homem é detido após queimar objetos de familiar em Teixeira", "source": "g1 Paraíba, Jornal da Paraíba e +3", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T18:30:30", "event": "published", "headline": "Homem é detido após queimar objetos de familiar em Teixeira", "source": "g1 Paraíba, Jornal da Paraíba e +3", "ig_id": "18101186207676582", "note": ""}
 {"ts": "2026-12-21T18:31:50", "event": "story", "headline": "Homem é detido após queimar objetos de familiar em Teixeira", "source": "", "ig_id": "18086053820379562", "note": ""}
+{"ts": "2026-12-21T19:37:59", "event": "pulado", "headline": "Ministro Dias Toffoli homologa adiamento da Reforma Tributária para 1º de março de 2027", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): Governo pede ao STF novo prazo para reforma tributária"}
+{"ts": "2026-12-21T19:46:00", "event": "gerado", "headline": "Pix atinge pico de 331,3 milhões de operações em 24 horas no Brasil", "source": "Paraíba Business, Agência Brasil e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T19:46:39", "event": "published", "headline": "Pix atinge pico de 331,3 milhões de operações em 24 horas no Brasil", "source": "Paraíba Business, Agência Brasil e +2", "ig_id": "18289554538293940", "note": ""}
