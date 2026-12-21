@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17928074286243379": {
-   "ts": 1796661322.4363995,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18122369831090262": {
-   "ts": 1796661472.0710397,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18152214934606788": {
    "ts": 1796661488.587935,
    "status": "erro",
@@ -2224,6 +2214,16 @@
    "nota": "18380401474245929",
    "categoria": "brasil",
    "editoria": "CULTURA"
+  },
+  "18128349742968294": {
+   "ts": 1797837405.1379037,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DhMQYAFOCHq: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "17936837889166064": {
+   "ts": 1797837441.4106658,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2507,9 +2507,7 @@
   "18458478061125311": 1,
   "18021093194973686": 1,
   "18489345094188246": 1,
-  "17981448224935977": 1,
-  "18128349742968294": 2,
-  "17936837889166064": 2
+  "17981448224935977": 1
  },
  "refazer": {},
  "aguardando": 0,
