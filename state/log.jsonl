@@ -3384,3 +3384,6 @@
 {"ts": "2026-12-21T23:16:54", "event": "story", "headline": "Moradores flagram passagem de foguete da SpaceX pelo céu da Paraíba", "source": "", "ig_id": "18124932367985056", "note": ""}
 {"ts": "2026-12-21T23:52:42", "event": "gerado", "headline": "STF autoriza inquérito contra Hugo Motta por relação com Banco Master", "source": "Patos Online, Folha de S.Paulo e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T23:52:42", "event": "falha_publicacao", "headline": "STF autoriza inquérito contra Hugo Motta por relação com Banco Master", "source": "Patos Online, Folha de S.Paulo e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-21T23:56:47", "event": "gerado", "headline": "André Mendonça autoriza investigação contra Hugo Motta por elos com Banco Master", "source": "Patos Online, Folha de S.Paulo e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T23:57:27", "event": "published", "headline": "STF autoriza inquérito contra Hugo Motta por relação com Banco Master", "source": "Patos Online, Folha de S.Paulo e +1", "ig_id": "18621882610064459", "note": ""}
+{"ts": "2026-12-21T23:58:59", "event": "story", "headline": "André Mendonça autoriza investigação contra Hugo Motta por elos com Banco Master", "source": "", "ig_id": "18137925874687008", "note": ""}
