@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "18084367865417152": {
-   "ts": 1796663023.865096,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18087186026725398": {
-   "ts": 1796663056.5573597,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18204661261387162": {
-   "ts": 1796663121.4869564,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18138707299666013": {
-   "ts": 1796663137.8942692,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18103244336536915": {
-   "ts": 1796663170.1777215,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18023553764948704": {
    "ts": 1796665499.2660372,
    "status": "erro",
@@ -2244,6 +2219,34 @@
    "categoria": "jp",
    "editoria": "POLÍTICA",
    "story": "18121400543120264"
+  },
+  "18119777162147803": {
+   "ts": 1797885909.8928683,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.93): Resíduos de petróleo surgem em praias de João Pessoa e mais "
+  },
+  "18135218710833449": {
+   "ts": 1797885957.473806,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Resíduos de petróleo surgem em praias de João Pessoa e mais "
+  },
+  "17898502203621813": {
+   "ts": 1797885978.865114,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lula não saúda Donald Trump durante cúpula do G20"
+  },
+  "18174988873478613": {
+   "ts": 1797886017.1719184,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.91): Resíduos de petróleo surgem em praias de João Pessoa e mais "
+  },
+  "18143292970631259": {
+   "ts": 1797886130.7510402,
+   "status": "publicado",
+   "nota": "18122383651821833",
+   "categoria": "pb",
+   "editoria": "POLÍCIA",
+   "story": "18124991465082890"
   }
  },
  "tentativas": {
@@ -2528,10 +2531,10 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18134155387942618": 1,
+  "18134155387942618": 2,
   "18107743829373421": 1
  },
  "refazer": {},
- "aguardando": 1797884097.8863988,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797886216.7897692,
+ "ultimo_tipo": "video"
 }
