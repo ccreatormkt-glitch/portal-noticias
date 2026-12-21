@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18111078995342597": {
-   "ts": 1796658073.8380206,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18239267557323967": {
-   "ts": 1796658098.807601,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18049439006839681": {
    "ts": 1796658115.2243307,
    "status": "erro",
@@ -2217,6 +2207,19 @@
    "nota": "18387866617243307",
    "categoria": "brasil",
    "editoria": "ESPORTE"
+  },
+  "18106460174195775": {
+   "ts": 1797828481.2605493,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Natal Iluminado de Campina Grande tem atrações culturais gra"
+  },
+  "17948851254388904": {
+   "ts": 1797828832.6299329,
+   "status": "publicado",
+   "nota": "18102464657247159",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18121664945038938"
   }
  },
  "tentativas": {
