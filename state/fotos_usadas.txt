@@ -799,3 +799,4 @@ materia:https://paraibaonline.com.br/wp-content/uploads/2025/10/enem.jpg
 materia:https://www.reporterpb.com.br/og/196073.jpg
 pixabay:9950817
 pixabay:4904910
+materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva1797888011.jpg
