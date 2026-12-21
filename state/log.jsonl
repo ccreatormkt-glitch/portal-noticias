@@ -3316,3 +3316,6 @@
 {"ts": "2026-12-21T09:34:19", "event": "story", "headline": "PM detém três homens por agressão e embriaguez em Princesa Isabel e Juru", "source": "", "ig_id": "18004492668045582", "note": ""}
 {"ts": "2026-12-21T10:05:23", "event": "gerado", "headline": "Polícia Militar apreende 3 kg de maconha e prende homem em Sousa", "source": "Radar Sertanejo", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T10:05:23", "event": "pulado", "headline": "Polícia Militar apreende 3 kg de maconha e prende homem em Sousa", "source": "Radar Sertanejo", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): PM prende homem com 1 kg de drogas na comunidade B13 em João"}
+{"ts": "2026-12-21T10:09:32", "event": "gerado", "headline": "PM recupera carro roubado usado em golpe de troca de veículos em Patos", "source": "Folha Patoense, Patos Online", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T10:10:15", "event": "published", "headline": "PM recupera carro roubado usado em golpe de troca de veículos em Patos", "source": "Folha Patoense, Patos Online", "ig_id": "18114584408249212", "note": ""}
+{"ts": "2026-12-21T10:11:00", "event": "story", "headline": "PM recupera carro roubado usado em golpe de troca de veículos em Patos", "source": "", "ig_id": "18186025024440913", "note": ""}
