@@ -1,74 +1,5 @@
 {
  "vistos": {
-  "18126836782913312": {
-   "ts": 1796644007.0355318,
-   "status": "publicado",
-   "nota": "18044854268846997",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
-  "18101493047117520": {
-   "ts": 1796646787.1946402,
-   "status": "publicado",
-   "nota": "18064911044585384",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18123147221047494"
-  },
-  "18000681459049492": {
-   "ts": 1796650464.744366,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Lionel Messi de 14 anos marca para o Treze em Campina Grande"
-  },
-  "18429397831152494": {
-   "ts": 1796650936.1159728,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
-  "17915118246304758": {
-   "ts": 1796651411.8075836,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Polícia Civil apura suspeitas de fraude em concursos públic"
-  },
-  "17970556335232948": {
-   "ts": 1796651976.5947943,
-   "status": "publicado",
-   "nota": "18141403127506532",
-   "categoria": "brasil",
-   "editoria": "BRASIL"
-  },
-  "18037362971857498": {
-   "ts": 1796653831.3366275,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18191289721421898": {
-   "ts": 1796655071.691696,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18120639229815605": {
-   "ts": 1796655514.6944935,
-   "status": "publicado",
-   "nota": "18136643254758946",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "18583461220075976": {
-   "ts": 1796657397.042197,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18657063646049893": {
-   "ts": 1796657477.9642923,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18157352590521933": {
-   "ts": 1796657759.0152392,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18363236842218920": {
    "ts": 1796657824.2633271,
    "status": "erro",
@@ -2217,6 +2148,68 @@
    "nota": "18659959615003072",
    "categoria": "mundo",
    "editoria": "ESPORTE"
+  },
+  "18087174926349622": {
+   "ts": 1797813027.2221293,
+   "status": "pulado",
+   "nota": "O material recebido trata-se de uma enquete de engajamento sobre lojas de veículos, sem conter fatos noticiosos, inaugurações confirmadas com data ou informações de serviço público, não atendendo aos "
+  },
+  "17913045093329700": {
+   "ts": 1797813034.2609615,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de uma empresa privada, não constituindo um fato jornalístico de interesse público."
+  },
+  "17939612520142137": {
+   "ts": 1797813054.8523083,
+   "status": "pulado",
+   "nota": "já está no Instagram:  MPPB investiga TIM por reajustes nas faturas na Paraíba"
+  },
+  "17977108560191555": {
+   "ts": 1797813075.0548887,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Castra+ Paraíba agenda 140 castrações para cães e gatos no V"
+  },
+  "18509260693111961": {
+   "ts": 1797813081.4206944,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público."
+  },
+  "18236634541336590": {
+   "ts": 1797813102.207483,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: EUA enviam centenas de militares para base em Cuba para mano"
+  },
+  "18130085722920382": {
+   "ts": 1797813122.5255015,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Velório de Francisca de Lourdes Leitão ocorre nesta segunda "
+  },
+  "18162042940539404": {
+   "ts": 1797813132.2014651,
+   "status": "pulado",
+   "nota": "O conteúdo é uma mensagem de felicitação pessoal e não constitui uma notícia de interesse público ou fato jornalístico relevante para o portal."
+  },
+  "17918363751603632": {
+   "ts": 1797813139.961085,
+   "status": "pulado",
+   "nota": "O material recebido é apenas propaganda de um serviço privado, sem qualquer fato noticioso, utilidade pública ou interesse coletivo."
+  },
+  "18060887411812480": {
+   "ts": 1797813160.041025,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Incêndio em João Pessoa mobiliza equipes em área próxima ao"
+  },
+  "17986325421136580": {
+   "ts": 1797813384.677233,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma propaganda de uma arena esportiva, sem conter fatos noticiosos, utilidade pública ou informações de interesse coletivo que justifiquem uma notícia."
+  },
+  "18122682061799094": {
+   "ts": 1797813516.5619726,
+   "status": "publicado",
+   "nota": "17943247518122286",
+   "categoria": "brasil",
+   "editoria": "POLÍCIA"
   }
  },
  "tentativas": {
@@ -2500,9 +2493,10 @@
   "18458478061125311": 1,
   "18021093194973686": 1,
   "18489345094188246": 1,
-  "17981448224935977": 1
+  "17981448224935977": 1,
+  "18352919374275244": 1
  },
  "refazer": {},
- "aguardando": 1797812720.652477,
+ "aguardando": 1797813517.8488004,
  "ultimo_tipo": "video"
 }
