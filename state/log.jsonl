@@ -3361,3 +3361,5 @@
 {"ts": "2026-12-21T19:46:39", "event": "published", "headline": "Pix atinge pico de 331,3 milhões de operações em 24 horas no Brasil", "source": "Paraíba Business, Agência Brasil e +2", "ig_id": "18289554538293940", "note": ""}
 {"ts": "2026-12-21T20:12:01", "event": "gerado", "headline": "Bombeiros acham mais dois corpos em escombros no bairro Borboleta", "source": "Agência Brasil, CNN Brasil e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T20:13:22", "event": "published", "headline": "Bombeiros acham mais dois corpos em escombros no bairro Borboleta", "source": "Agência Brasil, CNN Brasil e +1", "ig_id": "17960314299038569", "note": ""}
+{"ts": "2026-12-21T20:41:31", "event": "gerado", "headline": "Participantes do Encceja 2026 já podem consultar notas no site do Inep", "source": "Agência Brasil, GOV.BR e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T20:41:31", "event": "falha_publicacao", "headline": "Participantes do Encceja 2026 já podem consultar notas no site do Inep", "source": "Agência Brasil, GOV.BR e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
