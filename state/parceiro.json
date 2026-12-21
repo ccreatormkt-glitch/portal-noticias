@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17910449028671729": {
-   "ts": 1796657968.086641,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
   "17942694519122761": {
    "ts": 1796658031.074797,
    "status": "erro",
@@ -2213,6 +2208,13 @@
    "categoria": "cg",
    "editoria": "CULTURA",
    "story": "17877049245649182"
+  },
+  "18158302489556850": {
+   "ts": 1797821493.217446,
+   "status": "publicado",
+   "nota": "18136373668695655",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
@@ -2499,6 +2501,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797819633.5953543,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797821495.4316463,
+ "ultimo_tipo": "video"
 }
