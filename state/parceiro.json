@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18116942798133866": {
-   "ts": 1796661604.596192,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17960664312275091": {
    "ts": 1796661626.372053,
    "status": "erro",
@@ -2224,6 +2219,14 @@
    "ts": 1797852058.5288923,
    "status": "pulado",
    "nota": "mesmo fato já postado: Polícia pericia restos mortais achados em antigo tanque de e"
+  },
+  "17905917387681241": {
+   "ts": 1797854924.2435184,
+   "status": "publicado",
+   "nota": "18121934990594005",
+   "categoria": "cg",
+   "editoria": "BRASIL",
+   "story": "17970876953982786"
   }
  },
  "tentativas": {
@@ -2510,6 +2513,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797854549.9978192,
- "ultimo_tipo": "video"
+ "aguardando": 1797854968.4853556,
+ "ultimo_tipo": "imagem"
 }
