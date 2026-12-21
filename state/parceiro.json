@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18655445581009903": {
-   "ts": 1796661300.6572323,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17928074286243379": {
    "ts": 1796661322.4363995,
    "status": "erro",
@@ -2222,6 +2217,13 @@
    "nota": "18124649374772573",
    "categoria": "brasil",
    "editoria": "CULTURA"
+  },
+  "18361465339281287": {
+   "ts": 1797835109.4449956,
+   "status": "publicado",
+   "nota": "18380401474245929",
+   "categoria": "brasil",
+   "editoria": "CULTURA"
   }
  },
  "tentativas": {
@@ -2506,7 +2508,6 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18361465339281287": 1,
   "18128349742968294": 1,
   "17936837889166064": 1
  },
