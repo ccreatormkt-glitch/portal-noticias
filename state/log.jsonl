@@ -3359,3 +3359,5 @@
 {"ts": "2026-12-21T19:37:59", "event": "pulado", "headline": "Ministro Dias Toffoli homologa adiamento da Reforma Tributária para 1º de março de 2027", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): Governo pede ao STF novo prazo para reforma tributária"}
 {"ts": "2026-12-21T19:46:00", "event": "gerado", "headline": "Pix atinge pico de 331,3 milhões de operações em 24 horas no Brasil", "source": "Paraíba Business, Agência Brasil e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T19:46:39", "event": "published", "headline": "Pix atinge pico de 331,3 milhões de operações em 24 horas no Brasil", "source": "Paraíba Business, Agência Brasil e +2", "ig_id": "18289554538293940", "note": ""}
+{"ts": "2026-12-21T20:12:01", "event": "gerado", "headline": "Bombeiros acham mais dois corpos em escombros no bairro Borboleta", "source": "Agência Brasil, CNN Brasil e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T20:13:22", "event": "published", "headline": "Bombeiros acham mais dois corpos em escombros no bairro Borboleta", "source": "Agência Brasil, CNN Brasil e +1", "ig_id": "17960314299038569", "note": ""}
