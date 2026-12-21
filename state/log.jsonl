@@ -3382,3 +3382,5 @@
 {"ts": "2026-12-21T23:15:41", "event": "gerado", "headline": "Moradores flagram passagem de foguete da SpaceX pelo céu da Paraíba", "source": "Patos Online, Portal Sertão da Paraíba e +8", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T23:16:19", "event": "published", "headline": "Moradores flagram passagem de foguete da SpaceX pelo céu da Paraíba", "source": "Patos Online, Portal Sertão da Paraíba e +8", "ig_id": "18208412500335583", "note": ""}
 {"ts": "2026-12-21T23:16:54", "event": "story", "headline": "Moradores flagram passagem de foguete da SpaceX pelo céu da Paraíba", "source": "", "ig_id": "18124932367985056", "note": ""}
+{"ts": "2026-12-21T23:52:42", "event": "gerado", "headline": "STF autoriza inquérito contra Hugo Motta por relação com Banco Master", "source": "Patos Online, Folha de S.Paulo e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T23:52:42", "event": "falha_publicacao", "headline": "STF autoriza inquérito contra Hugo Motta por relação com Banco Master", "source": "Patos Online, Folha de S.Paulo e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
