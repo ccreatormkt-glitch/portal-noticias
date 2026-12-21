@@ -3274,3 +3274,7 @@
 {"ts": "2026-12-21T02:52:46", "event": "gerado", "headline": "Homem fere esposa com faca após negativa de sexo em Desterro", "source": "Patos Verdade, Folha Patoense e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T02:54:25", "event": "published", "headline": "Homem fere esposa com faca após negativa de sexo em Desterro", "source": "Patos Verdade, Folha Patoense e +1", "ig_id": "17914306749599541", "note": ""}
 {"ts": "2026-12-21T02:55:03", "event": "story", "headline": "Homem fere esposa com faca após negativa de sexo em Desterro", "source": "", "ig_id": "18037555127682064", "note": ""}
+{"ts": "2026-12-21T03:23:22", "event": "pulado", "headline": "Polícia Militar recupera carro com restrição de roubo após homem suspeitar de golpe durante troca de motocicleta por automóvel, em Patos", "source": "", "ig_id": "", "note": "mesmo link de uma notícia já postada (PM detém homem por furto de itens de higiene em mercado no C)"}
+{"ts": "2026-12-21T03:28:30", "event": "gerado", "headline": "Patos entrega 833 óculos para alunos e servidores da rede municipal", "source": "Patos Online, Poder Paraíba", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T03:29:14", "event": "published", "headline": "Patos entrega 833 óculos para alunos e servidores da rede municipal", "source": "Patos Online, Poder Paraíba", "ig_id": "18107234456058532", "note": ""}
+{"ts": "2026-12-21T03:29:50", "event": "story", "headline": "Patos entrega 833 óculos para alunos e servidores da rede municipal", "source": "", "ig_id": "18174143776415530", "note": ""}
