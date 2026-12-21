@@ -3363,3 +3363,6 @@
 {"ts": "2026-12-21T20:13:22", "event": "published", "headline": "Bombeiros acham mais dois corpos em escombros no bairro Borboleta", "source": "Agência Brasil, CNN Brasil e +1", "ig_id": "17960314299038569", "note": ""}
 {"ts": "2026-12-21T20:41:31", "event": "gerado", "headline": "Participantes do Encceja 2026 já podem consultar notas no site do Inep", "source": "Agência Brasil, GOV.BR e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T20:41:31", "event": "falha_publicacao", "headline": "Participantes do Encceja 2026 já podem consultar notas no site do Inep", "source": "Agência Brasil, GOV.BR e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-21T20:45:42", "event": "gerado", "headline": "Inep libera notas do Encceja 2026 na Página do Participante", "source": "Repórter PB, Agência Brasil e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T20:46:22", "event": "published", "headline": "Participantes do Encceja 2026 já podem consultar notas no site do Inep", "source": "Agência Brasil, GOV.BR e +2", "ig_id": "18119334494038327", "note": ""}
+{"ts": "2026-12-21T20:47:04", "event": "story", "headline": "Inep libera notas do Encceja 2026 na Página do Participante", "source": "", "ig_id": "17934241344182646", "note": ""}
