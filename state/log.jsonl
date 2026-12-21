@@ -3353,3 +3353,6 @@
 {"ts": "2026-12-21T16:29:32", "event": "story", "headline": "Victor Ferraz estuda tática do Treze para a final da Recopa Paraibana", "source": "", "ig_id": "17987911122129789", "note": ""}
 {"ts": "2026-12-21T18:00:01", "event": "gerado", "headline": "Paraíba registra Maria Helena, Maria Cecília e Maria Alice como nomes favoritos em 2026", "source": "Folha Patoense, CBN Paraíba e +4", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T18:00:01", "event": "falha_publicacao", "headline": "Paraíba registra Maria Helena, Maria Cecília e Maria Alice como nomes favoritos em 2026", "source": "Folha Patoense, CBN Paraíba e +4", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-21T18:29:40", "event": "gerado", "headline": "Homem é detido após queimar objetos de familiar em Teixeira", "source": "g1 Paraíba, Jornal da Paraíba e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T18:30:30", "event": "published", "headline": "Homem é detido após queimar objetos de familiar em Teixeira", "source": "g1 Paraíba, Jornal da Paraíba e +3", "ig_id": "18101186207676582", "note": ""}
+{"ts": "2026-12-21T18:31:50", "event": "story", "headline": "Homem é detido após queimar objetos de familiar em Teixeira", "source": "", "ig_id": "18086053820379562", "note": ""}
