@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18152214934606788": {
-   "ts": 1796661488.587935,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18608414686065775": {
-   "ts": 1796661524.7844238,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17885605164651925": {
-   "ts": 1796661550.5849183,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18116942798133866": {
    "ts": 1796661604.596192,
    "status": "erro",
@@ -2224,6 +2209,21 @@
    "ts": 1797837441.4106658,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18511432516098957": {
+   "ts": 1797852007.028205,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia Civil ocupa bairros de Cabedelo contra facções"
+  },
+  "18103176617478528": {
+   "ts": 1797852027.5428214,
+   "status": "pulado",
+   "nota": "IA: O vídeo enviado não contém conteúdo informativo ou fala, apenas repetições sem sentido."
+  },
+  "18488226439118138": {
+   "ts": 1797852058.5288923,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia pericia restos mortais achados em antigo tanque de e"
   }
  },
  "tentativas": {
@@ -2510,6 +2510,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797851702.1050138,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
