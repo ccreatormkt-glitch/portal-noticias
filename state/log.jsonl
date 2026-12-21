@@ -3256,3 +3256,6 @@
 {"ts": "2026-12-20T23:59:59", "event": "gerado", "headline": "São José de Piranhas ganha decoração natalina com luzes e elementos regionais", "source": "Portal Sertão da Paraíba, Poder Paraíba e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T00:00:56", "event": "published", "headline": "São José de Piranhas ganha decoração natalina com luzes e elementos regionais", "source": "Portal Sertão da Paraíba, Poder Paraíba e +1", "ig_id": "17985274107141226", "note": ""}
 {"ts": "2026-12-21T00:01:33", "event": "story", "headline": "São José de Piranhas ganha decoração natalina com luzes e elementos regionais", "source": "", "ig_id": "17993253624085832", "note": ""}
+{"ts": "2026-12-21T00:40:35", "event": "pulado", "headline": "Trump diz ter concluído relatório sobre fraude eleitoral", "source": "", "ig_id": "", "note": "repetida: Lula não saúda Donald Trump durante cúpula do G20"}
+{"ts": "2026-12-21T00:47:20", "event": "gerado", "headline": "Governo dos EUA alerta companhias aéreas sobre riscos em rotas sobre Cuba", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T00:47:20", "event": "falha_publicacao", "headline": "Governo dos EUA alerta companhias aéreas sobre riscos em rotas sobre Cuba", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
