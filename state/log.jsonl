@@ -3332,3 +3332,8 @@
 {"ts": "2026-12-21T11:35:30", "event": "gerado", "headline": "Dois homicídios ocorrem em sequência na Grande João Pessoa neste domingo", "source": "pb agora", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T11:36:46", "event": "published", "headline": "Dois homicídios ocorrem em sequência na Grande João Pessoa neste domingo", "source": "pb agora", "ig_id": "17959759149338915", "note": ""}
 {"ts": "2026-12-21T11:37:24", "event": "story", "headline": "Dois homicídios ocorrem em sequência na Grande João Pessoa neste domingo", "source": "", "ig_id": "18186382354434755", "note": ""}
+{"ts": "2026-12-21T12:42:17", "event": "pulado", "headline": "Idosos ficam feridos após serem atropelados por carro no Sertão da Paraíba", "source": "", "ig_id": "", "note": "mesmo fato já postado: Polícia Militar captura jovem por disparo contra familiar em"}
+{"ts": "2026-12-21T12:42:46", "event": "pulado", "headline": "Polícia Militar prende suspeito de tráfico de drogas e apreende mais de mil porções de entorpecentes em Jericó (PB)", "source": "", "ig_id": "", "note": "mesmo link de uma notícia já postada (PM recupera carro roubado usado em golpe de troca de veículo)"}
+{"ts": "2026-12-21T12:51:52", "event": "gerado", "headline": "Wilson Santiago entrega caminhão frigorífico para a CapriBom em Monteiro", "source": "Repórter PB", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T12:52:34", "event": "published", "headline": "Wilson Santiago entrega caminhão frigorífico para a CapriBom em Monteiro", "source": "Repórter PB", "ig_id": "18056877518815501", "note": ""}
+{"ts": "2026-12-21T12:54:00", "event": "story", "headline": "Wilson Santiago entrega caminhão frigorífico para a CapriBom em Monteiro", "source": "", "ig_id": "18105573050413342", "note": ""}
