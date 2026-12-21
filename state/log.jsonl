@@ -3351,3 +3351,5 @@
 {"ts": "2026-12-21T16:28:13", "event": "gerado", "headline": "Victor Ferraz estuda tática do Treze para a final da Recopa Paraibana", "source": "Jornal Opinião, Jornal da Cidade Online", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T16:28:53", "event": "published", "headline": "Victor Ferraz estuda tática do Treze para a final da Recopa Paraibana", "source": "Jornal Opinião, Jornal da Cidade Online", "ig_id": "18482223784142576", "note": ""}
 {"ts": "2026-12-21T16:29:32", "event": "story", "headline": "Victor Ferraz estuda tática do Treze para a final da Recopa Paraibana", "source": "", "ig_id": "17987911122129789", "note": ""}
+{"ts": "2026-12-21T18:00:01", "event": "gerado", "headline": "Paraíba registra Maria Helena, Maria Cecília e Maria Alice como nomes favoritos em 2026", "source": "Folha Patoense, CBN Paraíba e +4", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T18:00:01", "event": "falha_publicacao", "headline": "Paraíba registra Maria Helena, Maria Cecília e Maria Alice como nomes favoritos em 2026", "source": "Folha Patoense, CBN Paraíba e +4", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
