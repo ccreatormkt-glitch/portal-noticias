@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18128169631710437": {
-   "ts": 1796662854.6059356,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18354983173253735": {
-   "ts": 1796662943.9079251,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17924832393244703": {
-   "ts": 1796662970.9649155,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18084367865417152": {
    "ts": 1796663023.865096,
    "status": "erro",
@@ -2241,6 +2226,24 @@
    "categoria": "pb",
    "editoria": "SAÚDE",
    "story": "18002444421109059"
+  },
+  "17928748911446243": {
+   "ts": 1797879705.1931372,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Brasil registra temperaturas acima da média com a chegada do"
+  },
+  "18135245155837032": {
+   "ts": 1797879774.2416077,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia Civil ocupa bairros de Cabedelo contra facções"
+  },
+  "18103380323439500": {
+   "ts": 1797879936.6003852,
+   "status": "publicado",
+   "nota": "18653788171036696",
+   "categoria": "jp",
+   "editoria": "POLÍTICA",
+   "story": "18121400543120264"
   }
  },
  "tentativas": {
@@ -2529,6 +2532,6 @@
   "18107743829373421": 1
  },
  "refazer": {},
- "aguardando": 1797879370.6073616,
- "ultimo_tipo": "video"
+ "aguardando": 1797879978.2298944,
+ "ultimo_tipo": "imagem"
 }
