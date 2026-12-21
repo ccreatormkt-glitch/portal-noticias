@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18109584017374641": {
-   "ts": 1796662114.0025804,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18171535021422410": {
    "ts": 1796662785.5709777,
    "status": "erro",
@@ -2235,6 +2230,14 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17921968488493718"
+  },
+  "17950530102377609": {
+   "ts": 1797872474.5407639,
+   "status": "publicado",
+   "nota": "18354491566252845",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "17909056110655492"
   }
  },
  "tentativas": {
@@ -2519,12 +2522,11 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "17950530102377609": 1,
   "18004524405009543": 1,
   "18134155387942618": 1,
   "18107743829373421": 1
  },
  "refazer": {},
- "aguardando": 1797872030.4799297,
- "ultimo_tipo": "video"
+ "aguardando": 1797872516.8832116,
+ "ultimo_tipo": "imagem"
 }
