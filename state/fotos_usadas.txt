@@ -787,3 +787,4 @@ materia:https://patosverdade.com.br/images/noticias/12577/2593381501af9b53a33843
 materia:https://www.radarsertanejo.com/wp-content/uploads/2026/12/policia-militar-apreende-maconha-em-sousa-1797844833640-pv20.webp
 materia:https://folhapatoense.com/wp-content/uploads/folha-social/2026/12/folha-og-438044-2fe5a61193f3.jpg
 pixabay:4792189
+commons:41568100
