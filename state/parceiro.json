@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17960664312275091": {
-   "ts": 1796661626.372053,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17883994110631731": {
    "ts": 1796661714.8820152,
    "status": "erro",
@@ -2227,6 +2222,13 @@
    "categoria": "cg",
    "editoria": "BRASIL",
    "story": "17970876953982786"
+  },
+  "18018461099781890": {
+   "ts": 1797859496.9849062,
+   "status": "publicado",
+   "nota": "18448567807177987",
+   "categoria": "brasil",
+   "editoria": "CULTURA"
   }
  },
  "tentativas": {
@@ -2513,6 +2515,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797859070.6326501,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797859504.8418956,
+ "ultimo_tipo": "video"
 }
