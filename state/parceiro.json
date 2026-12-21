@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17942694519122761": {
-   "ts": 1796658031.074797,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18126018248469574": {
-   "ts": 1796658047.4107935,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18111078995342597": {
    "ts": 1796658073.8380206,
    "status": "erro",
@@ -2215,6 +2205,18 @@
    "nota": "18136373668695655",
    "categoria": "brasil",
    "editoria": "BRASIL"
+  },
+  "17924392581539774": {
+   "ts": 1797826368.8392024,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Suspeito mata companheira a facadas no bairro Gramame em Joã"
+  },
+  "17918612016666389": {
+   "ts": 1797826467.7575881,
+   "status": "publicado",
+   "nota": "18387866617243307",
+   "categoria": "brasil",
+   "editoria": "ESPORTE"
   }
  },
  "tentativas": {
@@ -2501,6 +2503,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797823871.3882022,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
