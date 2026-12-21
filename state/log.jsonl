@@ -3314,3 +3314,5 @@
 {"ts": "2026-12-21T09:32:17", "event": "gerado", "headline": "PM detém três homens por agressão e embriaguez em Princesa Isabel e Juru", "source": "Patos Verdade, Patos Online", "ig_id": "", "note": ""}
 {"ts": "2026-12-21T09:32:57", "event": "published", "headline": "PM detém três homens por agressão e embriaguez em Princesa Isabel e Juru", "source": "Patos Verdade, Patos Online", "ig_id": "17930209824466342", "note": ""}
 {"ts": "2026-12-21T09:34:19", "event": "story", "headline": "PM detém três homens por agressão e embriaguez em Princesa Isabel e Juru", "source": "", "ig_id": "18004492668045582", "note": ""}
+{"ts": "2026-12-21T10:05:23", "event": "gerado", "headline": "Polícia Militar apreende 3 kg de maconha e prende homem em Sousa", "source": "Radar Sertanejo", "ig_id": "", "note": ""}
+{"ts": "2026-12-21T10:05:23", "event": "pulado", "headline": "Polícia Militar apreende 3 kg de maconha e prende homem em Sousa", "source": "Radar Sertanejo", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): PM prende homem com 1 kg de drogas na comunidade B13 em João"}
