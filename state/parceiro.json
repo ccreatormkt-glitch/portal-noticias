@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "18203097763388220": {
-   "ts": 1796661821.2740467,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18118360889140183": {
-   "ts": 1796661973.2526257,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17902732089682446": {
-   "ts": 1796662032.9515514,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18116948885271933": {
-   "ts": 1796662052.2267132,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18145271785722269": {
-   "ts": 1796662093.1287107,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18109584017374641": {
    "ts": 1796662114.0025804,
    "status": "erro",
@@ -2232,6 +2207,34 @@
    "categoria": "pb",
    "editoria": "POLÍTICA",
    "story": "18425687812155830"
+  },
+  "18038344418856193": {
+   "ts": 1797867821.7656417,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.95): Operação Paiol mira comércio de armas e munições para facçõe"
+  },
+  "17924433339538768": {
+   "ts": 1797867903.7001705,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Carro atinge poste e trava trânsito na via Dinamérica em Cam"
+  },
+  "17917450530665353": {
+   "ts": 1797868029.6056602,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Criminosos matam jovem de Diamante na SP-332 em Engenheiro C"
+  },
+  "18183869644382489": {
+   "ts": 1797868067.0252357,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Paciente de 30 anos morre por mpox em São Paulo"
+  },
+  "18148337122616308": {
+   "ts": 1797868177.2650404,
+   "status": "publicado",
+   "nota": "18047229848840091",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "17921968488493718"
   }
  },
  "tentativas": {
@@ -2516,9 +2519,12 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "17950530102377609": 1
+  "17950530102377609": 1,
+  "18004524405009543": 1,
+  "18134155387942618": 1,
+  "18107743829373421": 1
  },
  "refazer": {},
- "aguardando": 1797867280.5260103,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797868228.3299892,
+ "ultimo_tipo": "video"
 }
