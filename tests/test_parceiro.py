@@ -5,7 +5,7 @@ import time
 
 import pytest
 
-import parceiro
+from pbminuto.coleta import parceiro
 
 AGORA = time.time()
 TS = time.strftime("%Y-%m-%dT%H:%M:%S+0000", time.gmtime(AGORA - 3600))
@@ -21,7 +21,7 @@ def post(**over):
 
 @pytest.fixture(autouse=True)
 def pastas(tmp_path, monkeypatch):
-    import config
+    from pbminuto.nucleo import config
     monkeypatch.setattr(parceiro, "DESDE", time.strftime("%Y-%m-%dT%H:%M:%S+0000", time.gmtime(AGORA - 7200)))
     monkeypatch.setattr(parceiro, "ESTADO", tmp_path / "state" / "parceiro.json")
     fila = tmp_path / "fila"
@@ -75,7 +75,7 @@ def test_repetidos_acha_4_palavras_iguais():
 
 
 def test_escrever_pede_de_novo_quando_copia_e_segue_a_regra_de_escrita(monkeypatch):
-    import editor
+    from pbminuto.arte import editor
     respostas = iter([
         {"chapeu": "CIDADE", "titulo": "Prefeitura anuncia obra na avenida principal", "legenda": "x"},
         {"chapeu": "CIDADE", "titulo": "Avenida central de CG vai ganhar obra nova", "legenda": "🚧 Obra.\n\nTexto.\n\nComente."},
@@ -94,8 +94,8 @@ def test_escrever_pede_de_novo_quando_copia_e_segue_a_regra_de_escrita(monkeypat
 
 
 def test_escrever_passa_pela_skill_humanizer(monkeypatch):
-    import config
-    import editor
+    from pbminuto.nucleo import config
+    from pbminuto.arte import editor
     monkeypatch.setattr(config, "HUMANIZAR", True)
     monkeypatch.setattr(editor, "generate", lambda p, s=None: json.dumps(
         {"chapeu": "CIDADE", "titulo": "Avenida central de CG vai ganhar obra nova", "legenda": "🚧 Obra."}))
@@ -138,7 +138,7 @@ def test_aprovar_publica_e_limpa_a_fila(monkeypatch):
         "titulo": "T", "chapeu": "CIDADE", "_video": "v.mp4", "_capa": "c.jpg",
         "_origem": {"id": "111"}}), encoding="utf-8")
     monkeypatch.setattr(parceiro, "_publicar", lambda card, v, c: "IG999")
-    import publish
+    from pbminuto.publicacao import publish
     stories = []
     monkeypatch.setattr(publish, "story_se_paraiba", lambda cat, v: stories.append(cat) or "ST1")
     monkeypatch.setattr(parceiro, "categoria_do_card", lambda card: "cg")
@@ -167,7 +167,7 @@ def test_falha_tenta_de_novo_e_desiste_na_terceira(monkeypatch):
 def test_etiqueta_usa_layout_e_cobre_o_pe(tmp_path):
     """Etiqueta medida pelo layout.py: barra vermelha no topo, preto sólido embaixo (cobre a
     manchete antiga), editoria na caixa com a cor do tema."""
-    import layout as L
+    from pbminuto.arte import layout as L
     from PIL import Image
     png = parceiro.etiqueta({"chapeu": "POLÍCIA", "cidade": "Paraíba",
                              "titulo": "Polícia apreende 2 toneladas de drogas no Sertão"}, tmp_path / "e.png")
@@ -257,7 +257,7 @@ def test_grade_recorta_so_o_video_que_mexe(tmp_path):
 
 def test_publicados_24h_conta_so_publicados_recentes(tmp_path):
     import json, time
-    import parceiro
+    from pbminuto.coleta import parceiro
     agora = time.time()
     arq = tmp_path / "parceiro.json"
     arq.write_text(json.dumps({"vistos": {
@@ -272,7 +272,7 @@ def test_publicados_24h_conta_so_publicados_recentes(tmp_path):
 def test_reels_de_ontem_de_todos_os_parceiros_entram(monkeypatch):
     import re
     from pathlib import Path
-    import parceiro
+    from pbminuto.coleta import parceiro
     monkeypatch.setattr(parceiro, "DESDE", "")
     # a fixture troca LISTA_PADRAO nos testes; aqui vale a lista real do código
     fonte = (Path(parceiro.__file__)).read_text(encoding="utf-8")
@@ -289,7 +289,7 @@ def test_reels_de_ontem_de_todos_os_parceiros_entram(monkeypatch):
 
 def test_capa_do_parceiro_prefere_imagem_a_cartela_de_texto(tmp_path):
     from PIL import Image, ImageDraw
-    import parceiro
+    from pbminuto.coleta import parceiro
     cartela = Image.new("RGB", (1080, 1920), (8, 8, 8))
     d = ImageDraw.Draw(cartela)
     for i in range(6):
@@ -305,7 +305,7 @@ def test_capa_do_parceiro_prefere_imagem_a_cartela_de_texto(tmp_path):
 
 
 def test_refazer_so_mexe_nos_ids_pedidos_e_fica_pendente_se_nao_sair(monkeypatch):
-    import parceiro
+    from pbminuto.coleta import parceiro
     feitos = []
     est = {"vistos": {"A": {"status": "publicado", "ts": 1}, "B": {"status": "publicado", "ts": 1}},
            "tentativas": {}, "refazer": {}}
@@ -322,8 +322,8 @@ def test_refazer_so_mexe_nos_ids_pedidos_e_fica_pendente_se_nao_sair(monkeypatch
 
 
 def test_video_de_parceiro_com_fato_ja_postado_e_pulado(monkeypatch):
-    import parceiro
-    import publish
+    from pbminuto.coleta import parceiro
+    from pbminuto.publicacao import publish
     monkeypatch.setattr(publish, "legendas_recentes", lambda *a, **k: [
         "🐎 Carro atinge cavalo solto em via pública de Pedras de Fogo\n\nO motorista não se feriu."])
     card = {"chapeu": "TRÂNSITO", "titulo": "Carro atinge cavalo solto em via pública de Pedras de Fogo",
@@ -335,7 +335,7 @@ def test_video_de_parceiro_com_fato_ja_postado_e_pulado(monkeypatch):
 
 
 def test_copia_do_parceiro_tolera_nomes_e_barra_frase_copiada():
-    import parceiro
+    from pbminuto.coleta import parceiro
     legenda = "Jair Bolsonaro é internado com dores abdominais no Hospital DF Star em Brasília."
     fala = ("De acordo com a equipe médica, o ex-presidente Jair Bolsonaro passou a noite em observação "
             "e deve fazer novos exames nesta sexta-feira pela manhã no hospital.")
@@ -351,7 +351,7 @@ def test_copia_do_parceiro_tolera_nomes_e_barra_frase_copiada():
 def test_recorte_tira_a_moldura_do_post(tmp_path):
     """Moldura do @bombaparaiba_: fundo vermelho, cartão branco com manchete e a foto no meio."""
     from PIL import Image, ImageDraw
-    import parceiro
+    from pbminuto.coleta import parceiro
     post = Image.new("RGB", (1440, 1800), (200, 20, 20))
     d = ImageDraw.Draw(post)
     d.rounded_rectangle((71, 380, 1402, 1658), 30, fill="white")          # cartão
@@ -367,7 +367,7 @@ def test_recorte_tira_a_moldura_do_post(tmp_path):
 
 
 def test_so_postagens_de_imagem_do_parceiro_de_imagem():
-    import parceiro
+    from pbminuto.coleta import parceiro
     base = {"id": "1", "media_url": "https://x/y.jpg", "username": "bombaparaiba_",
             "timestamp": "2099-01-01T00:00:00+0000", "caption": "Notícia"}
     agora = parceiro._epoca("2099-01-01T01:00:00+0000")
@@ -380,7 +380,7 @@ def test_so_postagens_de_imagem_do_parceiro_de_imagem():
 
 
 def test_conferir_fatos_aponta_numero_que_nao_esta_no_post():
-    import parceiro
+    from pbminuto.coleta import parceiro
     legenda = "O Sine-PB oferta 825 vagas a partir desta segunda-feira (23)."
     assert parceiro.conferir_fatos({"titulo": "Sine-PB abre 825 vagas", "legenda": "A partir do dia 23."}, legenda) == []
     assert parceiro.conferir_fatos({"titulo": "Sine-PB abre 900 vagas", "legenda": ""}, legenda)
@@ -389,7 +389,7 @@ def test_conferir_fatos_aponta_numero_que_nao_esta_no_post():
 def test_faixa_roxa_do_parceiro_e_cortada():
     """@destaques.dodia: faixa roxa fixa com a manchete dele; o post é cortado acima dela."""
     import numpy as np
-    import parceiro
+    from pbminuto.coleta import parceiro
     quadros = []
     for i in range(5):
         a = np.zeros((480, 270, 3), np.uint8)
@@ -402,7 +402,7 @@ def test_faixa_roxa_do_parceiro_e_cortada():
 
 
 def test_flags_faixa_e_marca():
-    import parceiro
+    from pbminuto.coleta import parceiro
     p = parceiro.parceiros("destaques.dodia|2026-11-22T16:40:00+0000|faixa|marca; destaques.dodia|x|imagem|faixa")
     assert p[0]["faixa"] and p[0]["marca"] and not p[0]["imagem"]
     assert p[1]["imagem"] and p[1]["faixa"] and not p[1]["marca"]
@@ -410,7 +410,7 @@ def test_flags_faixa_e_marca():
 
 def test_barra_480_em_todos_os_parceiros():
     """Todos os vídeos de parceiro: a barra desce até y 480 (cobre a marca deles no alto do vídeo)."""
-    import layout as L
+    from pbminuto.arte import layout as L
     assert L.PARCEIRO["barra"] == 480
     lista = {p["usuario"]: p for p in parceiro.parceiros("jornaldapb|x; blognewspb|x|grade; fulano|x|barra=520")}
     assert lista["jornaldapb"]["barra"] is None and lista["fulano"]["barra"] == 520
@@ -495,7 +495,7 @@ def test_carrossel_do_noticiacertapb_usa_a_primeira_foto_e_pula_anuncio():
 
 def test_noticia_so_cede_a_vaga_por_10_minutos(tmp_path, monkeypatch):
     """Rodada de parceiro lenta não pode deixar o perfil parado (23/11: 1h sem post)."""
-    import db
+    from pbminuto.nucleo import db
     monkeypatch.setattr(db, "ultimo_publicado", lambda: time.time() - 60)
     arq = tmp_path / "p.json"
     arq.write_text(json.dumps({"vistos": {}, "aguardando": time.time() - 300}), encoding="utf-8")

@@ -2,9 +2,9 @@
 import json
 import time
 
-import config
-import db
-import relatorio
+from pbminuto.nucleo import config
+from pbminuto.nucleo import db
+from pbminuto.publicacao import relatorio
 
 
 def _post(ig, reach, cat, chapeu, horas_atras=30, titulo="Notícia"):

@@ -10,8 +10,8 @@ import json
 import re
 import time
 
-import config
-import sources
+from pbminuto.nucleo import config
+from pbminuto.coleta import sources
 
 # frases de quem aponta erro (comparadas sem acento e em minúsculas)
 SINAIS_ERRO = [
@@ -43,7 +43,7 @@ def _carregar() -> list:
 
 def vigiar(horas: int = 48) -> list:
     """Lê os comentários dos posts das últimas `horas` e grava os novos alertas. Devolve os novos."""
-    import publish
+    from pbminuto.publicacao import publish
     alertas = _carregar()
     vistos = {a["comentario_id"] for a in alertas}
     novos = []

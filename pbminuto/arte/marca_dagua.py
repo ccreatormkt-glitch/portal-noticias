@@ -20,7 +20,7 @@ from pathlib import Path
 
 from PIL import Image, ImageFilter
 
-import config
+from pbminuto.nucleo import config
 
 # Nomes que aparecem na marca de cada parceiro (sem acento, minúsculo, sem espaço). "perfil:nome,nome; ..."
 MARCAS_PADRAO = ("bombaparaiba_:bombaparaiba,bomba; noticiacertapb:noticiacerta,noticiacertapb; "

@@ -12,7 +12,8 @@ import time
 
 import requests
 
-from config import (OPENAI_API_KEY, OPENAI_MODEL, ANTHROPIC_API_KEY, CLAUDE_MODEL, GEMINI_API_KEY, GEMINI_MODEL,
+from pbminuto.nucleo.config import (OPENAI_API_KEY, OPENAI_MODEL, ANTHROPIC_API_KEY, CLAUDE_MODEL, GEMINI_API_KEY, GEMINI_MODEL,
+                                  GROQ_API_KEY, GROQ_MODEL, OPENROUTER_API_KEY, OPENROUTER_MODEL,
                     LLM_PROVIDER, PORTAL_HANDLE, PORTAL_NAME, SENSITIVE_MODE)
 
 FORMATOS = {"noticia": "Principais pontos", "o_que_se_sabe": "O que se sabe",
@@ -265,22 +266,71 @@ def _openai(prompt: str, system: str) -> str:
     raise RuntimeError(f"OpenAI indisponível ({last})")
 
 
+def _compat(nome: str, url: str, chave: str, modelos: str, prompt: str, system: str) -> str:
+    """Provedor com API no formato da OpenAI (Groq, OpenRouter): reserva gratuita quando os outros caem."""
+    if not chave:
+        raise RuntimeError(f"{nome}: chave não configurada")
+    last = "nenhuma tentativa"
+    for model in [m.strip() for m in modelos.split(",") if m.strip()]:
+        for _ in range(2):
+            try:
+                r = requests.post(url, headers={"Authorization": f"Bearer {chave}"},
+                                  json={"model": model, "temperature": 0.3,
+                                        "response_format": {"type": "json_object"},
+                                        "messages": [{"role": "system", "content": system},
+                                                     {"role": "user", "content": prompt}]},
+                                  timeout=(10, 90))
+            except requests.RequestException as e:
+                last = f"{model}: {type(e).__name__}"
+                time.sleep(3)
+                continue
+            if r.status_code in (429, 500, 502, 503, 504):
+                last = f"{model}: HTTP {r.status_code}"
+                time.sleep(min(float(r.headers.get("Retry-After", 4) or 4), 10))
+                continue
+            if r.status_code in (400, 404) and "model" in r.text.lower():
+                last = f"{model}: indisponível"
+                break
+            if r.status_code >= 400:
+                raise RuntimeError(f"{nome} {r.status_code}: {r.text[:200]}")
+            return r.json()["choices"][0]["message"]["content"]
+    raise RuntimeError(f"{nome} indisponível ({last})")
+
+
+def _groq(prompt: str, system: str) -> str:
+    return _compat("Groq", "https://api.groq.com/openai/v1/chat/completions", GROQ_API_KEY, GROQ_MODEL, prompt, system)
+
+
+def _openrouter(prompt: str, system: str) -> str:
+    return _compat("OpenRouter", "https://openrouter.ai/api/v1/chat/completions", OPENROUTER_API_KEY,
+                   OPENROUTER_MODEL, prompt, system)
+
+
 def _provedores() -> list:
     """Ordem de tentativa: o escolhido primeiro, os outros configurados de reserva."""
     disp = {"openai": (OPENAI_API_KEY, _openai), "gemini": (GEMINI_API_KEY, _gemini),
-            "anthropic": (ANTHROPIC_API_KEY, _claude)}
-    ordem = [LLM_PROVIDER] + [p for p in ("openai", "gemini", "anthropic") if p != LLM_PROVIDER]
+            "anthropic": (ANTHROPIC_API_KEY, _claude), "groq": (GROQ_API_KEY, _groq),
+            "openrouter": (OPENROUTER_API_KEY and OPENROUTER_MODEL, _openrouter)}
+    ordem = [LLM_PROVIDER] + [p for p in ("openai", "gemini", "anthropic", "groq", "openrouter") if p != LLM_PROVIDER]
     return [(p, disp[p][1]) for p in ordem if p in disp and disp[p][0]]
+
+
+_PULAR: set = set()   # provedores sem créditos nesta execução
 
 
 def generate(prompt: str, system: str = None) -> str:
     sysmsg = system or SYSTEM
     erros = []
     for nome, fn in _provedores():
+        if nome in _PULAR:
+            erros.append(f"{nome}: sem créditos (pulado nesta execução)")
+            continue
         try:
             return fn(prompt, sysmsg)
         except Exception as e:
             erros.append(f"{nome}: {str(e)[:100]}")
+            if "sem créditos" in str(e):
+                _PULAR.add(nome)   # sem saldo não volta sozinho: não gasta tempo tentando de novo nesta rodada
     raise RuntimeError("; ".join(erros) or "nenhuma IA configurada")
 
 
@@ -503,7 +553,7 @@ def make_card(cluster) -> dict:
 
 
 # ------------------------------------------------------------ revisão humanizadora (skill STE80 Humanizer)
-SKILL_HUMANIZER = Path(__file__).parent / "skills" / "ste80-humanizer" / "SKILL.md"
+SKILL_HUMANIZER = Path(__file__).resolve().parents[2] / "skills" / "ste80-humanizer" / "SKILL.md"
 HUMANIZAR_PROMPT = """Você revisa os textos de um portal de notícias no Instagram (PB Minuto, Paraíba).
 Aplique a skill "STE80 Humanizer" (abaixo) ao post, em português do Brasil, SEM traduzir:
 Passo 1 (tirar as marcas de texto de IA) e Passo 2 a 80% (uma ideia por frase, frases curtas,

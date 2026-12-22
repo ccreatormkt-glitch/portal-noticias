@@ -14,8 +14,8 @@ from pathlib import Path
 
 import requests
 
-import render
-from config import GEMINI_API_KEY, PIPER_VOICE, STATE_DIR, TTS_MODEL, TTS_VOICE, VOZ_FIXA, VOZ_MOTOR
+from pbminuto.arte import render
+from pbminuto.nucleo.config import GEMINI_API_KEY, PIPER_VOICE, STATE_DIR, TTS_MODEL, TTS_VOICE, VOZ_FIXA, VOZ_MOTOR
 
 VW, VH, FPS = 1080, 1920, 30
 PAUSA = 0.28  # usado pelo boletim
@@ -93,13 +93,13 @@ def roteiro(card: dict, max_palavras: int = MAX_PALAVRAS) -> list:
 
 
 def _importantes(frase: str) -> set:
-    import sources
+    from pbminuto.coleta import sources
     return set(sources.stems_of(frase))
 
 
 def redundante(frase: str, ditas: set) -> bool:
     """Parâmetro anti-repetição (config.REDUNDANCIA_MAX): a frase repete o que já foi dito?"""
-    from config import REDUNDANCIA_MAX
+    from pbminuto.nucleo.config import REDUNDANCIA_MAX
     novas = _importantes(frase)
     if not novas or REDUNDANCIA_MAX >= 1:
         return False
@@ -169,7 +169,7 @@ def tts_gemini(texto: str, out_wav: Path):
 
 
 def _sintetizar(texto: str, wav: Path):
-    import voz_clonada
+    from pbminuto.video import voz_clonada
     dur = voz_clonada.sintetizar(texto, wav) if VOZ_MOTOR == "clonada" else None
     if dur is None:
         dur = tts_gemini(texto, wav)
@@ -225,9 +225,9 @@ def montar(card: dict, image_path, out_mp4: Path, audio=None, total=None) -> Pat
     pasta.mkdir(parents=True, exist_ok=True)
     if audio is None:
         audio, total = narrar(card, pasta)
-    from config import ESTILO_VIDEO
+    from pbminuto.nucleo.config import ESTILO_VIDEO
     if ESTILO_VIDEO == "audiograma":
-        import audiograma
+        from pbminuto.video import audiograma
         try:
             return audiograma.montar(card, image_path, audio, total, Path(out_mp4), pasta)
         except Exception as e:  # nunca deixa de postar por causa do visual: cai no estilo parado

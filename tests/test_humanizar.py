@@ -1,7 +1,7 @@
 """Revisão com a skill STE80 Humanizer: tira cara de IA sem mexer nos fatos."""
 import json
 
-import editor
+from pbminuto.arte import editor
 
 CARD = {"titulo": "Prefeitura de Campina Grande abre 120 vagas de emprego nesta segunda",
         "linha_fina": "Não é só emprego — é oportunidade para quem busca o primeiro trabalho.",
@@ -44,12 +44,12 @@ def test_regra_humanizer_em_toda_escrita():
     """REGRA: a skill STE80 Humanizer vale para todo texto escrito ou reescrito."""
     from pathlib import Path
 
-    import config
+    from pbminuto.nucleo import config
     assert "STE80 Humanizer" in editor.SYSTEM and "STE80 Humanizer" in editor.REESCRITOR
     assert "voz ativa <-> passiva" not in editor.REESCRITOR
     assert editor.SKILL_HUMANIZER.exists() and "Pass 1: AI tells" in editor._regras_da_skill()
     assert config.HUMANIZAR is True
     main_py = (Path(__file__).resolve().parent.parent / "main.py").read_text(encoding="utf-8")
     assert "editor.humanizar(card, c)" in main_py   # toda notícia (inclusive pauta) passa pela revisão
-    parceiro_py = (Path(__file__).resolve().parent.parent / "parceiro.py").read_text(encoding="utf-8")
+    parceiro_py = (Path(__file__).resolve().parent.parent / "pbminuto" / "coleta" / "parceiro.py").read_text(encoding="utf-8")
     assert "editor.humanizar(" in parceiro_py and "_regra_escrita()" in parceiro_py   # vídeos do parceiro também

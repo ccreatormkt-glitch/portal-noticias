@@ -3,7 +3,7 @@ ou de um arquivo .env local (nunca suba o .env para o GitHub)."""
 import os
 from pathlib import Path
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def _load_env_file():
@@ -89,6 +89,11 @@ ANTHROPIC_API_KEY = env("ANTHROPIC_API_KEY")
 CLAUDE_MODEL = env("CLAUDE_MODEL", "claude-sonnet-5-5")
 OPENAI_API_KEY = env("OPENAI_API_KEY")
 OPENAI_MODEL = env("OPENAI_MODEL", "gpt-5.4-mini,gpt-5-mini")  # em ordem; cai para o próximo se um sair do ar
+# reservas gratuitas (formato OpenAI): chaves grátis em console.groq.com e openrouter.ai/keys
+GROQ_API_KEY = env("GROQ_API_KEY")
+GROQ_MODEL = env("GROQ_MODEL", "llama-3.3-70b-versatile")
+OPENROUTER_API_KEY = env("OPENROUTER_API_KEY")
+OPENROUTER_MODEL = env("OPENROUTER_MODEL")   # sem padrão: escolha um modelo com sufixo :free no openrouter.ai/models
 LLM_PROVIDER = env("LLM_PROVIDER") or ("openai" if OPENAI_API_KEY else "gemini" if GEMINI_API_KEY else "anthropic")
 
 # ---- Foto de banco gratuito (Pexels: chave grátis em pexels.com/api) --------

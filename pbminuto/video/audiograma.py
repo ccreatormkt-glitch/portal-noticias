@@ -17,12 +17,12 @@ from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-import layout as L
-from config import BRAND_COLOR, FONT_DIR, PORTAL_HANDLE, TIMEZONE
+from pbminuto.arte import layout as L
+from pbminuto.nucleo.config import BRAND_COLOR, FONT_DIR, PORTAL_HANDLE, TIMEZONE
 
 W, H, FPS = 1080, 1920, 30              # coordenadas do desenho (o vídeo sai em 2K: ESCALA)
 try:
-    from config import VIDEO_2K
+    from pbminuto.nucleo.config import VIDEO_2K
 except ImportError:
     VIDEO_2K = True
 ESCALA = 4 / 3 if VIDEO_2K else 1.0     # 2K vertical = 1440x2560 (o Instagram aceita até 1920 de largura)
@@ -67,7 +67,7 @@ def fonte(arquivo: str, tamanho: int) -> ImageFont.FreeTypeFont:
 # ------------------------------------------------------------------ logo
 def logo(altura: int) -> Image.Image:
     """A mesma logo do perfil (logo.py): quadrado branco com PB vermelho + MINUTO branco."""
-    import logo as _logo
+    from pbminuto.nucleo import logo as _logo
     return _logo.lockup(altura, fundo_vermelho=True)
 
 
@@ -153,7 +153,7 @@ def _texto(d, xy, texto, f, fill, track=0.0, anchor="ls"):
 
 
 def _sem_foto(card, w, h):
-    import render
+    from pbminuto.arte import render
     fundo = Image.new("RGB", (w, h), (30, 30, 30))   # sem foto: cinza escuro, como o g1
     f_ic, ch = render.icone(render.ICONE.get(card.get("chapeu", ""), "newspaper"), z(420))
     ImageDraw.Draw(fundo).text((w / 2, h * 0.40), ch, font=f_ic, fill=(78, 78, 78), anchor="mm")
@@ -191,11 +191,23 @@ def _com_sombra(img: Image.Image, camada: Image.Image) -> Image.Image:
 
 def _barra(img: Image.Image, formato="reels", b=None) -> Image.Image:
     """Barra vermelha do topo com a logo no centro (cabeçalho no padrão do g1)."""
-    import logo as _logo
+    from pbminuto.nucleo import logo as _logo
     b = b or L.barra(L.FORMATOS[formato])
     br = _logo.barra(img.width, z(b["fim"]), z(b["logo"]), z(b["centro"]), z(b["borda"]))
     base = img.convert("RGBA")
     base.alpha_composite(br, (0, 0))
+    return base if img.mode == "RGBA" else base.convert("RGB")
+
+
+def _bloco_logo(img: Image.Image) -> Image.Image:
+    """Estilo C: logo do PB Minuto num bloco vermelho no canto (no lugar da barra cheia do topo)."""
+    lc = L.LOGO_C
+    lk = logo(z(lc["altura"]))
+    f = z(lc["folga"])
+    bloco = Image.new("RGBA", (lk.width + 2 * f, lk.height + 2 * f), VERMELHO + (255,))
+    bloco.alpha_composite(lk, (f, f))
+    base = img.convert("RGBA")
+    base.alpha_composite(bloco, (z(lc["x"]), z(lc["y"])))
     return base if img.mode == "RGBA" else base.convert("RGB")
 
 
@@ -300,13 +312,20 @@ def capa(card: dict, out_path: Path, image_path=None, formato: str = "reels") ->
     tam, f_tit, linhas, f_fina, l_fina, pos = escolha
 
     # degradê preto (destaque do g1): começa acima do chapéu e fica forte no meio da manchete
-    cp = L.CAPA_PRETO
+    estilo_c = L.ESTILO_CAPA == "c" and formato == "reels"
+    cp = L.CAPA_PRETO_C if estilo_c else L.CAPA_PRETO
     forte = pos["topo"] + (pos["meta"] - pos["topo"]) * cp["ate"]
     img = _degrade(img, z(pos["topo"] - cp["antes_do_texto"]), z(forte), 0, cp["opacidade"], cor=PRETO)
 
     camada = Image.new("RGBA", img.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(camada)
-    _editoria(d, z(m), z(pos["chapeu"]), card, z(pos["tam_chapeu"]))
+    if estilo_c:   # tarja vermelha à esquerda da editoria; o texto recua e a manchete segue na margem
+        t_c = L.TARJA_C
+        topo_t, base_t = z(pos["chapeu"]) - round(z(pos["tam_chapeu"]) * L.ALTURA_MAIUSCULA), z(pos["chapeu"])
+        d.rectangle((z(m), topo_t - z(6), z(m) + z(t_c["largura"]), base_t + z(6)), fill=VERMELHO + (255,))
+        _editoria(d, z(m) + z(t_c["folga"]), z(pos["chapeu"]), card, z(pos["tam_chapeu"]))
+    else:
+        _editoria(d, z(m), z(pos["chapeu"]), card, z(pos["tam_chapeu"]))
     for i, linha in enumerate(linhas):                               # manchete
         x, y = z(m), z(pos["titulo"] + pos["passo_titulo"] * i)
         for p, f, _ in linha:
@@ -321,7 +340,7 @@ def capa(card: dict, out_path: Path, image_path=None, formato: str = "reels") ->
     if credito:
         _credito(d, credito, z(pos["credito"]), z(m), largura)
     img = _com_sombra(img, camada)
-    img = _barra(img, formato)
+    img = _bloco_logo(img) if estilo_c else _barra(img, formato)
     img.save(out_path, "JPEG", quality=95, subsampling=0)  # 4:4:4: barra vermelha e letras sem serrilhado
     return Path(out_path)
 
@@ -456,7 +475,7 @@ def _whisper(wav: Path) -> list:
     except ImportError:
         return []
     try:
-        from config import WHISPER_MODELO
+        from pbminuto.nucleo.config import WHISPER_MODELO
         if "modelo" not in _cache_whisper:
             _cache_whisper["modelo"] = WhisperModel(WHISPER_MODELO, device="cpu", compute_type="int8")
         # o áudio vai já decodificado (16 kHz, mono): a leitura própria do faster-whisper usa o
@@ -902,7 +921,7 @@ def montar(card: dict, image_path, audio: Path, total: float, out_mp4: Path, pas
     meta = json.loads(meta_p.read_text(encoding="utf-8")) if meta_p.exists() else {}
     frases = meta.get("frases")
     if not frases:
-        import video
+        from pbminuto.video import video
         frases = [video._para_fala(f) for f in video.roteiro(card)]
     wav = pasta / "narracao.wav"
     palavras_t = tempo_das_palavras(frases, wav if wav.exists() else None,

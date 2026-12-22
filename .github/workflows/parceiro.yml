@@ -86,8 +86,14 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ESTILO_CAPA: ${{ vars.ESTILO_CAPA }}   # c (padrão, foto cheia) ou a (barra vermelha antiga)
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          HIKERAPI_KEY: ${{ secrets.HIKERAPI_KEY }}   # opcional: reserva de coleta se a Business Discovery falhar
           GOOGLE_IMAGENS: ${{ vars.GOOGLE_IMAGENS }}
           GOOGLE_VIA: ${{ vars.GOOGLE_VIA }}
           GITHUB_TOKEN: ${{ github.token }}

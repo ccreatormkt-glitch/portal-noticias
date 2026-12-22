@@ -6,12 +6,12 @@ import time
 import pytest
 from conftest import card, item
 
-import config
-import db
-import editor
+from pbminuto.nucleo import config
+from pbminuto.nucleo import db
+from pbminuto.arte import editor
 import main
-import publish
-import sources
+from pbminuto.publicacao import publish
+from pbminuto.coleta import sources
 
 
 @pytest.fixture(autouse=True)
@@ -45,7 +45,7 @@ def ambiente(monkeypatch):
                                        pontos=[], linha_fina="x"), ensure_ascii=False)
     monkeypatch.setattr(editor, "generate", fake)
     monkeypatch.setattr(editor, "texto_completo", lambda c: "")
-    import illustrate
+    from pbminuto.arte import illustrate
     monkeypatch.setattr(illustrate, "imagem_de_fundo", lambda c, b: None)
     monkeypatch.setattr(main, "_gerar_video", lambda c, bg, s: ("video.mp4", "capa.jpg"))
     monkeypatch.setattr(config, "POST_MODE", "auto")
@@ -130,8 +130,8 @@ def test_sem_configuracao_sai_sem_erro(monkeypatch, capsys):
 
 
 def test_manchete_parecida_de_outra_fonte_nao_volta():
-    import db
-    import sources
+    from pbminuto.nucleo import db
+    from pbminuto.coleta import sources
     db.record("fp1", sources.stems_of("Câmara de João Pessoa elege Corujinha presidente"),
               "Corujinha é eleito presidente da Câmara de João Pessoa", "", "published")
     assert db.manchete_repetida("Unanimidade elege João Corujinha à frente do Legislativo pessoense")
@@ -139,7 +139,7 @@ def test_manchete_parecida_de_outra_fonte_nao_volta():
 
 
 def test_gpt_primeiro_e_gemini_de_reserva(monkeypatch):
-    import editor
+    from pbminuto.arte import editor
     monkeypatch.setattr(editor, "OPENAI_API_KEY", "x")
     monkeypatch.setattr(editor, "GEMINI_API_KEY", "y")
     monkeypatch.setattr(editor, "LLM_PROVIDER", "openai")
@@ -381,7 +381,7 @@ def test_refazer_post_com_foto_escolhida(ambiente, monkeypatch, tmp_path):
 
 def test_madrugada_nao_posta_mas_pauta_pedida_sim(monkeypatch, capsys):
     import argparse
-    import config
+    from pbminuto.nucleo import config
     import main
     monkeypatch.setattr(config, "POST_MODE", "auto")
     monkeypatch.setattr(config, "HORA_INICIO", 25)  # qualquer hora conta como madrugada
@@ -426,7 +426,7 @@ def test_noticia_cede_a_vaga_quando_ha_video_esperando(ambiente, monkeypatch):
 
 def test_mix_nao_faz_rajada_da_mesma_categoria(ambiente, monkeypatch):
     """Mundo muito atrasado não sai 4 vezes seguidas: depois de 2 seguidas, intercala outra categoria."""
-    import parceiro
+    from pbminuto.coleta import parceiro
     agora = time.time()
     base = ["cg"] * 6 + ["jp"] * 4 + ["brasil"] * 6
     ev = [(agora - 3000 + i, c) for i, c in enumerate(base)] + [(agora - 100, "mundo"), (agora - 50, "mundo")]
@@ -440,9 +440,9 @@ def test_mix_nao_faz_rajada_da_mesma_categoria(ambiente, monkeypatch):
 def test_aprovar_da_fila_segue_mix_e_stories(monkeypatch):
     """Notícia aprovada da fila (modo review) segue o mesmo caminho da automática: mix e Stories."""
     import argparse
-    import db
+    from pbminuto.nucleo import db
     import main
-    import publish
+    from pbminuto.publicacao import publish
     (config.QUEUE_PENDING / "a.jpg").write_bytes(b"x")
     (config.QUEUE_PENDING / "n1.json").write_text(json.dumps({
         "fp": "fp1", "titulo": "Feira em CG", "images": ["a.jpg"], "categoria": "cg", "stems": []}),
@@ -473,14 +473,14 @@ def test_regra_12_uma_fonte_basta_ate_policia(monkeypatch):
 
 def test_gancho_por_editoria_e_variantes_ab(monkeypatch):
     """Regra 14: gancho tirado do próprio texto, por editoria, sem clickbait; A/B alterna e é gravado."""
-    import editor
+    from pbminuto.arte import editor
     assert "GANCHO" in editor.SYSTEM and "{GANCHO_VARIANTE}" not in editor.SYSTEM
     assert "você não vai acreditar" in editor.SYSTEM
     monkeypatch.setenv("AB_GANCHO", "B")
     assert editor.variante_gancho() == "B"
     monkeypatch.setenv("AB_GANCHO", "ab")
     assert {editor.variante_gancho() for _ in range(4)} == {"A", "B"}
-    import db
+    from pbminuto.nucleo import db
     db.marcar_variante("IG77", "B")
     with db._conn() as c:
         assert c.execute("SELECT variante FROM variantes WHERE ig_id='IG77'").fetchone()[0] == "B"
@@ -499,5 +499,5 @@ def test_sertao_tem_cota_propria():
     c.items[0].feed = "folhapatoense"
     if c.is_local:
         assert sources.categoria(c)[0] == "sertao"
-    import publish
+    from pbminuto.publicacao import publish
     assert publish.story_se_paraiba("sertao", None) == ""   # sem vídeo não posta, mas a regra aceita sertao

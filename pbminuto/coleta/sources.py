@@ -15,7 +15,7 @@ from urllib.parse import quote_plus
 import feedparser
 import requests
 
-from config import MAX_STORY_AGE_HOURS
+from pbminuto.nucleo.config import MAX_STORY_AGE_HOURS
 
 UA = "Mozilla/5.0 (compatible; PortalNoticiasBot/1.0; resumo de manchetes)"
 

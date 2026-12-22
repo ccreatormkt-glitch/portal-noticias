@@ -6,8 +6,8 @@ import pytest
 from conftest import card
 from PIL import Image
 
-import render
-import video
+from pbminuto.arte import render
+from pbminuto.video import video
 
 
 @pytest.mark.parametrize("titulo", [
@@ -57,7 +57,7 @@ def test_video_reels_no_padrao_do_instagram(tmp_path):
     info = subprocess.run(["ffprobe", "-v", "error", "-show_entries",
                            "stream=codec_name,width,height,has_b_frames,sample_rate", "-of", "json", str(out)],
                           capture_output=True, text=True).stdout
-    import audiograma
+    from pbminuto.video import audiograma
     assert f'"width": {audiograma.VW}' in info and f'"height": {audiograma.VH}' in info  # 2K vertical
     assert '"has_b_frames": 0' in info and '"sample_rate": "48000"' in info
 
@@ -65,7 +65,7 @@ def test_video_reels_no_padrao_do_instagram(tmp_path):
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg não instalado")
 def test_video_leve_com_quadro_chave_a_cada_4s(tmp_path, monkeypatch):
     """Estilo estático: arquivo leve; o Instagram pede GOP fechado de 2 a 5 s."""
-    import config
+    from pbminuto.nucleo import config
     monkeypatch.setattr(config, "ESTILO_VIDEO", "estatico")
     c = card()
     audio = tmp_path / "a.m4a"
@@ -80,7 +80,7 @@ def test_video_leve_com_quadro_chave_a_cada_4s(tmp_path, monkeypatch):
 
 
 def test_licencas_de_foto():
-    import illustrate
+    from pbminuto.arte import illustrate
     assert illustrate._licenca_ok("CC BY-SA 4.0") and illustrate._licenca_ok("CC0")
     assert illustrate._licenca_ok("Public domain")
     assert not illustrate._licenca_ok("CC BY-NC 2.0") and not illustrate._licenca_ok("CC BY-ND 4.0")
@@ -95,7 +95,7 @@ def test_credito_aparece_na_capa(tmp_path):
 
 
 def test_foto_so_da_cidade_citada():
-    import illustrate
+    from pbminuto.arte import illustrate
     c = card(titulo="Shopping de Campina Grande abre no feriado", cidade="Campina Grande")
     assert illustrate.cidades_citadas(c)[0] == "Campina Grande"
     c = card(titulo="Homem é preso em Patos", cidade="Paraíba", resumo="Caso no Sertão.")
@@ -105,7 +105,7 @@ def test_foto_so_da_cidade_citada():
 
 def test_reserva_vista_geral_da_cidade(monkeypatch, tmp_path):
     """Sem foto específica, sem IA e sem foto da matéria: usa a vista geral da cidade citada."""
-    import illustrate
+    from pbminuto.arte import illustrate
     c = card(titulo="Atlético e Campinense jogam em Cajazeiras", cidade="Cajazeiras", chapeu="ESPORTE")
     monkeypatch.setattr(illustrate, "foto_parecida", lambda card, base: None)
     monkeypatch.setattr(illustrate, "ilustracao_ia", lambda card, out: None)
@@ -173,7 +173,7 @@ def test_voz_fixa_usa_so_o_modelo_da_primeira_postagem(monkeypatch, tmp_path):
 
 def test_foto_da_materia_nunca_vai_para_a_arte(monkeypatch, tmp_path):
     """A foto original costuma ter texto/logo: só serve de referência para refazer ou achar parecida."""
-    import illustrate
+    from pbminuto.arte import illustrate
     c = card(titulo="Lula assina decreto da escala 5x2", cidade="Brasil", chapeu="BRASIL")
     monkeypatch.setattr(illustrate, "_original", lambda card: (b"x" * 20000, "image/jpeg", "g1.globo.com"))
     monkeypatch.setattr(illustrate, "_visao", lambda card: {"busca_en": "office desk documents"})
@@ -184,7 +184,7 @@ def test_foto_da_materia_nunca_vai_para_a_arte(monkeypatch, tmp_path):
 
 
 def test_noticia_do_brasil_usa_foto_semelhante(monkeypatch, tmp_path):
-    import illustrate
+    from pbminuto.arte import illustrate
     c = card(titulo="Lula assina decreto da escala 5x2", cidade="Brasil", chapeu="BRASIL")
     monkeypatch.setattr(illustrate, "_visao", lambda card: {"busca_en": "office desk documents"})
     monkeypatch.setattr(illustrate, "ilustracao_ia", lambda card, out: None)
@@ -200,7 +200,7 @@ def test_noticia_do_brasil_usa_foto_semelhante(monkeypatch, tmp_path):
 
 
 def test_filtro_de_imagem_com_texto():
-    import illustrate
+    from pbminuto.arte import illustrate
     assert illustrate.NAO_E_FOTO.search("cartaz do evento em campina grande")
     assert illustrate.NAO_E_FOTO.search("outdoor na avenida")
     assert not illustrate.NAO_E_FOTO.search("acude velho campina grande ao entardecer")
@@ -210,7 +210,7 @@ def test_ilustracao_reserva_corta_a_marca(monkeypatch, tmp_path):
     import io
     import requests
     from PIL import Image
-    import illustrate
+    from pbminuto.arte import illustrate
     buf = io.BytesIO()
     Image.effect_noise((1080, 2048), 60).convert("RGB").save(buf, "JPEG", quality=95)
 
@@ -239,7 +239,7 @@ def _fala_sintetica(caminho, trechos, pausa=0.45):
 
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg não instalado")
 def test_legenda_acompanha_as_pausas_da_voz(tmp_path):
-    import audiograma
+    from pbminuto.video import audiograma
     frases = ["Primeira frase curta.", "Uma segunda frase bem mais comprida que a primeira.", "Fim."]
     _fala_sintetica(tmp_path / "v.wav", [1.5, 3.5, 0.6])
     t = audiograma.tempos_das_frases(frases, tmp_path / "v.wav")
@@ -247,7 +247,7 @@ def test_legenda_acompanha_as_pausas_da_voz(tmp_path):
 
 
 def test_blocos_de_legenda_equilibrados():
-    import audiograma
+    from pbminuto.video import audiograma
     frase = "Empresas terão 90 dias para adaptar escalas e contratos de trabalho em todo o país."
     partes = audiograma.blocos(frase, [])
     assert all(len(ls) <= 2 for ls, _ in partes) and len(partes) >= 2
@@ -259,7 +259,7 @@ def test_blocos_de_legenda_equilibrados():
 
 
 def test_destaque_usa_outra_fonte(tmp_path):
-    import audiograma
+    from pbminuto.video import audiograma
     palavras = [("Prefeitura", 0.0, 0.4, 0), ("abre", 0.4, 0.7, 0), ("339", 0.7, 1.4, 0), ("vagas", 1.4, 1.8, 0),
                 ("em", 1.8, 1.9, 0), ("Areia.", 1.9, 2.4, 0), ("Inscrições", 2.9, 3.5, 1), ("até", 3.5, 3.7, 1),
                 ("sexta.", 3.7, 4.2, 1)]
@@ -275,7 +275,7 @@ def test_destaque_usa_outra_fonte(tmp_path):
 
 def test_legenda_dinamica_palavra_entra_quando_e_falada(tmp_path):
     import re
-    import audiograma
+    from pbminuto.video import audiograma
     palavras = [("Chuva", 0.0, 0.5, 0), ("forte", 0.5, 0.9, 0), ("alaga", 0.9, 1.4, 0), ("ruas", 1.4, 1.9, 0)]
     txt = audiograma.legenda_ass(palavras, [], tmp_path / "l.ass", atraso=0.3, total=3).read_text()
     base = [l for l in txt.splitlines() if l.startswith("Dialogue: 0,")]
@@ -285,7 +285,7 @@ def test_legenda_dinamica_palavra_entra_quando_e_falada(tmp_path):
 
 
 def test_alinha_palavras_do_roteiro_com_o_whisper():
-    import audiograma
+    from pbminuto.video import audiograma
     frases = ["Prefeitura de Areia abre 339 vagas.", "Inscrições até sexta."]
     rec = [("Prefeitura", 0.0, 0.5), ("de", 0.5, 0.6), ("areia", 0.6, 1.0), ("abre", 1.0, 1.3),
            ("trezentas", 1.3, 1.8), ("vagas", 2.4, 2.8), ("Inscrições", 3.3, 3.9), ("até", 3.9, 4.1), ("sexta", 4.1, 4.6)]
@@ -296,7 +296,7 @@ def test_alinha_palavras_do_roteiro_com_o_whisper():
 
 
 def test_pagina_nao_separa_destaque():
-    import audiograma
+    from pbminuto.video import audiograma
     ws = [(p, i * 0.3, i * 0.3 + 0.3, 0) for i, p in enumerate(
         "O governo federal anuncia novo salário mínimo de R$ 1.630 para o próximo ano em todo o país".split())]
     pags = audiograma.paginas(ws, ["salário mínimo"])
@@ -309,7 +309,7 @@ def test_pagina_nao_separa_destaque():
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg não instalado")
 def test_audiograma_completo(tmp_path):
     import json
-    import audiograma
+    from pbminuto.video import audiograma
     c = card(destaques=["cursos gratuitos"])
     frases = [video._para_fala(f) for f in video.roteiro(c)]
     _fala_sintetica(tmp_path / "narracao.wav", [2.0] * len(frases), pausa=0.3)
@@ -327,16 +327,18 @@ def test_audiograma_completo(tmp_path):
 
 
 def test_foto_com_letreiro_fica_de_fora():
-    import illustrate
+    from pbminuto.arte import illustrate
     assert illustrate.LETREIRO.search("manaira shopping joao pessoa")
     assert illustrate.LETREIRO.search("fachada do hotel tambau")
     assert not illustrate.LETREIRO.search("acude velho campina grande ao entardecer")
 
 
 
-def test_capa_padrao_aprovado(tmp_path):
-    """Capa no padrão do destaque do g1: barra vermelha no topo, foto, texto branco no preto."""
-    import audiograma
+def test_capa_padrao_aprovado(tmp_path, monkeypatch):
+    """Estilo A (antigo, g1): barra vermelha no topo, foto, texto branco no preto."""
+    from pbminuto.video import audiograma
+    from pbminuto.arte import layout
+    monkeypatch.setattr(layout, "ESTILO_CAPA", "a")
     from PIL import Image
     foto = tmp_path / "f.jpg"
     Image.new("RGB", (1600, 1200), (20, 120, 200)).save(foto)
@@ -353,7 +355,7 @@ def test_capa_padrao_aprovado(tmp_path):
 
 
 def test_video_usa_a_mesma_foto_com_efeito_vermelho(tmp_path):
-    import audiograma
+    from pbminuto.video import audiograma
     from PIL import Image
     foto = tmp_path / "f.jpg"
     Image.new("RGB", (1600, 1200), (128, 128, 128)).save(foto)  # foto neutra (cinza)
@@ -373,7 +375,7 @@ def test_sem_redundancia_na_narracao():
 
 
 def test_grupos_quebram_na_pausa_e_no_maximo_de_palavras():
-    import audiograma
+    from pbminuto.video import audiograma
     ws = [("Um", 0.0, 0.2, 0), ("dois", 0.2, 0.4, 0), ("três", 0.4, 0.6, 0), ("quatro", 0.6, 0.8, 0),
           ("cinco", 0.8, 1.0, 0), ("seis", 1.0, 1.2, 0), ("sete", 1.6, 1.8, 0)]  # pausa antes de "sete"
     grupos = [[p for p, *_ in g] for g in audiograma.paginas(ws, [])]
@@ -382,7 +384,7 @@ def test_grupos_quebram_na_pausa_e_no_maximo_de_palavras():
 
 
 def test_capa_uma_fonte_so_e_onda_centralizada(monkeypatch, tmp_path):
-    import audiograma
+    from pbminuto.video import audiograma
     usadas = []
     original = audiograma.fonte
     monkeypatch.setattr(audiograma, "fonte", lambda arq, tam: usadas.append(arq) or original(arq, tam))
@@ -394,7 +396,7 @@ def test_capa_uma_fonte_so_e_onda_centralizada(monkeypatch, tmp_path):
 
 
 def test_montagem_de_fotos_fica_de_fora():
-    import illustrate
+    from pbminuto.arte import illustrate
     assert illustrate.NAO_E_FOTO.search("joao pessoa (compilation) heitor carvalho jorge")
     assert illustrate.NAO_E_FOTO.search("montagem de joao pessoa")
     assert not illustrate.NAO_E_FOTO.search("praia de tambau ao entardecer")
@@ -403,7 +405,7 @@ def test_montagem_de_fotos_fica_de_fora():
 def test_layout_segue_a_hierarquia_do_g1_e_cabe_na_grade():
     """Pilha da capa (chapéu > manchete > linha fina > data > crédito) de cima para baixo,
     abaixo da barra vermelha e acima do corte 3:4 da grade do perfil."""
-    import layout as L
+    from pbminuto.arte import layout as L
     fmt = L.FORMATOS["reels"]
     pos = L.pilha_capa(5, 80, 2, True, fmt)
     assert fmt["barra"] < pos["topo"] < pos["chapeu"] < pos["titulo"] < pos["fina"] < pos["meta"] < pos["credito"]
@@ -418,14 +420,14 @@ def test_layout_segue_a_hierarquia_do_g1_e_cabe_na_grade():
 
 
 def test_marca_em_inter_e_avatar():
-    import logo
+    from pbminuto.nucleo import logo
     assert logo.lockup(96).height == 96 and logo.avatar(540).size == (540, 540)
     assert logo.L.FONTE_LOGO[700] == "InterDisplay-Bold.ttf"  # regra: a logo também é Inter
 
 
 def test_capa_tira_a_linha_fina_quando_nao_cabe(monkeypatch, tmp_path):
-    import audiograma
-    import layout as L
+    from pbminuto.video import audiograma
+    from pbminuto.arte import layout as L
     chamadas = []
     original = L.pilha_capa
     monkeypatch.setattr(L, "pilha_capa", lambda *a: chamadas.append(a[2]) or original(*a))  # noqa
@@ -437,14 +439,15 @@ def test_capa_tira_a_linha_fina_quando_nao_cabe(monkeypatch, tmp_path):
 
 
 def test_capa_no_formato_feed(tmp_path):
-    import audiograma
+    from pbminuto.video import audiograma
     out = audiograma.capa(card(), tmp_path / "f.jpg", None, formato="feed")
     assert Image.open(out).size == (audiograma.z(1080), audiograma.z(1350))
 
 
-def test_barra_do_video_no_topo_e_capa_mantida(tmp_path):
-    import audiograma
-    import layout as L
+def test_barra_do_video_no_topo_e_capa_mantida(tmp_path, monkeypatch):
+    from pbminuto.video import audiograma
+    from pbminuto.arte import layout as L
+    monkeypatch.setattr(L, "ESTILO_CAPA", "a")
     q = Image.open(audiograma.quadro(card(), tmp_path / "q.jpg", None)).convert("RGB")
     r, g, b = q.getpixel((10, audiograma.z(40)))                 # vídeo: barra colada no topo
     assert r > 150 and g < 90 and b < 80
@@ -456,7 +459,7 @@ def test_barra_do_video_no_topo_e_capa_mantida(tmp_path):
 
 
 def test_credito_sem_aviso_repetido():
-    import audiograma
+    from pbminuto.video import audiograma
     assert audiograma._linha_credito(card(_credito="Ilustração gerada por IA"), True) == "Ilustração gerada por IA"
     assert audiograma._linha_credito(card(_credito="Foto: X / Wikimedia (CC0)", _ilustrativa=True), True) == \
         "Foto: X / Wikimedia (CC0)  ·  Imagem ilustrativa"
@@ -465,8 +468,8 @@ def test_credito_sem_aviso_repetido():
 
 def test_cada_editoria_tem_cor_fixa_e_legivel():
     """Regra: toda editoria do editor tem a sua cor, e o texto da caixa passa no contraste AA (4,5:1)."""
-    import editor
-    import layout as L
+    from pbminuto.arte import editor
+    from pbminuto.arte import layout as L
 
     def lum(rgb):
         c = [x / 255 for x in rgb]
@@ -483,7 +486,7 @@ def test_cada_editoria_tem_cor_fixa_e_legivel():
 
 
 def test_legenda_no_maximo_2_linhas_sem_partir_destaque_e_sem_subir_na_onda():
-    import audiograma as A
+    from pbminuto.video import audiograma as A
     frase = "Espetáculo no Rio homenageia figuras históricas negras no Dia da Consciência Negra."
     pal = [(p, i * 0.35, i * 0.35 + 0.3, 0) for i, p in enumerate(frase.split())]
     pags = A.paginas(pal, ["Dia da Consciência Negra"])
@@ -499,3 +502,20 @@ def test_legenda_no_maximo_2_linhas_sem_partir_destaque_e_sem_subir_na_onda():
         topo = A.LEG_Y - (len(linhas) - 1) * lh / 2 - A.FONTE_TEXTO[2] / 2 - A.CAIXA
         pe = A.LEG_Y + (len(linhas) - 1) * lh / 2 + A.FONTE_TEXTO[2] / 2 + A.CAIXA
         assert topo >= onda_pe + 10 and pe <= 1600                   # entre a onda e o texto do Instagram
+
+
+def test_capa_estilo_c_foto_cheia_com_logo_em_bloco(tmp_path, monkeypatch):
+    """Estilo C (escolhido em 22/12/2026): sem barra cheia; foto até o topo, logo em bloco vermelho no canto."""
+    from pbminuto.video import audiograma
+    from pbminuto.arte import layout as L
+    monkeypatch.setattr(L, "ESTILO_CAPA", "c")
+    foto = tmp_path / "f.jpg"
+    Image.new("RGB", (1600, 1200), (20, 120, 200)).save(foto)
+    im = Image.open(audiograma.capa(card(), tmp_path / "c.jpg", foto)).convert("RGB")
+    r, g, b = im.getpixel((im.width - 10, audiograma.z(100)))        # topo à direita: é a foto, não a barra
+    assert b > 120 and not (r > 150 and g < 90)
+    lc = L.LOGO_C
+    r, g, b = im.getpixel((audiograma.z(lc["x"] + 6), audiograma.z(lc["y"] + 6)))   # canto do bloco da logo
+    assert r > 150 and g < 90 and b < 80
+    r, g, b = im.getpixel((im.width - 10, audiograma.z(1700)))       # pé: degradê preto
+    assert max(r, g, b) < 60

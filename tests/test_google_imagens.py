@@ -8,9 +8,9 @@ import threading
 import pytest
 from PIL import Image
 
-import config
-import editor
-import illustrate
+from pbminuto.nucleo import config
+from pbminuto.arte import editor
+from pbminuto.arte import illustrate
 
 
 def _png(w, h, cor):
@@ -186,7 +186,7 @@ def test_mac_sem_foto_aprovada(monkeypatch, tmp_path):
 def test_google_mac_atende_o_pedido_e_grava_no_ramo(monkeypatch, tmp_path):
     import json as js
     import time as tm
-    import google_mac
+    from pbminuto.publicacao import google_mac
     gravados = {}
     monkeypatch.setattr(google_mac, "_gravar_no_ramo", lambda nome, dados: gravados.update({nome: dados}))
     foto = tmp_path / "f.jpg"
@@ -211,7 +211,7 @@ def test_google_mac_atende_o_pedido_e_grava_no_ramo(monkeypatch, tmp_path):
 
 def test_google_mac_ignora_pedido_velho(monkeypatch):
     import json as js
-    import google_mac
+    from pbminuto.publicacao import google_mac
     monkeypatch.setattr(google_mac, "_gravar_no_ramo", lambda *a: (_ for _ in ()).throw(AssertionError))
     monkeypatch.setenv("PEDIDO", base64.b64encode(js.dumps({"id": "a", "t": 0}).encode()).decode())
     monkeypatch.setattr("sys.argv", ["google_mac.py"])

@@ -144,8 +144,8 @@ O Mac precisa estar ligado, sem repouso e com internet; se estiver desligado, o 
 4. **(Opcional) Conta Google no Chrome do robô** (menos captcha ainda):
    `git clone https://github.com/ccreatormkt-glitch/portal-noticias ~/pbminuto-google && cd ~/pbminuto-google`
    `python3 -m venv ~/.pbminuto-venv && ~/.pbminuto-venv/bin/pip install requests Pillow playwright`
-   `~/.pbminuto-venv/bin/python google_mac.py --entrar` (abre o Chrome: entre na conta e aceite os cookies).
-   Teste: `~/.pbminuto-venv/bin/python google_mac.py --testar "Praia de Tambaú João Pessoa"`
+   `~/.pbminuto-venv/bin/python -m pbminuto.publicacao.google_mac --entrar` (abre o Chrome: entre na conta e aceite os cookies).
+   Teste: `~/.pbminuto-venv/bin/python -m pbminuto.publicacao.google_mac --testar "Praia de Tambaú João Pessoa"`
    (o teste precisa de GEMINI_API_KEY ou OPENAI_API_KEY no Terminal para a IA escolher a foto).
 5. **Energia**: Ajustes do Sistema → Bateria/Energia → impedir repouso automático com a tela desligada.
 

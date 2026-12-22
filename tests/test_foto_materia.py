@@ -4,8 +4,8 @@ from pathlib import Path
 
 from PIL import Image
 
-import editor
-import illustrate
+from pbminuto.arte import editor
+from pbminuto.arte import illustrate
 
 
 def _jpg(w=1200, h=800):
