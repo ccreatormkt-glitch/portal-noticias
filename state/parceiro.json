@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18177343708458581": {
-   "ts": 1796738948.0205011,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18190285903423034": {
    "ts": 1796738948.020759,
    "status": "descartado",
@@ -2275,6 +2270,14 @@
    "ts": 1797956406.7728565,
    "status": "pulado",
    "nota": "tema proibido (filtro fixo)"
+  },
+  "17918797011663156": {
+   "ts": 1797958825.6466615,
+   "status": "publicado",
+   "nota": "17986501569134800",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18024866798955658"
   }
  },
  "tentativas": {
@@ -2561,6 +2564,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797956408.7821176,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797958867.9068565,
+ "ultimo_tipo": "video"
 }
