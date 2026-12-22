@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "18361602730221228": {
-   "ts": 1796667725.560171,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18072435551788197": {
-   "ts": 1796669759.6756291,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18065672099796892": {
-   "ts": 1796669843.9699996,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18123916520290559": {
-   "ts": 1796688390.9144416,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "18124381361055204": {
-   "ts": 1796726347.807857,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Justiça anula leis da Câmara de Santa Rita sobre cargos e ad"
-  },
   "18152509456535521": {
    "ts": 1796726429.284494,
    "status": "erro",
@@ -2255,6 +2230,34 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18139421938858577"
+  },
+  "18448799818183295": {
+   "ts": 1797901682.8417878,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Moradores flagram passagem de foguete da SpaceX pelo céu da "
+  },
+  "18206173924381251": {
+   "ts": 1797901823.4831505,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Moradores flagram passagem de foguete da SpaceX pelo céu da "
+  },
+  "18140958562780276": {
+   "ts": 1797901863.8210137,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Atacante Rato deixa Monteiro e inicia treinos no Foz do Igua"
+  },
+  "18123357836049466": {
+   "ts": 1797901883.526392,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.93): Moradores flagram passagem de foguete da SpaceX pelo céu da "
+  },
+  "18032796302700074": {
+   "ts": 1797902025.265892,
+   "status": "publicado",
+   "nota": "18140172100795897",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "17926273257234216"
   }
  },
  "tentativas": {
@@ -2542,6 +2545,6 @@
   "18107743829373421": 1
  },
  "refazer": {},
- "aguardando": 1797901245.465836,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797902063.3174598,
+ "ultimo_tipo": "video"
 }
