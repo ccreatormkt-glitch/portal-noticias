@@ -361,14 +361,14 @@ def render_cover(card, out_path, source_line="", image_path=None, carousel=False
     y_t = y_end - t_lh * len(t_lines)
 
     d = ImageDraw.Draw(img)
-    # rótulo: EDITORIA · CIDADE (pequeno, amarelo; vermelho para polícia)
+    # rótulo: EDITORIA · CIDADE (pequeno, branco; a barrinha ao lado é vermelha, mais forte para polícia)
     rot_cor = URGENTE if card.get("chapeu") in ("POLÍCIA", "URGENTE") else ACCENT
     rotulo = card.get("chapeu", "NOTÍCIA")
     if card.get("cidade") and card["cidade"] != "Brasil":
         rotulo += "  ·  " + card["cidade"].upper()
     fr = font("Bold", 26)
     d.rectangle((64, y_t - 58, 64 + 6, y_t - 26), fill=rot_cor)
-    d.text((64 + 20, y_t - 42), rotulo, font=fr, fill=rot_cor if rot_cor == ACCENT else WHITE, anchor="lm")
+    d.text((64 + 20, y_t - 42), rotulo, font=fr, fill=WHITE, anchor="lm")   # regra de 21/11/2026: editoria só em branco (o vermelho ficava com contraste baixo no fundo escuro); a barrinha leva a cor
 
     # sombra suave sob a manchete
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -409,7 +409,7 @@ def render_details(card, out_path, source_line="") -> Path:
     rot = TXT_LISTA.get(card.get("formato"), "Principais pontos").upper()
     rot_cor = URGENTE if card.get("chapeu") in ("POLÍCIA", "URGENTE") else ACCENT
     d.rectangle((X, y + 4, X + 6, y + 36), fill=rot_cor)
-    d.text((X + 20, y + 20), rot, font=font("Bold", 28), fill=rot_cor if rot_cor == ACCENT else WHITE, anchor="lm")
+    d.text((X + 20, y + 20), rot, font=font("Bold", 28), fill=WHITE, anchor="lm")
     y += 72
 
     ft, t_lines = fit(clean(card["titulo"]), "Bold", (56, 52, 48, 44), inner, 3)
