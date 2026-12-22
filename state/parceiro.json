@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18152509456535521": {
-   "ts": 1796726429.284494,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18141284407639287": {
-   "ts": 1796726429.9136019,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18509001730099238": {
    "ts": 1796726430.758749,
    "status": "erro",
@@ -2258,6 +2248,19 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17926273257234216"
+  },
+  "17985678825140918": {
+   "ts": 1797904408.85038,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Bruno Cunha Lima entrega tratores e implementos agrícolas e"
+  },
+  "17970073503218532": {
+   "ts": 1797904643.3172023,
+   "status": "publicado",
+   "nota": "18206995654344951",
+   "categoria": "jp",
+   "editoria": "POLÍTICA",
+   "story": "18001681200060886"
   }
  },
  "tentativas": {
@@ -2545,6 +2548,6 @@
   "18107743829373421": 1
  },
  "refazer": {},
- "aguardando": 1797902858.1070864,
- "ultimo_tipo": "video"
+ "aguardando": 1797904736.613,
+ "ultimo_tipo": "imagem"
 }
