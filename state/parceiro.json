@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18138894391669266": {
-   "ts": 1796738948.0194318,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18143863264723024": {
    "ts": 1796738948.019658,
    "status": "descartado",
@@ -2270,6 +2265,13 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18000619127840251"
+  },
+  "18011228948793463": {
+   "ts": 1797951349.8544593,
+   "status": "publicado",
+   "nota": "18667570918032875",
+   "categoria": "brasil",
+   "editoria": "POLÍCIA"
   }
  },
  "tentativas": {
@@ -2556,6 +2558,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797949650.2470634,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797951356.8415427,
+ "ultimo_tipo": "video"
 }
