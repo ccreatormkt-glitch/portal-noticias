@@ -3418,3 +3418,7 @@
 {"ts": "2026-12-22T08:19:10", "event": "story", "headline": "Nota Cidadã premia moradores de Patos, São Bento e Paulista em dezembro", "source": "", "ig_id": "18185756248448478", "note": ""}
 {"ts": "2026-12-22T08:56:14", "event": "gerado", "headline": "Pequim exige que Washington pare de pressionar parcerias na América Latina", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-22T08:57:05", "event": "published", "headline": "Pequim exige que Washington pare de pressionar parcerias na América Latina", "source": "g1", "ig_id": "18013634138785759", "note": ""}
+{"ts": "2026-12-22T09:17:14", "event": "pulado", "headline": "Tavares terá sol entre nuvens e máxima de 36°C nesta terça-feira (22)", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): Tacima registra sol e calor de 34°C nesta quarta-feira"}
+{"ts": "2026-12-22T09:31:44", "event": "gerado", "headline": "João Neto comanda o Atlético de Cajazeiras no Campeonato Paraibano 2027", "source": "Resenha Politika, Portal Ponto PB", "ig_id": "", "note": ""}
+{"ts": "2026-12-22T09:32:23", "event": "published", "headline": "João Neto comanda o Atlético de Cajazeiras no Campeonato Paraibano 2027", "source": "Resenha Politika, Portal Ponto PB", "ig_id": "17964490767274854", "note": ""}
+{"ts": "2026-12-22T09:33:36", "event": "story", "headline": "João Neto comanda o Atlético de Cajazeiras no Campeonato Paraibano 2027", "source": "", "ig_id": "18140503246860930", "note": ""}
