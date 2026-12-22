@@ -334,9 +334,11 @@ def test_foto_com_letreiro_fica_de_fora():
 
 
 
-def test_capa_padrao_aprovado(tmp_path):
-    """Capa no padrão do destaque do g1: barra vermelha no topo, foto, texto branco no preto."""
+def test_capa_padrao_aprovado(tmp_path, monkeypatch):
+    """Estilo A (antigo, g1): barra vermelha no topo, foto, texto branco no preto."""
     from pbminuto.video import audiograma
+    from pbminuto.arte import layout
+    monkeypatch.setattr(layout, "ESTILO_CAPA", "a")
     from PIL import Image
     foto = tmp_path / "f.jpg"
     Image.new("RGB", (1600, 1200), (20, 120, 200)).save(foto)
@@ -442,9 +444,10 @@ def test_capa_no_formato_feed(tmp_path):
     assert Image.open(out).size == (audiograma.z(1080), audiograma.z(1350))
 
 
-def test_barra_do_video_no_topo_e_capa_mantida(tmp_path):
+def test_barra_do_video_no_topo_e_capa_mantida(tmp_path, monkeypatch):
     from pbminuto.video import audiograma
     from pbminuto.arte import layout as L
+    monkeypatch.setattr(L, "ESTILO_CAPA", "a")
     q = Image.open(audiograma.quadro(card(), tmp_path / "q.jpg", None)).convert("RGB")
     r, g, b = q.getpixel((10, audiograma.z(40)))                 # vídeo: barra colada no topo
     assert r > 150 and g < 90 and b < 80
@@ -499,3 +502,20 @@ def test_legenda_no_maximo_2_linhas_sem_partir_destaque_e_sem_subir_na_onda():
         topo = A.LEG_Y - (len(linhas) - 1) * lh / 2 - A.FONTE_TEXTO[2] / 2 - A.CAIXA
         pe = A.LEG_Y + (len(linhas) - 1) * lh / 2 + A.FONTE_TEXTO[2] / 2 + A.CAIXA
         assert topo >= onda_pe + 10 and pe <= 1600                   # entre a onda e o texto do Instagram
+
+
+def test_capa_estilo_c_foto_cheia_com_logo_em_bloco(tmp_path, monkeypatch):
+    """Estilo C (escolhido em 22/12/2026): sem barra cheia; foto até o topo, logo em bloco vermelho no canto."""
+    from pbminuto.video import audiograma
+    from pbminuto.arte import layout as L
+    monkeypatch.setattr(L, "ESTILO_CAPA", "c")
+    foto = tmp_path / "f.jpg"
+    Image.new("RGB", (1600, 1200), (20, 120, 200)).save(foto)
+    im = Image.open(audiograma.capa(card(), tmp_path / "c.jpg", foto)).convert("RGB")
+    r, g, b = im.getpixel((im.width - 10, audiograma.z(100)))        # topo à direita: é a foto, não a barra
+    assert b > 120 and not (r > 150 and g < 90)
+    lc = L.LOGO_C
+    r, g, b = im.getpixel((audiograma.z(lc["x"] + 6), audiograma.z(lc["y"] + 6)))   # canto do bloco da logo
+    assert r > 150 and g < 90 and b < 80
+    r, g, b = im.getpixel((im.width - 10, audiograma.z(1700)))       # pé: degradê preto
+    assert max(r, g, b) < 60

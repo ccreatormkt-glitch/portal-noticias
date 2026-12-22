@@ -199,6 +199,18 @@ def _barra(img: Image.Image, formato="reels", b=None) -> Image.Image:
     return base if img.mode == "RGBA" else base.convert("RGB")
 
 
+def _bloco_logo(img: Image.Image) -> Image.Image:
+    """Estilo C: logo do PB Minuto num bloco vermelho no canto (no lugar da barra cheia do topo)."""
+    lc = L.LOGO_C
+    lk = logo(z(lc["altura"]))
+    f = z(lc["folga"])
+    bloco = Image.new("RGBA", (lk.width + 2 * f, lk.height + 2 * f), VERMELHO + (255,))
+    bloco.alpha_composite(lk, (f, f))
+    base = img.convert("RGBA")
+    base.alpha_composite(bloco, (z(lc["x"]), z(lc["y"])))
+    return base if img.mode == "RGBA" else base.convert("RGB")
+
+
 def _credito(d, texto, y, x_esq, largura):
     """Crédito da foto, pequeno, no mesmo eixo esquerdo do resto do texto."""
     if texto:
@@ -300,13 +312,20 @@ def capa(card: dict, out_path: Path, image_path=None, formato: str = "reels") ->
     tam, f_tit, linhas, f_fina, l_fina, pos = escolha
 
     # degradê preto (destaque do g1): começa acima do chapéu e fica forte no meio da manchete
-    cp = L.CAPA_PRETO
+    estilo_c = L.ESTILO_CAPA == "c" and formato == "reels"
+    cp = L.CAPA_PRETO_C if estilo_c else L.CAPA_PRETO
     forte = pos["topo"] + (pos["meta"] - pos["topo"]) * cp["ate"]
     img = _degrade(img, z(pos["topo"] - cp["antes_do_texto"]), z(forte), 0, cp["opacidade"], cor=PRETO)
 
     camada = Image.new("RGBA", img.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(camada)
-    _editoria(d, z(m), z(pos["chapeu"]), card, z(pos["tam_chapeu"]))
+    if estilo_c:   # tarja vermelha à esquerda da editoria; o texto recua e a manchete segue na margem
+        t_c = L.TARJA_C
+        topo_t, base_t = z(pos["chapeu"]) - round(z(pos["tam_chapeu"]) * L.ALTURA_MAIUSCULA), z(pos["chapeu"])
+        d.rectangle((z(m), topo_t - z(6), z(m) + z(t_c["largura"]), base_t + z(6)), fill=VERMELHO + (255,))
+        _editoria(d, z(m) + z(t_c["folga"]), z(pos["chapeu"]), card, z(pos["tam_chapeu"]))
+    else:
+        _editoria(d, z(m), z(pos["chapeu"]), card, z(pos["tam_chapeu"]))
     for i, linha in enumerate(linhas):                               # manchete
         x, y = z(m), z(pos["titulo"] + pos["passo_titulo"] * i)
         for p, f, _ in linha:
@@ -321,7 +340,7 @@ def capa(card: dict, out_path: Path, image_path=None, formato: str = "reels") ->
     if credito:
         _credito(d, credito, z(pos["credito"]), z(m), largura)
     img = _com_sombra(img, camada)
-    img = _barra(img, formato)
+    img = _bloco_logo(img) if estilo_c else _barra(img, formato)
     img.save(out_path, "JPEG", quality=95, subsampling=0)  # 4:4:4: barra vermelha e letras sem serrilhado
     return Path(out_path)
 

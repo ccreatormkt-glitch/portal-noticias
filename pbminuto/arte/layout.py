@@ -203,6 +203,15 @@ def barra_video(fim: int = None) -> dict:
 # chega ao máximo na altura da data e não passa de ~70% de preto (a sombra do texto garante a leitura).
 CAPA_PRETO = dict(antes_do_texto=200, ate=0.80, opacidade=180)
 
+# Estilo da capa do Reels (escolhido pelo Arthur em 22/12/2026): "c" = foto em tela cheia, logo em bloco
+# vermelho no canto, degradê preto mais longo e tarja vermelha ao lado da editoria (sem a barra cheia
+# do topo); "a" = o padrão antigo com a barra vermelha (g1). Troca pela variável ESTILO_CAPA.
+import os as _os
+ESTILO_CAPA = (_os.environ.get("ESTILO_CAPA") or "c").strip().lower()   # vazio = c
+CAPA_PRETO_C = dict(antes_do_texto=420, ate=0.80, opacidade=235)
+LOGO_C = dict(x=80, y=270, altura=64, folga=24)   # bloco da logo (abaixo da faixa que o Instagram cobre)
+TARJA_C = dict(largura=10, folga=28)               # tarja vermelha da editoria e recuo do texto
+
 # Vídeo do Reels: posições ajustadas com o Arthur (onda centralizada, legenda abaixo dela).
 VIDEO = {
     "topo_seguro": 250,                 # chapéu e data abaixo da faixa que o Instagram cobre
