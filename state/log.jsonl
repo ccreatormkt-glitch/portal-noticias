@@ -3497,3 +3497,6 @@
 {"ts": "2026-12-22T22:43:51", "event": "story", "headline": "Governo da Paraíba deposita R$ 16,5 milhões para estagiários do Primeira Chance", "source": "", "ig_id": "18107100461560863", "note": ""}
 {"ts": "2026-12-22T23:16:57", "event": "gerado", "headline": "Candidatos podem se inscrever para 1.005 cargos na Prefeitura de Campina Grande", "source": "Patos Online, G1 e +15", "ig_id": "", "note": ""}
 {"ts": "2026-12-22T23:16:57", "event": "falha_publicacao", "headline": "Candidatos podem se inscrever para 1.005 cargos na Prefeitura de Campina Grande", "source": "Patos Online, G1 e +15", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-22T23:24:38", "event": "gerado", "headline": "Prefeitura de Campina Grande retoma inscrições para 1.005 cargos", "source": "Patos Online, G1 e +13", "ig_id": "", "note": ""}
+{"ts": "2026-12-22T23:26:17", "event": "published", "headline": "Candidatos podem se inscrever para 1.005 cargos na Prefeitura de Campina Grande", "source": "Patos Online, G1 e +15", "ig_id": "18190891330423047", "note": ""}
+{"ts": "2026-12-22T23:27:03", "event": "story", "headline": "Prefeitura de Campina Grande retoma inscrições para 1.005 cargos", "source": "", "ig_id": "17887782138627977", "note": ""}
