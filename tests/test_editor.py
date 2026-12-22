@@ -78,7 +78,41 @@ def test_provedor_sem_creditos_e_pulado_na_mesma_execucao(monkeypatch):
         chamadas.append("openai")
         raise RuntimeError("OpenAI sem créditos")
 
-    monkeypatch.setattr(editor, "_SEM_SALDO", set())
+    monkeypatch.setattr(editor, "_PULAR", set())
     monkeypatch.setattr(editor, "_provedores", lambda: [("openai", openai), ("gemini", lambda p, s: "ok")])
     assert editor.generate("a") == "ok" and editor.generate("b") == "ok"
     assert chamadas == ["openai"]   # a segunda chamada nem tenta a OpenAI
+
+
+def test_openai_com_chave_usa_dicionario_de_saldo(monkeypatch):
+    """Regressão: _SEM_SALDO é dict da OpenAI; não pode virar outra coisa."""
+    from pbminuto.arte import editor
+    assert isinstance(editor._SEM_SALDO, dict)
+    monkeypatch.setattr(editor, "OPENAI_API_KEY", "k")
+    monkeypatch.setitem(editor._SEM_SALDO, "openai", True)
+    with pytest.raises(RuntimeError, match="sem créditos"):
+        editor._openai("a", "b")
+
+
+def test_groq_entra_como_reserva(monkeypatch):
+    from pbminuto.arte import editor
+    for n in ("OPENAI_API_KEY", "GEMINI_API_KEY", "ANTHROPIC_API_KEY"):
+        monkeypatch.setattr(editor, n, "")
+    monkeypatch.setattr(editor, "GROQ_API_KEY", "g")
+    monkeypatch.setattr(editor, "OPENROUTER_API_KEY", "")
+    assert [n for n, _ in editor._provedores()] == ["groq"]
+
+
+def test_compat_le_resposta_e_tenta_de_novo(monkeypatch):
+    from pbminuto.arte import editor
+
+    class R:
+        def __init__(s, c, j=None, t=""):
+            s.status_code, s._j, s.text, s.headers = c, j, t, {}
+
+        def json(s):
+            return s._j
+    respostas = [R(429), R(200, {"choices": [{"message": {"content": '{"ok":1}'}}]})]
+    monkeypatch.setattr(editor.requests, "post", lambda *a, **k: respostas.pop(0))
+    monkeypatch.setattr(editor.time, "sleep", lambda s: None)
+    assert editor._compat("Groq", "u", "k", "m", "p", "s") == '{"ok":1}'

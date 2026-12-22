@@ -47,6 +47,7 @@ No repositório: **Settings > Secrets and variables > Actions**.
 
 | Nome | O que é |
 |---|---|
+| `GROQ_API_KEY` / `OPENROUTER_API_KEY` | (opcional) IAs gratuitas de reserva quando OpenAI, Gemini e Claude caem; no OpenRouter defina também a variável `OPENROUTER_MODEL` (modelo `:free`) |
 | `HIKERAPI_KEY` | (opcional) chave da HikerAPI: reserva de coleta dos parceiros quando a API da Meta falha |
 | `GEMINI_API_KEY` | chave grátis em aistudio.google.com/apikey |
 | `IG_USER_ID` | ID da conta do Instagram (Comercial/Criador) |
