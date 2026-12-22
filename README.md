@@ -47,6 +47,7 @@ No repositório: **Settings > Secrets and variables > Actions**.
 
 | Nome | O que é |
 |---|---|
+| `HIKERAPI_KEY` | (opcional) chave da HikerAPI: reserva de coleta dos parceiros quando a API da Meta falha |
 | `GEMINI_API_KEY` | chave grátis em aistudio.google.com/apikey |
 | `IG_USER_ID` | ID da conta do Instagram (Comercial/Criador) |
 | `IG_ACCESS_TOKEN` | token de acesso de longa duração da Meta |

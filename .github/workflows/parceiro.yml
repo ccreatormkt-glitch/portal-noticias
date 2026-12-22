@@ -88,6 +88,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          HIKERAPI_KEY: ${{ secrets.HIKERAPI_KEY }}   # opcional: reserva de coleta se a Business Discovery falhar
           GOOGLE_IMAGENS: ${{ vars.GOOGLE_IMAGENS }}
           GOOGLE_VIA: ${{ vars.GOOGLE_VIA }}
           GITHUB_TOKEN: ${{ github.token }}

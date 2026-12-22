@@ -278,7 +278,28 @@ def _sem_vaga_no_instagram() -> bool:
 
 # ------------------------------------------------------------------ 1-2) buscar e filtrar
 def buscar(limite: int = 25, usuario: str = None) -> list:
-    """Posts recentes do parceiro pela Business Discovery (a conta dele precisa ser Comercial/Criador)."""
+    """Posts recentes do parceiro pela Business Discovery (a conta dele precisa ser Comercial/Criador).
+    Se a API da Meta falhar ou voltar vazia e houver HIKERAPI_KEY, lê pela HikerAPI (reserva)."""
+    try:
+        posts = _buscar_meta(limite, usuario)
+    except Exception as e:
+        from pbminuto.coleta import hiker
+        if not hiker.ativo():
+            raise
+        print(f"[parceiro] Business Discovery falhou ({str(e)[:80]}); tentando a HikerAPI")
+        return hiker.buscar(usuario or USUARIO, limite)
+    if not posts:
+        from pbminuto.coleta import hiker
+        if hiker.ativo():
+            try:
+                print("[parceiro] Business Discovery voltou vazia; tentando a HikerAPI")
+                return hiker.buscar(usuario or USUARIO, limite)
+            except Exception as e:
+                print(f"[parceiro] HikerAPI também falhou ({str(e)[:80]})")
+    return posts
+
+
+def _buscar_meta(limite: int, usuario: str = None) -> list:
     from pbminuto.publicacao import publish
     publish._need_creds()
     url = f"https://{config.GRAPH_HOST}/{config.GRAPH_VERSION}/{config.IG_USER_ID}"
