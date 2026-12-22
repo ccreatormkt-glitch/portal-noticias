@@ -3396,3 +3396,6 @@
 {"ts": "2026-12-22T01:16:18", "event": "pulado", "headline": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
 {"ts": "2026-12-22T01:25:12", "event": "gerado", "headline": "STF proíbe leis que aumentem gastos públicos sem previsão de impacto financeiro", "source": "Portal CZN, Agência Brasil e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-22T01:25:58", "event": "published", "headline": "STF proíbe leis que aumentem gastos públicos sem previsão de impacto financeiro", "source": "Portal CZN, Agência Brasil e +1", "ig_id": "18068717849527020", "note": ""}
+{"ts": "2026-12-22T01:44:10", "event": "pulado", "headline": "Presidente do México pede 'que não haja intervenção militar em Cuba'", "source": "", "ig_id": "", "note": "repetida: EUA enviam centenas de militares para base em Cuba para manobras"}
+{"ts": "2026-12-22T01:51:25", "event": "gerado", "headline": "EUA restringem vistos de figuras ligadas a Pequim no Panamá e outros três países", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-22T01:51:25", "event": "falha_publicacao", "headline": "EUA restringem vistos de figuras ligadas a Pequim no Panamá e outros três países", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
