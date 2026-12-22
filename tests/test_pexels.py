@@ -1,8 +1,8 @@
 """Fotos do Pexels: palavras-chave -> busca -> filtro -> a IA escolhe -> crédito na capa e na legenda."""
-import config
-import editor
-import illustrate
-import publish
+from pbminuto.nucleo import config
+from pbminuto.arte import editor
+from pbminuto.arte import illustrate
+from pbminuto.publicacao import publish
 
 
 class Resp:

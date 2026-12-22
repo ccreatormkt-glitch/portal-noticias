@@ -4,7 +4,7 @@ import sqlite3
 import time
 from pathlib import Path
 
-from config import DB_PATH, DEDUPE_HOURS, LOG_PATH
+from pbminuto.nucleo.config import DB_PATH, DEDUPE_HOURS, LOG_PATH
 
 
 def _conn():
@@ -104,7 +104,7 @@ def seen(fp: str, stems: set) -> bool:
 def manchete_repetida(titulo: str, ignorar_fp: str = "") -> str:
     """Compara uma manchete com as que já saíram nos últimos dias (o mesmo fato vindo de outro
     portal, com outras palavras). Devolve a manchete parecida, ou ''."""
-    from sources import mesma_historia
+    from pbminuto.coleta.sources import mesma_historia
     cutoff = time.time() - DEDUPE_HOURS * 3600
     with _conn() as c:
         rows = c.execute("SELECT headline FROM posts WHERE ts > ? AND status IN ('published','gerado','na_fila') "
@@ -186,7 +186,7 @@ def marcar_regiao(fp: str, regiao: str):
 def categorias_recentes(n: int = 20) -> list:
     """[(ts, categoria)] das últimas n notícias publicadas. Posts de antes do mix (regiao 'paraiba'
     ou sem registro) são classificados pela manchete; 'brasil' antigo continua 'brasil'."""
-    import sources
+    from pbminuto.coleta import sources
     with _conn() as c:
         rows = c.execute("SELECT p.ts, r.regiao, p.headline FROM posts p LEFT JOIN regiao r ON r.fp = p.fp "
                          "WHERE p.status='published' ORDER BY p.ts DESC LIMIT ?", (n,)).fetchall()
@@ -228,7 +228,7 @@ def registrar_publicada(card: dict, ig_id: str):
     with _conn() as c:
         c.execute("INSERT OR REPLACE INTO publicadas VALUES (?,?,?,?,?,?,?,?)", linha)
         try:
-            import semantico
+            from pbminuto.coleta import semantico
             semantico.guardar(c, card, ig_id)  # vetor do sentido, para a trava semântica
         except Exception as e:
             print(f"[semântico] vetor não gravado ({type(e).__name__})")
@@ -254,7 +254,7 @@ def ja_publicada(card: dict, recentes_ig=()) -> str:
     """Antes de soltar uma notícia: ela (ou o mesmo fato com outras palavras) já foi postada?
     Confere 1) o banco de publicadas (manchete, manchete da fonte, links e texto), 2) o histórico
     antigo e 3) as legendas dos últimos posts do próprio Instagram. Devolve o motivo, ou ''."""
-    from sources import mesma_historia, stems_of
+    from pbminuto.coleta.sources import mesma_historia, stems_of
     desde = time.time() - JANELA_REPETICAO_H * 3600
     meus = [x for x in (card.get("titulo", ""), card.get("titulo_fonte", "")) if x]
     meus_links = set(card.get("links", []) or [])
@@ -286,7 +286,7 @@ def ja_publicada(card: dict, recentes_ig=()) -> str:
         if meu_texto and outro and len(meu_texto & outro) / len(meu_texto | outro) >= 0.42:
             return f"já está no Instagram (texto parecido): {primeira[:60]}"
     try:  # por último (é a única que chama a rede): o mesmo fato com outras palavras
-        import semantico
+        from pbminuto.coleta import semantico
         with _conn() as c:
             motivo = semantico.repetida(c, card, desde)
         if motivo:

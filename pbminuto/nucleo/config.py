@@ -3,7 +3,7 @@ ou de um arquivo .env local (nunca suba o .env para o GitHub)."""
 import os
 from pathlib import Path
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def _load_env_file():

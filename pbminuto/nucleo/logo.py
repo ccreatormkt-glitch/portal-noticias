@@ -11,9 +11,9 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-import layout as L
+from pbminuto.arte import layout as L
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).resolve().parents[2]
 FONT_DIR = ROOT / "fonts"
 VERMELHO = L.MARCA["vermelho"]
 VERMELHO_2 = L.MARCA["vermelho_2"]

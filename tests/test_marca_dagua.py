@@ -1,7 +1,7 @@
 """Marca d'água nas fotos dos parceiros: quem é marca do parceiro, quem é de outro veículo (sem rede)."""
 from PIL import Image
 
-import marca_dagua as M
+from pbminuto.arte import marca_dagua as M
 
 W, H = 1000, 800
 

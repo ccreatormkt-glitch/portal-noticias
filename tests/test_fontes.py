@@ -1,6 +1,6 @@
 from conftest import item
 
-import sources
+from pbminuto.coleta import sources
 
 
 def test_fold_e_stems_ignoram_acentos_e_palavras_vazias():
@@ -56,7 +56,7 @@ def test_todo_feed_direto_tem_nome_para_contar_como_fonte():
 
 
 def test_temas_proibidos_nunca_entram():
-    import sources
+    from pbminuto.coleta import sources
     for t in ["PF investiga homem por divulgar pornografia infantil em Patos",
               "Operação contra abuso sexual infantojuvenil na Paraíba",
               "Jovem é suspeito de estupro em Campina Grande",

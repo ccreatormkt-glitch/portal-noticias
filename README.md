@@ -27,6 +27,18 @@ parceiros, encerramento "Siga o PB Minuto" etc.).
 Nada é copiado: o texto é reescrito e a arte é própria. As fontes não aparecem no post,
 mas ficam gravadas em `state/log.jsonl` (cada notícia publicada e de onde veio), para conferência.
 
+## Estrutura do código
+
+`main.py` continua sendo a entrada (os workflows não mudaram). O resto fica em `pbminuto/`:
+
+| Pasta | Módulos | Papel |
+|---|---|---|
+| `pbminuto/nucleo` | `config`, `db`, `logo` | configuração, banco de publicadas, logo |
+| `pbminuto/coleta` | `sources`, `parceiro`, `moderacao`, `semantico` | fontes, vídeos dos parceiros, filtros, repetição por sentido |
+| `pbminuto/arte` | `editor`, `render`, `layout`, `illustrate`, `marca_dagua` | texto da IA editora, capa, layout, fotos, marca d'água |
+| `pbminuto/video` | `video`, `audiograma`, `voz_clonada` | roteiro, narração, onda de áudio, legenda animada |
+| `pbminuto/publicacao` | `publish`, `hospedar`, `boletim`, `relatorio`, `google_mac` | API do Instagram, boletim, relatório |
+
 ## Configuração (uma vez)
 
 No repositório: **Settings > Secrets and variables > Actions**.
@@ -70,7 +82,7 @@ manda e-mail.
 
 ## Parceiros (vídeos e posts de imagem)
 
-Perfis que autorizaram o uso do conteúdo (`LISTA_PADRAO` em `parceiro.py`, workflow
+Perfis que autorizaram o uso do conteúdo (`LISTA_PADRAO` em `pbminuto/coleta/parceiro.py`, workflow
 **parceiro-jornaldapb**, a cada 20 min). Hoje: @jornaldapb, @paraibabussines_, @portalresumopb,
 @noticiacertapb (vídeos e carrosséis de notícia), @blognewspb, @bombaparaiba_ (só imagens) e @destaques.dodia (vídeos e imagens).
 Só entram posts publicados depois da data de cada parceiro, e nunca collab/publi.
@@ -116,8 +128,8 @@ python main.py run --dry-run   # ciclo completo sem publicar (cards em out/)
 python main.py run             # ciclo real
 ```
 
-Para mudar fontes, edite `FEEDS` em `sources.py`. Para mudar o estilo do texto,
-edite `SYSTEM` em `editor.py`. Para mudar o visual, `render.py`.
+Para mudar fontes, edite `FEEDS` em `pbminuto/coleta/sources.py`. Para mudar o estilo do texto,
+edite `SYSTEM` em `pbminuto/arte/editor.py`. Para mudar o visual, `pbminuto/arte/render.py`.
 
 Arquitetura inspirada no projeto aberto `mekalabhagy/telugu-news-bot`.
 Fonte Inter (SIL Open Font License).

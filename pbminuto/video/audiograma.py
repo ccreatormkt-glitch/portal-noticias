@@ -17,12 +17,12 @@ from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-import layout as L
-from config import BRAND_COLOR, FONT_DIR, PORTAL_HANDLE, TIMEZONE
+from pbminuto.arte import layout as L
+from pbminuto.nucleo.config import BRAND_COLOR, FONT_DIR, PORTAL_HANDLE, TIMEZONE
 
 W, H, FPS = 1080, 1920, 30              # coordenadas do desenho (o vídeo sai em 2K: ESCALA)
 try:
-    from config import VIDEO_2K
+    from pbminuto.nucleo.config import VIDEO_2K
 except ImportError:
     VIDEO_2K = True
 ESCALA = 4 / 3 if VIDEO_2K else 1.0     # 2K vertical = 1440x2560 (o Instagram aceita até 1920 de largura)
@@ -67,7 +67,7 @@ def fonte(arquivo: str, tamanho: int) -> ImageFont.FreeTypeFont:
 # ------------------------------------------------------------------ logo
 def logo(altura: int) -> Image.Image:
     """A mesma logo do perfil (logo.py): quadrado branco com PB vermelho + MINUTO branco."""
-    import logo as _logo
+    from pbminuto.nucleo import logo as _logo
     return _logo.lockup(altura, fundo_vermelho=True)
 
 
@@ -153,7 +153,7 @@ def _texto(d, xy, texto, f, fill, track=0.0, anchor="ls"):
 
 
 def _sem_foto(card, w, h):
-    import render
+    from pbminuto.arte import render
     fundo = Image.new("RGB", (w, h), (30, 30, 30))   # sem foto: cinza escuro, como o g1
     f_ic, ch = render.icone(render.ICONE.get(card.get("chapeu", ""), "newspaper"), z(420))
     ImageDraw.Draw(fundo).text((w / 2, h * 0.40), ch, font=f_ic, fill=(78, 78, 78), anchor="mm")
@@ -191,7 +191,7 @@ def _com_sombra(img: Image.Image, camada: Image.Image) -> Image.Image:
 
 def _barra(img: Image.Image, formato="reels", b=None) -> Image.Image:
     """Barra vermelha do topo com a logo no centro (cabeçalho no padrão do g1)."""
-    import logo as _logo
+    from pbminuto.nucleo import logo as _logo
     b = b or L.barra(L.FORMATOS[formato])
     br = _logo.barra(img.width, z(b["fim"]), z(b["logo"]), z(b["centro"]), z(b["borda"]))
     base = img.convert("RGBA")
@@ -456,7 +456,7 @@ def _whisper(wav: Path) -> list:
     except ImportError:
         return []
     try:
-        from config import WHISPER_MODELO
+        from pbminuto.nucleo.config import WHISPER_MODELO
         if "modelo" not in _cache_whisper:
             _cache_whisper["modelo"] = WhisperModel(WHISPER_MODELO, device="cpu", compute_type="int8")
         # o áudio vai já decodificado (16 kHz, mono): a leitura própria do faster-whisper usa o
@@ -902,7 +902,7 @@ def montar(card: dict, image_path, audio: Path, total: float, out_mp4: Path, pas
     meta = json.loads(meta_p.read_text(encoding="utf-8")) if meta_p.exists() else {}
     frases = meta.get("frases")
     if not frases:
-        import video
+        from pbminuto.video import video
         frases = [video._para_fala(f) for f in video.roteiro(card)]
     wav = pasta / "narracao.wav"
     palavras_t = tempo_das_palavras(frases, wav if wav.exists() else None,

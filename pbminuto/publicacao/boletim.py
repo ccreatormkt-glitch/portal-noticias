@@ -13,10 +13,10 @@ from zoneinfo import ZoneInfo
 import requests
 from PIL import Image, ImageDraw, ImageFilter
 
-import config
-import db
-import render
-import video
+from pbminuto.nucleo import config
+from pbminuto.nucleo import db
+from pbminuto.arte import render
+from pbminuto.video import video
 
 CIDADES = {"Campina Grande": "2504009", "João Pessoa": "2507507"}  # códigos IBGE
 DIAS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
@@ -224,7 +224,7 @@ def legenda(hoje, tempos, titulos) -> str:
 
 
 def rodar(dry=False):
-    import publish
+    from pbminuto.publicacao import publish
 
     hoje = dt.datetime.now(ZoneInfo(config.TIMEZONE)).date()
     marca = config.STATE_DIR / "boletim_ultimo.txt"

@@ -1,7 +1,7 @@
 """Trava por sentido: barra o mesmo fato com outras palavras e nunca trava a publicação por erro."""
-import config
-import db
-import semantico
+from pbminuto.nucleo import config
+from pbminuto.nucleo import db
+from pbminuto.coleta import semantico
 
 
 def _card(titulo, fina="", resumo=""):

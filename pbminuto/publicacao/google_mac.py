@@ -19,7 +19,7 @@ PEDIDO_VALIDADE = 300                        # pedido mais velho que isso já fo
 
 
 def _gravar_no_ramo(nome: str, dados: bytes):
-    import illustrate
+    from pbminuto.arte import illustrate
     r = illustrate._gh("GET", f"contents/{nome}", params={"ref": illustrate.RAMO_GOOGLE})
     sha = r.json().get("sha") if r.status_code == 200 else None
     corpo = {"message": f"google: {nome}", "branch": illustrate.RAMO_GOOGLE,
@@ -33,15 +33,15 @@ def _gravar_no_ramo(nome: str, dados: bytes):
 
 def _criar_ramo():
     """Cria o ramo google-fotos a partir do main (só da primeira vez)."""
-    import illustrate
+    from pbminuto.arte import illustrate
     main = illustrate._gh("GET", "git/ref/heads/main").json()["object"]["sha"]
     illustrate._gh("POST", "git/refs", json={"ref": f"refs/heads/{illustrate.RAMO_GOOGLE}", "sha": main})
 
 
 def atender(pedido: dict) -> dict:
     """Faz a busca e devolve {"site", "foto_id"} ou {"erro"}; a foto fica em <pasta>/<id>_google.jpg."""
-    import config
-    import illustrate
+    from pbminuto.nucleo import config
+    from pbminuto.arte import illustrate
     pasta = Path(tempfile.mkdtemp(prefix="pbminuto-google-"))
     config.STATE_DIR = pasta                       # fotos já usadas: a lista que o robô mandou
     (pasta / "fotos_usadas.txt").write_text("\n".join(pedido.get("usadas", [])) + "\n")

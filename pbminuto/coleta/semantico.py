@@ -16,7 +16,7 @@ import time
 
 import requests
 
-import config
+from pbminuto.nucleo import config
 
 _CACHE = {}  # texto -> (modelo, vetor), para não pagar duas vezes pela mesma notícia na rodada
 

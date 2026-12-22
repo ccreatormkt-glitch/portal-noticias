@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-from config import BRAND_COLOR, FONT_DIR, PORTAL_HANDLE, PORTAL_NAME, TIMEZONE
+from pbminuto.nucleo.config import BRAND_COLOR, FONT_DIR, PORTAL_HANDLE, PORTAL_NAME, TIMEZONE
 
 W, H = 1080, 1350
 M = 80                    # margem lateral (grade de 8)
@@ -137,7 +137,7 @@ def stamp():
 # ------------------------------------------------------------------ elementos
 def logo(img, x, y, altura=72, escuro=True):
     """Cola o logo oficial (cronômetro + MINUTO) gerado por logo.py."""
-    import logo as _logo
+    from pbminuto.nucleo import logo as _logo
     key = (altura, escuro)
     if key not in _logo_cache:
         _logo_cache[key] = _logo.lockup(altura, escuro)

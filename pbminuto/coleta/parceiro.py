@@ -34,7 +34,7 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFilter
 
-import config
+from pbminuto.nucleo import config
 
 USUARIO = config.env("PARCEIRO_USUARIO", "jornaldapb").lstrip("@").lower()   # parceiro padrão (calibrar)
 # Parceiros autorizados (pedido do Arthur): "perfil|desde|opções; ...". "desde" = só Reels publicados
@@ -174,7 +174,7 @@ def publicados_24h(caminho: Path = None) -> int:
 
 def categoria_do_card(card: dict) -> str:
     """Categoria do mix para um vídeo de parceiro: pela abrangência que a IA marcou e pela cidade."""
-    import sources
+    from pbminuto.coleta import sources
     abr = str(card.get("abrangencia", "")).lower()
     texto = " ".join(str(card.get(k, "")) for k in ("cidade", "titulo", "legenda"))
     if abr == "mundo":
@@ -214,7 +214,7 @@ ESPERA_PARCEIRO_MAX = int(os.environ.get("ESPERA_PARCEIRO_MAX", "600"))
 def vez_do_video(caminho: Path = None) -> bool:
     """Notícias e vídeos alternam: True quando há vídeo de parceiro esperando vaga (marcado na última
     meia hora) e o último post do perfil foi notícia. Aí a notícia cede a vaga e o vigia chama o parceiro."""
-    import db
+    from pbminuto.nucleo import db
     try:
         arq = caminho or (config.STATE_DIR / "parceiro.json")
         aguardando = float(json.loads(arq.read_text(encoding="utf-8")).get("aguardando") or 0)
@@ -242,7 +242,7 @@ def ultimo_evento(caminho: Path = None) -> tuple:
 def espera_ritmo() -> float:
     """Segundos até a próxima vaga no perfil: 1 publicação a cada ~14 min; um post que também foi
     para os Stories gastou 2 publicações, então a próxima vaga demora o dobro."""
-    import db
+    from pbminuto.nucleo import db
     ts, n = max(db.ultimo_evento(), ultimo_evento())
     return config.INTERVALO_POSTS * n - (time.time() - ts) if ts else 0.0
 
@@ -255,8 +255,8 @@ def _cedo_demais() -> bool:
 def ja_postado(card: dict) -> str:
     """O fato deste vídeo já está no perfil? Usa a mesma checagem das notícias (banco de publicadas,
     legendas dos últimos posts do Instagram e comparação por IA). Devolve o motivo, ou ''."""
-    import db
-    import publish
+    from pbminuto.nucleo import db
+    from pbminuto.publicacao import publish
     try:
         legendas = publish.legendas_recentes()
     except Exception as e:
@@ -272,14 +272,14 @@ def ja_postado(card: dict) -> str:
 
 def _sem_vaga_no_instagram() -> bool:
     """True quando o limite de 24h da API está cheio: o vídeo espera em vez de ser perdido."""
-    import publish
+    from pbminuto.publicacao import publish
     return publish.quota_left() == 0
 
 
 # ------------------------------------------------------------------ 1-2) buscar e filtrar
 def buscar(limite: int = 25, usuario: str = None) -> list:
     """Posts recentes do parceiro pela Business Discovery (a conta dele precisa ser Comercial/Criador)."""
-    import publish
+    from pbminuto.publicacao import publish
     publish._need_creds()
     url = f"https://{config.GRAPH_HOST}/{config.GRAPH_VERSION}/{config.IG_USER_ID}"
     campos = f"business_discovery.username({usuario or USUARIO}){{media.limit({limite}){{{CAMPOS}}}}}"
@@ -465,7 +465,7 @@ def _duracao(video: Path) -> float:
 def transcrever(video: Path) -> str:
     """Fala do vídeo em texto (Whisper na CPU). '' se não houver áudio ou Whisper."""
     try:
-        import audiograma
+        from pbminuto.video import audiograma
         palavras = audiograma._whisper(video)
         return " ".join(p for p, *_ in palavras)
     except Exception as e:
@@ -505,7 +505,7 @@ Responda APENAS com JSON: skip, motivo, risco, chapeu, titulo, legenda, cidade, 
 
 def _regra_escrita() -> str:
     """A REGRA DE ESCRITA da skill STE80 Humanizer, a mesma do editor do portal."""
-    import editor
+    from pbminuto.arte import editor
     i = editor.SYSTEM.find("REGRA DE ESCRITA DO PB MINUTO")
     j = editor.SYSTEM.find("Responda APENAS", i)
     return editor.SYSTEM[i:j].strip() if i >= 0 and j > i else ""
@@ -529,7 +529,7 @@ def copiado(card: dict, legenda_original: str, transcricao: str, tolerancia: int
     - legenda: no máximo `tolerancia` sequências de 6 palavras iguais à legenda ou à fala do vídeo.
     Nomes próprios, números e ligações ("Jair Bolsonaro", "Polícia Militar da Paraíba") não contam:
     não dá para reescrever. Antes qualquer 4 palavras iguais à fala barravam o vídeo."""
-    import editor
+    from pbminuto.arte import editor
     original = (legenda_original or "") + " " + (transcricao or "")
     nomes = {w.lower() for w in re.findall(r"[A-Za-zÀ-ÿ0-9]+", original) if w[0].isupper() or w.isdigit()}
     titulos = editor._ngramas(legenda_original or "", 5)
@@ -544,7 +544,7 @@ def copiado(card: dict, legenda_original: str, transcricao: str, tolerancia: int
 
 
 def escrever(legenda_original: str, transcricao: str, tentativas: int = 3) -> dict:
-    import editor
+    from pbminuto.arte import editor
     sistema = SISTEMA.format(portal=config.PORTAL_NAME, editorias=", ".join(editor.EDITORIAS),
                              regra_escrita=_regra_escrita())
     material = f"LEGENDA DO POST:\n{legenda_original.strip()}\n\nFALA DO VÍDEO:\n{transcricao.strip()}"
@@ -604,8 +604,8 @@ def corte(texto: str) -> tuple:
 
 def _degrade_parceiro(camada: Image.Image):
     """Degradê preto que cobre a manchete antiga do parceiro (suave no começo, sólido a partir de y1)."""
-    import audiograma as A
-    import layout as L
+    from pbminuto.video import audiograma as A
+    from pbminuto.arte import layout as L
     W, H = camada.size
     y0, y1 = (A.z(v) for v in (DEGRADE or L.PARCEIRO["degrade"]))
     dd = ImageDraw.Draw(camada)
@@ -619,9 +619,9 @@ def etiqueta(card: dict, out_png: Path, barra: int = None) -> Path:
     com a logo (barra_video), degradê preto que cobre a manchete antiga (PARCEIRO["degrade"]) e a
     etiqueta nova alinhada à esquerda, como o destaque da capa: editoria na caixa com a cor fixa do
     tema (COR_EDITORIA), manchete (papel "manchete", com sombra) e data e cidade (papel "meta")."""
-    import audiograma as A
-    import layout as L
-    import logo as _logo
+    from pbminuto.video import audiograma as A
+    from pbminuto.arte import layout as L
+    from pbminuto.nucleo import logo as _logo
 
     P, z = L.PARCEIRO, A.z
     W, H = A.VW, A.VH
@@ -715,7 +715,7 @@ def detectar_marcas(video: Path, amostras: int = 16) -> list:
     imagem atrás mexe. Só olha acima do degradê (abaixo dele o preto já cobre tudo). Se quase tudo
     estiver parado (câmera fixa), não dá para separar marca de cenário: devolve []."""
     import numpy as np
-    import layout as L
+    from pbminuto.arte import layout as L
     W, H, C = 360, 640, 18                      # 18 px = 5% da largura
     dur = _duracao(video) or 10.0
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(video), "-vf",
@@ -1049,8 +1049,8 @@ def tirar_marca_fixa(origem: Path) -> Path:
 
 def montar(origem: Path, card: dict, out_mp4: Path, grade: bool = False, faixa: bool = False,
            marca: bool = False, barra: int = None, topo: float = 0.0) -> Path:
-    import audiograma as A
-    import layout as L
+    from pbminuto.video import audiograma as A
+    from pbminuto.arte import layout as L
     png = etiqueta(card, out_mp4.with_suffix(".etiqueta.png"), barra=barra)
     if faixa:            # primeiro corta a faixa (ela também é fixa e entraria na máscara do logo)
         origem = cortar_faixa(origem)
@@ -1087,7 +1087,7 @@ def _quadro_limpo(origem: Path, filtro: str, out_mp4: Path) -> Path:
     fica com o que tem mais imagem de verdade na parte que aparece na grade (cor e detalhe), o que
     descarta vinheta, cartela com título do parceiro e tela preta. Falha aqui não para o vídeo."""
     from PIL import Image as _Img
-    import audiograma as A
+    from pbminuto.video import audiograma as A
     out_jpg = out_mp4.with_suffix(".limpo.jpg")
     png = out_mp4.with_suffix(".degrade.png")
     camada = _Img.new("RGBA", (A.VW, A.VH), (0, 0, 0, 0))
@@ -1152,7 +1152,7 @@ def capa(video: Path, out_jpg: Path, segundo: float = 1.0, card: dict = None) ->
     limpo = video.with_suffix(".limpo.jpg")
     if card and limpo.exists():
         try:
-            import audiograma as A
+            from pbminuto.video import audiograma as A
             return A.capa(dict(card, _credito=""), out_jpg, image_path=limpo)
         except Exception as e:
             print(f"[parceiro] capa no padrão falhou, uso um quadro do vídeo ({str(e)[:120]})")
@@ -1163,7 +1163,7 @@ def capa(video: Path, out_jpg: Path, segundo: float = 1.0, card: dict = None) ->
 
 # ------------------------------------------------------------------ 6) publicar ou enfileirar
 def _publicar(card: dict, video: Path, capa_jpg: Path) -> str:
-    import publish
+    from pbminuto.publicacao import publish
     return publish.post_reel(video, publish.build_caption(card), capa=str(capa_jpg))
 
 
@@ -1237,7 +1237,7 @@ def recortar_foto(post_jpg: Path, out_jpg: Path) -> Path:
 
 def _cluster_do_post(m: dict, usuario: str):
     """O post vira uma notícia de uma fonte, para passar pelas mesmas regras de escrita das notícias."""
-    import sources
+    from pbminuto.coleta import sources
     legenda = (m.get("caption") or "").strip()
     frase = re.split(r"(?<=[.!?])\s", legenda, maxsplit=1)[0][:200]
     item = sources.Item(title=frase, source=f"@{usuario}", link=m.get("permalink", ""),
@@ -1252,7 +1252,7 @@ def _cluster_do_post(m: dict, usuario: str):
 def conferir_fatos(card: dict, legenda: str) -> list:
     """Fidelidade: números, datas e horários do nosso texto têm que estar no post original. Devolve o
     que não bate (vai para revisão do Arthur antes de publicar)."""
-    import sources
+    from pbminuto.coleta import sources
     nosso = " ".join(str(card.get(k, "")) for k in ("titulo", "linha_fina", "resumo", "legenda"))
     nosso += " " + " ".join(card.get("pontos", []) or [])
     orig = sources.fold(legenda)
@@ -1273,7 +1273,7 @@ Responda só JSON: {"fiel": true|false, "duvidas": ["...", "..."]} (lista vazia 
 
 def revisar_fidelidade(card: dict, legenda: str) -> list:
     """Revisão final pela IA: o texto novo continua fiel ao post? Dúvidas vão para o Arthur aprovar."""
-    import editor
+    from pbminuto.arte import editor
     novo = {k: card.get(k) for k in ("titulo", "linha_fina", "resumo", "pontos", "legenda", "cidade")}
     try:
         r = editor._extract_json(editor.generate(
@@ -1292,10 +1292,10 @@ def _rodada_imagens(p: dict, est: dict, modo: str, limite: int, so_ids: set = No
     regras das notícias (editor.make_card), confere fidelidade e repetição, monta vídeo e capa e
     publica (no modo auto, mesmo com dúvida de fidelidade; no review, vai tudo para a fila)."""
     import requests
-    import editor
-    import illustrate
+    from pbminuto.arte import editor
+    from pbminuto.arte import illustrate
     import main as M
-    import sources
+    from pbminuto.coleta import sources
     usuario = p["usuario"]
     feitos = 0
     try:
@@ -1347,7 +1347,7 @@ def _rodada_imagens(p: dict, est: dict, modo: str, limite: int, so_ids: set = No
                 print(f"[parceiro] {e}: uso a imagem inteira")
                 foto = post_jpg
             # 23/11/2026 (pedido do Arthur): apaga a marca d'água do parceiro de dentro da foto
-            import marca_dagua
+            from pbminuto.arte import marca_dagua
             foto_limpa = marca_dagua.limpar(foto, usuario, pasta / f"{stamp}_foto_limpa.jpg")
             card = editor.make_card(_cluster_do_post(m, usuario))
             if card.get("skip"):
@@ -1402,7 +1402,7 @@ def _rodada_imagens(p: dict, est: dict, modo: str, limite: int, so_ids: set = No
                 est["vistos"][m["id"]]["editoria"] = card.get("chapeu", "")  # relatório semanal
                 est["ultimo_tipo"] = "imagem"
                 _guardar_estado(est)
-                import publish
+                from pbminuto.publicacao import publish
                 sid = publish.story_se_paraiba(est["vistos"][m["id"]]["categoria"], video)
                 if sid:
                     est["vistos"][m["id"]]["story"] = sid
@@ -1652,7 +1652,7 @@ def _rodada_parceiro(p: dict, est: dict, modo: str, limite: int, so_ids: set = N
                 est["vistos"][m["id"]]["editoria"] = card.get("chapeu", "")  # relatório semanal
                 est["ultimo_tipo"] = "video"
                 _guardar_estado(est)
-                import publish
+                from pbminuto.publicacao import publish
                 sid = publish.story_se_paraiba(est["vistos"][m["id"]]["categoria"], video)
                 if sid:
                     est["vistos"][m["id"]]["story"] = sid
@@ -1692,7 +1692,7 @@ def aprovar(todos: bool = False, ident: str = "") -> int:
         est["vistos"][oid]["categoria"] = categoria_do_card(card)
         est["vistos"][oid]["editoria"] = card.get("chapeu", "")  # relatório semanal
         _guardar_estado(est)
-        import publish
+        from pbminuto.publicacao import publish
         sid = publish.story_se_paraiba(est["vistos"][oid]["categoria"], video)
         if sid:
             est["vistos"][oid]["story"] = sid
@@ -1723,7 +1723,7 @@ def descartar(ident: str) -> bool:
 def calibrar() -> list:
     """Baixa o vídeo mais recente do parceiro e salva 3 quadros 9:16 com uma grade de 10 em 10%
     (e as áreas de PARCEIRO_COBRIR em vermelho), para medir onde ficam a marca e o texto dele."""
-    import audiograma as A
+    from pbminuto.video import audiograma as A
     posts = [m for m in buscar(12) if m.get("media_type") == "VIDEO" and m.get("media_url")]
     if not posts:
         raise RuntimeError(f"nenhum vídeo com link disponível em @{USUARIO}")

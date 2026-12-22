@@ -5,9 +5,9 @@ from pathlib import Path
 import requests
 from PIL import Image
 
-import audiograma
-import config
-import illustrate
+from pbminuto.video import audiograma
+from pbminuto.nucleo import config
+from pbminuto.arte import illustrate
 
 
 class _Resp:

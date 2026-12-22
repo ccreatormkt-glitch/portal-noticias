@@ -11,7 +11,7 @@ from urllib.parse import urlsplit
 
 import requests
 
-from config import GEMINI_API_KEY, GEMINI_IMAGE_MODEL, IMAGE_MODE
+from pbminuto.nucleo.config import GEMINI_API_KEY, GEMINI_IMAGE_MODEL, IMAGE_MODE
 
 GUARD = ("Editorial illustration for a news story, painterly digital art, soft cinematic light, "
          "vertical 9:16 composition, no text, no letters, no logos, no flags, no recognizable people, "
@@ -25,7 +25,7 @@ def _cena(card: dict) -> str:
     if v.get("cena_en") or card.get("imagem_prompt"):
         return v.get("cena_en") or card.get("imagem_prompt")
     try:  # a IA leu a notícia inteira para montar as buscas: a cena vem dali, não só da manchete
-        import editor
+        from pbminuto.arte import editor
         ia = editor.palavras_foto(card)
         en = [b["q"] for b in ia.get("buscas", []) if isinstance(b, dict) and b.get("lang") == "en"]
         if en:
@@ -90,13 +90,13 @@ def ilustracao_ia(card: dict, out_path: Path):
 
 
 def _usadas() -> set:
-    from config import STATE_DIR
+    from pbminuto.nucleo.config import STATE_DIR
     p = STATE_DIR / "fotos_usadas.txt"
     return set(p.read_text().split()) if p.exists() else set()
 
 
 def _marcar(pid: str):
-    from config import STATE_DIR
+    from pbminuto.nucleo.config import STATE_DIR
     with open(STATE_DIR / "fotos_usadas.txt", "a") as f:
         f.write(pid + "\n")
 
@@ -124,7 +124,7 @@ def foto_original(card: dict):
     "Reprodução". Devolve (bytes, tipo, domínio) ou None."""
     import re
 
-    import editor
+    from pbminuto.arte import editor
     for link in card.get("links", []):
         if not link or "news.google.com" in link or not editor._robots_ok(link):
             continue
@@ -239,7 +239,7 @@ def _fotos_das_materias(card: dict) -> list:
     robots.txt. Devolve [(bytes, tipo, site, url)], fontes abertas primeiro, sem repetir."""
     import re
 
-    import editor
+    from pbminuto.arte import editor
     achadas, vistas = [], set()
     links = sorted((l for l in card.get("links", []) if l and "news.google.com" not in l),
                    key=lambda l: not any(f in _site(l) for f in FONTES_ABERTAS))
@@ -292,7 +292,7 @@ def foto_da_noticia(card: dict, base: Path):
     foto limpa: com marca d'água, logo ou assinatura de outro veículo por cima, ou arte com texto, a
     foto é recusada (marca de terceiros não é apagada). Em polícia, nada de rosto de suspeito ou
     vítima nem cena chocante. Devolve (arquivo, crédito) ou None."""
-    import editor
+    from pbminuto.arte import editor
     fotos = [(f, _miniatura(f[0])) for f in _fotos_das_materias(card)]
     fotos = [(f, m) for f, m in fotos if m and min(m[2], m[3]) >= 500]
     if not fotos:
@@ -342,7 +342,7 @@ def _visao(card: dict) -> dict:
         orig = _original(card)
         if orig:
             try:
-                import editor
+                from pbminuto.arte import editor
                 _VISAO[chave] = editor.ver_imagem(orig[0], orig[1], f"Notícia: {card.get('titulo', '')}") or {}
             except Exception as e:
                 print(f"[foto] não consegui descrever a foto original ({str(e)[:80]})")
@@ -434,7 +434,7 @@ PEXELS_URL = "https://api.pexels.com/v1/search"
 PIXABAY_URL = "https://pixabay.com/api/"
 BANCO_MAX_BUSCAS = 4           # buscas por notícia (cabe folgado nos limites das APIs)
 PEXELS_MAX_BUSCAS = BANCO_MAX_BUSCAS
-CACHE_BUSCAS = Path(__file__).parent / ".cache" / "bancos_de_fotos.json"
+CACHE_BUSCAS = Path(__file__).resolve().parents[2] / ".cache" / "bancos_de_fotos.json"
 PESSOAS = _re.compile(
     r"\b(man|men|woman|women|person|people|persons|girl|girls|boy|boys|child|children|kid|kids|baby|"
     r"toddler|teen|teenager|couple|family|portrait|selfie|crowd|face|faces|guy|lady|gentleman|"
@@ -454,7 +454,7 @@ def palavras_chave(card: dict) -> list:
     a notícia inteira; depois a do editor e a da leitura da foto da matéria original; por último, a
     da editoria. Cada busca: {"q": texto, "lang": "en" ou "pt"}. A foto ainda passa pela IA, que só
     aprova se corresponder à notícia."""
-    import editor
+    from pbminuto.arte import editor
     try:
         da_ia = editor.palavras_foto(card).get("buscas", [])
     except Exception as e:
@@ -495,7 +495,7 @@ def _cache(banco: str, busca: str, buscar, lang: str = "en"):
 
 
 def _busca_pexels(busca: str, lang: str = "en") -> list:
-    from config import PEXELS_API_KEY
+    from pbminuto.nucleo.config import PEXELS_API_KEY
     r = requests.get(PEXELS_URL, headers={"Authorization": PEXELS_API_KEY}, timeout=(5, 15), params={
         "query": busca, "orientation": "portrait", "size": "large", "per_page": 15,
         "locale": "pt-BR" if lang == "pt" else "en-US"})
@@ -510,7 +510,7 @@ def _busca_pexels(busca: str, lang: str = "en") -> list:
 
 
 def _busca_pixabay(busca: str, lang: str = "en") -> list:
-    from config import PIXABAY_API_KEY
+    from pbminuto.nucleo.config import PIXABAY_API_KEY
     r = requests.get(PIXABAY_URL, timeout=(5, 15), params={
         "key": PIXABAY_API_KEY, "q": busca[:100], "lang": lang, "image_type": "photo",
         "orientation": "vertical", "min_height": 1600, "safesearch": "true", "per_page": 20})
@@ -526,7 +526,7 @@ def _busca_pixabay(busca: str, lang: str = "en") -> list:
 
 def bancos_ativos() -> list:
     """(nome, site, função de busca) dos bancos com chave configurada, na ordem de preferência."""
-    from config import PEXELS_API_KEY, PIXABAY_API_KEY
+    from pbminuto.nucleo.config import PEXELS_API_KEY, PIXABAY_API_KEY
     bancos = []
     if PEXELS_API_KEY:
         bancos.append(("Pexels", "pexels.com", _busca_pexels))
@@ -561,7 +561,7 @@ def foto_banco(card: dict, base: Path):
     if not bancos:
         print("[banco] sem chave do Pixabay/Pexels (segredos PIXABAY_API_KEY / PEXELS_API_KEY): outras fontes")
         return None
-    import editor
+    from pbminuto.arte import editor
     buscas = palavras_chave(card)[:BANCO_MAX_BUSCAS]
     cena = (card.get("_foto_ia") or {}).get("cena", "")
     if cena:
@@ -666,7 +666,7 @@ def buscas_google(card: dict) -> list:
     titulo = " ".join(str(card.get("titulo") or "").split())
     cena_pt = ""
     try:  # a cena ideal que a IA tirou do texto inteiro (não só da manchete)
-        import editor
+        from pbminuto.arte import editor
         ia = editor.palavras_foto(card)
         cena_pt = " ".join(b["q"] for b in ia.get("buscas", []) if isinstance(b, dict) and b.get("lang") == "pt")
     except Exception:
@@ -701,7 +701,7 @@ def _aceitar_cookies(page):
 def _print_google(page, busca: str, card: dict, destino: Path):
     """Uma busca: abre o Google Imagens, a IA escolhe a miniatura, clica e tira o print da foto grande.
     Devolve o site de origem ou None."""
-    import editor
+    from pbminuto.arte import editor
     from urllib.parse import quote_plus
     page.goto(GOOGLE_URL + quote_plus(busca), wait_until="domcontentloaded", timeout=30000)
     _aceitar_cookies(page)
@@ -758,7 +758,7 @@ def _print_google(page, busca: str, card: dict, destino: Path):
 def foto_google(card: dict, base: Path):
     """Busca o assunto no Google Imagens e tira print da foto que a IA aprovou. Devolve (arquivo, crédito).
     GOOGLE_VIA=mac pede ao Mac do Arthur; GOOGLE_VIA=aqui usa o navegador desta máquina."""
-    from config import GOOGLE_IMAGENS, GOOGLE_VIA
+    from pbminuto.nucleo.config import GOOGLE_IMAGENS, GOOGLE_VIA
     if not GOOGLE_IMAGENS:
         return None
     if GOOGLE_VIA == "mac":
@@ -768,7 +768,7 @@ def foto_google(card: dict, base: Path):
 
 def print_google_aqui(card: dict, base: Path):
     """Abre o navegador nesta máquina (no Mac: o Chrome com o perfil já logado no Google)."""
-    from config import GOOGLE_CHROME, GOOGLE_COM_TELA, GOOGLE_PERFIL
+    from pbminuto.nucleo.config import GOOGLE_CHROME, GOOGLE_COM_TELA, GOOGLE_PERFIL
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
@@ -860,7 +860,7 @@ def pedir_ao_mac(card: dict, base: Path):
     import json
     import time
     import uuid
-    from config import GOOGLE_MAC_ESPERA
+    from pbminuto.nucleo.config import GOOGLE_MAC_ESPERA
     try:
         if _mac_parado():
             print("[google] o Mac não pegou o pedido anterior (desligado?): sigo sem foto do Google")
@@ -921,7 +921,7 @@ VIDEO_MIN_SEG = 6
 
 def _busca_pixabay_videos(busca: str, lang: str = "en") -> list:
     """Trechos de vídeo do Pixabay; de cada um, a versão mais leve que ainda tem altura suficiente."""
-    from config import PIXABAY_API_KEY
+    from pbminuto.nucleo.config import PIXABAY_API_KEY
     r = requests.get(PIXABAY_VIDEO_URL, timeout=(5, 15), params={
         "key": PIXABAY_API_KEY, "q": busca[:100], "lang": lang, "video_type": "film",
         "safesearch": "true", "per_page": 30})
@@ -969,10 +969,10 @@ def video_banco(card: dict, base: Path):
     """Fundo do Reels em movimento: busca trechos de vídeo no Pixabay com as mesmas palavras-chave da
     foto, a IA olha a miniatura de cada um e só aprova o que corresponde à notícia (sem gente, texto ou
     logo). Devolve (vídeo, quadro para a capa, crédito) ou None (aí entra a foto, como antes)."""
-    from config import PIXABAY_API_KEY, VIDEO_FUNDO
+    from pbminuto.nucleo.config import PIXABAY_API_KEY, VIDEO_FUNDO
     if not (VIDEO_FUNDO and PIXABAY_API_KEY):
         return None
-    import editor
+    from pbminuto.arte import editor
     buscas = palavras_chave(card)[:BANCO_MAX_BUSCAS]
     cena = (card.get("_foto_ia") or {}).get("cena", "")
     for b in buscas:

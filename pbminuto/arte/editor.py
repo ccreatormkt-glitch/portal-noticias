@@ -12,7 +12,7 @@ import time
 
 import requests
 
-from config import (OPENAI_API_KEY, OPENAI_MODEL, ANTHROPIC_API_KEY, CLAUDE_MODEL, GEMINI_API_KEY, GEMINI_MODEL,
+from pbminuto.nucleo.config import (OPENAI_API_KEY, OPENAI_MODEL, ANTHROPIC_API_KEY, CLAUDE_MODEL, GEMINI_API_KEY, GEMINI_MODEL,
                     LLM_PROVIDER, PORTAL_HANDLE, PORTAL_NAME, SENSITIVE_MODE)
 
 FORMATOS = {"noticia": "Principais pontos", "o_que_se_sabe": "O que se sabe",
@@ -503,7 +503,7 @@ def make_card(cluster) -> dict:
 
 
 # ------------------------------------------------------------ revisão humanizadora (skill STE80 Humanizer)
-SKILL_HUMANIZER = Path(__file__).parent / "skills" / "ste80-humanizer" / "SKILL.md"
+SKILL_HUMANIZER = Path(__file__).resolve().parents[2] / "skills" / "ste80-humanizer" / "SKILL.md"
 HUMANIZAR_PROMPT = """Você revisa os textos de um portal de notícias no Instagram (PB Minuto, Paraíba).
 Aplique a skill "STE80 Humanizer" (abaixo) ao post, em português do Brasil, SEM traduzir:
 Passo 1 (tirar as marcas de texto de IA) e Passo 2 a 80% (uma ideia por frase, frases curtas,

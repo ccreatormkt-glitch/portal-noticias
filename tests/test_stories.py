@@ -2,10 +2,10 @@
 como uma publicação no limite de 24h (o ritmo dobra depois de um post com Story)."""
 import time
 
-import config
-import db
-import parceiro
-import publish
+from pbminuto.nucleo import config
+from pbminuto.nucleo import db
+from pbminuto.coleta import parceiro
+from pbminuto.publicacao import publish
 
 
 def test_so_post_da_paraiba_vai_para_os_stories(monkeypatch):

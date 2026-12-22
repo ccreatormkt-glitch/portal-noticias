@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-import boletim
+from pbminuto.publicacao import boletim
 
 HOJE = dt.date(2026, 11, 19)
 

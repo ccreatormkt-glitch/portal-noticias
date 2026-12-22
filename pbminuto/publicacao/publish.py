@@ -13,7 +13,7 @@ from pathlib import Path
 
 import requests
 
-from config import (GRAPH_HOST, GRAPH_VERSION, IG_ACCESS_TOKEN, IG_USER_ID, IMGBB_API_KEY,
+from pbminuto.nucleo.config import (GRAPH_HOST, GRAPH_VERSION, IG_ACCESS_TOKEN, IG_USER_ID, IMGBB_API_KEY,
                     PORTAL_HANDLE, S3_ACCESS_KEY, S3_BUCKET, S3_ENDPOINT, S3_PUBLIC_BASE_URL,
                     S3_SECRET_KEY)
 
@@ -169,7 +169,7 @@ def post_reel(video_path: Path, caption: str, cover_url: str = None, thumb_ms: i
     extra = {"cover_url": cover_url} if cover_url else {"thumb_offset": str(thumb_ms)}
     capas = []
     try:
-        import hospedar
+        from pbminuto.publicacao import hospedar
         if capa and Path(capa).exists() and not cover_url:  # a capa sobe junto, no mesmo link
             todos = hospedar.publicar_arquivos([video_path, capa])
             links, capas = todos[video_path.name], todos[Path(capa).name]
@@ -227,7 +227,7 @@ def post_story(video_path: Path) -> str:
     _need_creds()
     video_path = _video_para_story(Path(video_path))
     try:
-        import hospedar
+        from pbminuto.publicacao import hospedar
         links = hospedar.links_publicos(video_path)
     except Exception as e:
         links = []
@@ -254,7 +254,7 @@ def post_story(video_path: Path) -> str:
 def story_se_paraiba(categoria: str, video_path) -> str:
     """Regra dos Stories: post da Paraíba (cg, jp, sertao, pb) vai também para os Stories; Brasil e Mundo não.
     Falha no Story não derruba o post do feed. Devolve o id do Story ou ''."""
-    from config import STORIES
+    from pbminuto.nucleo.config import STORIES
     if not video_path or STORIES == "nenhum" or (STORIES == "paraiba" and categoria not in ("cg", "jp", "sertao", "pb")):
         return ""
     try:

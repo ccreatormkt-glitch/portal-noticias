@@ -14,8 +14,8 @@ import statistics
 import time
 from datetime import datetime, timedelta, timezone
 
-import config
-import sources
+from pbminuto.nucleo import config
+from pbminuto.coleta import sources
 
 FUSO = timezone(timedelta(hours=-3))          # horário de Campina Grande / João Pessoa
 AMOSTRA_MIN = 5                               # grupos menores que isso não decidem nada
@@ -34,7 +34,7 @@ def _vistos() -> dict:
 
 def parceiros_sem_metricas(min_h=24, max_h=24 * 7) -> list:
     """Ids (no nosso perfil) dos posts de parceiro com 24h a 7 dias e ainda sem métricas."""
-    import db
+    from pbminuto.nucleo import db
     agora = time.time()
     return [v["nota"] for v in _vistos().values()
             if v.get("status") == "publicado" and v.get("nota", "").isdigit()
@@ -45,7 +45,7 @@ def parceiros_sem_metricas(min_h=24, max_h=24 * 7) -> list:
 def _linhas(dias: int) -> list:
     """Uma linha por post com métricas: origem, categoria, editoria, hora, variante e números."""
     desde = time.time() - dias * 86400
-    import db
+    from pbminuto.nucleo import db
     c = db._conn()   # o mesmo banco que o db usa (cria as tabelas se faltarem)
     cols = {r[1] for r in c.execute("PRAGMA table_info(metricas)")}
     views = "m.views" if "views" in cols else "0"

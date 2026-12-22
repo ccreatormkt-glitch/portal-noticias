@@ -16,7 +16,7 @@ Para mudar o visual, mexa só aqui:
 import re
 
 try:
-    from config import BRAND_COLOR
+    from pbminuto.nucleo.config import BRAND_COLOR
 except ImportError:  # pragma: no cover
     BRAND_COLOR = "#D0331F"
 

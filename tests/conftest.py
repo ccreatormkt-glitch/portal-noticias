@@ -12,14 +12,14 @@ sys.path.insert(0, str(ROOT))
 
 @pytest.fixture(autouse=True)
 def isolar(tmp_path, monkeypatch):
-    import config
-    import db
+    from pbminuto.nucleo import config
+    from pbminuto.nucleo import db
     import main
 
     monkeypatch.setattr(config, "PEXELS_API_KEY", "")  # sem rede nos testes (os bancos têm teste próprio)
     monkeypatch.setattr(config, "PIXABAY_API_KEY", "")
     monkeypatch.setattr(config, "GOOGLE_IMAGENS", False)  # sem navegador nos testes (o Google tem teste próprio)
-    import illustrate
+    from pbminuto.arte import illustrate
     monkeypatch.setattr(illustrate, "CACHE_BUSCAS", tmp_path / "cache_bancos.json")
     monkeypatch.setattr(config, "HORA_INICIO", 0)  # testes rodam a qualquer hora (a guarda tem teste próprio)
     state, pend, pub, out = (tmp_path / n for n in ("state", "pending", "published", "out"))
@@ -42,16 +42,16 @@ def isolar(tmp_path, monkeypatch):
 
     def sem_git(*a, **k):  # nos testes nunca publica nada no repositório
         raise RuntimeError("hospedagem pelo GitHub só funciona dentro do GitHub Actions")
-    import hospedar
+    from pbminuto.publicacao import hospedar
     monkeypatch.setattr(hospedar, "links_publicos", sem_git)
     monkeypatch.setattr(hospedar, "publicar_arquivos", sem_git)
-    import audiograma  # nos testes, nada de baixar o modelo do Whisper (usa a reserva por sílabas)
+    from pbminuto.video import audiograma  # nos testes, nada de baixar o modelo do Whisper (usa a reserva por sílabas)
     monkeypatch.setattr(audiograma, "_whisper", lambda wav: [])
     yield tmp_path
 
 
 def item(titulo, fonte="ParaibaOnline", idade_min=10, rank=0, resumo="", link="", feed="gn_campina"):
-    import sources
+    from pbminuto.coleta import sources
     return sources.Item(titulo, fonte, link, time.time() - idade_min * 60, feed, rank, resumo)
 
 

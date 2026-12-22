@@ -2,9 +2,9 @@
 import json
 import time
 
-import config
-import moderacao
-import publish
+from pbminuto.nucleo import config
+from pbminuto.coleta import moderacao
+from pbminuto.publicacao import publish
 
 
 def test_aponta_erro_so_quando_o_comentario_contesta_a_noticia():

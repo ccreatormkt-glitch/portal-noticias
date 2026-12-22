@@ -3,8 +3,8 @@ import json
 import pytest
 from conftest import card, item
 
-import editor
-import sources
+from pbminuto.arte import editor
+from pbminuto.coleta import sources
 
 
 def cluster(*titulos):

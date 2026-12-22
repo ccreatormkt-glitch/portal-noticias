@@ -16,7 +16,7 @@ import os
 import subprocess
 import tempfile
 
-REFERENCIA = Path(__file__).parent / "brand" / "voz_referencia.wav"
+REFERENCIA = Path(__file__).resolve().parents[2] / "brand" / "voz_referencia.wav"
 _modelo = {}
 
 

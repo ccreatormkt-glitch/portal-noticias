@@ -3,7 +3,7 @@ import json
 import pytest
 from conftest import card
 
-import publish
+from pbminuto.publicacao import publish
 
 
 class Resp:
@@ -139,7 +139,7 @@ def test_errata_exige_id_numerico(monkeypatch):
 
 def test_reels_vai_primeiro_por_link_publico(api, monkeypatch, tmp_path):
     """No GitHub, o vídeo vai por link público (ramo "midia"); a Meta baixa por lá."""
-    import hospedar
+    from pbminuto.publicacao import hospedar
     monkeypatch.setattr(hospedar, "links_publicos",
                         lambda p: ["https://cdn.jsdelivr.net/gh/o/r@abc/v.mp4", "https://raw.githubusercontent.com/o/r/abc/v.mp4"])
     v = tmp_path / "v.mp4"
@@ -152,7 +152,7 @@ def test_reels_vai_primeiro_por_link_publico(api, monkeypatch, tmp_path):
 
 
 def test_reels_link_com_erro_tenta_o_outro_e_depois_direto(api, monkeypatch, tmp_path):
-    import hospedar
+    from pbminuto.publicacao import hospedar
     monkeypatch.setattr(hospedar, "links_publicos", lambda p: ["https://a.example/v.mp4", "https://b.example/v.mp4"])
     tentativas = []
 
@@ -187,14 +187,14 @@ def test_reels_recusado_sem_link_continua_sendo_instabilidade(api, monkeypatch, 
 
 
 def test_voz_padrao_e_a_da_primeira_postagem():
-    import config
+    from pbminuto.nucleo import config
     assert config.TTS_MODEL.split(",")[0] == "gemini-3.1-flash-tts-preview" or "TTS_MODEL" in __import__("os").environ
     assert config.TTS_VOICE == "Charon" or "TTS_VOICE" in __import__("os").environ
 
 
 def test_encerramento_siga_o_pb_minuto():
     """Regra 11: narração e legenda terminam com "Siga o PB Minuto" (pedido do Arthur, 22/11)."""
-    import video
+    from pbminuto.video import video
     card = {"titulo": "Teste de manchete", "linha_fina": "Linha fina.", "legenda": "Fato.\n\nContexto."}
     assert video.roteiro(card)[-1] == "Siga o PB Minuto."
     legenda = publish.build_caption(dict(card, hashtags=["#paraiba"]))
