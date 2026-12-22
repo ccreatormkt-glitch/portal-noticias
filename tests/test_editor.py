@@ -68,3 +68,17 @@ def test_prompt_proibe_inventar_e_citar_veiculos():
     s = editor.SYSTEM
     assert "Nunca invente" in s and "Nunca cite nomes de veículos" in s
     assert "suicídio" in s and "criança ou adolescente" in s
+
+
+def test_provedor_sem_creditos_e_pulado_na_mesma_execucao(monkeypatch):
+    from pbminuto.arte import editor
+    chamadas = []
+
+    def openai(prompt, system):
+        chamadas.append("openai")
+        raise RuntimeError("OpenAI sem créditos")
+
+    monkeypatch.setattr(editor, "_SEM_SALDO", set())
+    monkeypatch.setattr(editor, "_provedores", lambda: [("openai", openai), ("gemini", lambda p, s: "ok")])
+    assert editor.generate("a") == "ok" and editor.generate("b") == "ok"
+    assert chamadas == ["openai"]   # a segunda chamada nem tenta a OpenAI

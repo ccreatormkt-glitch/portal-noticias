@@ -273,14 +273,22 @@ def _provedores() -> list:
     return [(p, disp[p][1]) for p in ordem if p in disp and disp[p][0]]
 
 
+_SEM_SALDO: set = set()   # provedores sem créditos nesta execução
+
+
 def generate(prompt: str, system: str = None) -> str:
     sysmsg = system or SYSTEM
     erros = []
     for nome, fn in _provedores():
+        if nome in _SEM_SALDO:
+            erros.append(f"{nome}: sem créditos (pulado nesta execução)")
+            continue
         try:
             return fn(prompt, sysmsg)
         except Exception as e:
             erros.append(f"{nome}: {str(e)[:100]}")
+            if "sem créditos" in str(e):
+                _SEM_SALDO.add(nome)   # sem saldo não volta sozinho: não gasta tempo tentando de novo nesta rodada
     raise RuntimeError("; ".join(erros) or "nenhuma IA configurada")
 
 
