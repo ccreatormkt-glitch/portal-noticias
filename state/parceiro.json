@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18121285823081347": {
-   "ts": 1796738948.018108,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18122829257049877": {
-   "ts": 1796738948.0183964,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18125490550940232": {
    "ts": 1796738948.0186386,
    "status": "descartado",
@@ -2264,6 +2254,19 @@
    "ts": 1797916689.5180914,
    "status": "erro",
    "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18217962715322773": {
+   "ts": 1797941553.4512572,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Idosos celebram encerramento de atividades no Centro de Conv"
+  },
+  "18088602587468914": {
+   "ts": 1797941643.7107148,
+   "status": "publicado",
+   "nota": "17960071821302602",
+   "categoria": "pb",
+   "editoria": "CULTURA",
+   "story": "18117268544081551"
   }
  },
  "tentativas": {
@@ -2547,11 +2550,9 @@
   "18458478061125311": 1,
   "18021093194973686": 1,
   "18489345094188246": 1,
-  "17981448224935977": 1,
-  "18217962715322773": 1,
-  "18088602587468914": 1
+  "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797941171.2438784,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797941691.30681,
+ "ultimo_tipo": "video"
 }
