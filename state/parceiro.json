@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18143863264723024": {
-   "ts": 1796738948.019658,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18146436805717567": {
-   "ts": 1796738948.0199752,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18172170736474857": {
    "ts": 1796738948.020235,
    "status": "descartado",
@@ -2272,6 +2262,19 @@
    "nota": "18667570918032875",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "18145088305618843": {
+   "ts": 1797952346.8487372,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Hulk visita pacientes no Hospital Metropolitano de Santa Ri"
+  },
+  "18139385998680315": {
+   "ts": 1797952472.5574002,
+   "status": "publicado",
+   "nota": "17953646847067396",
+   "categoria": "sertao",
+   "editoria": "POLÍCIA",
+   "story": "17973100329245676"
   }
  },
  "tentativas": {
@@ -2558,6 +2561,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797951356.8415427,
- "ultimo_tipo": "video"
+ "aguardando": 1797952549.4578419,
+ "ultimo_tipo": "imagem"
 }
