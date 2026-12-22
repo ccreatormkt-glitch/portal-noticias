@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18125490550940232": {
-   "ts": 1796738948.0186386,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18125535580942788": {
-   "ts": 1796738948.0188968,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18130494535902197": {
-   "ts": 1796738948.0191808,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18138894391669266": {
    "ts": 1796738948.0194318,
    "status": "descartado",
@@ -2267,6 +2252,24 @@
    "categoria": "pb",
    "editoria": "CULTURA",
    "story": "18117268544081551"
+  },
+  "17925041805530381": {
+   "ts": 1797945965.8410742,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lucas Ribeiro viabiliza R$ 200 milhões do BNDES para a Paraí"
+  },
+  "18105351395484895": {
+   "ts": 1797946044.8981407,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.94): Saúde da Paraíba define novos critérios para vacinação contr"
+  },
+  "18125420480094644": {
+   "ts": 1797946181.4863346,
+   "status": "publicado",
+   "nota": "17919756393557691",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18000619127840251"
   }
  },
  "tentativas": {
@@ -2553,6 +2556,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797945594.448653,
- "ultimo_tipo": "video"
+ "aguardando": 1797946280.295588,
+ "ultimo_tipo": "imagem"
 }
