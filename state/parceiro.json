@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18104785406067552": {
-   "ts": 1796738948.0162303,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18115030208225579": {
-   "ts": 1796738948.016448,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18115764020265897": {
-   "ts": 1796738948.016702,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18116730488143332": {
    "ts": 1796738948.0169075,
    "status": "descartado",
@@ -2261,6 +2246,24 @@
    "ts": 1797912564.8764954,
    "status": "pulado",
    "nota": "O material recebido é propaganda de supermercado e não contém fatos noticiosos, apenas publicidade."
+  },
+  "18035012003860216": {
+   "ts": 1797914017.2751381,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18354381226253854": {
+   "ts": 1797914033.7406929,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18198450100394525": {
+   "ts": 1797914165.9783885,
+   "status": "publicado",
+   "nota": "18119778878136229",
+   "categoria": "jp",
+   "editoria": "CULTURA",
+   "story": "18126200582064850"
   }
  },
  "tentativas": {
@@ -2545,9 +2548,6 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18035012003860216": 2,
-  "18354381226253854": 2,
-  "18198450100394525": 2,
   "17906414673387301": 2,
   "18227856409359083": 2,
   "18233428912333544": 2,
