@@ -3484,3 +3484,5 @@
 {"ts": "2026-12-22T21:22:35", "event": "gerado", "headline": "Brasília sedia final da Supercopa Rei entre Flamengo e Palmeiras em 24 de janeiro", "source": "Diário do Sertão, CBF", "ig_id": "", "note": ""}
 {"ts": "2026-12-22T21:24:38", "event": "published", "headline": "Brasília sedia final da Supercopa Rei entre Flamengo e Palmeiras em 24 de janeiro", "source": "Diário do Sertão, CBF", "ig_id": "18158532040531873", "note": ""}
 {"ts": "2026-12-22T21:25:32", "event": "story", "headline": "Brasília sedia final da Supercopa Rei entre Flamengo e Palmeiras em 24 de janeiro", "source": "", "ig_id": "18027511538955904", "note": ""}
+{"ts": "2026-12-22T22:01:57", "event": "gerado", "headline": "Rio de Janeiro atinge nível 4 de calor e Defesa Civil emite alerta severo", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-22T22:01:57", "event": "falha_publicacao", "headline": "Rio de Janeiro atinge nível 4 de calor e Defesa Civil emite alerta severo", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
