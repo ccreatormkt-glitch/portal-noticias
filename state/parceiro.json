@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18116730488143332": {
-   "ts": 1796738948.0169075,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18117730844037742": {
-   "ts": 1796738948.0171661,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18117734072064388": {
-   "ts": 1796738948.0175114,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18119271413100118": {
-   "ts": 1796738948.0177517,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18121285823081347": {
    "ts": 1796738948.018108,
    "status": "descartado",
@@ -2264,6 +2244,26 @@
    "categoria": "jp",
    "editoria": "CULTURA",
    "story": "18126200582064850"
+  },
+  "17906414673387301": {
+   "ts": 1797916543.5177917,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18227856409359083": {
+   "ts": 1797916655.992934,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18233428912333544": {
+   "ts": 1797916672.2210605,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17981681136189976": {
+   "ts": 1797916689.5180914,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2547,13 +2547,9 @@
   "18458478061125311": 1,
   "18021093194973686": 1,
   "18489345094188246": 1,
-  "17981448224935977": 1,
-  "17906414673387301": 2,
-  "18227856409359083": 2,
-  "18233428912333544": 2,
-  "17981681136189976": 2
+  "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797915298.6085072,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
