@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18359582542267658": {
-   "ts": 1796738948.023014,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18360985639269826": {
-   "ts": 1796738948.0232277,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18383221033245341": {
-   "ts": 1796738948.0234666,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18396074227236250": {
    "ts": 1796738948.0237093,
    "status": "descartado",
@@ -2287,6 +2272,24 @@
    "categoria": "jp",
    "editoria": "CIDADE",
    "story": "17890817634503584"
+  },
+  "18095183363263192": {
+   "ts": 1797981659.4636211,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia Civil detém homem com mandado aberto na comunidade J"
+  },
+  "18113732519459096": {
+   "ts": 1797981703.7687407,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Moradores flagram passagem de foguete da SpaceX pelo céu da "
+  },
+  "18383155225213986": {
+   "ts": 1797981861.662475,
+   "status": "publicado",
+   "nota": "18142106249506650",
+   "categoria": "cg",
+   "editoria": "SERVIÇO",
+   "story": "18091059923708668"
   }
  },
  "tentativas": {
@@ -2573,6 +2576,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797979984.5406535,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797981917.2246938,
+ "ultimo_tipo": "video"
 }
