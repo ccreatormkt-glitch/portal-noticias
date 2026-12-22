@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18239378818322345": {
-   "ts": 1796738948.0219154,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18240805492321271": {
-   "ts": 1796738948.022202,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18258569464309011": {
-   "ts": 1796738948.0224605,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18274917370307301": {
-   "ts": 1796738948.0227177,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18359582542267658": {
    "ts": 1796738948.023014,
    "status": "descartado",
@@ -2284,6 +2264,29 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18135226642699573"
+  },
+  "17956878204052843": {
+   "ts": 1797978626.6644025,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Homem é preso após atacar namorada em Cajazeiras"
+  },
+  "17925608550533298": {
+   "ts": 1797978643.5108085,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Morre o ator Lance Henriksen, astro de Aliens, aos 86 anos"
+  },
+  "17924539329519456": {
+   "ts": 1797978659.1006935,
+   "status": "pulado",
+   "nota": "já está no Instagram (texto parecido):  Confira como ficam os serviços públicos em Campina Grande n"
+  },
+  "18036367262684462": {
+   "ts": 1797978782.6433754,
+   "status": "publicado",
+   "nota": "17924225184544293",
+   "categoria": "jp",
+   "editoria": "CIDADE",
+   "story": "17890817634503584"
   }
  },
  "tentativas": {
@@ -2570,6 +2573,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797978221.8278584,
- "ultimo_tipo": "video"
+ "aguardando": 1797978826.9396062,
+ "ultimo_tipo": "imagem"
 }
