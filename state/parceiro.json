@@ -1,128 +1,5 @@
 {
  "vistos": {
-  "17892767799620878": {
-   "ts": 1796726811.794378,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Fiéis celebram Nossa Senhora da Conceição com procissão e mi"
-  },
-  "18159304456533176": {
-   "ts": 1796726956.0229301,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Acidente em parque de diversões deixa feridos em Igaci, Ala"
-  },
-  "17918425389579360": {
-   "ts": 1796727099.3221347,
-   "status": "publicado",
-   "nota": "18121652765617584",
-   "categoria": "cg",
-   "editoria": "CULTURA",
-   "story": "18173133268486842"
-  },
-  "17869721232677782": {
-   "ts": 1796738948.010165,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17884711809548836": {
-   "ts": 1796738948.0104945,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17906470500608109": {
-   "ts": 1796738948.01081,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17916859548589974": {
-   "ts": 1796738948.0110965,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17918839548507790": {
-   "ts": 1796738948.01139,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17919115032499184": {
-   "ts": 1796738948.0116282,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17922830880530392": {
-   "ts": 1796738948.0119019,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17931300996431187": {
-   "ts": 1796738948.0121994,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17945519817385022": {
-   "ts": 1796738948.0124705,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17962909821015963": {
-   "ts": 1796738948.0128858,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17967747894251788": {
-   "ts": 1796738948.0131943,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17985579923961262": {
-   "ts": 1796738948.0135148,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17993951079096936": {
-   "ts": 1796738948.0137687,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18012219096008115": {
-   "ts": 1796738948.014081,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18023474549736402": {
-   "ts": 1796738948.014339,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18023840891950568": {
-   "ts": 1796738948.01456,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18031162625871734": {
-   "ts": 1796738948.0148072,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18033664097919229": {
-   "ts": 1796738948.0150812,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18037263812912586": {
-   "ts": 1796738948.0153291,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18102432881659575": {
-   "ts": 1796738948.01565,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18103089038431964": {
-   "ts": 1796738948.0160165,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18104785406067552": {
    "ts": 1796738948.0162303,
    "status": "descartado",
@@ -2264,6 +2141,126 @@
    "categoria": "jp",
    "editoria": "POLÍTICA",
    "story": "18136164610764140"
+  },
+  "18104984999432240": {
+   "ts": 1797912121.1016972,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17972692962234325": {
+   "ts": 1797912145.65285,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18178081489462355": {
+   "ts": 1797912164.4068892,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18088928090338902": {
+   "ts": 1797912189.103087,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17917494375481747": {
+   "ts": 1797912205.5873315,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17931400614437343": {
+   "ts": 1797912207.1656625,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18157659202476758": {
+   "ts": 1797912208.1187727,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18119967434139528": {
+   "ts": 1797912209.0419981,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18016806656770323": {
+   "ts": 1797912209.905959,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18137223559811160": {
+   "ts": 1797912210.6092584,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17925748071532667": {
+   "ts": 1797912211.7101438,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18128589019726362": {
+   "ts": 1797912212.864483,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18237200293336933": {
+   "ts": 1797912213.7949123,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18234195010332956": {
+   "ts": 1797912214.7257745,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17949917607395547": {
+   "ts": 1797912215.5502427,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18514356748102518": {
+   "ts": 1797912216.361952,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17893516986689571": {
+   "ts": 1797912217.0970118,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17997126498080645": {
+   "ts": 1797912218.699571,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18493982935118645": {
+   "ts": 1797912220.1623728,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18159792544537167": {
+   "ts": 1797912221.158717,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18118479719618170": {
+   "ts": 1797912221.8940995,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18615309292064182": {
+   "ts": 1797912223.0270965,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18135161603484394": {
+   "ts": 1797912239.239677,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18026018957983142": {
+   "ts": 1797912564.8764954,
+   "status": "pulado",
+   "nota": "O material recebido é propaganda de supermercado e não contém fatos noticiosos, apenas publicidade."
   }
  },
  "tentativas": {
@@ -2548,39 +2545,15 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18104984999432240": 2,
-  "17972692962234325": 2,
-  "18178081489462355": 2,
-  "18088928090338902": 2,
-  "17917494375481747": 2,
-  "17931400614437343": 2,
-  "18157659202476758": 2,
-  "18119967434139528": 2,
-  "18016806656770323": 2,
-  "18137223559811160": 2,
-  "17925748071532667": 2,
-  "18128589019726362": 2,
-  "18237200293336933": 2,
-  "18234195010332956": 2,
-  "17949917607395547": 2,
-  "18514356748102518": 2,
-  "17893516986689571": 2,
-  "17997126498080645": 2,
-  "18493982935118645": 2,
-  "18159792544537167": 2,
-  "18118479719618170": 2,
-  "18615309292064182": 2,
-  "18135161603484394": 2,
-  "18035012003860216": 1,
-  "18354381226253854": 1,
-  "18198450100394525": 1,
-  "17906414673387301": 1,
-  "18227856409359083": 1,
-  "18233428912333544": 1,
-  "17981681136189976": 1,
-  "18026018957983142": 1
+  "18035012003860216": 2,
+  "18354381226253854": 2,
+  "18198450100394525": 2,
+  "17906414673387301": 2,
+  "18227856409359083": 2,
+  "18233428912333544": 2,
+  "17981681136189976": 2
  },
  "refazer": {},
- "aguardando": 1797910096.536952,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
