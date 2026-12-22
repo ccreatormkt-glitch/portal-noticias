@@ -3488,3 +3488,5 @@
 {"ts": "2026-12-22T22:01:57", "event": "falha_publicacao", "headline": "Rio de Janeiro atinge nível 4 de calor e Defesa Civil emite alerta severo", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-22T22:08:24", "event": "gerado", "headline": "Defesa Civil alerta para calor de 40 graus no Rio de Janeiro", "source": "G1, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-22T22:08:24", "event": "falha_publicacao", "headline": "Rio de Janeiro atinge nível 4 de calor e Defesa Civil emite alerta severo", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-22T22:14:26", "event": "gerado", "headline": "Defesa Civil alerta para calor de 40°C no Rio de Janeiro até sábado", "source": "G1, CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-22T22:15:07", "event": "published", "headline": "Rio de Janeiro atinge nível 4 de calor e Defesa Civil emite alerta severo", "source": "CNN Brasil", "ig_id": "18093630758287035", "note": ""}
