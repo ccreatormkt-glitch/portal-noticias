@@ -804,3 +804,4 @@ materia:https://poderparaiba.com.br/wp-content/uploads/2026/12/WA_1797891984108.
 materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/foguete-da-spacex-e-visto-de-cidades-da-paraiba-apos-missao-para-colocar-satelites-em-orbita-video1797894133.jpg
 pixabay:1128657
 pixabay-video:148211
+pixabay:5032688
