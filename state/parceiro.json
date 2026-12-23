@@ -1,284 +1,5 @@
 {
  "vistos": {
-  "18096743582692639": {
-   "ts": 1796739675.7555223,
-   "status": "publicado",
-   "nota": "17921754063524424",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "17901597747614015"
-  },
-  "18115486862267213": {
-   "ts": 1796739748.9719963,
-   "status": "publicado",
-   "nota": "18158101624549318",
-   "categoria": "jp",
-   "editoria": "CIDADE",
-   "story": "18156373603535911"
-  },
-  "18117008906126994": {
-   "ts": 1796739822.9681003,
-   "status": "publicado",
-   "nota": "17960851851297788",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18089576561520179"
-  },
-  "18122597933015627": {
-   "ts": 1796739925.0541706,
-   "status": "publicado",
-   "nota": "18114733622218799",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18135441778836124"
-  },
-  "17921120310536187": {
-   "ts": 1796767499.5767264,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18129432001897483": {
-   "ts": 1796767500.764447,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18111687089306202": {
-   "ts": 1796767680.331802,
-   "status": "publicado",
-   "nota": "17968016553249393",
-   "categoria": "pb",
-   "editoria": "CIDADE",
-   "story": "17937451395416082"
-  },
-  "18048375680835651": {
-   "ts": 1796799172.9253206,
-   "status": "publicado",
-   "nota": "18122939488975446",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
-  "17916295377570233": {
-   "ts": 1796853670.1684635,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "18058292216813366": {
-   "ts": 1796897850.2985785,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "17955233742057011": {
-   "ts": 1796897944.3353631,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "17957989932314414": {
-   "ts": 1796897968.236818,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "17959408437284352": {
-   "ts": 1796899082.3354878,
-   "status": "publicado",
-   "nota": "18365803747222761",
-   "categoria": "brasil",
-   "editoria": "CULTURA"
-  },
-  "18114583349229494": {
-   "ts": 1797019535.1062582,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"parceria com\" na legenda)"
-  },
-  "18104999177440765": {
-   "ts": 1797019568.7115247,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Justiça anula leis da Câmara de Santa Rita sobre cargos e ad"
-  },
-  "17917837242488102": {
-   "ts": 1797019590.310406,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Flávio Brasileiro segue na ALPB após TSE negar pedido de Din"
-  },
-  "17922847197521320": {
-   "ts": 1797019590.3106194,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
-  "18252690796311784": {
-   "ts": 1797019604.6413786,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Inmet coloca 135 municípios da Paraíba em alerta por tempo s"
-  },
-  "18113475989272446": {
-   "ts": 1797019826.7235107,
-   "status": "publicado",
-   "nota": "18163269919508702",
-   "categoria": "pb",
-   "editoria": "POLÍTICA",
-   "story": "18212576821326317"
-  },
-  "17999763072065747": {
-   "ts": 1797128345.921508,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Lula quer acabar com apostas on-line no Brasil para aumentar"
-  },
-  "17974346625195749": {
-   "ts": 1797128589.8983073,
-   "status": "publicado",
-   "nota": "18141963034636795",
-   "categoria": "brasil",
-   "editoria": "SAÚDE"
-  },
-  "18038148686674670": {
-   "ts": 1797128592.9455307,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
-  "18085241702394093": {
-   "ts": 1797470259.6847112,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "17913083943327541": {
-   "ts": 1797470710.023102,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Defesa Civil vistoria sete prédios após incêndio no centro d"
-  },
-  "17962872981297629": {
-   "ts": 1797470710.0234468,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
-  "18659755492060793": {
-   "ts": 1797470909.7498844,
-   "status": "publicado",
-   "nota": "18112801766249681",
-   "categoria": "cg",
-   "editoria": "POLÍTICA",
-   "story": "18033356795871503"
-  },
-  "18152654413569603": {
-   "ts": 1797492274.4286375,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.92): Resíduos de petróleo surgem em praias de João Pessoa e mais "
-  },
-  "18149338543579912": {
-   "ts": 1797493042.033389,
-   "status": "publicado",
-   "nota": "18111685178249103",
-   "categoria": "cg",
-   "editoria": "CULTURA",
-   "story": "18204496327389943"
-  },
-  "18290427139295405": {
-   "ts": 1797518407.932867,
-   "status": "publicado",
-   "nota": "18063717566563289",
-   "categoria": "pb",
-   "editoria": "BRASIL",
-   "story": "18291377620291703"
-  },
-  "18324205906304299": {
-   "ts": 1797519916.0944088,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: PM e policiais penais interceptam drone com celulares no Pre"
-  },
-  "18145433296628227": {
-   "ts": 1797519952.1998897,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Aquário de João Pessoa registra nascimento inédito de pingui"
-  },
-  "17990500506105208": {
-   "ts": 1797520131.4544172,
-   "status": "publicado",
-   "nota": "18012819753006511",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "17939226504146457"
-  },
-  "18113452166357025": {
-   "ts": 1797522829.6876895,
-   "status": "publicado",
-   "nota": "18139600969817832",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18036068729923407"
-  },
-  "18124885004063046": {
-   "ts": 1797524211.1661866,
-   "status": "publicado",
-   "nota": "18032443361698802",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "18010830443791616": {
-   "ts": 1797526748.165392,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17924296431245699": {
-   "ts": 1797526748.906042,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17966303457258588": {
-   "ts": 1797526749.6056066,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18078522347604384": {
-   "ts": 1797526775.5922236,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.94): TRE marca diplomação dos eleitos na Paraíba para 17 de dezem"
-  },
-  "17923776366539693": {
-   "ts": 1797526933.0085018,
-   "status": "publicado",
-   "nota": "18164724787508112",
-   "categoria": "pb",
-   "editoria": "POLÍCIA",
-   "story": "18353414239253727"
-  },
-  "18130618345681431": {
-   "ts": 1797530872.160361,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Aquário de João Pessoa registra nascimento inédito de pingui"
-  },
-  "18443783065199217": {
-   "ts": 1797531008.5715864,
-   "status": "publicado",
-   "nota": "18102591596396826",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "18142352869725960": {
-   "ts": 1797535874.9113417,
-   "status": "publicado",
-   "nota": "18111600791204057",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "17955558630054306"
-  },
-  "18142633336680832": {
-   "ts": 1797538434.6025786,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Hugo Motta lança candidatura ao comando da Câmara e isola PL"
-  },
-  "18158836417538531": {
-   "ts": 1797538456.7452962,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Festival do Brasil escala 38 artistas para a cerimônia de Lu"
-  },
-  "17949167349089994": {
-   "ts": 1797538567.4129324,
-   "status": "pulado",
-   "nota": "IA: O conteúdo é uma peça publicitária de uma empresa privada, não se tratando de uma notícia de interesse público."
-  },
-  "18101461943410111": {
-   "ts": 1797538598.5207992,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Operação Rodovida intensifica fiscalização de trânsito em Ca"
-  },
   "18114016502363531": {
    "ts": 1797538633.2567163,
    "status": "pulado",
@@ -2287,6 +2008,236 @@
    "ts": 1797996629.6520164,
    "status": "pulado",
    "nota": "tema proibido (filtro fixo)"
+  },
+  "18186739174452266": {
+   "ts": 1797998776.6755216,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18140806970509507": {
+   "ts": 1797998777.3467278,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18366470782216272": {
+   "ts": 1797998778.0178485,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17942755221203385": {
+   "ts": 1797998778.876,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18462932692134421": {
+   "ts": 1797998779.6320987,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18123553037005792": {
+   "ts": 1797998780.4019191,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18666580057031808": {
+   "ts": 1797998781.0841131,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17918981628288251": {
+   "ts": 1797998781.6924386,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18044997080648408": {
+   "ts": 1797998799.9213457,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18094035242289534": {
+   "ts": 1797998801.2992659,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18170388172493401": {
+   "ts": 1797998802.0616362,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18122557708813962": {
+   "ts": 1797998804.6679318,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17924697549469079": {
+   "ts": 1797998805.1941414,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18117148772275737": {
+   "ts": 1797998805.7717316,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18118951780862907": {
+   "ts": 1797998806.2116222,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18136078975698295": {
+   "ts": 1797998806.7539198,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17978249253188871": {
+   "ts": 1797998808.1356893,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18669190162039407": {
+   "ts": 1797998808.6382651,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17963244273290766": {
+   "ts": 1797998824.8683462,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18345941548258140": {
+   "ts": 1797998840.7232113,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18654717823050236": {
+   "ts": 1797998841.2700298,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17874190755663138": {
+   "ts": 1797998857.09136,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18106630994071667": {
+   "ts": 1797998872.9542656,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17943588240122352": {
+   "ts": 1797998888.9193723,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18195543568407998": {
+   "ts": 1797998904.8471882,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18178348951465867": {
+   "ts": 1797998905.5248854,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18247377883316010": {
+   "ts": 1797998934.027624,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17918480451578542": {
+   "ts": 1797999011.9256058,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18348154375273846": {
+   "ts": 1797999027.7454855,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18081360704471029": {
+   "ts": 1797999043.5493093,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17877204267648171": {
+   "ts": 1797999063.4829133,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18118703432143307": {
+   "ts": 1797999115.2342136,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18136485445827227": {
+   "ts": 1797999159.6276677,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17920117617553361": {
+   "ts": 1797999201.32966,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18086629187433756": {
+   "ts": 1797999278.5950303,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18131641900918117": {
+   "ts": 1797999324.1681118,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17967261680999073": {
+   "ts": 1797999344.9236226,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18107003186661062": {
+   "ts": 1797999393.165171,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18101606012138069": {
+   "ts": 1797999441.734036,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18119341850154392": {
+   "ts": 1797999460.475301,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18205970542384183": {
+   "ts": 1797999488.4471035,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18231229111337040": {
+   "ts": 1797999529.1897318,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18097193903690935": {
+   "ts": 1797999546.7654116,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18028696970714009": {
+   "ts": 1797999601.3089614,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17975704193962169": {
+   "ts": 1797999621.7027535,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18662042371053901": {
+   "ts": 1797999642.9707043,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2570,53 +2521,7 @@
   "18458478061125311": 1,
   "18021093194973686": 1,
   "18489345094188246": 1,
-  "17981448224935977": 1,
-  "18186739174452266": 2,
-  "18140806970509507": 2,
-  "18366470782216272": 2,
-  "17942755221203385": 2,
-  "18462932692134421": 2,
-  "18123553037005792": 2,
-  "18666580057031808": 2,
-  "17918981628288251": 2,
-  "18044997080648408": 2,
-  "18094035242289534": 2,
-  "18170388172493401": 2,
-  "18122557708813962": 2,
-  "17924697549469079": 2,
-  "18117148772275737": 2,
-  "18118951780862907": 2,
-  "18136078975698295": 2,
-  "17978249253188871": 2,
-  "18669190162039407": 2,
-  "17963244273290766": 2,
-  "18345941548258140": 2,
-  "18654717823050236": 2,
-  "17874190755663138": 2,
-  "18106630994071667": 2,
-  "17943588240122352": 2,
-  "18195543568407998": 2,
-  "18178348951465867": 2,
-  "18247377883316010": 2,
-  "17918480451578542": 2,
-  "18348154375273846": 2,
-  "18081360704471029": 2,
-  "17877204267648171": 2,
-  "18118703432143307": 2,
-  "18136485445827227": 2,
-  "17920117617553361": 2,
-  "18086629187433756": 2,
-  "18131641900918117": 2,
-  "17967261680999073": 2,
-  "18107003186661062": 2,
-  "18101606012138069": 2,
-  "18119341850154392": 2,
-  "18205970542384183": 2,
-  "18231229111337040": 2,
-  "18097193903690935": 2,
-  "18028696970714009": 2,
-  "17975704193962169": 2,
-  "18662042371053901": 2
+  "17981448224935977": 1
  },
  "refazer": {},
  "aguardando": 0,
