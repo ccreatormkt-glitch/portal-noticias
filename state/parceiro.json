@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18396074227236250": {
-   "ts": 1796738948.0237093,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18405113314203839": {
    "ts": 1796738948.024306,
    "status": "descartado",
@@ -2290,6 +2285,14 @@
    "categoria": "cg",
    "editoria": "SERVIÇO",
    "story": "18091059923708668"
+  },
+  "18087329288724499": {
+   "ts": 1797984448.4539533,
+   "status": "publicado",
+   "nota": "18394718740233578",
+   "categoria": "cg",
+   "editoria": "POLÍTICA",
+   "story": "18005370447102725"
   }
  },
  "tentativas": {
@@ -2576,6 +2579,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797982951.9519422,
- "ultimo_tipo": "video"
+ "aguardando": 1797984494.962372,
+ "ultimo_tipo": "imagem"
 }
