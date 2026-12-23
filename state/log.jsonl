@@ -3506,3 +3506,6 @@
 {"ts": "2026-12-23T00:10:07", "event": "falha_publicacao", "headline": "Celina Leão pede urgência na CLDF para plano de recuperação do BRB", "source": "Portal CZN, Agência Brasil e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-23T00:44:56", "event": "gerado", "headline": "Celina Leão pede urgência na CLDF para reformular o BRB", "source": "Portal CZN, Agência Brasil e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-23T00:45:38", "event": "published", "headline": "Celina Leão pede urgência na CLDF para plano de recuperação do BRB", "source": "Portal CZN, Agência Brasil e +2", "ig_id": "17922505683501294", "note": ""}
+{"ts": "2026-12-23T01:22:01", "event": "gerado", "headline": "Prefeitura de Patos renova interior da antiga rodoviária após concluir boxes", "source": "Folha Patoense, Patos Online e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-23T01:22:42", "event": "published", "headline": "Prefeitura de Patos renova interior da antiga rodoviária após concluir boxes", "source": "Folha Patoense, Patos Online e +1", "ig_id": "18124036690968348", "note": ""}
+{"ts": "2026-12-23T01:23:17", "event": "story", "headline": "Prefeitura de Patos renova interior da antiga rodoviária após concluir boxes", "source": "", "ig_id": "18089087366528177", "note": ""}
