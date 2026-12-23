@@ -3589,3 +3589,6 @@
 {"ts": "2026-12-23T20:17:56", "event": "gerado", "headline": "Óleo atinge Marcação e todo o litoral da Paraíba está contaminado", "source": "G1, CBN Paraíba e +6", "ig_id": "", "note": ""}
 {"ts": "2026-12-23T20:19:49", "event": "published", "headline": "Óleo atinge todas as praias da Paraíba após registro em Marcação", "source": "G1, CBN Paraíba e +6", "ig_id": "18067989251799090", "note": ""}
 {"ts": "2026-12-23T20:20:43", "event": "story", "headline": "Óleo atinge Marcação e todo o litoral da Paraíba está contaminado", "source": "", "ig_id": "18188134618427276", "note": ""}
+{"ts": "2026-12-23T20:50:01", "event": "pulado", "headline": "Grupo que planejou ataques para a posse de Lula planejava incendiar STF e matar ministros", "source": "", "ig_id": "", "note": "mesmo link de uma notícia já postada (Polícia prende suspeito com explosivos e mira rede que plane)"}
+{"ts": "2026-12-23T20:55:09", "event": "gerado", "headline": "IBGE aponta inflação de 5,08% no acumulado de 2024 após variação de 0,67% no mês", "source": "CNN Brasil, Portal CZN", "ig_id": "", "note": ""}
+{"ts": "2026-12-23T20:55:52", "event": "published", "headline": "IBGE aponta inflação de 5,08% no acumulado de 2024 após variação de 0,67% no mês", "source": "CNN Brasil, Portal CZN", "ig_id": "18094400828277541", "note": ""}
