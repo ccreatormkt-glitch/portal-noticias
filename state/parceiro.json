@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18114016502363531": {
-   "ts": 1797538633.2567163,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Operação Rodovida intensifica fiscalização de trânsito em Ca"
-  },
   "18207212815390972": {
    "ts": 1797538656.2128456,
    "status": "pulado",
@@ -2238,6 +2233,14 @@
    "ts": 1797999642.9707043,
    "status": "erro",
    "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18182476429449806": {
+   "ts": 1798018529.538644,
+   "status": "publicado",
+   "nota": "18122975501000199",
+   "categoria": "pb",
+   "editoria": "POLÍCIA",
+   "story": "18025230107951033"
   }
  },
  "tentativas": {
@@ -2524,6 +2527,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1798018040.4399061,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
