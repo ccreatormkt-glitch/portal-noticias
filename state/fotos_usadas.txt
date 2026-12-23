@@ -827,3 +827,4 @@ materia:https://folhapatoense.com/wp-content/uploads/folha-social/2026/12/folha-
 pixabay:1291136
 materia:https://bigpb.com.br/wp-content/uploads/2026/12/SEDHURB_Shoppings_Populares_Centro_Comercial_De_Passagem_Foto_Kleide_Teixeira_09-1024x683-1.jpg
 pixabay-video:151900
+pixabay-video:327246
