@@ -1,68 +1,5 @@
 {
  "vistos": {
-  "17930549982203132": {
-   "ts": 1797558943.3500147,
-   "status": "pulado",
-   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
-  },
-  "18112052437981454": {
-   "ts": 1797559773.0137796,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.91): Estado da Paraíba deposita parte final do décimo terceiro ao"
-  },
-  "18032018222868936": {
-   "ts": 1797559780.2561247,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma propaganda de estabelecimento comercial, sem valor jornalístico ou fato de interesse público para o portal."
-  },
-  "17903275884612294": {
-   "ts": 1797559965.7739003,
-   "status": "publicado",
-   "nota": "18432276682157166",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "17970583011246555": {
-   "ts": 1797562560.682698,
-   "status": "publicado",
-   "nota": "18230046757337456",
-   "categoria": "jp",
-   "editoria": "CIDADE",
-   "story": "17976955899199213"
-  },
-  "18045338987842026": {
-   "ts": 1797565055.5861595,
-   "status": "publicado",
-   "nota": "18133329287483176",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18078697970774228"
-  },
-  "17969799903238105": {
-   "ts": 1797567651.2858298,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17924496207245814": {
-   "ts": 1797567668.2877557,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17922033210265550": {
-   "ts": 1797568428.7350671,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18000907653109888": {
-   "ts": 1797569209.762669,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17910450864349585": {
-   "ts": 1797569210.7756832,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18128789102030410": {
    "ts": 1797569211.9731634,
    "status": "erro",
@@ -2243,6 +2180,64 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18118719797608644"
+  },
+  "18122438044824518": {
+   "ts": 1798060707.0846713,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Luto em Queimadas após o falecimento do empresário José Ric"
+  },
+  "17892030717623337": {
+   "ts": 1798060942.2492774,
+   "status": "pulado",
+   "nota": "já está no Instagram:  O Procon de Campina Grande divulgou as queixas contra empre"
+  },
+  "18062963096572664": {
+   "ts": 1798061384.3959534,
+   "status": "pulado",
+   "nota": "texto ainda parecido com a fonte"
+  },
+  "18349621120260592": {
+   "ts": 1798061405.594058,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: PM da Paraíba encerra inscrições para 30 vagas de oficial ne"
+  },
+  "17921565084487365": {
+   "ts": 1798061470.8974955,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Gestão de Lucas Ribeiro é a sétima mais bem avaliada do Bras"
+  },
+  "18080562044774159": {
+   "ts": 1798061510.514171,
+   "status": "pulado",
+   "nota": "Conteúdo publicitário e promocional de estabelecimento comercial, sem valor jornalístico."
+  },
+  "17962998798274050": {
+   "ts": 1798062040.0306003,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.91): Sesc abre 30 vagas para ensino médio técnico noturno em Camp"
+  },
+  "18657297175016787": {
+   "ts": 1798062542.0199745,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
+  },
+  "18019653074759174": {
+   "ts": 1798062670.5435333,
+   "status": "pulado",
+   "nota": "Material incompleto e sem confirmação oficial sobre as causas e circunstâncias da morte."
+  },
+  "18108664994544288": {
+   "ts": 1798062694.3263953,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma propaganda de um estabelecimento comercial sem fatos noticiosos ou utilidade pública."
+  },
+  "18075377663789181": {
+   "ts": 1798063007.5238853,
+   "status": "publicado",
+   "nota": "18156283195478900",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18112435517403528"
   }
  },
  "tentativas": {
@@ -2527,9 +2522,31 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "17892030717623337": 1
+  "18505020586105782": 1,
+  "17925653313530768": 1,
+  "18295103851295379": 1,
+  "18187312744441043": 1,
+  "18152578657570858": 1,
+  "18024447470959774": 1,
+  "18140762896792454": 1,
+  "18396474703239704": 1,
+  "18120555050037816": 1,
+  "18108327440371760": 1,
+  "18119001014178178": 1,
+  "18001990893119467": 1,
+  "18068798630799614": 1,
+  "18657582895004262": 1,
+  "18063756308804119": 1,
+  "18659524492039336": 1,
+  "18106130816413238": 1,
+  "17961657168306128": 1,
+  "18146133133722580": 1,
+  "18140219077781767": 1,
+  "18220567354362225": 1,
+  "18027003659951455": 1,
+  "18402118681226399": 1
  },
  "refazer": {},
- "aguardando": 1798053282.9717731,
+ "aguardando": 1798063049.7996223,
  "ultimo_tipo": "video"
 }
