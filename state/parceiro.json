@@ -1,26 +1,5 @@
 {
  "vistos": {
-  "17892675369652796": {
-   "ts": 1797541498.9402518,
-   "status": "publicado",
-   "nota": "18663752083062234",
-   "categoria": "jp",
-   "editoria": "ECONOMIA",
-   "story": "18093439073278055"
-  },
-  "18380418436211365": {
-   "ts": 1797543217.1276617,
-   "status": "publicado",
-   "nota": "18063159635596358",
-   "categoria": "jp",
-   "editoria": "POLÍTICA",
-   "story": "18138274051826527"
-  },
-  "17916363372663808": {
-   "ts": 1797545590.9698527,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia Civil ocupa bairros de Cabedelo contra facções"
-  },
   "18081703220757041": {
    "ts": 1797545612.8880465,
    "status": "pulado",
@@ -2246,6 +2225,24 @@
    "categoria": "cg",
    "editoria": "SERVIÇO",
    "story": "18105114005669951"
+  },
+  "18174261709478343": {
+   "ts": 1798039312.4280713,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Prefeitura de João Pessoa limpa óleo das praias nesta quart"
+  },
+  "18138109693802027": {
+   "ts": 1798039343.9346313,
+   "status": "pulado",
+   "nota": "IA: O material trata de crime sexual contra menor, o que se enquadra na regra de risco 'skip' conforme as instruções fornecidas."
+  },
+  "18123180527009050": {
+   "ts": 1798039475.5409122,
+   "status": "publicado",
+   "nota": "17949935673374937",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18510941854108980"
   }
  },
  "tentativas": {
@@ -2532,6 +2529,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1798036783.1181788,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798039514.6015654,
+ "ultimo_tipo": "video"
 }
