@@ -211,6 +211,20 @@ def _bloco_logo(img: Image.Image) -> Image.Image:
     return base if img.mode == "RGBA" else base.convert("RGB")
 
 
+def estilo_c_video() -> bool:
+    """Layout novo (estilo C da capa do feed) também no vídeo do Reels e nos Stories (mesmo arquivo):
+    bloco da logo no canto e tarja vermelha ao lado da editoria, sem a barra cheia do topo."""
+    return L.ESTILO_CAPA == "c"
+
+
+def _editoria_c(d, x, y_base, card, t):
+    """Editoria com a tarja vermelha à esquerda (estilo C); o texto recua e `x` continua sendo a margem."""
+    t_c = L.TARJA_C
+    topo = y_base - round(t * L.ALTURA_MAIUSCULA)
+    d.rectangle((x, topo - z(6), x + z(t_c["largura"]), y_base + z(6)), fill=VERMELHO + (255,))
+    _editoria(d, x + z(t_c["folga"]), y_base, card, t)
+
+
 def _credito(d, texto, y, x_esq, largura):
     """Crédito da foto, pequeno, no mesmo eixo esquerdo do resto do texto."""
     if texto:
@@ -380,7 +394,7 @@ def quadro(card: dict, out_path: Path, image_path=None, transparente=False) -> P
     cap = lambda t: round(t * L.ALTURA_MAIUSCULA)  # noqa: E731
     folga = round(t_ch * L.CAIXA_EDITORIA["folga_y"])
     y_ch = y_texto + folga + cap(t_ch)                                         # barra -> caixa da editoria
-    _editoria(d, z(M), z(y_ch), card, z(t_ch))
+    (_editoria_c if estilo_c_video() else _editoria)(d, z(M), z(y_ch), card, z(t_ch))
     y_meta = y_ch + folga + L.esp(1) + cap(t_meta)                             # caixa -> data: 16
     _texto(d, (z(M), z(y_meta)), f"{_data_g1()}  —  {card.get('cidade') or 'Paraíba'}",
            fonte(L.PAPEIS["meta"]["fonte"], z(t_meta)), L.COR["texto_aux"], track=L.PAPEIS["meta"]["track"])
@@ -389,7 +403,7 @@ def quadro(card: dict, out_path: Path, image_path=None, transparente=False) -> P
     _credito(d, _linha_credito(card, foto is not None or transparente), z(y_cred), z(M),
              z(REELS["direita_segura"] - M))
     img = _com_sombra(img, camada)
-    img = _barra(img, b=b)
+    img = _bloco_logo(img) if estilo_c_video() else _barra(img, b=b)
     if Path(out_path).suffix.lower() == ".png":  # fundo do vídeo: sem perda (o ffmpeg comprime uma vez só)
         img.save(out_path, "PNG", compress_level=1)
     else:

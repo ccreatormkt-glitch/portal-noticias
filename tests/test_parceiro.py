@@ -172,8 +172,14 @@ def test_etiqueta_usa_layout_e_cobre_o_pe(tmp_path):
     png = parceiro.etiqueta({"chapeu": "POLÍCIA", "cidade": "Paraíba",
                              "titulo": "Polícia apreende 2 toneladas de drogas no Sertão"}, tmp_path / "e.png")
     im = Image.open(png).convert("RGBA")
-    r, g, b, a = im.getpixel((10, 20))
-    assert a == 255 and r > 150 and g < 90                     # barra vermelha
+    from pbminuto.video import audiograma as A
+    if A.estilo_c_video():   # estilo C: bloco vermelho da logo no canto, sem a barra cheia do topo
+        lc = L.LOGO_C
+        r, g, b, a = im.getpixel((A.z(lc["x"]) + 4, A.z(lc["y"]) + 4))
+        assert im.getpixel((10, 20))[3] == 0                   # topo livre
+    else:
+        r, g, b, a = im.getpixel((10, 20))
+    assert a == 255 and r > 150 and g < 90                     # vermelho da marca
     r, g, b, a = im.getpixel((im.width - 10, im.height - 10))
     assert a == 255 and max(r, g, b) < 10                       # pé 100% preto
     assert L.PARCEIRO["degrade"][1] < L.PARCEIRO["pe"]

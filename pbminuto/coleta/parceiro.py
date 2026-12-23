@@ -651,9 +651,13 @@ def etiqueta(card: dict, out_png: Path, barra: int = None) -> Path:
     # 1) degradê preto (suave no começo, sólido a partir de y1)
     _degrade_parceiro(camada)
 
-    # 2) barra do topo com a logo
+    # 2) topo: barra vermelha com a logo (estilo A) ou bloco da logo no canto (estilo C, igual à capa do feed)
     b = L.barra_video(barra or L.PARCEIRO["barra"])
-    camada.alpha_composite(_logo.barra(W, z(b["fim"]), z(b["logo"]), z(b["centro"]), z(b["borda"])), (0, 0))
+    estilo_c = A.estilo_c_video()
+    if estilo_c:
+        camada = A._bloco_logo(camada)
+    else:
+        camada.alpha_composite(_logo.barra(W, z(b["fim"]), z(b["logo"]), z(b["centro"]), z(b["borda"])), (0, 0))
 
     # 3) manchete: maior tamanho da lista que cabe em max_linhas
     man = L.PAPEIS["manchete"]
@@ -677,7 +681,7 @@ def etiqueta(card: dict, out_png: Path, barra: int = None) -> Path:
     m = z(L.FORMATOS["reels"]["margem"])
 
     d = ImageDraw.Draw(camada)
-    A._editoria(d, m, y_chap, card, z(t_chap))          # editoria só em texto (layout.EDITORIA_CAIXA)
+    (A._editoria_c if estilo_c else A._editoria)(d, m, y_chap, card, z(t_chap))   # editoria só em texto
 
     # manchete + data/cidade numa camada própria, para levar a sombra
     txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
