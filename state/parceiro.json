@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "17960606721322733": {
-   "ts": 1797538717.8805752,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Aquário de João Pessoa registra nascimento inédito de pingui"
-  },
-  "18119485250615038": {
-   "ts": 1797538732.537921,
-   "status": "pulado",
-   "nota": "IA: O conteúdo é uma peça publicitária de uma loja de materiais de construção, não configurando uma notícia."
-  },
-  "18135239212804530": {
-   "ts": 1797538961.089748,
-   "status": "publicado",
-   "nota": "18102170501408462",
-   "categoria": "cg",
-   "editoria": "ECONOMIA",
-   "story": "18105263846074305"
-  },
   "17892675369652796": {
    "ts": 1797541498.9402518,
    "status": "publicado",
@@ -2246,6 +2228,24 @@
    "nota": "18138483241767265",
    "categoria": "brasil",
    "editoria": "BRASIL"
+  },
+  "18126817648992072": {
+   "ts": 1798033523.433047,
+   "status": "pulado",
+   "nota": "O material recebido está incompleto, interrompendo o texto da nota oficial e não apresentando o fato central ou o conteúdo do vídeo mencionado, impossibilitando a apuração e a redação de um resumo fie"
+  },
+  "18111578956980809": {
+   "ts": 1798033523.433426,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
+  },
+  "18065298842805348": {
+   "ts": 1798033713.8560643,
+   "status": "publicado",
+   "nota": "17923568448496099",
+   "categoria": "cg",
+   "editoria": "SERVIÇO",
+   "story": "18105114005669951"
   }
  },
  "tentativas": {
@@ -2532,6 +2532,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1798032578.5657732,
- "ultimo_tipo": "video"
+ "aguardando": 1798033804.326324,
+ "ultimo_tipo": "imagem"
 }
