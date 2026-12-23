@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "18081703220757041": {
-   "ts": 1797545612.8880465,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia Civil ocupa bairros de Cabedelo contra facções"
-  },
-  "18116014766265983": {
-   "ts": 1797545844.9379277,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Lucas Ribeiro inaugura Agrovila Águas de Acauã com 100 morad"
-  },
-  "18452800426183189": {
-   "ts": 1797546022.094662,
-   "status": "publicado",
-   "nota": "17975557118960801",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "17969068884254028"
-  },
   "18224644513343551": {
    "ts": 1797547467.3335683,
    "status": "pulado",
@@ -2243,6 +2225,24 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18510941854108980"
+  },
+  "18122951716793209": {
+   "ts": 1798042259.055504,
+   "status": "pulado",
+   "nota": "texto ainda parecido com a fonte"
+  },
+  "18003526230051900": {
+   "ts": 1798042282.8842118,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Hulk visita pacientes no Hospital Metropolitano de Santa Ri"
+  },
+  "18178255426475904": {
+   "ts": 1798042407.6034744,
+   "status": "publicado",
+   "nota": "18114921812283834",
+   "categoria": "cg",
+   "editoria": "CONCURSO",
+   "story": "18124178926781956"
   }
  },
  "tentativas": {
@@ -2529,6 +2529,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1798040470.1084867,
- "ultimo_tipo": "video"
+ "aguardando": 1798042447.9585357,
+ "ultimo_tipo": "imagem"
 }
