@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "18127973752897814": {
-   "ts": 1797553881.259271,
-   "status": "publicado",
-   "nota": "18119493062134052",
-   "categoria": "pb",
-   "editoria": "POLÍTICA",
-   "story": "17901947529681804"
-  },
   "17930549982203132": {
    "ts": 1797558943.3500147,
    "status": "pulado",
@@ -2243,6 +2235,14 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18141478538506316"
+  },
+  "18301262524288018": {
+   "ts": 1798051588.2969568,
+   "status": "publicado",
+   "nota": "18151948684603484",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18118719797608644"
   }
  },
  "tentativas": {
@@ -2530,6 +2530,6 @@
   "17892030717623337": 1
  },
  "refazer": {},
- "aguardando": 1798050843.7202919,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798051628.6418648,
+ "ultimo_tipo": "video"
 }
