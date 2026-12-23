@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17936516664163774": {
-   "ts": 1797538695.1272266,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Aquário de João Pessoa registra nascimento inédito de pingui"
-  },
   "17960606721322733": {
    "ts": 1797538717.8805752,
    "status": "pulado",
@@ -2244,6 +2239,13 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18658062100030592"
+  },
+  "18202614412392179": {
+   "ts": 1798032572.5452673,
+   "status": "publicado",
+   "nota": "18138483241767265",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
@@ -2530,6 +2532,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1798031914.2365625,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798032578.5657732,
+ "ultimo_tipo": "video"
 }
