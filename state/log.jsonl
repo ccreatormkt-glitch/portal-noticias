@@ -3559,3 +3559,5 @@
 {"ts": "2026-12-23T15:31:32", "event": "story", "headline": "PM da Paraíba encerra inscrições para 30 vagas de oficial nesta quarta-feira", "source": "", "ig_id": "18007527563798602", "note": ""}
 {"ts": "2026-12-23T16:08:30", "event": "gerado", "headline": "Polícia Civil investiga grupos que planejavam ataques contra ministros do STF", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-23T16:08:30", "event": "falha_publicacao", "headline": "Polícia Civil investiga grupos que planejavam ataques contra ministros do STF", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-23T16:18:23", "event": "gerado", "headline": "Polícia Civil investiga grupos extremistas que planejavam ataques contra ministros do STF", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-23T16:19:16", "event": "published", "headline": "Polícia Civil investiga grupos que planejavam ataques contra ministros do STF", "source": "CNN Brasil", "ig_id": "18139315159707046", "note": ""}
