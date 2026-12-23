@@ -3597,3 +3597,5 @@
 {"ts": "2026-12-23T21:27:38", "event": "gerado", "headline": "Trabalhador rural morre após tiros em propriedade no Conde", "source": "Portal Sertão da Paraíba, g1 Paraíba e +6", "ig_id": "", "note": ""}
 {"ts": "2026-12-23T21:28:44", "event": "published", "headline": "Homem de 56 anos morre após ser baleado em propriedade rural no Conde", "source": "Portal Sertão da Paraíba, g1 Paraíba e +6", "ig_id": "18206773993389290", "note": ""}
 {"ts": "2026-12-23T21:29:27", "event": "story", "headline": "Trabalhador rural morre após tiros em propriedade no Conde", "source": "", "ig_id": "17994609729113836", "note": ""}
+{"ts": "2026-12-23T22:04:23", "event": "gerado", "headline": "Trabalhadores da Paraíba deixam R$ 6,4 milhões em abono salarial sem saque", "source": "CBN Paraíba, Portal Patos e +7", "ig_id": "", "note": ""}
+{"ts": "2026-12-23T22:04:23", "event": "falha_publicacao", "headline": "Trabalhadores da Paraíba deixam R$ 6,4 milhões em abono salarial sem saque", "source": "CBN Paraíba, Portal Patos e +7", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
