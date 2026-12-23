@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18405113314203839": {
-   "ts": 1796738948.024306,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "18418835050094674": {
-   "ts": 1796738948.024595,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
   "18438026605194995": {
    "ts": 1796738948.0248451,
    "status": "descartado",
@@ -2293,6 +2283,19 @@
    "categoria": "cg",
    "editoria": "POLÍTICA",
    "story": "18005370447102725"
+  },
+  "17919129072589424": {
+   "ts": 1797986830.841807,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.92): Paraíba suspende expediente em órgãos estaduais no Natal e A"
+  },
+  "18113322497205808": {
+   "ts": 1797986956.1585474,
+   "status": "publicado",
+   "nota": "18196640503409899",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18105657134539619"
   }
  },
  "tentativas": {
@@ -2579,6 +2582,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797985491.324261,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797987037.6862907,
+ "ultimo_tipo": "video"
 }
