@@ -3599,3 +3599,6 @@
 {"ts": "2026-12-23T21:29:27", "event": "story", "headline": "Trabalhador rural morre após tiros em propriedade no Conde", "source": "", "ig_id": "17994609729113836", "note": ""}
 {"ts": "2026-12-23T22:04:23", "event": "gerado", "headline": "Trabalhadores da Paraíba deixam R$ 6,4 milhões em abono salarial sem saque", "source": "CBN Paraíba, Portal Patos e +7", "ig_id": "", "note": ""}
 {"ts": "2026-12-23T22:04:23", "event": "falha_publicacao", "headline": "Trabalhadores da Paraíba deixam R$ 6,4 milhões em abono salarial sem saque", "source": "CBN Paraíba, Portal Patos e +7", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-23T22:36:38", "event": "gerado", "headline": "Inmet coloca 58 cidades da Paraíba sob alerta máximo de calor até segunda", "source": "Blog do Maurílio Júnior, Folha Patoense e +9", "ig_id": "", "note": ""}
+{"ts": "2026-12-23T22:37:56", "event": "published", "headline": "Inmet coloca 58 cidades da Paraíba sob alerta máximo de calor até segunda", "source": "Blog do Maurílio Júnior, Folha Patoense e +9", "ig_id": "18151079233578415", "note": ""}
+{"ts": "2026-12-23T22:38:37", "event": "story", "headline": "Inmet coloca 58 cidades da Paraíba sob alerta máximo de calor até segunda", "source": "", "ig_id": "18104133443108109", "note": ""}
