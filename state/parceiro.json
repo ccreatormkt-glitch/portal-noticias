@@ -1,31 +1,5 @@
 {
  "vistos": {
-  "18040117703854010": {
-   "ts": 1797547493.5369716,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Ataque a tiros mata jovem e fere duas pessoas em Alagoa Nova"
-  },
-  "18142638922684655": {
-   "ts": 1797547690.1548223,
-   "status": "publicado",
-   "nota": "18083110190412728",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "17976927258192174"
-  },
-  "17908210365655827": {
-   "ts": 1797550960.985722,
-   "status": "publicado",
-   "nota": "18165567019502101",
-   "categoria": "pb",
-   "editoria": "CIDADE",
-   "story": "18034753829872395"
-  },
-  "18074652914509845": {
-   "ts": 1797553757.042707,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: UFPB condecora o senador eleito João Azevêdo com maior honra"
-  },
   "18127973752897814": {
    "ts": 1797553881.259271,
    "status": "publicado",
@@ -2246,6 +2220,29 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18132613234862126"
+  },
+  "18131102170933309": {
+   "ts": 1798048428.1328094,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Morre o ator Lance Henriksen, astro de Aliens, aos 86 anos"
+  },
+  "18000393390027185": {
+   "ts": 1798048452.2880642,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Prefeitura de Campina Grande retoma inscrições para 1.005 ca"
+  },
+  "18022571459747860": {
+   "ts": 1798048686.9762876,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Vacinação em João Pessoa tem horários modificados pela prefe"
+  },
+  "17916618924574770": {
+   "ts": 1798048983.4917796,
+   "status": "publicado",
+   "nota": "17920132941665125",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18141478538506316"
   }
  },
  "tentativas": {
@@ -2529,9 +2526,10 @@
   "18458478061125311": 1,
   "18021093194973686": 1,
   "18489345094188246": 1,
-  "17981448224935977": 1
+  "17981448224935977": 1,
+  "17892030717623337": 1
  },
  "refazer": {},
- "aguardando": 1798047989.1013258,
- "ultimo_tipo": "video"
+ "aguardando": 1798049066.007105,
+ "ultimo_tipo": "imagem"
 }
