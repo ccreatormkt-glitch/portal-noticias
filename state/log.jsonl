@@ -3594,3 +3594,6 @@
 {"ts": "2026-12-23T20:55:52", "event": "published", "headline": "IBGE aponta inflação de 5,08% no acumulado de 2024 após variação de 0,67% no mês", "source": "CNN Brasil, Portal CZN", "ig_id": "18094400828277541", "note": ""}
 {"ts": "2026-12-23T21:15:50", "event": "gerado", "headline": "Homem de 56 anos morre após ser baleado em propriedade rural no Conde", "source": "Portal Sertão da Paraíba, g1 Paraíba e +6", "ig_id": "", "note": ""}
 {"ts": "2026-12-23T21:15:50", "event": "falha_publicacao", "headline": "Homem de 56 anos morre após ser baleado em propriedade rural no Conde", "source": "Portal Sertão da Paraíba, g1 Paraíba e +6", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-23T21:27:38", "event": "gerado", "headline": "Trabalhador rural morre após tiros em propriedade no Conde", "source": "Portal Sertão da Paraíba, g1 Paraíba e +6", "ig_id": "", "note": ""}
+{"ts": "2026-12-23T21:28:44", "event": "published", "headline": "Homem de 56 anos morre após ser baleado em propriedade rural no Conde", "source": "Portal Sertão da Paraíba, g1 Paraíba e +6", "ig_id": "18206773993389290", "note": ""}
+{"ts": "2026-12-23T21:29:27", "event": "story", "headline": "Trabalhador rural morre após tiros em propriedade no Conde", "source": "", "ig_id": "17994609729113836", "note": ""}
