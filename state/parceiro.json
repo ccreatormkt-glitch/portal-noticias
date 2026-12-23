@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18459448927122965": {
-   "ts": 1796738948.0253825,
-   "status": "descartado",
-   "nota": "antigo/repetido (pedido do Arthur 08/12)"
-  },
-  "17947782747091071": {
-   "ts": 1796739170.7861853,
-   "status": "publicado",
-   "nota": "17961771624268444",
-   "categoria": "cg",
-   "editoria": "CULTURA",
-   "story": "18219818347361455"
-  },
   "17969627484212643": {
    "ts": 1796739255.0607498,
    "status": "publicado",
@@ -2299,6 +2286,19 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17914146654671403"
+  },
+  "17890390515627892": {
+   "ts": 1797993284.915644,
+   "status": "pulado",
+   "nota": "IA: None"
+  },
+  "18657600901001243": {
+   "ts": 1797993388.9177206,
+   "status": "publicado",
+   "nota": "18027515297944417",
+   "categoria": "pb",
+   "editoria": "POLÍCIA",
+   "story": "18096733196222064"
   }
  },
  "tentativas": {
@@ -2585,6 +2585,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1797992064.4461117,
- "ultimo_tipo": "imagem"
+ "aguardando": 1797993450.994977,
+ "ultimo_tipo": "video"
 }
