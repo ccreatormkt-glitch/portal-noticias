@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18224644513343551": {
-   "ts": 1797547467.3335683,
-   "status": "pulado",
-   "nota": "IA: O conteúdo da fala do vídeo é composto apenas por repetições sem sentido, não apresentando uma notícia clara ou coerente para ser processada."
-  },
   "18040117703854010": {
    "ts": 1797547493.5369716,
    "status": "pulado",
@@ -2243,6 +2238,14 @@
    "categoria": "cg",
    "editoria": "CONCURSO",
    "story": "18124178926781956"
+  },
+  "18111047960139830": {
+   "ts": 1798044337.7939103,
+   "status": "publicado",
+   "nota": "18143060746632361",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18132613234862126"
   }
  },
  "tentativas": {
@@ -2529,6 +2532,6 @@
   "17981448224935977": 1
  },
  "refazer": {},
- "aguardando": 1798042447.9585357,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798044438.1007402,
+ "ultimo_tipo": "video"
 }
