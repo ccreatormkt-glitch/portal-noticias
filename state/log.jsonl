@@ -3586,3 +3586,6 @@
 {"ts": "2026-12-23T19:48:32", "event": "published", "headline": "Dezenove pessoas morrem após bombardeio russo em Kiev e no sul da Ucrânia", "source": "g1, CNN Brasil", "ig_id": "18458853337125832", "note": ""}
 {"ts": "2026-12-23T20:09:43", "event": "gerado", "headline": "Óleo atinge todas as praias da Paraíba após registro em Marcação", "source": "G1, CBN Paraíba e +6", "ig_id": "", "note": ""}
 {"ts": "2026-12-23T20:09:43", "event": "falha_publicacao", "headline": "Óleo atinge todas as praias da Paraíba após registro em Marcação", "source": "G1, CBN Paraíba e +6", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-23T20:17:56", "event": "gerado", "headline": "Óleo atinge Marcação e todo o litoral da Paraíba está contaminado", "source": "G1, CBN Paraíba e +6", "ig_id": "", "note": ""}
+{"ts": "2026-12-23T20:19:49", "event": "published", "headline": "Óleo atinge todas as praias da Paraíba após registro em Marcação", "source": "G1, CBN Paraíba e +6", "ig_id": "18067989251799090", "note": ""}
+{"ts": "2026-12-23T20:20:43", "event": "story", "headline": "Óleo atinge Marcação e todo o litoral da Paraíba está contaminado", "source": "", "ig_id": "18188134618427276", "note": ""}
