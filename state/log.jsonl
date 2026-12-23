@@ -3582,3 +3582,5 @@
 {"ts": "2026-12-23T19:26:31", "event": "pulado", "headline": "Lula anuncia Rui Costa no Ministério de Minas e Energia", "source": "", "ig_id": "", "note": "mesmo link de uma notícia já postada (Governo define quatro ministros para a gestão que inicia em )"}
 {"ts": "2026-12-23T19:33:45", "event": "gerado", "headline": "Paraguai decreta estado de catástrofe climática após fortes inundações", "source": "Agência Brasil, g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-23T19:33:45", "event": "falha_publicacao", "headline": "Paraguai decreta estado de catástrofe climática após fortes inundações", "source": "Agência Brasil, g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-23T19:46:58", "event": "gerado", "headline": "Dezenove pessoas morrem após bombardeio russo em Kiev e no sul da Ucrânia", "source": "g1, CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-23T19:48:32", "event": "published", "headline": "Dezenove pessoas morrem após bombardeio russo em Kiev e no sul da Ucrânia", "source": "g1, CNN Brasil", "ig_id": "18458853337125832", "note": ""}
