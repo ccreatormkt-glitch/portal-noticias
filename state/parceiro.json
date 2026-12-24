@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18138566597490736": {
-   "ts": 1797592424.9033961,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: FICCO mira liderança de grupo criminoso em João Pessoa e Cam"
-  },
-  "18138833902676127": {
-   "ts": 1797592448.0486138,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Choque elétrico mata morador de 43 anos em Santa Rita"
-  },
-  "18121994519591166": {
-   "ts": 1797592471.468549,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: FICCO mira liderança de grupo criminoso em João Pessoa e Cam"
-  },
   "18114576593307008": {
    "ts": 1797592573.7439365,
    "status": "publicado",
@@ -2273,6 +2258,24 @@
    "categoria": "pb",
    "editoria": "SERVIÇO",
    "story": "18134712760848518"
+  },
+  "18098753300690057": {
+   "ts": 1798145377.763993,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Confira como fica o horário bancário e de serviços no feria"
+  },
+  "18158502388550784": {
+   "ts": 1798145418.7370849,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: DNIT entrega último viaduto da triplicação na rota João Pess"
+  },
+  "18054159134828223": {
+   "ts": 1798145538.6155663,
+   "status": "publicado",
+   "nota": "17969363814246874",
+   "categoria": "jp",
+   "editoria": "TRÂNSITO",
+   "story": "18104509796094328"
   }
  },
  "tentativas": {
@@ -2560,6 +2563,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798144637.8029635,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798145578.9123557,
+ "ultimo_tipo": "video"
 }
