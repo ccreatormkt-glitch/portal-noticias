@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18004714080018953": {
-   "ts": 1797596898.9112587,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.92): TRE marca diplomação dos eleitos na Paraíba para 17 de dezem"
-  },
-  "18294137560288064": {
-   "ts": 1797596929.2800953,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Choque elétrico mata morador de 43 anos em Santa Rita"
-  },
   "18138734006509166": {
    "ts": 1797596958.52844,
    "status": "pulado",
@@ -2276,6 +2266,19 @@
    "categoria": "cg",
    "editoria": "SERVIÇO",
    "story": "18041977193854461"
+  },
+  "18000354471119212": {
+   "ts": 1798151732.9558733,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Dois homicídios ocorrem em sequência na Grande João Pessoa n"
+  },
+  "17914462506600312": {
+   "ts": 1798152094.7946136,
+   "status": "publicado",
+   "nota": "18125675981062208",
+   "categoria": "cg",
+   "editoria": "SAÚDE",
+   "story": "17992270860084059"
   }
  },
  "tentativas": {
@@ -2566,6 +2569,6 @@
   "18125145019765826": 1
  },
  "refazer": {},
- "aguardando": 1798149681.2023623,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798152201.3252814,
+ "ultimo_tipo": "video"
 }
