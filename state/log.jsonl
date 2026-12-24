@@ -3674,3 +3674,5 @@
 {"ts": "2026-12-24T18:12:51", "event": "story", "headline": "Toinho Marques assume comando da Secretaria de Esporte, Lazer e Juventude em Patos", "source": "", "ig_id": "18007377803800812", "note": ""}
 {"ts": "2026-12-24T18:43:34", "event": "gerado", "headline": "Trio é preso após balear sargento da PM durante assalto em Guarabira", "source": "g1 Paraíba, G1 e +7", "ig_id": "", "note": ""}
 {"ts": "2026-12-24T18:43:35", "event": "pulado", "headline": "Trio é preso após balear sargento da PM durante assalto em Guarabira", "source": "g1 Paraíba, G1 e +7", "ig_id": "", "note": "já está no Instagram:  Trio é preso por assassinato em Soledade"}
+{"ts": "2026-12-24T18:54:47", "event": "gerado", "headline": "Governo Federal amplia licença-paternidade para 10 dias em 2027", "source": "Se Liga PB, Portal Patos e +5", "ig_id": "", "note": ""}
+{"ts": "2026-12-24T18:54:47", "event": "falha_publicacao", "headline": "Governo Federal amplia licença-paternidade para 10 dias em 2027", "source": "Se Liga PB, Portal Patos e +5", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
