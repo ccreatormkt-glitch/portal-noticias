@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18620492296066738": {
-   "ts": 1797571590.048407,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18045365447850594": {
-   "ts": 1797571611.5925272,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18138566597490736": {
    "ts": 1797592424.9033961,
    "status": "pulado",
@@ -2270,6 +2260,19 @@
    "nota": "18098138078653983",
    "categoria": "mundo",
    "editoria": "ESPORTE"
+  },
+  "17894111235479976": {
+   "ts": 1798143299.975602,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Marinha investiga origem de resíduos poluentes no litoral da"
+  },
+  "18057391988620036": {
+   "ts": 1798143391.8197627,
+   "status": "publicado",
+   "nota": "18171059812491827",
+   "categoria": "pb",
+   "editoria": "SERVIÇO",
+   "story": "18134712760848518"
   }
  },
  "tentativas": {
@@ -2557,6 +2560,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798142376.0112538,
- "ultimo_tipo": "video"
+ "aguardando": 1798143435.0720673,
+ "ultimo_tipo": "imagem"
 }
