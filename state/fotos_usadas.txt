@@ -863,3 +863,4 @@ materia:https://folhapatoense.com/wp-content/uploads/folha-social/2026/12/folha-
 commons:144357751
 pixabay:6931391
 pixabay-video:197488
+materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos1798147268.jpg
