@@ -3613,3 +3613,5 @@
 {"ts": "2026-12-24T00:37:32", "event": "gerado", "headline": "Paraíba convoca 467 novos servidores da Polícia Civil e da gestão", "source": "Folha Patoense, Big PB e +4", "ig_id": "", "note": ""}
 {"ts": "2026-12-24T00:38:10", "event": "published", "headline": "Paraíba convoca 467 novos servidores da Polícia Civil e da gestão", "source": "Folha Patoense, Big PB e +4", "ig_id": "18140048173676034", "note": ""}
 {"ts": "2026-12-24T00:38:51", "event": "story", "headline": "Paraíba convoca 467 novos servidores da Polícia Civil e da gestão", "source": "", "ig_id": "17903595192682831", "note": ""}
+{"ts": "2026-12-24T01:15:10", "event": "gerado", "headline": "Olívia Motta oficializa parceria com Jacob Souto para o pleito de 2028 em Patos", "source": "PB Vale, Política da Paraíba e +4", "ig_id": "", "note": ""}
+{"ts": "2026-12-24T01:15:10", "event": "falha_publicacao", "headline": "Olívia Motta oficializa parceria com Jacob Souto para o pleito de 2028 em Patos", "source": "PB Vale, Política da Paraíba e +4", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
