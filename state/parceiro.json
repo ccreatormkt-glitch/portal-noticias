@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18114576593307008": {
-   "ts": 1797592573.7439365,
-   "status": "publicado",
-   "nota": "17960476083278717",
-   "categoria": "pb",
-   "editoria": "POLÍTICA",
-   "story": "18582572623072939"
-  },
-  "18138631855739703": {
-   "ts": 1797593715.3373947,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
   "18004714080018953": {
    "ts": 1797596898.9112587,
    "status": "pulado",
@@ -2276,6 +2263,19 @@
    "categoria": "jp",
    "editoria": "TRÂNSITO",
    "story": "18104509796094328"
+  },
+  "18126155773950694": {
+   "ts": 1798149090.1263053,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Homem de 22 anos morre após receber 15 disparos em residênci"
+  },
+  "18384100771212503": {
+   "ts": 1798149364.4222918,
+   "status": "publicado",
+   "nota": "18117091502182148",
+   "categoria": "cg",
+   "editoria": "SERVIÇO",
+   "story": "18041977193854461"
   }
  },
  "tentativas": {
@@ -2560,9 +2560,12 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1
+  "18187312744441043": 1,
+  "17880589575587782": 1,
+  "18104302883396374": 1,
+  "18125145019765826": 1
  },
  "refazer": {},
- "aguardando": 1798146579.6405222,
- "ultimo_tipo": "video"
+ "aguardando": 1798149406.0455146,
+ "ultimo_tipo": "imagem"
 }
