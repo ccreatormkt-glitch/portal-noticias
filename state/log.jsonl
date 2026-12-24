@@ -3621,3 +3621,5 @@
 {"ts": "2026-12-24T08:00:06", "event": "pulado", "headline": "Fachin: ameaças a membros do STF afrontam independência do Judiciário", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): Polícia Civil investiga grupos extremistas que planejavam at"}
 {"ts": "2026-12-24T08:09:19", "event": "gerado", "headline": "Fundo do BNDES libera R$ 618 milhões para recuperar bacia do Rio Doce", "source": "Agência Brasil, Portal CZN", "ig_id": "", "note": ""}
 {"ts": "2026-12-24T08:10:23", "event": "published", "headline": "Fundo do BNDES libera R$ 618 milhões para recuperar bacia do Rio Doce", "source": "Agência Brasil, Portal CZN", "ig_id": "17930411373450904", "note": ""}
+{"ts": "2026-12-24T08:37:44", "event": "gerado", "headline": "Estados Unidos e China adiam alta de tarifas até julho de 2027", "source": "g1, UOL Economia", "ig_id": "", "note": ""}
+{"ts": "2026-12-24T08:39:43", "event": "published", "headline": "Estados Unidos e China adiam alta de tarifas até julho de 2027", "source": "g1, UOL Economia", "ig_id": "18443199625147020", "note": ""}
