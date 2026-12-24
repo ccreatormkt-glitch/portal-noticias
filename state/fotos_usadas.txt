@@ -855,3 +855,4 @@ materia:https://opipoco.com.br/wp-content/uploads/2026/12/homem-e-preso-suspeito
 materia:https://rotapb.com.br/wp-content/uploads/2026/12/raf1006_1.webp
 pixabay:7020990
 pixabay:1665871
+materia:https://s2-g1.glbimg.com/vtX65IVtR_bXNJTjz6dMO2nvNng=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/3/aCysZzQZOrd91ZrYNAvA/prisao-guarabira.png
