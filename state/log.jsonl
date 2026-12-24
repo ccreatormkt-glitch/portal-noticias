@@ -3690,3 +3690,5 @@
 {"ts": "2026-12-24T20:59:05", "event": "gerado", "headline": "Policiais do 3º BPM celebram confraternização natalina em Patos", "source": "Pabhlo Rhuan Notícias, Folha Patoense", "ig_id": "", "note": ""}
 {"ts": "2026-12-24T20:59:46", "event": "published", "headline": "Policiais do 3º BPM celebram confraternização natalina em Patos", "source": "Pabhlo Rhuan Notícias, Folha Patoense", "ig_id": "18067830887567920", "note": ""}
 {"ts": "2026-12-24T21:00:53", "event": "story", "headline": "Policiais do 3º BPM celebram confraternização natalina em Patos", "source": "", "ig_id": "18122925317109710", "note": ""}
+{"ts": "2026-12-24T21:38:53", "event": "gerado", "headline": "Rodoviárias da Paraíba esperam 95 mil passageiros neste fim de ano", "source": "Patos Online, Parlamento PB", "ig_id": "", "note": ""}
+{"ts": "2026-12-24T21:38:53", "event": "falha_publicacao", "headline": "Rodoviárias da Paraíba esperam 95 mil passageiros neste fim de ano", "source": "Patos Online, Parlamento PB", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
