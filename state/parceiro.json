@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "17923599177534583": {
-   "ts": 1797571360.4894161,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18119754305144834": {
-   "ts": 1797571409.6723998,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17959835088037147": {
-   "ts": 1797571428.9386752,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18662135236015731": {
-   "ts": 1797571448.5459588,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18086122739448834": {
    "ts": 1797571478.2307286,
    "status": "erro",
@@ -2259,6 +2239,29 @@
    "nota": "18098783135355460",
    "categoria": "mundo",
    "editoria": "MUNDO"
+  },
+  "18144951217623790": {
+   "ts": 1798133233.434265,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18033520415718408": {
+   "ts": 1798133250.1313953,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Homem de 22 anos morre após receber 15 disparos em residênci"
+  },
+  "17928037488453412": {
+   "ts": 1798133272.386052,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: DNIT entrega último viaduto da triplicação na rota João Pess"
+  },
+  "18132213592901916": {
+   "ts": 1798133370.596915,
+   "status": "publicado",
+   "nota": "18661782406037753",
+   "categoria": "cg",
+   "editoria": "ECONOMIA",
+   "story": "18126306583746005"
   }
  },
  "tentativas": {
@@ -2543,10 +2546,9 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1,
-  "18144951217623790": 2
+  "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798132851.5566738,
- "ultimo_tipo": "video"
+ "aguardando": 1798133421.5933235,
+ "ultimo_tipo": "imagem"
 }
