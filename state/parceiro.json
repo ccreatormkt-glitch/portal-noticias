@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "18472080484184449": {
-   "ts": 1797570971.097806,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18136429081794277": {
-   "ts": 1797570987.888904,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18003258516020681": {
-   "ts": 1797571004.1689558,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17971537167234343": {
-   "ts": 1797571054.7198524,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18667917061007023": {
-   "ts": 1797571098.8270383,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18122007599044743": {
-   "ts": 1797571129.3867793,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18076360367607032": {
    "ts": 1797571155.158528,
    "status": "erro",
@@ -2249,6 +2219,39 @@
    "ts": 1798085165.811885,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18175234957465582": {
+   "ts": 1798115436.4217448,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Trabalhador rural morre após tiros em propriedade no Conde"
+  },
+  "18347621794273860": {
+   "ts": 1798115566.4729095,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Sudema proíbe banho em três áreas do litoral da Paraíba"
+  },
+  "17923561128516459": {
+   "ts": 1798115616.8256173,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: DNIT entrega último viaduto da triplicação na rota João Pess"
+  },
+  "18119209124035975": {
+   "ts": 1798115632.2347312,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Sudema proíbe banho em três áreas do litoral da Paraíba"
+  },
+  "18114061148636920": {
+   "ts": 1798115656.2336512,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Trabalhador rural morre após tiros em propriedade no Conde"
+  },
+  "18133492826301657": {
+   "ts": 1798115788.4470758,
+   "status": "publicado",
+   "nota": "18134419732868478",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "17985598740148639"
   }
  },
  "tentativas": {
@@ -2533,9 +2536,10 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1
+  "18187312744441043": 1,
+  "18144951217623790": 1
  },
  "refazer": {},
- "aguardando": 1798114992.5456336,
- "ultimo_tipo": "video"
+ "aguardando": 1798115836.2470026,
+ "ultimo_tipo": "imagem"
 }
