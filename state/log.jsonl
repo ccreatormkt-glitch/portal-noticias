@@ -3703,3 +3703,5 @@
 {"ts": "2026-12-24T23:18:42", "event": "pulado", "headline": "Ministério da Saúde alerta que 95% dos idosos estão com vacina da covid atrasada", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
 {"ts": "2026-12-24T23:27:49", "event": "gerado", "headline": "São Paulo bate recorde de calor em 2026 com 36,9°C", "source": "Agência Brasil, Portal CZN e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-24T23:27:49", "event": "falha_publicacao", "headline": "São Paulo bate recorde de calor em 2026 com 36,9°C", "source": "Agência Brasil, Portal CZN e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-24T23:55:21", "event": "gerado", "headline": "Projeto libera Zona Azul para trabalhadores do comércio em João Pessoa", "source": "Fonte 83, PB Vale e +9", "ig_id": "", "note": ""}
+{"ts": "2026-12-24T23:55:21", "event": "falha_publicacao", "headline": "Projeto libera Zona Azul para trabalhadores do comércio em João Pessoa", "source": "Fonte 83, PB Vale e +9", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
