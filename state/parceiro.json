@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18040438448890637": {
-   "ts": 1797570954.9306355,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18472080484184449": {
    "ts": 1797570971.097806,
    "status": "erro",
@@ -2249,6 +2244,11 @@
    "nota": "17943003243407007",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "17976899277258804": {
+   "ts": 1798085165.811885,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2533,8 +2533,7 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1,
-  "17976899277258804": 2
+  "18187312744441043": 1
  },
  "refazer": {},
  "aguardando": 0,
