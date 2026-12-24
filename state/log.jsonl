@@ -3692,3 +3692,7 @@
 {"ts": "2026-12-24T21:00:53", "event": "story", "headline": "Policiais do 3º BPM celebram confraternização natalina em Patos", "source": "", "ig_id": "18122925317109710", "note": ""}
 {"ts": "2026-12-24T21:38:53", "event": "gerado", "headline": "Rodoviárias da Paraíba esperam 95 mil passageiros neste fim de ano", "source": "Patos Online, Parlamento PB", "ig_id": "", "note": ""}
 {"ts": "2026-12-24T21:38:53", "event": "falha_publicacao", "headline": "Rodoviárias da Paraíba esperam 95 mil passageiros neste fim de ano", "source": "Patos Online, Parlamento PB", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-24T21:42:25", "event": "pulado", "headline": "PRF alerta motoristas sobre cuidados nas rodovias federais da Paraíba durante as festas de fim de ano", "source": "", "ig_id": "", "note": "repetida: Paraíba suspende expediente em órgãos estaduais no Natal e Ano Novo"}
+{"ts": "2026-12-24T21:45:16", "event": "gerado", "headline": "Paraíba seleciona 43 doutores pelo edital Profix-PB", "source": "Folha Patoense, Repórter PB", "ig_id": "", "note": ""}
+{"ts": "2026-12-24T21:46:48", "event": "published", "headline": "Paraíba seleciona 43 doutores pelo edital Profix-PB", "source": "Folha Patoense, Repórter PB", "ig_id": "17984630162915233", "note": ""}
+{"ts": "2026-12-24T21:47:33", "event": "story", "headline": "Paraíba seleciona 43 doutores pelo edital Profix-PB", "source": "", "ig_id": "18123976433091238", "note": ""}
