@@ -853,3 +853,4 @@ pixabay-video:17723
 materia:https://www.portaldolitoralpb.com.br/wp-content/uploads/2026/12/acidente2.png
 materia:https://opipoco.com.br/wp-content/uploads/2026/12/homem-e-preso-suspeito-de-manter-companheira-1798052858009-vcla.webp
 materia:https://rotapb.com.br/wp-content/uploads/2026/12/raf1006_1.webp
+pixabay:7020990
