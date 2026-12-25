@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "17957286270300978": {
-   "ts": 1797597058.111051,
-   "status": "publicado",
-   "nota": "18123559052081739",
-   "categoria": "pb",
-   "editoria": "ECONOMIA",
-   "story": "18097992674693347"
-  },
-  "18124573307060852": {
-   "ts": 1797600709.2940412,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: UFPB condecora o senador eleito João Azevêdo com maior honra"
-  },
   "18114843191340073": {
    "ts": 1797600731.3004925,
    "status": "pulado",
@@ -2282,6 +2269,19 @@
    "categoria": "cg",
    "editoria": "ESPORTE",
    "story": "18104114438559378"
+  },
+  "17936965176163234": {
+   "ts": 1798159741.265728,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Morre a médica pediatra Madalena Crispim em Campina Grande"
+  },
+  "17913925326326202": {
+   "ts": 1798159897.4372907,
+   "status": "publicado",
+   "nota": "17881031730588247",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18103012922664731"
   }
  },
  "tentativas": {
@@ -2571,6 +2571,6 @@
   "18125145019765826": 1
  },
  "refazer": {},
- "aguardando": 1798158132.3122854,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798159945.8507135,
+ "ultimo_tipo": "video"
 }
