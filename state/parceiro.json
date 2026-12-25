@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18079686302766011": {
-   "ts": 1797656284.796339,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18104370797203552": {
-   "ts": 1797656303.8782084,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18035102375691212": {
    "ts": 1797678973.9559424,
    "status": "pulado",
@@ -2288,6 +2278,19 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17928379350224339"
+  },
+  "18119306843631682": {
+   "ts": 1798240609.6837142,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Óleo atinge Marcação e todo o litoral da Paraíba está contam"
+  },
+  "18122906633046729": {
+   "ts": 1798240728.6575227,
+   "status": "publicado",
+   "nota": "17995957772866661",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18382073638213899"
   }
  },
  "tentativas": {
@@ -2577,6 +2580,6 @@
   "17963088696276706": 1
  },
  "refazer": {},
- "aguardando": 1798240257.8659863,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798240768.6169508,
+ "ultimo_tipo": "video"
 }
