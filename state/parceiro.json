@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18358117213251396": {
-   "ts": 1797655894.9858887,
-   "status": "erro",
-   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
-  },
-  "18153491419599050": {
-   "ts": 1797655911.1866722,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18015452585990302": {
    "ts": 1797655966.206114,
    "status": "erro",
@@ -2277,6 +2267,18 @@
    "categoria": "sertao",
    "editoria": "POLÍCIA",
    "story": "17964057018016114"
+  },
+  "18038118041912234": {
+   "ts": 1798229103.942413,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "17909665299437423": {
+   "ts": 1798229236.1087666,
+   "status": "publicado",
+   "nota": "18004046726826453",
+   "categoria": "brasil",
+   "editoria": "CIDADE"
   }
  },
  "tentativas": {
@@ -2564,6 +2566,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798228625.643148,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798229239.8637967,
+ "ultimo_tipo": "video"
 }
