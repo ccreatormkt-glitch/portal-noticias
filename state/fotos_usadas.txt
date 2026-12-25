@@ -874,3 +874,4 @@ materia:https://novo.catolenews.com.br/images/noticias/64226/fab779e8be515f94f58
 pixabay-video:339762
 materia:https://folhapatoense.com/wp-content/uploads/folha-social/2026/12/folha-og-438429-10a7462541ae.jpg
 commons:23436071
+materia:https://paraibaonline.com.br/wp-content/uploads/2026/12/comercio-lojas.jpg
