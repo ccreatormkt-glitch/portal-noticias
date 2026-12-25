@@ -873,3 +873,4 @@ materia:https://s2-g1.glbimg.com/aSCb50xCrWnoY_a3J6crTgg2d7Y=/1200x/smart/filter
 materia:https://novo.catolenews.com.br/images/noticias/64226/fab779e8be515f94f5805a221e3433de.webp
 pixabay-video:339762
 materia:https://folhapatoense.com/wp-content/uploads/folha-social/2026/12/folha-og-438429-10a7462541ae.jpg
+commons:23436071
