@@ -1,50 +1,5 @@
 {
  "vistos": {
-  "17979554535180282": {
-   "ts": 1797654062.0650506,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18105251543420290": {
-   "ts": 1797654064.6200402,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18143902870712377": {
-   "ts": 1797654066.0198715,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18118846340612276": {
-   "ts": 1797654067.5717566,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18147378304612500": {
-   "ts": 1797654375.0902288,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17999395686096757": {
-   "ts": 1797654437.1292176,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17919488235512858": {
-   "ts": 1797655316.5668974,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17916114555570867": {
-   "ts": 1797655317.691912,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17971103900982449": {
-   "ts": 1797655318.4350138,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "17925225636466070": {
    "ts": 1797655318.989512,
    "status": "erro",
@@ -2253,6 +2208,54 @@
    "ts": 1798173683.7438369,
    "status": "erro",
    "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18105291185541708": {
+   "ts": 1798174995.1219468,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17954286807089545": {
+   "ts": 1798175013.3108,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17925115560466085": {
+   "ts": 1798175066.078056,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17974410117216936": {
+   "ts": 1798175089.718435,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18149990326592251": {
+   "ts": 1798175116.4358747,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17910700512672203": {
+   "ts": 1798175169.775002,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17902917594683893": {
+   "ts": 1798175188.2184172,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18130000727021154": {
+   "ts": 1798175214.9690063,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Uma abelha interrompeu a fala do secretário Luciano Breno e"
+  },
+  "17944986009127234": {
+   "ts": 1798175522.7595458,
+   "status": "publicado",
+   "nota": "18404181133207947",
+   "categoria": "cg",
+   "editoria": "POLÍTICA",
+   "story": "18040851467904031"
   }
  },
  "tentativas": {
@@ -2538,15 +2541,7 @@
   "18489345094188246": 1,
   "17981448224935977": 1,
   "18187312744441043": 1,
-  "18105291185541708": 2,
-  "17954286807089545": 2,
-  "17925115560466085": 2,
-  "17974410117216936": 2,
-  "18149990326592251": 2,
-  "17910700512672203": 2,
-  "17902917594683893": 2,
-  "18130000727021154": 2,
-  "17944986009127234": 2
+  "18175926727521082": 1
  },
  "refazer": {},
  "aguardando": 0,
