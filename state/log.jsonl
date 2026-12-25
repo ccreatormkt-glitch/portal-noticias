@@ -3712,3 +3712,6 @@
 {"ts": "2026-12-25T00:46:18", "event": "falha_publicacao", "headline": "Lula promete combate ao crime e melhorias no SUS em mensagem de Natal", "source": "CNN Brasil, g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-25T00:53:34", "event": "gerado", "headline": "Lula prioriza segurança e saúde em mensagem de fim de ano", "source": "CNN Brasil, g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-25T00:54:19", "event": "published", "headline": "Lula promete combate ao crime e melhorias no SUS em mensagem de Natal", "source": "CNN Brasil, g1", "ig_id": "17882952414650814", "note": ""}
+{"ts": "2026-12-25T01:19:01", "event": "gerado", "headline": "Véspera de Natal registra mortes em Bayeux, Campina Grande e Conde", "source": "Big PB, g1 e +3", "ig_id": "", "note": ""}
+{"ts": "2026-12-25T01:19:42", "event": "published", "headline": "Véspera de Natal registra mortes em Bayeux, Campina Grande e Conde", "source": "Big PB, g1 e +3", "ig_id": "17877061584643828", "note": ""}
+{"ts": "2026-12-25T01:20:25", "event": "story", "headline": "Véspera de Natal registra mortes em Bayeux, Campina Grande e Conde", "source": "", "ig_id": "17904278886528232", "note": ""}
