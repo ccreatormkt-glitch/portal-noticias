@@ -3708,3 +3708,5 @@
 {"ts": "2026-12-25T00:05:12", "event": "gerado", "headline": "Projeto quer Zona Azul gratuita para trabalhadores do comércio em João Pessoa", "source": "Fonte 83, PB Vale e +9", "ig_id": "", "note": ""}
 {"ts": "2026-12-25T00:06:56", "event": "published", "headline": "Projeto libera Zona Azul para trabalhadores do comércio em João Pessoa", "source": "Fonte 83, PB Vale e +9", "ig_id": "18655750228046899", "note": ""}
 {"ts": "2026-12-25T00:07:38", "event": "story", "headline": "Projeto quer Zona Azul gratuita para trabalhadores do comércio em João Pessoa", "source": "", "ig_id": "18617504641068456", "note": ""}
+{"ts": "2026-12-25T00:46:18", "event": "gerado", "headline": "Lula promete combate ao crime e melhorias no SUS em mensagem de Natal", "source": "CNN Brasil, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-25T00:46:18", "event": "falha_publicacao", "headline": "Lula promete combate ao crime e melhorias no SUS em mensagem de Natal", "source": "CNN Brasil, g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
