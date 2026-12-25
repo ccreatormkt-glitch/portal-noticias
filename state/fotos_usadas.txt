@@ -880,3 +880,4 @@ pixabay-video:128924
 pixabay-video:216720
 pixabay:590102
 materia:https://folhapatoense.com/wp-content/uploads/folha-social/2026/12/folha-og-438500-7d4942fb5f8f.jpg
+materia:https://opipoco.com.br/wp-content/uploads/2026/12/image-2026-12-25T085043.260.jpg
