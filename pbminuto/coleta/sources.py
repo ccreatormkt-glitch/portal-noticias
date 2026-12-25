@@ -617,7 +617,7 @@ def categoria(cluster) -> tuple:
             return ("sertao", 2)   # portal do Sertão e nada de CG/JP no texto: é do Sertão
         return cat
     if any(eh_mundo(i) for i in cluster.items):
-        return ("mundo", 0)
+        return (None, 0)   # pedido do Arthur, 25/12/2026: notícia do mundo fica fora; só Paraíba e Brasil
     if any(nacional(i) for i in cluster.items):
         return ("brasil", 0)
     return (None, 0)

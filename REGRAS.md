@@ -63,8 +63,10 @@ Valem para tudo o que o sistema produz. Cada regra tem um teste que falha se ela
 
 ## 7. Mix de publicações (pedido do Arthur, 22/11/2026)
 - Meta nos últimos 20 posts (notícias + vídeos de parceiro), desde 19/12/2026: **Campina Grande 20%,
-  João Pessoa 25%, Sertão 25%, Brasil 20%, Mundo 10%**. Muda pela variável `MIX`
-  (ex.: `cg:20,jp:25,sertao:25,brasil:20,mundo:10`).
+  João Pessoa 25%, Sertão 25%, Brasil 30%**. Muda pela variável `MIX`
+  (ex.: `cg:20,jp:25,sertao:25,brasil:30`).
+- Só região (pedido do Arthur, 25/12/2026): notícia do Mundo não é mais publicada, nem de portal nem de
+  vídeo de parceiro (abrangência "mundo" é pulada). Se a variável `MIX` do repositório ainda tiver `mundo`, pode tirar.
 - Sertão (pedido do Arthur, 19/12/2026): cota própria. Entra nela a notícia dos portais Diário do Sertão,
   Portal Sertão da Paraíba, Folha Patoense, Patos Online, Portal Patos, Pabhlo Rhuan Notícias, Portal CZN,
   Radar Sertanejo, Patos Verdade, Jornal Patoense e Catolé News (e prefeituras de Pombal e Cajazeiras),

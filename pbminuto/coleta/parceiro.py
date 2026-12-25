@@ -575,6 +575,9 @@ def escrever(legenda_original: str, transcricao: str, tentativas: int = 3) -> di
         if card.get("skip") or card.get("risco") == "skip":
             card["skip"] = True
             return card
+        if str(card.get("abrangencia", "")).lower() == "mundo":   # pedido do Arthur, 25/12/2026: só região
+            card["skip"], card["motivo"] = True, "fora da região (notícia do mundo)"
+            return card
         rep = copiado(card, legenda_original, transcricao)
         if not rep:
             break

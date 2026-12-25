@@ -70,7 +70,7 @@ MAX_STORY_AGE_HOURS = int(env("MAX_STORY_AGE_HOURS", "12"))
 BRASIL_RESERVA = env_bool("BRASIL_RESERVA", True)  # sem novidade da Paraíba: notícia geral do Brasil (G1)
 # Mix de publicações (pedido do Arthur, 22/11/2026): parte de cada categoria nos últimos posts.
 # cg = Campina Grande (+ Agreste/Cariri), jp = João Pessoa (+ litoral), sertao = Sertão (Patos, Sousa, Cajazeiras...). Ex.: MIX="cg:20,jp:25,sertao:25,brasil:20,mundo:10"
-MIX = {k: int(v) / 100 for k, v in (p.split(":") for p in env("MIX", "cg:20,jp:25,sertao:25,brasil:20,mundo:10").split(","))}
+MIX = {k: int(v) / 100 for k, v in (p.split(":") for p in env("MIX", "cg:20,jp:25,sertao:25,brasil:30").split(","))}
 MIX_JANELA = int(env("MIX_JANELA", "20"))
 # Stories (pedido do Arthur, 22/11/2026): o vídeo de todo post da Paraíba (Campina Grande, João Pessoa e
 # interior/estado) também sai nos Stories; Brasil e Mundo só no feed. "todos" | "paraiba" | "nenhum".
