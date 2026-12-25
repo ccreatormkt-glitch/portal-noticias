@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "17907628737376845": {
-   "ts": 1797601021.8977761,
-   "status": "publicado",
-   "nota": "18121167683032259",
-   "categoria": "brasil",
-   "editoria": "ESPORTE"
-  },
-  "17957536833321664": {
-   "ts": 1797605444.2065287,
-   "status": "publicado",
-   "nota": "18108456059374405",
-   "categoria": "jp",
-   "editoria": "EDUCAÇÃO",
-   "story": "17919550911510647"
-  },
-  "17917168095568627": {
-   "ts": 1797606537.445658,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
   "18019981713005281": {
    "ts": 1797611243.9086974,
    "status": "pulado",
@@ -2285,6 +2265,24 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18124197029099857"
+  },
+  "17904496836615479": {
+   "ts": 1798166819.4055297,
+   "status": "pulado",
+   "nota": "IA: O material é uma peça publicitária de um estabelecimento comercial, não constituindo uma notícia de interesse público."
+  },
+  "18129525134290537": {
+   "ts": 1798166832.0950077,
+   "status": "pulado",
+   "nota": "IA: O material é uma peça publicitária de um supermercado, não constituindo uma notícia de interesse público."
+  },
+  "18030111062707410": {
+   "ts": 1798167176.1457186,
+   "status": "publicado",
+   "nota": "18157401052579027",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18387889861208365"
   }
  },
  "tentativas": {
@@ -2570,9 +2568,12 @@
   "18489345094188246": 1,
   "17981448224935977": 1,
   "18187312744441043": 1,
-  "18125145019765826": 1
+  "18125145019765826": 1,
+  "17907325053654933": 1,
+  "18086214539772421": 1,
+  "17986564389145793": 1
  },
  "refazer": {},
- "aguardando": 1798165285.1740656,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798167302.6520896,
+ "ultimo_tipo": "video"
 }
