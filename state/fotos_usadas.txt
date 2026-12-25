@@ -869,3 +869,4 @@ materia:https://uploads.polemicaparaiba.com.br/2026/12/social-zona-azul-1222162.
 pixabay-video:187092
 commons:76743326
 pixabay:5387057
+materia:https://s2-g1.glbimg.com/aSCb50xCrWnoY_a3J6crTgg2d7Y=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/F/baQBhhQVCkny4dRqz4iA/ap26355352819037-1-.jpg
