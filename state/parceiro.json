@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17925225636466070": {
-   "ts": 1797655318.989512,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18142866035498193": {
    "ts": 1797655319.770055,
    "status": "erro",
@@ -2256,6 +2251,11 @@
    "categoria": "cg",
    "editoria": "POLÍTICA",
    "story": "18040851467904031"
+  },
+  "18175926727521082": {
+   "ts": 1798179874.1359882,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2540,8 +2540,7 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1,
-  "18175926727521082": 2
+  "18187312744441043": 1
  },
  "refazer": {},
  "aguardando": 0,
