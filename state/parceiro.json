@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18137219477496241": {
-   "ts": 1797656228.824926,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18099885992161038": {
-   "ts": 1797656256.46968,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18079686302766011": {
    "ts": 1797656284.796339,
    "status": "erro",
@@ -2285,6 +2275,19 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "17997539121112360"
+  },
+  "17988409236130473": {
+   "ts": 1798238226.8398914,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma peça publicitária de uma barbearia, sem valor jornalístico ou fato de interesse público."
+  },
+  "18078813917771924": {
+   "ts": 1798238462.1535497,
+   "status": "publicado",
+   "nota": "18081840734741113",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "17928379350224339"
   }
  },
  "tentativas": {
@@ -2569,9 +2572,11 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1
+  "18187312744441043": 1,
+  "18127854199943584": 1,
+  "17963088696276706": 1
  },
  "refazer": {},
- "aguardando": 1798237495.4342022,
- "ultimo_tipo": "video"
+ "aguardando": 1798238510.578139,
+ "ultimo_tipo": "imagem"
 }
