@@ -878,3 +878,4 @@ materia:https://paraibaonline.com.br/wp-content/uploads/2026/12/comercio-lojas.j
 pixabay-video:223122
 pixabay-video:128924
 pixabay-video:216720
+pixabay:590102
