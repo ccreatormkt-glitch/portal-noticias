@@ -3789,3 +3789,7 @@
 {"ts": "2026-12-25T20:09:50", "event": "pulado", "headline": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país", "source": "", "ig_id": "", "note": "repetida: Inmet coloca 58 cidades da Paraíba sob alerta máximo de calor até segunda"}
 {"ts": "2026-12-25T20:15:23", "event": "gerado", "headline": "João Pessoa entra em alerta por aumento de casos de síndrome respiratória", "source": "Portal CZN, Agência Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-25T20:16:18", "event": "published", "headline": "João Pessoa entra em alerta por aumento de casos de síndrome respiratória", "source": "Portal CZN, Agência Brasil", "ig_id": "17877538245641002", "note": ""}
+{"ts": "2026-12-25T20:40:15", "event": "pulado", "headline": "Jovem de 18 anos é morto queimado dentro do CEJ em João Pessoa no dia de Natal", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-25T20:50:14", "event": "gerado", "headline": "Prefeitura de João Pessoa abre 215 vagas para ambulantes nas festas de fim de ano", "source": "G1, CBN Paraíba e +11", "ig_id": "", "note": ""}
+{"ts": "2026-12-25T20:50:56", "event": "published", "headline": "Prefeitura de João Pessoa abre 215 vagas para ambulantes nas festas de fim de ano", "source": "G1, CBN Paraíba e +11", "ig_id": "18153957292568085", "note": ""}
+{"ts": "2026-12-25T20:51:46", "event": "story", "headline": "Prefeitura de João Pessoa abre 215 vagas para ambulantes nas festas de fim de ano", "source": "", "ig_id": "17920406280517196", "note": ""}
