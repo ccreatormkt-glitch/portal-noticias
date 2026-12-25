@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "18114182567360970": {
-   "ts": 1797655435.8901317,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18128830777934138": {
-   "ts": 1797655452.6174114,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18082686155759686": {
-   "ts": 1797655468.7579408,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18013963943783561": {
-   "ts": 1797655484.9997072,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18115485488247966": {
-   "ts": 1797655501.2711923,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18204808954380783": {
-   "ts": 1797655612.6683455,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos; gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18421932250088391": {
    "ts": 1797655628.6955857,
    "status": "erro",
@@ -2268,6 +2238,39 @@
    "categoria": "cg",
    "editoria": "CULTURA",
    "story": "18124702687958375"
+  },
+  "18025690793735119": {
+   "ts": 1798216566.8957362,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Papa Leão XIV fala de caridade e humildade em missa na Basíl"
+  },
+  "18357041401251599": {
+   "ts": 1798216588.9897873,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Suspeitos de tráfico fogem da Polícia Militar no bairro do "
+  },
+  "18139415455773656": {
+   "ts": 1798216711.8322535,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Castra+ Paraíba agenda 140 castrações para cães e gatos no V"
+  },
+  "18093999638284858": {
+   "ts": 1798216726.302127,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: São José de Piranhas ganha decoração natalina com luzes e el"
+  },
+  "18125701249983383": {
+   "ts": 1798216741.0648372,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Dois homicídios ocorrem em sequência na Grande João Pessoa n"
+  },
+  "18108978974377318": {
+   "ts": 1798216923.8454676,
+   "status": "publicado",
+   "nota": "18001519200107164",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18113205704260739"
   }
  },
  "tentativas": {
@@ -2555,6 +2558,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798215484.3313093,
- "ultimo_tipo": "video"
+ "aguardando": 1798217004.297749,
+ "ultimo_tipo": "imagem"
 }
