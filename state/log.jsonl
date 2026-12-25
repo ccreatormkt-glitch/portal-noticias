@@ -3710,3 +3710,5 @@
 {"ts": "2026-12-25T00:07:38", "event": "story", "headline": "Projeto quer Zona Azul gratuita para trabalhadores do comércio em João Pessoa", "source": "", "ig_id": "18617504641068456", "note": ""}
 {"ts": "2026-12-25T00:46:18", "event": "gerado", "headline": "Lula promete combate ao crime e melhorias no SUS em mensagem de Natal", "source": "CNN Brasil, g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-25T00:46:18", "event": "falha_publicacao", "headline": "Lula promete combate ao crime e melhorias no SUS em mensagem de Natal", "source": "CNN Brasil, g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-25T00:53:34", "event": "gerado", "headline": "Lula prioriza segurança e saúde em mensagem de fim de ano", "source": "CNN Brasil, g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-25T00:54:19", "event": "published", "headline": "Lula promete combate ao crime e melhorias no SUS em mensagem de Natal", "source": "CNN Brasil, g1", "ig_id": "17882952414650814", "note": ""}
