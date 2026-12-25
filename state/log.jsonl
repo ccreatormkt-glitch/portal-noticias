@@ -3717,3 +3717,5 @@
 {"ts": "2026-12-25T01:20:25", "event": "story", "headline": "Véspera de Natal registra mortes em Bayeux, Campina Grande e Conde", "source": "", "ig_id": "17904278886528232", "note": ""}
 {"ts": "2026-12-25T01:58:24", "event": "gerado", "headline": "Dupla é executada a tiros no bairro Mandacaru em João Pessoa", "source": "Catolé News, G1 e +7", "ig_id": "", "note": ""}
 {"ts": "2026-12-25T01:58:24", "event": "falha_publicacao", "headline": "Dupla é executada a tiros no bairro Mandacaru em João Pessoa", "source": "Catolé News, G1 e +7", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-25T02:07:48", "event": "gerado", "headline": "Dupla é executada a tiros em residência no bairro Mandacaru em João Pessoa", "source": "Catolé News, CBN Paraíba e +6", "ig_id": "", "note": ""}
+{"ts": "2026-12-25T02:07:48", "event": "falha_publicacao", "headline": "Dupla é executada a tiros no bairro Mandacaru em João Pessoa", "source": "Catolé News, G1 e +7", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
