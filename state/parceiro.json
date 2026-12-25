@@ -1,32 +1,5 @@
 {
  "vistos": {
-  "18019981713005281": {
-   "ts": 1797611243.9086974,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Tâmisa volta a ter vida em Londres enquanto Tietê acumula dé"
-  },
-  "18057440663816434": {
-   "ts": 1797611356.5793948,
-   "status": "publicado",
-   "nota": "18209111461377441",
-   "categoria": "brasil",
-   "editoria": "CIDADE"
-  },
-  "18434366038152148": {
-   "ts": 1797615834.5093348,
-   "status": "publicado",
-   "nota": "18119850338030223",
-   "categoria": "pb",
-   "editoria": "CLIMA",
-   "story": "18226014007344368"
-  },
-  "18355307593285503": {
-   "ts": 1797619190.559717,
-   "status": "publicado",
-   "nota": "18141072286630657",
-   "categoria": "brasil",
-   "editoria": "BRASIL"
-  },
   "18405290707166170": {
    "ts": 1797622459.2601628,
    "status": "pulado",
@@ -2283,6 +2256,29 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18387889861208365"
+  },
+  "18004508658030910": {
+   "ts": 1798169648.8563325,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma propaganda de um estabelecimento comercial sem fatos noticiosos, datas, eventos ou informações de interesse público."
+  },
+  "17918916885287933": {
+   "ts": 1798169875.1214583,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma menção a um estabelecimento comercial sem fatos, notícias ou informações de utilidade pública, tratando-se de conteúdo publicitário."
+  },
+  "17875703841695804": {
+   "ts": 1798170042.251682,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público."
+  },
+  "17907325053654933": {
+   "ts": 1798170278.9220455,
+   "status": "publicado",
+   "nota": "18112392592970881",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18096909716228162"
   }
  },
  "tentativas": {
@@ -2568,12 +2564,28 @@
   "18489345094188246": 1,
   "17981448224935977": 1,
   "18187312744441043": 1,
-  "18125145019765826": 1,
-  "17907325053654933": 1,
+  "18125145019765826": 2,
   "18086214539772421": 1,
-  "17986564389145793": 1
+  "17986564389145793": 1,
+  "17995020059871951": 1,
+  "18119514022863485": 1,
+  "17894067279476428": 1,
+  "17983799847151780": 1,
+  "18142113742646246": 1,
+  "17922176874515326": 1,
+  "17893979100620519": 1,
+  "18123725693611522": 1,
+  "18119325494165012": 1,
+  "18016446341833420": 1,
+  "18128017420820617": 1,
+  "18252483499313943": 1,
+  "18112198418644739": 1,
+  "18120745580029328": 1,
+  "18110006675636848": 1,
+  "18124962724757398": 1,
+  "18360478675265237": 1
  },
  "refazer": {},
- "aguardando": 1798167910.256496,
+ "aguardando": 1798170368.907691,
  "ultimo_tipo": "video"
 }
