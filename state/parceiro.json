@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17882776317634268": {
-   "ts": 1797722091.3052244,
-   "status": "pulado",
-   "nota": "O material é uma enquete de opinião sem fatos noticiosos, configurando conteúdo de engajamento vago e não uma notícia factual."
-  },
-  "18213631525373292": {
-   "ts": 1797722108.6191573,
-   "status": "pulado",
-   "nota": "IA: O material é uma peça publicitária de uma empresa de locação de veículos, não constituindo uma notícia ou fato de interesse público."
-  },
   "17888048385533855": {
    "ts": 1797722142.2175674,
    "status": "pulado",
@@ -2315,6 +2305,19 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18115611644340003"
+  },
+  "18106154564543837": {
+   "ts": 1798318437.5538533,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Paciente morre com Mpox em Goiás e país atinge marca de seis"
+  },
+  "18116499593248220": {
+   "ts": 1798318595.6422343,
+   "status": "publicado",
+   "nota": "18130018313471637",
+   "categoria": "jp",
+   "editoria": "CULTURA",
+   "story": "18133118344927686"
   }
  },
  "tentativas": {
@@ -2602,6 +2605,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798318037.4323516,
- "ultimo_tipo": "video"
+ "aguardando": 1798318641.4469051,
+ "ultimo_tipo": "imagem"
 }
