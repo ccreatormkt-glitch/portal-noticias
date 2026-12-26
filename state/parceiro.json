@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "18010443549031784": {
-   "ts": 1797690700.5254834,
-   "status": "publicado",
-   "nota": "18122948825102209",
-   "categoria": "brasil",
-   "editoria": "TRÂNSITO"
-  },
-  "18066047438546763": {
-   "ts": 1797693779.076992,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Campina Grande tem concerto gratuito de Agnes Nunes com 140 "
-  },
   "17981679932935710": {
    "ts": 1797693800.6793568,
    "status": "pulado",
@@ -2291,6 +2279,18 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18124780616003251"
+  },
+  "18082687655612385": {
+   "ts": 1798248193.1242154,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Carro atinge poste e trava trânsito na via Dinamérica em Cam"
+  },
+  "18001975638061285": {
+   "ts": 1798248424.0238488,
+   "status": "publicado",
+   "nota": "18507385189105534",
+   "categoria": "brasil",
+   "editoria": "POLÍCIA"
   }
  },
  "tentativas": {
@@ -2578,6 +2578,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798246727.1254683,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798248426.0794413,
+ "ultimo_tipo": "video"
 }
