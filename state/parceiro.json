@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18116764274166247": {
-   "ts": 1797715557.9741259,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Polícia captura suspeita de aplicar golpes com Pix forjados"
-  },
-  "18064236752556546": {
-   "ts": 1797715578.8820186,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Afogamento de criança de 2 anos termina em morte no bairro M"
-  },
   "17984672250153302": {
    "ts": 1797715585.663748,
    "status": "pulado",
@@ -2301,6 +2291,19 @@
    "categoria": "cg",
    "editoria": "POLÍTICA",
    "story": "18083050358726907"
+  },
+  "17922282552468094": {
+   "ts": 1798285483.677099,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Incêndio em casa de repouso em Porto Belo deixa treze morto"
+  },
+  "18015217181779806": {
+   "ts": 1798285655.4062858,
+   "status": "publicado",
+   "nota": "18125546984111426",
+   "categoria": "cg",
+   "editoria": "EDUCAÇÃO",
+   "story": "18159309844535898"
   }
  },
  "tentativas": {
@@ -2588,6 +2591,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798285081.353448,
+ "aguardando": 1798285699.5000427,
  "ultimo_tipo": "video"
 }
