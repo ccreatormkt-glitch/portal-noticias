@@ -3806,3 +3806,5 @@
 {"ts": "2026-12-26T00:07:35", "event": "story", "headline": "Banco do Nordeste define banca e prepara 744 postos de trabalho em 2027", "source": "", "ig_id": "18093278483289261", "note": ""}
 {"ts": "2026-12-26T01:20:56", "event": "gerado", "headline": "Vasco busca zagueiro titular para reforçar o elenco nesta temporada", "source": "CNN Brasil, LANCE!", "ig_id": "", "note": ""}
 {"ts": "2026-12-26T01:20:56", "event": "falha_publicacao", "headline": "Vasco busca zagueiro titular para reforçar o elenco nesta temporada", "source": "CNN Brasil, LANCE!", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-26T01:25:16", "event": "gerado", "headline": "Vasco busca zagueiro titular no mercado para reforçar o elenco", "source": "CNN Brasil, LANCE!", "ig_id": "", "note": ""}
+{"ts": "2026-12-26T01:25:56", "event": "published", "headline": "Vasco busca zagueiro titular para reforçar o elenco nesta temporada", "source": "CNN Brasil, LANCE!", "ig_id": "18124801952071600", "note": ""}
