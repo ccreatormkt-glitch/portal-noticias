@@ -892,3 +892,4 @@ pixabay-video:202332
 commons:57804837
 pixabay:5926768
 materia:https://rotapb.com.br/wp-content/uploads/2026/08/24-bpm-mari.jpg
+materia:https://portalpatos.com/arquivos/imagens1/pp_20261226_091730_6b2fb05af0440.webp
