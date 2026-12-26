@@ -3801,3 +3801,6 @@
 {"ts": "2026-12-25T22:46:47", "event": "story", "headline": "Fiocruz confirma circulação da variante PJ.2.1 em 17 estados brasileiros", "source": "", "ig_id": "17885619423547292", "note": ""}
 {"ts": "2026-12-25T23:56:09", "event": "gerado", "headline": "Banco do Nordeste prepara seleção com 744 postos de trabalho", "source": "Pabhlo Rhuan Notícias, THMais e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-25T23:56:09", "event": "falha_publicacao", "headline": "Banco do Nordeste prepara seleção com 744 postos de trabalho", "source": "Pabhlo Rhuan Notícias, THMais e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-26T00:05:21", "event": "gerado", "headline": "Banco do Nordeste define banca e prepara 744 postos de trabalho em 2027", "source": "Pabhlo Rhuan Notícias, THMais e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-26T00:06:56", "event": "published", "headline": "Banco do Nordeste prepara seleção com 744 postos de trabalho", "source": "Pabhlo Rhuan Notícias, THMais e +2", "ig_id": "18075628925790699", "note": ""}
+{"ts": "2026-12-26T00:07:35", "event": "story", "headline": "Banco do Nordeste define banca e prepara 744 postos de trabalho em 2027", "source": "", "ig_id": "18093278483289261", "note": ""}
