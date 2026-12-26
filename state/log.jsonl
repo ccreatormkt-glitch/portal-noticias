@@ -3811,3 +3811,5 @@
 {"ts": "2026-12-26T01:57:06", "event": "gerado", "headline": "Nunes Marques autoriza Arthur Vieira a reassumir prefeitura de Riacho dos Cavalos", "source": "Política da Paraíba, Se Liga PB e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-26T01:57:58", "event": "published", "headline": "Nunes Marques autoriza Arthur Vieira a reassumir prefeitura de Riacho dos Cavalos", "source": "Política da Paraíba, Se Liga PB e +1", "ig_id": "18083254673582004", "note": ""}
 {"ts": "2026-12-26T01:58:44", "event": "story", "headline": "Nunes Marques autoriza Arthur Vieira a reassumir prefeitura de Riacho dos Cavalos", "source": "", "ig_id": "18100384013695050", "note": ""}
+{"ts": "2026-12-26T03:15:12", "event": "gerado", "headline": "Hilary Swank celebra chegada do terceiro filho na data de Natal", "source": "O GLOBO, CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-26T03:15:12", "event": "falha_publicacao", "headline": "Hilary Swank celebra chegada do terceiro filho na data de Natal", "source": "O GLOBO, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
