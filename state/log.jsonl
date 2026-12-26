@@ -3833,3 +3833,5 @@
 {"ts": "2026-12-26T07:07:47", "event": "falha_publicacao", "headline": "Governo de Santa Catarina decreta luto após incêndio matar 14 pessoas em abrigo", "source": "CNN Brasil, Catve", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-26T07:45:05", "event": "gerado", "headline": "Maria Rita revive clássicos de Elis Regina em turnê nacional", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-26T07:45:05", "event": "falha_publicacao", "headline": "Maria Rita revive clássicos de Elis Regina em turnê nacional", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-26T07:51:43", "event": "gerado", "headline": "Maria Rita retoma repertório de Elis Regina em nova turnê pelo Brasil", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-26T07:52:24", "event": "published", "headline": "Maria Rita revive clássicos de Elis Regina em turnê nacional", "source": "g1", "ig_id": "18181817353459297", "note": ""}
