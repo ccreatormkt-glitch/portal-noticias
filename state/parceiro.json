@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18067378655658262": {
-   "ts": 1797715654.8596594,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma peça publicitária de uma pizzaria, sem qualquer valor jornalístico ou fato de interesse público para o portal."
-  },
   "18145447990652240": {
    "ts": 1797715766.9685297,
    "status": "publicado",
@@ -2310,6 +2305,14 @@
    "categoria": "cg",
    "editoria": "CULTURA",
    "story": "18124383518327128"
+  },
+  "18458144755126542": {
+   "ts": 1798299923.2256234,
+   "status": "publicado",
+   "nota": "17921979321478789",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18135491192478410"
   }
  },
  "tentativas": {
@@ -2597,6 +2600,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798299451.1021028,
- "ultimo_tipo": "video"
+ "aguardando": 1798300020.9806712,
+ "ultimo_tipo": "imagem"
 }
