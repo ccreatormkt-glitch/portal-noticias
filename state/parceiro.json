@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18138750697813296": {
-   "ts": 1797722078.7167513,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Hospital de Trauma de Campina Grande faz 47 captações de órg"
-  },
   "17882776317634268": {
    "ts": 1797722091.3052244,
    "status": "pulado",
@@ -2312,6 +2307,14 @@
    "categoria": "pb",
    "editoria": "BRASIL",
    "story": "18102121199402496"
+  },
+  "18681865480053682": {
+   "ts": 1798314454.1200564,
+   "status": "publicado",
+   "nota": "17970975077983123",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18115611644340003"
   }
  },
  "tentativas": {
@@ -2596,10 +2599,9 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1,
-  "18681865480053682": 1
+  "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798314018.280184,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798314496.678898,
+ "ultimo_tipo": "video"
 }
