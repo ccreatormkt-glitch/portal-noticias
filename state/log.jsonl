@@ -3817,3 +3817,6 @@
 {"ts": "2026-12-26T03:43:39", "event": "published", "headline": "Hilary Swank celebra chegada do terceiro filho na data de Natal", "source": "O GLOBO, CNN Brasil", "ig_id": "18096489563687393", "note": ""}
 {"ts": "2026-12-26T04:11:05", "event": "gerado", "headline": "Polícia prende homem por esfaqueamento em Cajazeiras", "source": "Diário do Sertão, Repórter PB e +5", "ig_id": "", "note": ""}
 {"ts": "2026-12-26T04:11:05", "event": "falha_publicacao", "headline": "Polícia prende homem por esfaqueamento em Cajazeiras", "source": "Diário do Sertão, Repórter PB e +5", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-26T04:34:14", "event": "gerado", "headline": "PM captura suspeito de esfaquear homem nas imediações do terminal rodoviário de Cajazeiras", "source": "Diário do Sertão, Repórter PB e +5", "ig_id": "", "note": ""}
+{"ts": "2026-12-26T04:34:55", "event": "published", "headline": "Polícia prende homem por esfaqueamento em Cajazeiras", "source": "Diário do Sertão, Repórter PB e +5", "ig_id": "18428689885159706", "note": ""}
+{"ts": "2026-12-26T04:35:34", "event": "story", "headline": "PM captura suspeito de esfaquear homem nas imediações do terminal rodoviário de Cajazeiras", "source": "", "ig_id": "18669309115007870", "note": ""}
