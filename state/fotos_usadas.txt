@@ -883,3 +883,4 @@ materia:https://folhapatoense.com/wp-content/uploads/folha-social/2026/12/folha-
 materia:https://opipoco.com.br/wp-content/uploads/2026/12/image-2026-12-25T085043.260.jpg
 materia:https://pabhlonoticias.com/og/102616.jpg?v=b76c4c6d
 pixabay:4491416
+materia:https://www.radarsertanejo.com/wp-content/uploads/2026/12/policia-militar-prende-suspeito-em-cajazeiras-1798239765485-lkgd.webp
