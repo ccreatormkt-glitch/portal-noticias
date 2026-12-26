@@ -1,36 +1,5 @@
 {
  "vistos": {
-  "17981679932935710": {
-   "ts": 1797693800.6793568,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Carro atinge poste e trava trânsito na via Dinamérica em Cam"
-  },
-  "18356434942280356": {
-   "ts": 1797693824.8368962,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Lucas Ribeiro inaugura Agrovila Águas de Acauã com 100 morad"
-  },
-  "17948022492391058": {
-   "ts": 1797693933.8584795,
-   "status": "publicado",
-   "nota": "18026133254728464",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18003686411823089"
-  },
-  "18151509886596528": {
-   "ts": 1797698190.9636152,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Adolescentes atacam e matam chef chinês dentro de metrô em N"
-  },
-  "18151206574720158": {
-   "ts": 1797698279.6563005,
-   "status": "publicado",
-   "nota": "18108138488647052",
-   "categoria": "pb",
-   "editoria": "POLÍCIA",
-   "story": "17982844212156149"
-  },
   "18395536228237392": {
    "ts": 1797702457.3019557,
    "status": "publicado",
@@ -2291,6 +2260,34 @@
    "nota": "18507385189105534",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "18134492992852469": {
+   "ts": 1798252126.8866441,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.90): Prefeitura de João Pessoa abre 215 vagas para ambulantes nas"
+  },
+  "18056087129678990": {
+   "ts": 1798252359.3284752,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Feirante de 44 anos é morto com 15 tiros em estrada de Monte"
+  },
+  "18479685628190608": {
+   "ts": 1798252366.4607053,
+   "status": "pulado",
+   "nota": "O material recebido é propaganda comercial de uma empresa, não constituindo um fato noticioso de interesse público ou utilidade social conforme as diretrizes do portal."
+  },
+  "17918845575288675": {
+   "ts": 1798252386.7522614,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Operação Paiol mira comércio de armas e munições para facçõe"
+  },
+  "18080495330499802": {
+   "ts": 1798252467.7833908,
+   "status": "publicado",
+   "nota": "18134262586883657",
+   "categoria": "pb",
+   "editoria": "CULTURA",
+   "story": "18207593629391835"
   }
  },
  "tentativas": {
@@ -2575,9 +2572,10 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1
+  "18187312744441043": 1,
+  "18179160562397372": 1
  },
  "refazer": {},
- "aguardando": 1798251795.407107,
+ "aguardando": 1798252552.4397297,
  "ultimo_tipo": "video"
 }
