@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "18035102375691212": {
-   "ts": 1797678973.9559424,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Caravana do Lojão Rio do Peixe entrega bicicletas em Catolé "
-  },
-  "18118307375273518": {
-   "ts": 1797684677.5427017,
-   "status": "publicado",
-   "nota": "18096717308221523",
-   "categoria": "jp",
-   "editoria": "CIDADE",
-   "story": "17888429085526585"
-  },
-  "18131201845918956": {
-   "ts": 1797690513.7320883,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Lula critica R$ 68,7 bilhões aprovados pelo Congresso para e"
-  },
   "18010443549031784": {
    "ts": 1797690700.5254834,
    "status": "publicado",
@@ -2291,6 +2273,24 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18382073638213899"
+  },
+  "18127854199943584": {
+   "ts": 1798245465.7971337,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Morte em unidade socioeducativa de Mangabeira, em João Pess"
+  },
+  "18395709052236052": {
+   "ts": 1798245480.4610462,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: São José de Piranhas ganha decoração natalina com luzes e el"
+  },
+  "17963088696276706": {
+   "ts": 1798245666.0796227,
+   "status": "publicado",
+   "nota": "17967827697264189",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18124780616003251"
   }
  },
  "tentativas": {
@@ -2575,11 +2575,9 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1,
-  "18127854199943584": 1,
-  "17963088696276706": 1
+  "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798245141.4235985,
- "ultimo_tipo": "video"
+ "aguardando": 1798245708.205392,
+ "ultimo_tipo": "imagem"
 }
