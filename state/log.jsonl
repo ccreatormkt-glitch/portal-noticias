@@ -3808,3 +3808,6 @@
 {"ts": "2026-12-26T01:20:56", "event": "falha_publicacao", "headline": "Vasco busca zagueiro titular para reforçar o elenco nesta temporada", "source": "CNN Brasil, LANCE!", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-26T01:25:16", "event": "gerado", "headline": "Vasco busca zagueiro titular no mercado para reforçar o elenco", "source": "CNN Brasil, LANCE!", "ig_id": "", "note": ""}
 {"ts": "2026-12-26T01:25:56", "event": "published", "headline": "Vasco busca zagueiro titular para reforçar o elenco nesta temporada", "source": "CNN Brasil, LANCE!", "ig_id": "18124801952071600", "note": ""}
+{"ts": "2026-12-26T01:57:06", "event": "gerado", "headline": "Nunes Marques autoriza Arthur Vieira a reassumir prefeitura de Riacho dos Cavalos", "source": "Política da Paraíba, Se Liga PB e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-26T01:57:58", "event": "published", "headline": "Nunes Marques autoriza Arthur Vieira a reassumir prefeitura de Riacho dos Cavalos", "source": "Política da Paraíba, Se Liga PB e +1", "ig_id": "18083254673582004", "note": ""}
+{"ts": "2026-12-26T01:58:44", "event": "story", "headline": "Nunes Marques autoriza Arthur Vieira a reassumir prefeitura de Riacho dos Cavalos", "source": "", "ig_id": "18100384013695050", "note": ""}
