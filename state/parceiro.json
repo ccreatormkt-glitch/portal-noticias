@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17984672250153302": {
-   "ts": 1797715585.663748,
-   "status": "pulado",
-   "nota": "O material recebido é apenas propaganda comercial de um estabelecimento, sem valor jornalístico ou fato de interesse público."
-  },
-  "18028703313453389": {
-   "ts": 1797715606.280741,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Sudema proíbe banho em três áreas do litoral da Paraíba"
-  },
   "17925170883463107": {
    "ts": 1797715626.9398832,
    "status": "pulado",
@@ -2304,6 +2294,19 @@
    "categoria": "cg",
    "editoria": "EDUCAÇÃO",
    "story": "18159309844535898"
+  },
+  "18112255496140705": {
+   "ts": 1798289695.8778224,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.91): João Pessoa entra em alerta por aumento de casos de síndrome"
+  },
+  "18125432053962413": {
+   "ts": 1798289811.744584,
+   "status": "publicado",
+   "nota": "18019892799003160",
+   "categoria": "cg",
+   "editoria": "ECONOMIA",
+   "story": "18128018291074664"
   }
  },
  "tentativas": {
@@ -2591,6 +2594,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798289280.5881493,
- "ultimo_tipo": "video"
+ "aguardando": 1798289851.8266208,
+ "ultimo_tipo": "imagem"
 }
