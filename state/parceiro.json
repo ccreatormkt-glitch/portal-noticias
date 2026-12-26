@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18105379418542977": {
-   "ts": 1797715514.7889805,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Caravana do Lojão Rio do Peixe entrega bicicletas em Catolé "
-  },
-  "17914111938598633": {
-   "ts": 1797715522.8813176,
-   "status": "pulado",
-   "nota": "O material é propaganda comercial sem valor jornalístico ou fato de interesse público."
-  },
-  "18359191066266947": {
-   "ts": 1797715536.827914,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Carro atinge poste e trava trânsito na via Dinamérica em Cam"
-  },
   "18116764274166247": {
    "ts": 1797715557.9741259,
    "status": "pulado",
@@ -2298,6 +2283,24 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18097385141216783"
+  },
+  "18385446892240033": {
+   "ts": 1798280509.1878793,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: PM detém homem por furto de itens de higiene em mercado no C"
+  },
+  "17937338898161974": {
+   "ts": 1798280644.8722475,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Três homens foram baleados em uma barbearia de João Pessoa."
+  },
+  "18120691426841226": {
+   "ts": 1798280961.5393183,
+   "status": "publicado",
+   "nota": "17918817156583526",
+   "categoria": "cg",
+   "editoria": "POLÍTICA",
+   "story": "18083050358726907"
   }
  },
  "tentativas": {
@@ -2585,6 +2588,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798280119.1813436,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
