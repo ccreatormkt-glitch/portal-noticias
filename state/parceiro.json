@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18400530499161061": {
-   "ts": 1797712061.14709,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Ataque a tiros mata jovem e fere duas pessoas em Alagoa Nova"
-  },
   "18104197511421485": {
    "ts": 1797712239.1394875,
    "status": "publicado",
@@ -2296,6 +2291,13 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18123498464037872"
+  },
+  "18656000386061752": {
+   "ts": 1798272566.7491658,
+   "status": "publicado",
+   "nota": "18086982023720946",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
