@@ -898,3 +898,4 @@ materia:https://folhapatoense.com/wp-content/uploads/2026/12/roupanovafoto2026.j
 materia:https://portalpatos.com/arquivos/imagens1/pp_20261226_100107_6b2fba93756c1.webp
 pixabay:7656285
 materia:https://paraibabusiness.com.br/atual/wp-content/uploads/2026/12/1dfdb0be715d2a234e7f3b1dfe208566.webp
+pixabay-video:292928
