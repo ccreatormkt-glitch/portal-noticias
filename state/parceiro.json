@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18037154414884739": {
-   "ts": 1797704182.2337017,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: World Travel Awards premia Rio de Janeiro como principal loc"
-  },
   "18133378321861876": {
    "ts": 1797704201.5849562,
    "status": "pulado",
@@ -2288,6 +2283,13 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18004612323025884"
+  },
+  "17985268803128878": {
+   "ts": 1798258036.5368319,
+   "status": "publicado",
+   "nota": "18460793167134897",
+   "categoria": "brasil",
+   "editoria": "MUNDO"
   }
  },
  "tentativas": {
@@ -2575,6 +2577,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798257131.9081209,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798258037.225088,
+ "ultimo_tipo": "video"
 }
