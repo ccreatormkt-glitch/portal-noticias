@@ -3813,3 +3813,5 @@
 {"ts": "2026-12-26T01:58:44", "event": "story", "headline": "Nunes Marques autoriza Arthur Vieira a reassumir prefeitura de Riacho dos Cavalos", "source": "", "ig_id": "18100384013695050", "note": ""}
 {"ts": "2026-12-26T03:15:12", "event": "gerado", "headline": "Hilary Swank celebra chegada do terceiro filho na data de Natal", "source": "O GLOBO, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-26T03:15:12", "event": "falha_publicacao", "headline": "Hilary Swank celebra chegada do terceiro filho na data de Natal", "source": "O GLOBO, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-26T03:42:17", "event": "gerado", "headline": "Hilary Swank dá à luz seu filho no dia de Natal", "source": "O GLOBO, CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-26T03:43:39", "event": "published", "headline": "Hilary Swank celebra chegada do terceiro filho na data de Natal", "source": "O GLOBO, CNN Brasil", "ig_id": "18096489563687393", "note": ""}
