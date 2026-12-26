@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "17888048385533855": {
-   "ts": 1797722142.2175674,
-   "status": "pulado",
-   "nota": "IA: O vídeo enviado não contém conteúdo informativo ou narração, apenas repetição de letras, impossibilitando a produção de uma notícia."
-  },
-  "17900018559426697": {
-   "ts": 1797722306.9404242,
-   "status": "publicado",
-   "nota": "18462164917123136",
-   "categoria": "jp",
-   "editoria": "CIDADE",
-   "story": "17939235255142289"
-  },
-  "18135174565813062": {
-   "ts": 1797725083.336053,
-   "status": "pulado",
-   "nota": "O material é uma enquete de opinião sem fatos noticiosos, configurando conteúdo de engajamento vazio e não uma notícia."
-  },
   "17950292145382702": {
    "ts": 1797725906.6244948,
    "status": "publicado",
@@ -2318,6 +2300,24 @@
    "categoria": "jp",
    "editoria": "CULTURA",
    "story": "18133118344927686"
+  },
+  "17978323578188675": {
+   "ts": 1798323253.2008855,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Roupa Nova encerra carreira e deixa os palcos após 46 anos"
+  },
+  "18154270255483084": {
+   "ts": 1798323266.1597164,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18672715486033040": {
+   "ts": 1798323544.581687,
+   "status": "publicado",
+   "nota": "17880485286695689",
+   "categoria": "pb",
+   "editoria": "POLÍTICA",
+   "story": "18143114122730519"
   }
  },
  "tentativas": {
@@ -2605,6 +2605,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798321833.002243,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798323621.5583022,
+ "ultimo_tipo": "video"
 }
