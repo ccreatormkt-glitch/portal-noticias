@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18226547782351405": {
-   "ts": 1797712014.7266366,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Incêndio em Boqueirão atinge casa na Rua Félix Araújo na no"
-  },
-  "17921823699513390": {
-   "ts": 1797712018.06037,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DhIQ_PYOS_H: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
   "18400530499161061": {
    "ts": 1797712061.14709,
    "status": "pulado",
@@ -2293,6 +2283,19 @@
    "categoria": "cg",
    "editoria": "MUNDO",
    "story": "18089710601346259"
+  },
+  "18081260630757988": {
+   "ts": 1798271233.909536,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Incêndio em casa de repouso em Porto Belo deixa treze morto"
+  },
+  "18177147448461130": {
+   "ts": 1798271322.0316024,
+   "status": "publicado",
+   "nota": "18460487737134616",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18123498464037872"
   }
  },
  "tentativas": {
@@ -2580,6 +2583,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798269707.7950535,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
