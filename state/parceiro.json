@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18103074395449305": {
-   "ts": 1797792261.5858202,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Castra+ Paraíba agenda 140 castrações para cães e gatos no V"
-  },
-  "18111320453357497": {
-   "ts": 1797792283.5753195,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Incêndio em João Pessoa mobiliza equipes em área próxima ao"
-  },
   "18121250267590081": {
    "ts": 1797792308.7145743,
    "status": "pulado",
@@ -2309,6 +2299,19 @@
    "ts": 1798370304.5885289,
    "status": "pulado",
    "nota": "mesmo fato já postado: Polícia investiga sumiço de estudante que vinha de Recife co"
+  },
+  "18121323641588687": {
+   "ts": 1798376417.7041082,
+   "status": "pulado",
+   "nota": "texto ainda parecido com a fonte"
+  },
+  "18137442214774746": {
+   "ts": 1798376614.4285412,
+   "status": "publicado",
+   "nota": "18197102137408481",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18484315750138755"
   }
  },
  "tentativas": {
@@ -2596,6 +2599,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798376034.6144445,
- "ultimo_tipo": "video"
+ "aguardando": 1798376658.7738662,
+ "ultimo_tipo": "imagem"
 }
