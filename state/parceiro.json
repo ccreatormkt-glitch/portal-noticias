@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17981938917141024": {
-   "ts": 1797736208.1817772,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Campina Grande e Exército fazem feirão de emprego nesta quar"
-  },
   "18580424008072432": {
    "ts": 1797736212.480189,
    "status": "erro",
@@ -2315,6 +2310,14 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "17895890319687968"
+  },
+  "18030578213944932": {
+   "ts": 1798345511.5609994,
+   "status": "publicado",
+   "nota": "18136946503699373",
+   "categoria": "pb",
+   "editoria": "CLIMA",
+   "story": "17931383376202452"
   }
  },
  "tentativas": {
@@ -2599,9 +2602,10 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1
+  "18187312744441043": 1,
+  "18254253109313335": 1
  },
  "refazer": {},
- "aguardando": 1798343881.3542926,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798345561.0051944,
+ "ultimo_tipo": "video"
 }
