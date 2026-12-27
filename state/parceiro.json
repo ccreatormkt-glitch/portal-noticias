@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17918363751603632": {
-   "ts": 1797813139.961085,
-   "status": "pulado",
-   "nota": "O material recebido é apenas propaganda de um serviço privado, sem qualquer fato noticioso, utilidade pública ou interesse coletivo."
-  },
   "18060887411812480": {
    "ts": 1797813160.041025,
    "status": "pulado",
@@ -2323,6 +2318,14 @@
    "categoria": "cg",
    "editoria": "POLÍTICA",
    "story": "17919684039574162"
+  },
+  "18394922371234715": {
+   "ts": 1798412060.376917,
+   "status": "publicado",
+   "nota": "18656080150041454",
+   "categoria": "cg",
+   "editoria": "TRÂNSITO",
+   "story": "18194571451416218"
   }
  },
  "tentativas": {
@@ -2610,6 +2613,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798411651.527009,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798412104.4806778,
+ "ultimo_tipo": "video"
 }
