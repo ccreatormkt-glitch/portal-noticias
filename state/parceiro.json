@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "17977414416072884": {
-   "ts": 1797736230.4554963,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Incêndio em Boqueirão atinge casa na Rua Félix Araújo na no"
-  },
-  "18129047905729065": {
-   "ts": 1797736304.5932214,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Ataque a tiros mata jovem e fere duas pessoas em Alagoa Nova"
-  },
-  "17916306228575733": {
-   "ts": 1797738083.9396248,
-   "status": "publicado",
-   "nota": "17958471612345640",
-   "categoria": "jp",
-   "editoria": "TRÂNSITO",
-   "story": "18006496140029956"
-  },
   "18422894134081233": {
    "ts": 1797767562.274318,
    "status": "publicado",
@@ -2321,6 +2303,21 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18049061825842190"
+  },
+  "18126054571988912": {
+   "ts": 1798348750.6021235,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Pai é preso após esfaquear filho de 17 anos em Areia"
+  },
+  "18028930682952809": {
+   "ts": 1798349121.52621,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Homens matam rapaz de 18 anos em confraternização no Sítio T"
+  },
+  "18069744356549862": {
+   "ts": 1798349404.5741274,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Pai é preso após esfaquear filho de 17 anos em Areia"
   }
  },
  "tentativas": {
@@ -2606,9 +2603,17 @@
   "18489345094188246": 1,
   "17981448224935977": 1,
   "18187312744441043": 1,
-  "18254253109313335": 1
+  "18254253109313335": 2,
+  "18227129500356802": 1,
+  "18113405432624089": 1,
+  "17902442550410749": 1,
+  "18145597567621546": 1,
+  "18018304124768016": 1,
+  "18115236770216280": 1,
+  "18224234047361810": 1,
+  "18103807130114681": 1
  },
  "refazer": {},
- "aguardando": 1798347451.1654086,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
