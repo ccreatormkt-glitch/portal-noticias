@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18422894134081233": {
-   "ts": 1797767562.274318,
-   "status": "publicado",
-   "nota": "18122720516276896",
-   "categoria": "pb",
-   "editoria": "CLIMA",
-   "story": "18138318451600158"
-  },
-  "18042412976852294": {
-   "ts": 1797768742.2502022,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Presidente de Cuba admite falhas na economia e projeta ano d"
-  },
   "18086623025437840": {
    "ts": 1797768756.6805892,
    "status": "pulado",
@@ -2318,6 +2305,16 @@
    "ts": 1798349404.5741274,
    "status": "pulado",
    "nota": "mesmo fato já postado: Pai é preso após esfaquear filho de 17 anos em Areia"
+  },
+  "18254253109313335": {
+   "ts": 1798351527.434662,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DhbIWtcOPEW: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "18227129500356802": {
+   "ts": 1798351700.9657712,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lula nomeia Camilo Santana para a Casa Civil e muda nove min"
   }
  },
  "tentativas": {
@@ -2603,17 +2600,15 @@
   "18489345094188246": 1,
   "17981448224935977": 1,
   "18187312744441043": 1,
-  "18254253109313335": 2,
-  "18227129500356802": 1,
-  "18113405432624089": 1,
-  "17902442550410749": 1,
-  "18145597567621546": 1,
-  "18018304124768016": 1,
-  "18115236770216280": 1,
-  "18224234047361810": 1,
-  "18103807130114681": 1
+  "18113405432624089": 2,
+  "17902442550410749": 2,
+  "18145597567621546": 2,
+  "18018304124768016": 2,
+  "18115236770216280": 2,
+  "18224234047361810": 2,
+  "18103807130114681": 2
  },
  "refazer": {},
- "aguardando": 1798349997.8831093,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
