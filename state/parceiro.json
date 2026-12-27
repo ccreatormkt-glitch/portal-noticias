@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17933185359184039": {
-   "ts": 1797792236.4791205,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.92): Resíduos de petróleo surgem em praias de João Pessoa e mais "
-  },
   "18103074395449305": {
    "ts": 1797792261.5858202,
    "status": "pulado",
@@ -2309,6 +2304,11 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18116876390580019"
+  },
+  "17987039679140130": {
+   "ts": 1798370304.5885289,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia investiga sumiço de estudante que vinha de Recife co"
   }
  },
  "tentativas": {
@@ -2596,6 +2596,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798369896.0234563,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
