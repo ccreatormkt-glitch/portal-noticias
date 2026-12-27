@@ -3925,3 +3925,6 @@
 {"ts": "2026-12-27T01:29:10", "event": "gerado", "headline": "1ª Companhia do 3º BPM amplia presença policial nas lojas de Patos", "source": "Folha Patoense, Patos Online", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T01:29:57", "event": "published", "headline": "1ª Companhia do 3º BPM amplia vigilância no comércio de Patos", "source": "Folha Patoense, Patos Online", "ig_id": "18131896759803666", "note": ""}
 {"ts": "2026-12-27T01:30:34", "event": "story", "headline": "1ª Companhia do 3º BPM amplia presença policial nas lojas de Patos", "source": "", "ig_id": "18195910216420588", "note": ""}
+{"ts": "2026-12-27T02:37:05", "event": "pulado", "headline": "Loja é invadida e roubada no Dia de Natal, no Centro de Campina Grande; VÍDEO", "source": "", "ig_id": "", "note": "mesmo fato já postado: Operação Paiol mira comércio de armas e munições para facçõe"}
+{"ts": "2026-12-27T02:45:33", "event": "gerado", "headline": "Marcelo Kariri é o novo diplomata indígena do Itamaraty", "source": "Portal Sertão da Paraíba, g1 Paraíba e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T02:45:33", "event": "falha_publicacao", "headline": "Marcelo Kariri é o novo diplomata indígena do Itamaraty", "source": "Portal Sertão da Paraíba, g1 Paraíba e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
