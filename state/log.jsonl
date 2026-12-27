@@ -3954,3 +3954,7 @@
 {"ts": "2026-12-27T06:33:37", "event": "gerado", "headline": "José Sarney apresenta melhora no estado de saúde e volta a caminhar", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T06:33:37", "event": "falha_publicacao", "headline": "José Sarney apresenta melhora no estado de saúde e volta a caminhar", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-27T06:48:11", "event": "pulado", "headline": "Palmeiras se acerta com \"Messi da Tanzânia\" e disputa atacante senegalês com Barcelona", "source": "", "ig_id": "", "note": "mesmo fato já postado: Brasília sedia final da Supercopa Rei entre Flamengo e Palme"}
+{"ts": "2026-12-27T06:56:24", "event": "pulado", "headline": "Uiraúna terá sol entre nuvens e máxima de 36°C neste domingo (27)", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.90): Teixeira atinge 36°C de temperatura máxima nesta quinta-feir"}
+{"ts": "2026-12-27T07:10:41", "event": "gerado", "headline": "PM apreende 1,6 kg de drogas e detém trio em Catolé do Rocha", "source": "Patos Online", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T07:11:22", "event": "published", "headline": "PM apreende 1,6 kg de drogas e detém trio em Catolé do Rocha", "source": "Patos Online", "ig_id": "18142079236655837", "note": ""}
+{"ts": "2026-12-27T07:12:00", "event": "story", "headline": "PM apreende 1,6 kg de drogas e detém trio em Catolé do Rocha", "source": "", "ig_id": "18025890782960689", "note": ""}
