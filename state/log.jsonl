@@ -3944,3 +3944,5 @@
 {"ts": "2026-12-27T05:23:30", "event": "pulado", "headline": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.91): Termômetros em São Paulo marcam 36,6 °C e batem recorde hist"}
 {"ts": "2026-12-27T05:37:07", "event": "gerado", "headline": "Delegacia de Homicídios apura morte de adolescente de 16 anos na Cidade de Deus", "source": "Agência Brasil, Portal CZN", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T05:37:49", "event": "published", "headline": "Delegacia de Homicídios apura morte de adolescente de 16 anos na Cidade de Deus", "source": "Agência Brasil, Portal CZN", "ig_id": "18092866325291913", "note": ""}
+{"ts": "2026-12-27T06:03:32", "event": "gerado", "headline": "Série sobre Harry Potter revela admiração do bruxo por Maradona", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T06:03:32", "event": "falha_publicacao", "headline": "Série sobre Harry Potter revela admiração do bruxo por Maradona", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
