@@ -3935,3 +3935,5 @@
 {"ts": "2026-12-27T02:58:25", "event": "story", "headline": "Marcelo Kariri representa povos originários na diplomacia brasileira", "source": "", "ig_id": "18232505101342468", "note": ""}
 {"ts": "2026-12-27T03:34:35", "event": "gerado", "headline": "Trump avalia possível ataque militar a Cuba com exibição de poderio dos EUA", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T03:34:35", "event": "falha_publicacao", "headline": "Trump avalia possível ataque militar a Cuba com exibição de poderio dos EUA", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-27T03:43:23", "event": "gerado", "headline": "Trump avalia ataque militar a Cuba com exibição de poderio dos EUA", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T03:43:23", "event": "falha_publicacao", "headline": "Trump avalia possível ataque militar a Cuba com exibição de poderio dos EUA", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
