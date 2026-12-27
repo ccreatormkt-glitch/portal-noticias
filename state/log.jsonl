@@ -3983,3 +3983,6 @@
 {"ts": "2026-12-27T11:22:24", "event": "pulado", "headline": "PF prende advogado que ameaçou matar Lula e apoiadores", "source": "", "ig_id": "", "note": "Material insuficiente e vago, contendo apenas a manchete sem detalhes como local, data ou contexto da prisão, impedindo o resumo fiel sem invenção de dados."}
 {"ts": "2026-12-27T11:28:28", "event": "gerado", "headline": "Veterinária fecha consultório para vender conteúdo erótico em São Paulo", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T11:29:15", "event": "published", "headline": "Veterinária fecha consultório para vender conteúdo erótico em São Paulo", "source": "g1", "ig_id": "17951456700382956", "note": ""}
+{"ts": "2026-12-27T11:50:09", "event": "gerado", "headline": "Homem de 19 anos morre baleado em festa na área rural de Patos", "source": "83 Agora, ParaibaOnline", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T11:50:56", "event": "published", "headline": "Homem de 19 anos morre baleado em festa na área rural de Patos", "source": "83 Agora, ParaibaOnline", "ig_id": "17874293931658518", "note": ""}
+{"ts": "2026-12-27T11:51:56", "event": "story", "headline": "Homem de 19 anos morre baleado em festa na área rural de Patos", "source": "", "ig_id": "18124454917779135", "note": ""}
