@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "17950292145382702": {
-   "ts": 1797725906.6244948,
-   "status": "publicado",
-   "nota": "17981911809152072",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18114014150576429"
-  },
   "18078223895488418": {
    "ts": 1797727942.6707463,
    "status": "publicado",
@@ -2318,6 +2310,14 @@
    "categoria": "pb",
    "editoria": "POLÍTICA",
    "story": "18143114122730519"
+  },
+  "18141879748645461": {
+   "ts": 1798336949.2330382,
+   "status": "publicado",
+   "nota": "18138202783865219",
+   "categoria": "jp",
+   "editoria": "CLIMA",
+   "story": "18022881600004735"
   }
  },
  "tentativas": {
@@ -2605,6 +2605,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798336478.6236439,
- "ultimo_tipo": "video"
+ "aguardando": 1798336993.2069147,
+ "ultimo_tipo": "imagem"
 }
