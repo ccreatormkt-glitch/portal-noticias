@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18001297083056840": {
-   "ts": 1797733814.7543035,
-   "status": "publicado",
-   "nota": "18106124054067300",
-   "categoria": "cg",
-   "editoria": "SAÚDE",
-   "story": "18351741181287703"
-  },
-  "18661962505057170": {
-   "ts": 1797736191.6502209,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Pollyanna Werton articula em Brasília nova universidade fede"
-  },
   "17981938917141024": {
    "ts": 1797736208.1817772,
    "status": "pulado",
@@ -2315,6 +2302,19 @@
    "categoria": "pb",
    "editoria": "CIDADE",
    "story": "18002225604099627"
+  },
+  "17904124953393495": {
+   "ts": 1798342627.0372193,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Inmet coloca 58 cidades da Paraíba sob alerta máximo de calo"
+  },
+  "18687046048008165": {
+   "ts": 1798342754.10134,
+   "status": "publicado",
+   "nota": "18362306812264214",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "17895890319687968"
   }
  },
  "tentativas": {
@@ -2602,6 +2602,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798340834.7451909,
- "ultimo_tipo": "video"
+ "aguardando": 1798342795.182271,
+ "ultimo_tipo": "imagem"
 }
