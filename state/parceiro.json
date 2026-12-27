@@ -1,49 +1,5 @@
 {
  "vistos": {
-  "18086623025437840": {
-   "ts": 1797768756.6805892,
-   "status": "pulado",
-   "nota": "O material é propaganda comercial de uma loja, não contendo fatos jornalísticos ou utilidade pública."
-  },
-  "18086791322432108": {
-   "ts": 1797768779.2481847,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.92): Faculdades de Medicina da Paraíba têm novos conceitos no Ena"
-  },
-  "18081190379469079": {
-   "ts": 1797770792.1941247,
-   "status": "publicado",
-   "nota": "18120197135621399",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18434795365154252"
-  },
-  "18114447271900430": {
-   "ts": 1797772716.5291786,
-   "status": "publicado",
-   "nota": "18152400793583053",
-   "categoria": "cg",
-   "editoria": "POLÍTICA",
-   "story": "18225181582343819"
-  },
-  "18105139691662010": {
-   "ts": 1797777240.2448878,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.90): Sine-JP abre 714 vagas de emprego com salários de até R$ 3,6"
-  },
-  "18357513925253266": {
-   "ts": 1797777275.6049242,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Velório de Francisca de Lourdes Leitão ocorre nesta segunda "
-  },
-  "18173436994484505": {
-   "ts": 1797777377.7749481,
-   "status": "publicado",
-   "nota": "18152383522674555",
-   "categoria": "cg",
-   "editoria": "CULTURA",
-   "story": "18648440077012049"
-  },
   "18033976679874721": {
    "ts": 1797792196.7187567,
    "status": "pulado",
@@ -2315,6 +2271,41 @@
    "ts": 1798351700.9657712,
    "status": "pulado",
    "nota": "mesmo fato já postado: Lula nomeia Camilo Santana para a Casa Civil e muda nove min"
+  },
+  "18113405432624089": {
+   "ts": 1798352685.9294808,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17902442550410749": {
+   "ts": 1798352686.4608352,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18145597567621546": {
+   "ts": 1798352687.1198337,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18018304124768016": {
+   "ts": 1798352687.5993874,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18115236770216280": {
+   "ts": 1798352688.1488504,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18224234047361810": {
+   "ts": 1798352688.7543223,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18103807130114681": {
+   "ts": 1798352706.0444584,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2599,14 +2590,7 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1,
-  "18113405432624089": 2,
-  "17902442550410749": 2,
-  "18145597567621546": 2,
-  "18018304124768016": 2,
-  "18115236770216280": 2,
-  "18224234047361810": 2,
-  "18103807130114681": 2
+  "18187312744441043": 1
  },
  "refazer": {},
  "aguardando": 0,
