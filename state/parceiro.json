@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18236634541336590": {
-   "ts": 1797813102.207483,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: EUA enviam centenas de militares para base em Cuba para mano"
-  },
   "18130085722920382": {
    "ts": 1797813122.5255015,
    "status": "pulado",
@@ -2318,6 +2313,13 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18162565024515283"
+  },
+  "18143179336629063": {
+   "ts": 1798404467.508749,
+   "status": "publicado",
+   "nota": "18127460705083502",
+   "categoria": "brasil",
+   "editoria": "POLÍCIA"
   }
  },
  "tentativas": {
@@ -2605,6 +2607,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798403965.364535,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798404470.550801,
+ "ultimo_tipo": "video"
 }
