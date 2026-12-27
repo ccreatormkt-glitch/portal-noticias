@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18130085722920382": {
-   "ts": 1797813122.5255015,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Velório de Francisca de Lourdes Leitão ocorre nesta segunda "
-  },
-  "18162042940539404": {
-   "ts": 1797813132.2014651,
-   "status": "pulado",
-   "nota": "O conteúdo é uma mensagem de felicitação pessoal e não constitui uma notícia de interesse público ou fato jornalístico relevante para o portal."
-  },
   "17918363751603632": {
    "ts": 1797813139.961085,
    "status": "pulado",
@@ -2320,6 +2310,19 @@
    "nota": "18127460705083502",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "18033558038925756": {
+   "ts": 1798407820.2278864,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Inmet coloca 58 cidades da Paraíba sob alerta máximo de calo"
+  },
+  "17877395685641943": {
+   "ts": 1798407992.4692073,
+   "status": "publicado",
+   "nota": "18088768838380192",
+   "categoria": "cg",
+   "editoria": "POLÍTICA",
+   "story": "17919684039574162"
   }
  },
  "tentativas": {
@@ -2607,6 +2610,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798407372.9487817,
- "ultimo_tipo": "video"
+ "aguardando": 1798408033.4727306,
+ "ultimo_tipo": "imagem"
 }
