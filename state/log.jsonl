@@ -3918,3 +3918,5 @@
 {"ts": "2026-12-27T00:46:54", "event": "pulado", "headline": "Em MS, 45 municípios estão em situação de emergência por causa das enchentes", "source": "", "ig_id": "", "note": "repetida: Temporais isolam moradores e interditam estradas em Mato Grosso do Sul"}
 {"ts": "2026-12-27T00:50:42", "event": "gerado", "headline": "Calor extremo exige cuidados com a saúde para evitar riscos ao corpo", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T00:50:42", "event": "falha_publicacao", "headline": "Calor extremo exige cuidados com a saúde para evitar riscos ao corpo", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-27T00:59:06", "event": "gerado", "headline": "Ondas de calor aumentam risco de falhas no coração e nos rins no Brasil", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T01:00:36", "event": "published", "headline": "Calor extremo exige cuidados com a saúde para evitar riscos ao corpo", "source": "g1", "ig_id": "18032093015703909", "note": ""}
