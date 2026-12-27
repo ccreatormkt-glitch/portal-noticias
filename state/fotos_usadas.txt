@@ -921,3 +921,4 @@ materia:https://www.radarsertanejo.com/wp-content/uploads/2026/12/imagem-ilustra
 commons:4939202
 pixabay-video:77010
 materia:https://www.pbagora.com.br/storage/2023/07/entrega_viatura_patrulha_13_anos_lei_maria_da_penha_gov_07_08_19_4.jpg
+materia:https://pabhlonoticias.com/og/102628.jpg?v=3faf32a1
