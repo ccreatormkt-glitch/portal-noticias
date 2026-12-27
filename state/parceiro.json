@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18011439563791820": {
-   "ts": 1797792344.2381442,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público."
-  },
   "18108235841397663": {
    "ts": 1797792458.1273222,
    "status": "publicado",
@@ -2314,6 +2309,14 @@
    "nota": "18149432617717381",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "18115355188925902": {
+   "ts": 1798387346.344765,
+   "status": "publicado",
+   "nota": "18134285183303488",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18103586831118658"
   }
  },
  "tentativas": {
@@ -2601,6 +2604,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798386767.5673325,
- "ultimo_tipo": "video"
+ "aguardando": 1798387386.4215088,
+ "ultimo_tipo": "imagem"
 }
