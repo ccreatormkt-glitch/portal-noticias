@@ -3922,3 +3922,6 @@
 {"ts": "2026-12-27T01:00:36", "event": "published", "headline": "Calor extremo exige cuidados com a saúde para evitar riscos ao corpo", "source": "g1", "ig_id": "18032093015703909", "note": ""}
 {"ts": "2026-12-27T01:19:23", "event": "gerado", "headline": "1ª Companhia do 3º BPM amplia vigilância no comércio de Patos", "source": "Folha Patoense, Patos Online", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T01:19:23", "event": "falha_publicacao", "headline": "1ª Companhia do 3º BPM amplia vigilância no comércio de Patos", "source": "Folha Patoense, Patos Online", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-27T01:29:10", "event": "gerado", "headline": "1ª Companhia do 3º BPM amplia presença policial nas lojas de Patos", "source": "Folha Patoense, Patos Online", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T01:29:57", "event": "published", "headline": "1ª Companhia do 3º BPM amplia vigilância no comércio de Patos", "source": "Folha Patoense, Patos Online", "ig_id": "18131896759803666", "note": ""}
+{"ts": "2026-12-27T01:30:34", "event": "story", "headline": "1ª Companhia do 3º BPM amplia presença policial nas lojas de Patos", "source": "", "ig_id": "18195910216420588", "note": ""}
