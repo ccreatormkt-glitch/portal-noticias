@@ -3915,3 +3915,6 @@
 {"ts": "2026-12-26T23:52:28", "event": "story", "headline": "Pai é preso após esfaquear filho de 17 anos em Areia", "source": "", "ig_id": "18138147584481008", "note": ""}
 {"ts": "2026-12-27T00:31:05", "event": "gerado", "headline": "Justiça exige que EBC detalhe cobertura de show de Roger Waters", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T00:33:27", "event": "published", "headline": "Justiça exige que EBC detalhe cobertura de show de Roger Waters", "source": "g1", "ig_id": "18514767187111150", "note": ""}
+{"ts": "2026-12-27T00:46:54", "event": "pulado", "headline": "Em MS, 45 municípios estão em situação de emergência por causa das enchentes", "source": "", "ig_id": "", "note": "repetida: Temporais isolam moradores e interditam estradas em Mato Grosso do Sul"}
+{"ts": "2026-12-27T00:50:42", "event": "gerado", "headline": "Calor extremo exige cuidados com a saúde para evitar riscos ao corpo", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T00:50:42", "event": "falha_publicacao", "headline": "Calor extremo exige cuidados com a saúde para evitar riscos ao corpo", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
