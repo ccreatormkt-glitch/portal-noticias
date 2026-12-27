@@ -3933,3 +3933,5 @@
 {"ts": "2026-12-27T02:57:07", "event": "gerado", "headline": "Marcelo Kariri representa povos originários na diplomacia brasileira", "source": "Portal Sertão da Paraíba, g1 Paraíba e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T02:57:50", "event": "published", "headline": "Marcelo Kariri é o novo diplomata indígena do Itamaraty", "source": "Portal Sertão da Paraíba, g1 Paraíba e +2", "ig_id": "18364990057221260", "note": ""}
 {"ts": "2026-12-27T02:58:25", "event": "story", "headline": "Marcelo Kariri representa povos originários na diplomacia brasileira", "source": "", "ig_id": "18232505101342468", "note": ""}
+{"ts": "2026-12-27T03:34:35", "event": "gerado", "headline": "Trump avalia possível ataque militar a Cuba com exibição de poderio dos EUA", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T03:34:35", "event": "falha_publicacao", "headline": "Trump avalia possível ataque militar a Cuba com exibição de poderio dos EUA", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
