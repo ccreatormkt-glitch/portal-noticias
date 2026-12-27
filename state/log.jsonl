@@ -3960,3 +3960,5 @@
 {"ts": "2026-12-27T07:12:00", "event": "story", "headline": "PM apreende 1,6 kg de drogas e detém trio em Catolé do Rocha", "source": "", "ig_id": "18025890782960689", "note": ""}
 {"ts": "2026-12-27T07:54:22", "event": "gerado", "headline": "Tecnologia para idosos ganha novas ferramentas e foco em cuidadores até 2027", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T07:54:22", "event": "falha_publicacao", "headline": "Tecnologia para idosos ganha novas ferramentas e foco em cuidadores até 2027", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-27T08:09:01", "event": "gerado", "headline": "Gerontecnologia busca autonomia para idosos até 2027", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T08:09:53", "event": "published", "headline": "Tecnologia para idosos ganha novas ferramentas e foco em cuidadores até 2027", "source": "g1", "ig_id": "18133628137859472", "note": ""}
