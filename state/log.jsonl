@@ -3962,3 +3962,6 @@
 {"ts": "2026-12-27T07:54:22", "event": "falha_publicacao", "headline": "Tecnologia para idosos ganha novas ferramentas e foco em cuidadores até 2027", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-27T08:09:01", "event": "gerado", "headline": "Gerontecnologia busca autonomia para idosos até 2027", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-27T08:09:53", "event": "published", "headline": "Tecnologia para idosos ganha novas ferramentas e foco em cuidadores até 2027", "source": "g1", "ig_id": "18133628137859472", "note": ""}
+{"ts": "2026-12-27T08:35:34", "event": "gerado", "headline": "Polícia investiga sumiço de estudante que vinha de Recife com sinal em Santa Rita", "source": "G1, CBN Paraíba e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-27T08:36:18", "event": "published", "headline": "Polícia investiga sumiço de estudante que vinha de Recife com sinal em Santa Rita", "source": "G1, CBN Paraíba e +2", "ig_id": "18184566709443415", "note": ""}
+{"ts": "2026-12-27T08:37:01", "event": "story", "headline": "Polícia investiga sumiço de estudante que vinha de Recife com sinal em Santa Rita", "source": "", "ig_id": "18009871761041572", "note": ""}
