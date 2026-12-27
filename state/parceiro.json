@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "17939612520142137": {
-   "ts": 1797813054.8523083,
-   "status": "pulado",
-   "nota": "já está no Instagram:  MPPB investiga TIM por reajustes nas faturas na Paraíba"
-  },
-  "17977108560191555": {
-   "ts": 1797813075.0548887,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Castra+ Paraíba agenda 140 castrações para cães e gatos no V"
-  },
-  "18509260693111961": {
-   "ts": 1797813081.4206944,
-   "status": "pulado",
-   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público."
-  },
   "18236634541336590": {
    "ts": 1797813102.207483,
    "status": "pulado",
@@ -2315,6 +2300,24 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "17887102950541744"
+  },
+  "18174422329470863": {
+   "ts": 1798399820.788875,
+   "status": "pulado",
+   "nota": "IA: O conteúdo trata-se apenas de uma propaganda de venda de produtos, sem caráter jornalístico ou informativo."
+  },
+  "18114917812897767": {
+   "ts": 1798399846.344688,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lucas Ribeiro inaugura casas para famílias em São José de Es"
+  },
+  "18120034436138655": {
+   "ts": 1798400001.156435,
+   "status": "publicado",
+   "nota": "18098229704201784",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18162565024515283"
   }
  },
  "tentativas": {
@@ -2599,10 +2602,9 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1,
-  "18114917812897767": 1
+  "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798399497.6991878,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
