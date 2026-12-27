@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18033976679874721": {
-   "ts": 1797792196.7187567,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Piloto sobrevive após aeronave com banner publicitário mergu"
-  },
   "17933185359184039": {
    "ts": 1797792236.4791205,
    "status": "pulado",
@@ -2306,6 +2301,14 @@
    "ts": 1798352706.0444584,
    "status": "erro",
    "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17907188931681380": {
+   "ts": 1798362954.638092,
+   "status": "publicado",
+   "nota": "18165531352524976",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18116876390580019"
   }
  },
  "tentativas": {
@@ -2593,6 +2596,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798361906.3593943,
- "ultimo_tipo": "imagem"
+ "aguardando": 0,
+ "ultimo_tipo": "video"
 }
