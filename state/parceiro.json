@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18580424008072432": {
-   "ts": 1797736212.480189,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DhJOJaWskUN: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
   "17977414416072884": {
    "ts": 1797736230.4554963,
    "status": "pulado",
@@ -2318,6 +2313,14 @@
    "categoria": "pb",
    "editoria": "CLIMA",
    "story": "17931383376202452"
+  },
+  "18138730357683998": {
+   "ts": 1798346960.9807425,
+   "status": "publicado",
+   "nota": "18063412679658021",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18049061825842190"
   }
  },
  "tentativas": {
@@ -2606,6 +2609,6 @@
   "18254253109313335": 1
  },
  "refazer": {},
- "aguardando": 1798346488.4296453,
- "ultimo_tipo": "video"
+ "aguardando": 1798347009.2120278,
+ "ultimo_tipo": "imagem"
 }
