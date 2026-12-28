@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18128349742968294": {
-   "ts": 1797837405.1379037,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DhMQYAFOCHq: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
-  "17936837889166064": {
-   "ts": 1797837441.4106658,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18511432516098957": {
-   "ts": 1797852007.028205,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia Civil ocupa bairros de Cabedelo contra facções"
-  },
   "18103176617478528": {
    "ts": 1797852027.5428214,
    "status": "pulado",
@@ -2328,6 +2313,24 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "17913740301333543"
+  },
+  "17913924846671439": {
+   "ts": 1798460493.5121272,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Ataque de houthis a aeroporto em Riad deixa 13 mortos e cent"
+  },
+  "18085100885726043": {
+   "ts": 1798460543.1782308,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia investiga sumiço de estudante que vinha de Recife co"
+  },
+  "18026573354984087": {
+   "ts": 1798460753.3810542,
+   "status": "publicado",
+   "nota": "18000566775024624",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18134114860651684"
   }
  },
  "tentativas": {
@@ -2615,6 +2618,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798460103.4651213,
- "ultimo_tipo": "video"
+ "aguardando": 1798460795.8900206,
+ "ultimo_tipo": "imagem"
 }
