@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18183869644382489": {
-   "ts": 1797868067.0252357,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Paciente de 30 anos morre por mpox em São Paulo"
-  },
   "18148337122616308": {
    "ts": 1797868177.2650404,
    "status": "publicado",
@@ -2329,6 +2324,11 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17908845201366624"
+  },
+  "18116128664189035": {
+   "ts": 1798469857.5991547,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
   }
  },
  "tentativas": {
@@ -2616,6 +2616,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798468781.290617,
+ "aguardando": 1798469859.66382,
  "ultimo_tipo": "imagem"
 }
