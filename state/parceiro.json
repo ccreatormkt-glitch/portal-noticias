@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18135218710833449": {
-   "ts": 1797885957.473806,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Resíduos de petróleo surgem em praias de João Pessoa e mais "
-  },
-  "17898502203621813": {
-   "ts": 1797885978.865114,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Lula não saúda Donald Trump durante cúpula do G20"
-  },
   "18174988873478613": {
    "ts": 1797886017.1719184,
    "status": "pulado",
@@ -2330,6 +2320,19 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18123038018024620"
+  },
+  "18122232628818841": {
+   "ts": 1798487378.4454875,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Inmet coloca 58 cidades da Paraíba sob alerta máximo de calo"
+  },
+  "17904215727396018": {
+   "ts": 1798487509.036181,
+   "status": "publicado",
+   "nota": "18507279832104949",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18068653058647515"
   }
  },
  "tentativas": {
@@ -2618,6 +2621,6 @@
   "17884982052631970": 1
  },
  "refazer": {},
- "aguardando": 1798487104.9071958,
- "ultimo_tipo": "video"
+ "aguardando": 1798487556.4838738,
+ "ultimo_tipo": "imagem"
 }
