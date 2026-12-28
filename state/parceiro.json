@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "18135245155837032": {
-   "ts": 1797879774.2416077,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia Civil ocupa bairros de Cabedelo contra facções"
-  },
-  "18103380323439500": {
-   "ts": 1797879936.6003852,
-   "status": "publicado",
-   "nota": "18653788171036696",
-   "categoria": "jp",
-   "editoria": "POLÍTICA",
-   "story": "18121400543120264"
-  },
-  "18119777162147803": {
-   "ts": 1797885909.8928683,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.93): Resíduos de petróleo surgem em praias de João Pessoa e mais "
-  },
   "18135218710833449": {
    "ts": 1797885957.473806,
    "status": "pulado",
@@ -2330,6 +2312,24 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18082486031585422"
+  },
+  "18092839460710185": {
+   "ts": 1798485061.1528041,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18165664123516551": {
+   "ts": 1798485078.2752743,
+   "status": "pulado",
+   "nota": "IA: O vídeo enviado não contém notícia, apenas uma fala repetitiva e desconexa que não condiz com o texto da legenda."
+  },
+  "18189546268436486": {
+   "ts": 1798485312.4102979,
+   "status": "publicado",
+   "nota": "17923269246509940",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18123038018024620"
   }
  },
  "tentativas": {
@@ -2614,9 +2614,10 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1
+  "18187312744441043": 1,
+  "17884982052631970": 1
  },
  "refazer": {},
- "aguardando": 1798483823.6357768,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798485433.4698293,
+ "ultimo_tipo": "video"
 }
