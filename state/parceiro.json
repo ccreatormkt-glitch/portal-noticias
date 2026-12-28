@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "18148337122616308": {
-   "ts": 1797868177.2650404,
-   "status": "publicado",
-   "nota": "18047229848840091",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "17921968488493718"
-  },
   "17950530102377609": {
    "ts": 1797872474.5407639,
    "status": "publicado",
@@ -2329,6 +2321,13 @@
    "ts": 1798469857.5991547,
    "status": "pulado",
    "nota": "tema proibido (filtro fixo)"
+  },
+  "18409527103206014": {
+   "ts": 1798471694.5146105,
+   "status": "publicado",
+   "nota": "18123787184110283",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
@@ -2616,6 +2615,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798469859.66382,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798471701.244068,
+ "ultimo_tipo": "video"
 }
