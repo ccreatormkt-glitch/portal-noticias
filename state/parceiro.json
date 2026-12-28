@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "18004524405009543": {
-   "ts": 1797875590.4362404,
-   "status": "publicado",
-   "nota": "18135062863880572",
-   "categoria": "pb",
-   "editoria": "SAÚDE",
-   "story": "18002444421109059"
-  },
   "17928748911446243": {
    "ts": 1797879705.1931372,
    "status": "pulado",
@@ -2328,6 +2320,13 @@
    "categoria": "cg",
    "editoria": "CULTURA",
    "story": "18122617415139596"
+  },
+  "18398731783228333": {
+   "ts": 1798481702.9952738,
+   "status": "publicado",
+   "nota": "18048352574838608",
+   "categoria": "brasil",
+   "editoria": "CULTURA"
   }
  },
  "tentativas": {
@@ -2615,6 +2614,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798481030.0811071,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798481710.9463665,
+ "ultimo_tipo": "video"
 }
