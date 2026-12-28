@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17917450530665353": {
-   "ts": 1797868029.6056602,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Criminosos matam jovem de Diamante na SP-332 em Engenheiro C"
-  },
   "18183869644382489": {
    "ts": 1797868067.0252357,
    "status": "pulado",
@@ -2326,6 +2321,14 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18245441686317502"
+  },
+  "18146487889714988": {
+   "ts": 1798468733.1631446,
+   "status": "publicado",
+   "nota": "18105317123552111",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "17908845201366624"
   }
  },
  "tentativas": {
@@ -2613,6 +2616,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798468250.406042,
- "ultimo_tipo": "video"
+ "aguardando": 1798468781.290617,
+ "ultimo_tipo": "imagem"
 }
