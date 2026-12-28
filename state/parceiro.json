@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17928748911446243": {
-   "ts": 1797879705.1931372,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Brasil registra temperaturas acima da média com a chegada do"
-  },
   "18135245155837032": {
    "ts": 1797879774.2416077,
    "status": "pulado",
@@ -2327,6 +2322,14 @@
    "nota": "18048352574838608",
    "categoria": "brasil",
    "editoria": "CULTURA"
+  },
+  "17896900281456679": {
+   "ts": 1798482758.0489602,
+   "status": "publicado",
+   "nota": "18105263705556758",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18082486031585422"
   }
  },
  "tentativas": {
@@ -2614,6 +2617,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798481710.9463665,
- "ultimo_tipo": "video"
+ "aguardando": 1798482798.4078774,
+ "ultimo_tipo": "imagem"
 }
