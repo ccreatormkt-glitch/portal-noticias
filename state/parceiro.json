@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "17948851254388904": {
-   "ts": 1797828832.6299329,
-   "status": "publicado",
-   "nota": "18102464657247159",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18121664945038938"
-  },
   "18086565245368467": {
    "ts": 1797831714.9605863,
    "status": "publicado",
@@ -2329,6 +2321,14 @@
    "categoria": "pb",
    "editoria": "PARAÍBA",
    "story": "18092712851718026"
+  },
+  "17920147611559763": {
+   "ts": 1798428326.9557607,
+   "status": "publicado",
+   "nota": "18139351738738327",
+   "categoria": "jp",
+   "editoria": "CIDADE",
+   "story": "17925867435242076"
   }
  },
  "tentativas": {
@@ -2616,6 +2616,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798426875.333346,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798428369.8874214,
+ "ultimo_tipo": "video"
 }
