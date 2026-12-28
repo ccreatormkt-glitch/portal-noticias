@@ -1,48 +1,5 @@
 {
  "vistos": {
-  "18103176617478528": {
-   "ts": 1797852027.5428214,
-   "status": "pulado",
-   "nota": "IA: O vídeo enviado não contém conteúdo informativo ou fala, apenas repetições sem sentido."
-  },
-  "18488226439118138": {
-   "ts": 1797852058.5288923,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia pericia restos mortais achados em antigo tanque de e"
-  },
-  "17905917387681241": {
-   "ts": 1797854924.2435184,
-   "status": "publicado",
-   "nota": "18121934990594005",
-   "categoria": "cg",
-   "editoria": "BRASIL",
-   "story": "17970876953982786"
-  },
-  "18018461099781890": {
-   "ts": 1797859496.9849062,
-   "status": "publicado",
-   "nota": "18448567807177987",
-   "categoria": "brasil",
-   "editoria": "CULTURA"
-  },
-  "18126593266949675": {
-   "ts": 1797863026.4429183,
-   "status": "publicado",
-   "nota": "18153627712602198",
-   "categoria": "pb",
-   "editoria": "POLÍTICA",
-   "story": "18425687812155830"
-  },
-  "18038344418856193": {
-   "ts": 1797867821.7656417,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.95): Operação Paiol mira comércio de armas e munições para facçõe"
-  },
-  "17924433339538768": {
-   "ts": 1797867903.7001705,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Carro atinge poste e trava trânsito na via Dinamérica em Cam"
-  },
   "17917450530665353": {
    "ts": 1797868029.6056602,
    "status": "pulado",
@@ -2331,6 +2288,44 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18134114860651684"
+  },
+  "18026897717987624": {
+   "ts": 1798465596.5800664,
+   "status": "pulado",
+   "nota": "IA: O vídeo não contém informações noticiosas, apenas uma fala repetitiva sem conteúdo, e a legenda descreve um evento sem localização, data ou confirmação oficial."
+  },
+  "18602109880068691": {
+   "ts": 1798465611.27735,
+   "status": "pulado",
+   "nota": "IA: O conteúdo é uma peça publicitária de um estabelecimento comercial, não se tratando de uma notícia."
+  },
+  "18121570733622863": {
+   "ts": 1798465691.2689857,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Toinho Marques assume comando da Secretaria de Esporte, Laze"
+  },
+  "18040157564674080": {
+   "ts": 1798465712.7083356,
+   "status": "pulado",
+   "nota": "IA: O material é apenas um anúncio institucional de outro veículo sobre a divulgação de uma retrospectiva, sem nenhum fato jornalístico específico."
+  },
+  "17883782475564588": {
+   "ts": 1798465820.4364212,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Ataque a tiros deixa uma morta e uma ferida em Campina Gran"
+  },
+  "17963179863301235": {
+   "ts": 1798465860.0929294,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18392583754236099": {
+   "ts": 1798466037.3650227,
+   "status": "publicado",
+   "nota": "17916371853309581",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18245441686317502"
   }
  },
  "tentativas": {
@@ -2618,6 +2613,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798465286.9779484,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798466077.8199518,
+ "ultimo_tipo": "video"
 }
