@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "17986325421136580": {
-   "ts": 1797813384.677233,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma propaganda de uma arena esportiva, sem conter fatos noticiosos, utilidade pública ou informações de interesse coletivo que justifiquem uma notícia."
-  },
-  "18122682061799094": {
-   "ts": 1797813516.5619726,
-   "status": "publicado",
-   "nota": "17943247518122286",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "18352919374275244": {
-   "ts": 1797817110.476982,
-   "status": "publicado",
-   "nota": "18420728659093625",
-   "categoria": "cg",
-   "editoria": "CULTURA",
-   "story": "17877049245649182"
-  },
   "18158302489556850": {
    "ts": 1797821493.217446,
    "status": "publicado",
@@ -2329,6 +2309,24 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18105664436656917"
+  },
+  "18121563410616617": {
+   "ts": 1798419269.762296,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Toinho Marques assume comando da Secretaria de Esporte, Laze"
+  },
+  "18115504574276722": {
+   "ts": 1798419299.2174256,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Polícia investiga sumiço de estudante que vinha de Recife co"
+  },
+  "18363689458264235": {
+   "ts": 1798419541.08328,
+   "status": "publicado",
+   "nota": "18119170055332753",
+   "categoria": "sertao",
+   "editoria": "POLÍCIA",
+   "story": "18087953246401276"
   }
  },
  "tentativas": {
@@ -2616,6 +2614,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798417690.1408818,
+ "aguardando": 1798419577.9261456,
  "ultimo_tipo": "imagem"
 }
