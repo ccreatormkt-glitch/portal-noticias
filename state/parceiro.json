@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "18114249161236089": {
-   "ts": 1797890733.229702,
-   "status": "publicado",
-   "nota": "18250667503315208",
-   "categoria": "cg",
-   "editoria": "POLÍTICA",
-   "story": "18291174961289473"
-  },
-  "18134155387942618": {
-   "ts": 1797893103.6429656,
-   "status": "erro",
-   "nota": "a IA não conseguiu escrever sem repetir o original"
-  },
-  "18018888548762583": {
-   "ts": 1797893134.8072066,
-   "status": "pulado",
-   "nota": "IA: A fala do vídeo é composta por frases desconexas e sem sentido, não correspondendo ao conteúdo da legenda fornecida."
-  },
-  "17988265373904369": {
-   "ts": 1797893285.728707,
-   "status": "publicado",
-   "nota": "18129237125292860",
-   "categoria": "brasil",
-   "editoria": "POLÍTICA"
-  },
-  "18341750503263340": {
-   "ts": 1797894780.1600492,
-   "status": "pulado",
-   "nota": "texto ainda parecido com a fonte"
-  },
   "17918801868485995": {
    "ts": 1797894987.968996,
    "status": "publicado",
@@ -2332,6 +2302,34 @@
    "nota": "17916228285596844",
    "categoria": "brasil",
    "editoria": "BRASIL"
+  },
+  "18109975097364413": {
+   "ts": 1798496708.1436863,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Trabalhador rural morre após tiros em propriedade no Conde"
+  },
+  "17892263511691206": {
+   "ts": 1798496771.3528473,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Gestão de Lucas Ribeiro é a sétima mais bem avaliada do Bras"
+  },
+  "18140398087677811": {
+   "ts": 1798496799.1452448,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Gestão de Lucas Ribeiro é a sétima mais bem avaliada do Bras"
+  },
+  "17948349336399661": {
+   "ts": 1798496827.5118523,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Homens matam rapaz de 18 anos em confraternização no Sítio T"
+  },
+  "18093493247322786": {
+   "ts": 1798497111.5388281,
+   "status": "publicado",
+   "nota": "17916552387597265",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18092627675304737"
   }
  },
  "tentativas": {
@@ -2619,6 +2617,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798496375.086129,
- "ultimo_tipo": "video"
+ "aguardando": 1798497153.180636,
+ "ultimo_tipo": "imagem"
 }
