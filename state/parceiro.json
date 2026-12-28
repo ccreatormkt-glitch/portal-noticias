@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "17918612016666389": {
-   "ts": 1797826467.7575881,
-   "status": "publicado",
-   "nota": "18387866617243307",
-   "categoria": "brasil",
-   "editoria": "ESPORTE"
-  },
-  "18106460174195775": {
-   "ts": 1797828481.2605493,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Natal Iluminado de Campina Grande tem atrações culturais gra"
-  },
   "17948851254388904": {
    "ts": 1797828832.6299329,
    "status": "publicado",
@@ -2328,6 +2316,19 @@
    "categoria": "sertao",
    "editoria": "POLÍCIA",
    "story": "17925585435546625"
+  },
+  "18112509032143922": {
+   "ts": 1798425451.7923121,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Homem esfaqueia ex-sogra em Marizópolis após não aceitar fim"
+  },
+  "18217282924366399": {
+   "ts": 1798425765.7411993,
+   "status": "publicado",
+   "nota": "17964548148295367",
+   "categoria": "pb",
+   "editoria": "PARAÍBA",
+   "story": "18092712851718026"
   }
  },
  "tentativas": {
@@ -2615,6 +2616,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798423945.5027924,
- "ultimo_tipo": "video"
+ "aguardando": 1798425833.24603,
+ "ultimo_tipo": "imagem"
 }
