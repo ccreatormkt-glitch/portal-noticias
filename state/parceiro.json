@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18174988873478613": {
-   "ts": 1797886017.1719184,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.91): Resíduos de petróleo surgem em praias de João Pessoa e mais "
-  },
-  "18143292970631259": {
-   "ts": 1797886130.7510402,
-   "status": "publicado",
-   "nota": "18122383651821833",
-   "categoria": "pb",
-   "editoria": "POLÍCIA",
-   "story": "18124991465082890"
-  },
   "18114249161236089": {
    "ts": 1797890733.229702,
    "status": "publicado",
@@ -2333,6 +2320,18 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18068653058647515"
+  },
+  "18150205876611201": {
+   "ts": 1798493407.4530623,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.91): Polícia prende mototaxista investigado pelo sumiço de jovem "
+  },
+  "17884982052631970": {
+   "ts": 1798493706.8720953,
+   "status": "publicado",
+   "nota": "17916228285596844",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
@@ -2617,10 +2616,9 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1,
-  "17884982052631970": 1
+  "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798493071.8300812,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798493715.736458,
+ "ultimo_tipo": "video"
 }
