@@ -4184,3 +4184,7 @@
 {"ts": "2026-12-28T22:38:32", "event": "story", "headline": "DHE prende jovem e retira 39 tabletes de maconha de imóvel no São Sebastião em Patos", "source": "", "ig_id": "17945722122459803", "note": ""}
 {"ts": "2026-12-28T23:19:20", "event": "gerado", "headline": "Censo Escolar aponta queda na reprovação do ensino médio na Paraíba em 2025", "source": "g1 Paraíba, Catolé News e +6", "ig_id": "", "note": ""}
 {"ts": "2026-12-28T23:19:20", "event": "falha_publicacao", "headline": "Censo Escolar aponta queda na reprovação do ensino médio na Paraíba em 2025", "source": "g1 Paraíba, Catolé News e +6", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-28T23:22:28", "event": "pulado", "headline": "Paraíba reduz taxa de reprovação escolar no ensino médio para quase 3% em 2025, aponta censo", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-28T23:24:36", "event": "gerado", "headline": "ONU convoca reunião de emergência após ataques dos EUA a Cuba", "source": "BBC News Brasil, Radar Sertanejo e +4", "ig_id": "", "note": ""}
+{"ts": "2026-12-28T23:25:16", "event": "published", "headline": "ONU convoca reunião de emergência após ataques dos EUA a Cuba", "source": "BBC News Brasil, Radar Sertanejo e +4", "ig_id": "18063805292568550", "note": ""}
+{"ts": "2026-12-28T23:25:59", "event": "story", "headline": "ONU convoca reunião de emergência após ataques dos EUA a Cuba", "source": "", "ig_id": "18137926486839098", "note": ""}
