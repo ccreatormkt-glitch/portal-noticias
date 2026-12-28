@@ -946,3 +946,4 @@ pixabay:2841017
 materia:https://novo.catolenews.com.br/images/noticias/64250/f1c976e8ed665d517616568ae391677c.webp
 materia:https://paraibabusiness.com.br/atual/wp-content/uploads/2026/12/d3be3446012b70d9786292ee28c70ec9.webp
 materia:https://folhapatoense.com/wp-content/uploads/folha-social/2026/12/folha-og-438723-cc1c51583ad3.jpg
+pixabay:975256

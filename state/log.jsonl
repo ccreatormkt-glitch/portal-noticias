@@ -4182,3 +4182,5 @@
 {"ts": "2026-12-28T22:36:53", "event": "gerado", "headline": "DHE prende jovem e retira 39 tabletes de maconha de imóvel no São Sebastião em Patos", "source": "Folha Patoense, Repórter PB e +6", "ig_id": "", "note": ""}
 {"ts": "2026-12-28T22:37:55", "event": "published", "headline": "DHE prende jovem e retira 39 tabletes de maconha de imóvel no São Sebastião em Patos", "source": "Folha Patoense, Repórter PB e +6", "ig_id": "18121246948827420", "note": ""}
 {"ts": "2026-12-28T22:38:32", "event": "story", "headline": "DHE prende jovem e retira 39 tabletes de maconha de imóvel no São Sebastião em Patos", "source": "", "ig_id": "17945722122459803", "note": ""}
+{"ts": "2026-12-28T23:19:20", "event": "gerado", "headline": "Censo Escolar aponta queda na reprovação do ensino médio na Paraíba em 2025", "source": "g1 Paraíba, Catolé News e +6", "ig_id": "", "note": ""}
+{"ts": "2026-12-28T23:19:20", "event": "falha_publicacao", "headline": "Censo Escolar aponta queda na reprovação do ensino médio na Paraíba em 2025", "source": "g1 Paraíba, Catolé News e +6", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
