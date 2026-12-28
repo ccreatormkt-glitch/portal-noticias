@@ -1,28 +1,5 @@
 {
  "vistos": {
-  "17918801868485995": {
-   "ts": 1797894987.968996,
-   "status": "publicado",
-   "nota": "18421051717089760",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18139421938858577"
-  },
-  "18448799818183295": {
-   "ts": 1797901682.8417878,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Moradores flagram passagem de foguete da SpaceX pelo céu da "
-  },
-  "18206173924381251": {
-   "ts": 1797901823.4831505,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Moradores flagram passagem de foguete da SpaceX pelo céu da "
-  },
-  "18140958562780276": {
-   "ts": 1797901863.8210137,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Atacante Rato deixa Monteiro e inicia treinos no Foz do Igua"
-  },
   "18123357836049466": {
    "ts": 1797901883.526392,
    "status": "pulado",
@@ -2330,6 +2307,29 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18092627675304737"
+  },
+  "17904324339612242": {
+   "ts": 1798500128.2577965,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Tanilson Soares recebe voto de Michel Henrique para o comand"
+  },
+  "18653231677065330": {
+   "ts": 1798500159.008546,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "17881024938650220": {
+   "ts": 1798500171.4199932,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18002948934027985": {
+   "ts": 1798500418.0323496,
+   "status": "publicado",
+   "nota": "18400626157228552",
+   "categoria": "jp",
+   "editoria": "CIDADE",
+   "story": "17932949835443482"
   }
  },
  "tentativas": {
@@ -2617,6 +2617,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798498074.254252,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798500506.0312326,
+ "ultimo_tipo": "video"
 }
