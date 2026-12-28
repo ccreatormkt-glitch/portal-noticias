@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "18158302489556850": {
-   "ts": 1797821493.217446,
-   "status": "publicado",
-   "nota": "18136373668695655",
-   "categoria": "brasil",
-   "editoria": "BRASIL"
-  },
-  "17924392581539774": {
-   "ts": 1797826368.8392024,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Suspeito mata companheira a facadas no bairro Gramame em Joã"
-  },
   "17918612016666389": {
    "ts": 1797826467.7575881,
    "status": "publicado",
@@ -2327,6 +2315,19 @@
    "categoria": "sertao",
    "editoria": "POLÍCIA",
    "story": "18087953246401276"
+  },
+  "17948322831389807": {
+   "ts": 1798422801.5994434,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Sogro e genro morrem afogados em barragem de Cuité"
+  },
+  "18398632180231704": {
+   "ts": 1798423093.0898256,
+   "status": "publicado",
+   "nota": "18142711649508793",
+   "categoria": "sertao",
+   "editoria": "POLÍCIA",
+   "story": "17925585435546625"
   }
  },
  "tentativas": {
@@ -2614,6 +2615,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798422054.196549,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798423190.3682425,
+ "ultimo_tipo": "video"
 }
