@@ -4155,3 +4155,7 @@
 {"ts": "2026-12-28T16:45:57", "event": "published", "headline": "Empresas antecipam inclusão da CBS em 80% das notas fiscais no Brasil", "source": "Agência Brasil, 83 Agora", "ig_id": "18126225821066299", "note": ""}
 {"ts": "2026-12-28T17:10:19", "event": "gerado", "headline": "CBAt pede antecipação da São Silvestre em duas horas devido ao calor extremo", "source": "Agência Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-28T17:11:05", "event": "published", "headline": "CBAt pede antecipação da São Silvestre em duas horas devido ao calor extremo", "source": "Agência Brasil", "ig_id": "18061997138583789", "note": ""}
+{"ts": "2026-12-28T17:29:50", "event": "pulado", "headline": "Patos e outros 79 municípios da Paraíba estão sob alerta de baixa umidade nesta segunda-feira (28)", "source": "", "ig_id": "", "note": "repetida: Inmet coloca 58 cidades da Paraíba sob alerta máximo de calor até segunda"}
+{"ts": "2026-12-28T17:37:04", "event": "gerado", "headline": "Polícia prende mototaxista investigado pelo sumiço de jovem em Paulista", "source": "Poder Paraíba, Jornal da Paraíba e +13", "ig_id": "", "note": ""}
+{"ts": "2026-12-28T17:37:44", "event": "published", "headline": "Polícia prende mototaxista investigado pelo sumiço de jovem em Paulista", "source": "Poder Paraíba, Jornal da Paraíba e +13", "ig_id": "18117134897630358", "note": ""}
+{"ts": "2026-12-28T17:38:34", "event": "story", "headline": "Polícia prende mototaxista investigado pelo sumiço de jovem em Paulista", "source": "", "ig_id": "17988762599902308", "note": ""}
