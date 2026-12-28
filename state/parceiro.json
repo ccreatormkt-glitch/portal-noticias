@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "18086565245368467": {
-   "ts": 1797831714.9605863,
-   "status": "publicado",
-   "nota": "18124649374772573",
-   "categoria": "brasil",
-   "editoria": "CULTURA"
-  },
   "18361465339281287": {
    "ts": 1797835109.4449956,
    "status": "publicado",
@@ -2329,6 +2322,11 @@
    "categoria": "jp",
    "editoria": "CIDADE",
    "story": "17925867435242076"
+  },
+  "17984622827915930": {
+   "ts": 1798430728.237,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Sogro e genro morrem afogados em barragem de Cuité"
   }
  },
  "tentativas": {
@@ -2616,6 +2614,6 @@
   "18187312744441043": 1
  },
  "refazer": {},
- "aguardando": 1798429356.1090302,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
