@@ -4285,3 +4285,5 @@
 {"ts": "2026-12-29T20:29:44", "event": "gerado", "headline": "Marizópolis estuda novo turno para garis após morte de servidor", "source": "CBN Paraíba, g1 Paraíba e +4", "ig_id": "", "note": ""}
 {"ts": "2026-12-29T20:31:40", "event": "published", "headline": "Marizópolis estuda novo turno para garis após morte de servidor", "source": "CBN Paraíba, g1 Paraíba e +4", "ig_id": "17949966603387646", "note": ""}
 {"ts": "2026-12-29T20:32:23", "event": "story", "headline": "Marizópolis estuda novo turno para garis após morte de servidor", "source": "", "ig_id": "18216369451316832", "note": ""}
+{"ts": "2026-12-29T21:41:28", "event": "gerado", "headline": "Paraíba reforça imunização contra mpox com 150 frascos recebidos nesta terça", "source": "Polêmica Paraíba, Portal Sertão da Paraíba e +28", "ig_id": "", "note": ""}
+{"ts": "2026-12-29T21:41:28", "event": "falha_publicacao", "headline": "Paraíba reforça imunização contra mpox com 150 frascos recebidos nesta terça", "source": "Polêmica Paraíba, Portal Sertão da Paraíba e +28", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
