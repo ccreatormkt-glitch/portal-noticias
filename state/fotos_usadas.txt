@@ -956,3 +956,4 @@ materia:https://www.politicaetc.com.br/wp-content/uploads/2023/04/PRF-1.jpg
 pixabay-video:255805
 pixabay:2233014
 commons:87873264
+materia:https://s2-g1.glbimg.com/-XojA1Ky-esJqP-m1Q6CU9qiuds=/2560x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/c/aJG7hFTs2tdoWYORkSeQ/atropelamento-idosa.png
