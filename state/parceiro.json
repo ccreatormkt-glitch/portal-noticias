@@ -1,54 +1,5 @@
 {
  "vistos": {
-  "18123357836049466": {
-   "ts": 1797901883.526392,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.93): Moradores flagram passagem de foguete da SpaceX pelo céu da "
-  },
-  "18032796302700074": {
-   "ts": 1797902025.265892,
-   "status": "publicado",
-   "nota": "18140172100795897",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "17926273257234216"
-  },
-  "17985678825140918": {
-   "ts": 1797904408.85038,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Bruno Cunha Lima entrega tratores e implementos agrícolas e"
-  },
-  "17970073503218532": {
-   "ts": 1797904643.3172023,
-   "status": "publicado",
-   "nota": "18206995654344951",
-   "categoria": "jp",
-   "editoria": "POLÍTICA",
-   "story": "18001681200060886"
-  },
-  "18127440511946264": {
-   "ts": 1797907569.482582,
-   "status": "pulado",
-   "nota": "IA: O vídeo enviado contém apenas a expressão 'E nexou!', sem fornecer qualquer informação, contexto ou conteúdo noticioso sobre o fato descrito na legenda."
-  },
-  "18179351296455272": {
-   "ts": 1797907682.6864169,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.91): Resíduos de petróleo surgem em praias de João Pessoa e mais "
-  },
-  "18107743829373421": {
-   "ts": 1797909019.2031567,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17885539200549093": {
-   "ts": 1797909443.4917371,
-   "status": "publicado",
-   "nota": "18106022126664989",
-   "categoria": "jp",
-   "editoria": "POLÍTICA",
-   "story": "18136164610764140"
-  },
   "18104984999432240": {
    "ts": 1797912121.1016972,
    "status": "erro",
@@ -2330,6 +2281,49 @@
    "categoria": "jp",
    "editoria": "CIDADE",
    "story": "17932949835443482"
+  },
+  "18126249220955714": {
+   "ts": 1798504657.7641141,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Acidente com gás causa incêndio e fere dois homens em Santa "
+  },
+  "18118662677189724": {
+   "ts": 1798504657.76448,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
+  },
+  "18098456570700811": {
+   "ts": 1798504657.7646475,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
+  },
+  "18204592072383837": {
+   "ts": 1798504719.749975,
+   "status": "pulado",
+   "nota": "texto ainda parecido com a fonte"
+  },
+  "18450409906199848": {
+   "ts": 1798504727.5721188,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de uma hamburgueria e não contém fatos jornalísticos ou utilidade pública."
+  },
+  "18114299477215572": {
+   "ts": 1798504748.6495671,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Caixa realiza sorteio de R$ 1 bilhão da Mega da Virada no di"
+  },
+  "18661036435028665": {
+   "ts": 1798504757.8610215,
+   "status": "pulado",
+   "nota": "O material recebido é propaganda comercial e não constitui uma notícia de interesse público ou fato jornalístico."
+  },
+  "17925507765540037": {
+   "ts": 1798505140.6853328,
+   "status": "publicado",
+   "nota": "18005592567025653",
+   "categoria": "cg",
+   "editoria": "CONCURSO",
+   "story": "18123193174809383"
   }
  },
  "tentativas": {
@@ -2614,9 +2608,11 @@
   "18021093194973686": 1,
   "18489345094188246": 1,
   "17981448224935977": 1,
-  "18187312744441043": 1
+  "18187312744441043": 1,
+  "17974844193077359": 1,
+  "18139174501774022": 1
  },
  "refazer": {},
- "aguardando": 1798504373.0967164,
- "ultimo_tipo": "video"
+ "aguardando": 1798505187.8870099,
+ "ultimo_tipo": "imagem"
 }
