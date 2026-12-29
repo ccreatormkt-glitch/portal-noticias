@@ -4202,3 +4202,5 @@
 {"ts": "2026-12-29T02:28:06", "event": "falha_publicacao", "headline": "União vai revisar R$ 547 bilhões em incentivos fiscais", "source": "Agência Brasil, Portal CZN", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-29T02:33:35", "event": "gerado", "headline": "Governo quer revisar R$ 547 bilhões em incentivos fiscais", "source": "Agência Brasil, Portal CZN", "ig_id": "", "note": ""}
 {"ts": "2026-12-29T02:34:41", "event": "published", "headline": "União vai revisar R$ 547 bilhões em incentivos fiscais", "source": "Agência Brasil, Portal CZN", "ig_id": "17919062508590532", "note": ""}
+{"ts": "2026-12-29T03:18:20", "event": "gerado", "headline": "Zeca Veloso e Cristovão Bastos lançam nova versão de Todo o Sentimento", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-29T03:18:20", "event": "falha_publicacao", "headline": "Zeca Veloso e Cristovão Bastos lançam nova versão de Todo o Sentimento", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}

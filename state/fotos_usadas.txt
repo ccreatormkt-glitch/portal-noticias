@@ -949,3 +949,4 @@ materia:https://folhapatoense.com/wp-content/uploads/folha-social/2026/12/folha-
 pixabay:975256
 pixabay:4854684
 materia:https://paraibabusiness.com.br/atual/wp-content/uploads/2026/08/cf0fe37c2a980d74034ba78c5e60e442.webp
+pixabay-video:13042
