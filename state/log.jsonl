@@ -4210,3 +4210,5 @@
 {"ts": "2026-12-29T03:52:51", "event": "falha_publicacao", "headline": "Zeca Veloso e Cristovão Bastos lançam nova versão de Todo o Sentimento", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-29T04:03:02", "event": "gerado", "headline": "Grupo pede monumento a Tatá Tancredo em Copacabana", "source": "Agência Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-29T04:03:47", "event": "published", "headline": "Grupo pede monumento a Tatá Tancredo em Copacabana", "source": "Agência Brasil", "ig_id": "17912808462611053", "note": ""}
+{"ts": "2026-12-29T04:32:19", "event": "gerado", "headline": "Mbappé é eleito o melhor jogador do mundo no Globe Soccer Awards", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-29T04:32:19", "event": "falha_publicacao", "headline": "Mbappé é eleito o melhor jogador do mundo no Globe Soccer Awards", "source": "CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
