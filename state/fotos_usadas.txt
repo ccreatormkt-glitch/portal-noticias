@@ -967,3 +967,4 @@ materia:https://s2-g1.glbimg.com/SIEsuv3zGBsu2TgaSBxC_br1lwk=/1920x0/filters:for
 pixabay:9370179
 materia:https://uploads.polemicaparaiba.com.br/2026/12/social-captura-de-tela-2026-12-29-183308-1222975.jpg
 materia:https://mauriliojunior.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-18.42.15.jpeg
+pixabay:6596516
