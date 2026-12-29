@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "18035012003860216": {
-   "ts": 1797914017.2751381,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18354381226253854": {
-   "ts": 1797914033.7406929,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18198450100394525": {
-   "ts": 1797914165.9783885,
-   "status": "publicado",
-   "nota": "18119778878136229",
-   "categoria": "jp",
-   "editoria": "CULTURA",
-   "story": "18126200582064850"
-  },
   "17906414673387301": {
    "ts": 1797916543.5177917,
    "status": "erro",
@@ -2359,6 +2341,24 @@
    "categoria": "jp",
    "editoria": "SERVIÇO",
    "story": "18227145208346924"
+  },
+  "17978641275196900": {
+   "ts": 1798557259.1087782,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Banco do Nordeste define banca e prepara 744 postos de traba"
+  },
+  "18447459304182407": {
+   "ts": 1798557305.059927,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18141009181768705": {
+   "ts": 1798557693.5047688,
+   "status": "publicado",
+   "nota": "18105813302424883",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "17985121085914702"
   }
  },
  "tentativas": {
@@ -2649,6 +2649,6 @@
   "18125327666121706": 2
  },
  "refazer": {},
- "aguardando": 1798556936.3996325,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798557834.4152246,
+ "ultimo_tipo": "video"
 }
