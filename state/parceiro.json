@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18104984999432240": {
-   "ts": 1797912121.1016972,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17972692962234325": {
    "ts": 1797912145.65285,
    "status": "erro",
@@ -2324,6 +2319,14 @@
    "categoria": "cg",
    "editoria": "CONCURSO",
    "story": "18123193174809383"
+  },
+  "18113457779265232": {
+   "ts": 1798507449.4961064,
+   "status": "publicado",
+   "nota": "18033146279863310",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "17922661047501001"
   }
  },
  "tentativas": {
@@ -2613,6 +2616,6 @@
   "18139174501774022": 1
  },
  "refazer": {},
- "aguardando": 1798506165.0109694,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798507495.4923844,
+ "ultimo_tipo": "video"
 }
