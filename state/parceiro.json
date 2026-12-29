@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17925608550533298": {
-   "ts": 1797978643.5108085,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Morre o ator Lance Henriksen, astro de Aliens, aos 86 anos"
-  },
   "17924539329519456": {
    "ts": 1797978659.1006935,
    "status": "pulado",
@@ -2351,6 +2346,14 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18132753239483171"
+  },
+  "18077675126609125": {
+   "ts": 1798580723.7918253,
+   "status": "publicado",
+   "nota": "17972672433249182",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "17988697821121295"
   }
  },
  "tentativas": {
@@ -2650,6 +2653,6 @@
   "18674245825060889": 1
  },
  "refazer": {},
- "aguardando": 1798579375.4101803,
- "ultimo_tipo": "video"
+ "aguardando": 1798580809.3317118,
+ "ultimo_tipo": "imagem"
 }
