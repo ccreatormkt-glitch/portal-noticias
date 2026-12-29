@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18119967434139528": {
-   "ts": 1797912209.0419981,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18016806656770323": {
-   "ts": 1797912209.905959,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18137223559811160": {
-   "ts": 1797912210.6092584,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "17925748071532667": {
    "ts": 1797912211.7101438,
    "status": "erro",
@@ -2333,6 +2318,24 @@
    "ts": 1798517063.254976,
    "status": "pulado",
    "nota": "já está no Instagram:  Polícia apreende drogas e eletrônicos perto do Presídio do "
+  },
+  "17926301616545750": {
+   "ts": 1798517907.124892,
+   "status": "pulado",
+   "nota": "O material recebido é vago, incompleto e menciona uma data futura (dezembro de 2026) tratada como passado, sem trazer um fato jornalístico real e atual."
+  },
+  "18159660868537513": {
+   "ts": 1798517914.2744823,
+   "status": "pulado",
+   "nota": "O material é propaganda de um produto específico de uma empresa privada, sem relevância jornalística ou utilidade pública para o portal."
+  },
+  "18100207847174512": {
+   "ts": 1798518382.9911048,
+   "status": "publicado",
+   "nota": "18066809069648143",
+   "categoria": "cg",
+   "editoria": "PARAÍBA",
+   "story": "18192914689423772"
   }
  },
  "tentativas": {
@@ -2618,10 +2621,7 @@
   "18489345094188246": 1,
   "17981448224935977": 1,
   "18187312744441043": 1,
-  "17926301616545750": 1,
-  "18159660868537513": 1,
-  "18137021047760542": 1,
-  "18100207847174512": 1,
+  "18137021047760542": 2,
   "18003295263022438": 1,
   "18168023248500702": 1,
   "18141924337729257": 1,
@@ -2639,6 +2639,6 @@
   "18125327666121706": 1
  },
  "refazer": {},
- "aguardando": 0,
- "ultimo_tipo": "video"
+ "aguardando": 1798518424.8016355,
+ "ultimo_tipo": "imagem"
 }
