@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18178081489462355": {
-   "ts": 1797912164.4068892,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18088928090338902": {
-   "ts": 1797912189.103087,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17917494375481747": {
    "ts": 1797912205.5873315,
    "status": "erro",
@@ -2330,6 +2320,19 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18411194449200647"
+  },
+  "17941604643421975": {
+   "ts": 1798513577.0123496,
+   "status": "pulado",
+   "nota": "IA: O material é uma peça publicitária de uma empresa privada, sem conteúdo jornalístico ou fato de interesse público."
+  },
+  "17922381177473429": {
+   "ts": 1798513684.1864731,
+   "status": "publicado",
+   "nota": "18035282681870806",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "17951676600365695"
   }
  },
  "tentativas": {
@@ -2618,6 +2621,6 @@
   "17974844193077359": 2
  },
  "refazer": {},
- "aguardando": 1798512357.7970202,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798513758.960468,
+ "ultimo_tipo": "video"
 }
