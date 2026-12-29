@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17997126498080645": {
-   "ts": 1797912218.699571,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18493982935118645": {
-   "ts": 1797912220.1623728,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18159792544537167": {
    "ts": 1797912221.158717,
    "status": "erro",
@@ -2342,6 +2332,19 @@
    "ts": 1798527643.7072194,
    "status": "erro",
    "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
+  },
+  "18008067873001997": {
+   "ts": 1798528537.8871496,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18670027795050149": {
+   "ts": 1798528865.8337445,
+   "status": "publicado",
+   "nota": "18135658858871869",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "17939041188422665"
   }
  },
  "tentativas": {
@@ -2629,8 +2632,6 @@
   "18187312744441043": 1,
   "17897026959454437": 2,
   "18008640402039992": 2,
-  "18008067873001997": 2,
-  "18670027795050149": 2,
   "18131265652920137": 2,
   "18125457869322934": 2,
   "17943931782412039": 2,
@@ -2638,6 +2639,6 @@
   "18125327666121706": 2
  },
  "refazer": {},
- "aguardando": 0,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798528950.6018066,
+ "ultimo_tipo": "video"
 }
