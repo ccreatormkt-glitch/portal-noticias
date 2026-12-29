@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "17917494375481747": {
-   "ts": 1797912205.5873315,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17931400614437343": {
-   "ts": 1797912207.1656625,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18157659202476758": {
-   "ts": 1797912208.1187727,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18119967434139528": {
    "ts": 1797912209.0419981,
    "status": "erro",
@@ -2333,6 +2318,21 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "17951676600365695"
+  },
+  "17974844193077359": {
+   "ts": 1798516501.9026127,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17953488963072599": {
+   "ts": 1798516512.1194196,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma propaganda ou postagem de rede social sem valor jornalístico, fatos, dados ou utilidade pública que justifique uma notícia."
+  },
+  "17934433578179693": {
+   "ts": 1798517063.254976,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Polícia apreende drogas e eletrônicos perto do Presídio do "
   }
  },
  "tentativas": {
@@ -2618,9 +2618,27 @@
   "18489345094188246": 1,
   "17981448224935977": 1,
   "18187312744441043": 1,
-  "17974844193077359": 2
+  "17926301616545750": 1,
+  "18159660868537513": 1,
+  "18137021047760542": 1,
+  "18100207847174512": 1,
+  "18003295263022438": 1,
+  "18168023248500702": 1,
+  "18141924337729257": 1,
+  "18128009771284713": 1,
+  "17897026959454437": 1,
+  "18008640402039992": 1,
+  "17930138877447496": 1,
+  "18179981863456878": 1,
+  "18008067873001997": 1,
+  "18670027795050149": 1,
+  "18131265652920137": 1,
+  "18125457869322934": 1,
+  "17943931782412039": 1,
+  "18127317116087262": 1,
+  "18125327666121706": 1
  },
  "refazer": {},
- "aguardando": 1798514820.8769178,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
