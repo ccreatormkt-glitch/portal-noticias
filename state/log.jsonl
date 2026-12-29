@@ -4276,3 +4276,7 @@
 {"ts": "2026-12-29T18:51:33", "event": "story", "headline": "Seleção Brasileira inicia temporada 2027 com jogos diante de Polônia e Suécia", "source": "", "ig_id": "18367183930220670", "note": ""}
 {"ts": "2026-12-29T19:27:47", "event": "gerado", "headline": "Rossano Maranhão é indicado pelo governo federal para presidir o Banco do Brasil", "source": "g1, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-29T19:28:30", "event": "published", "headline": "Rossano Maranhão é indicado pelo governo federal para presidir o Banco do Brasil", "source": "g1, CNN Brasil", "ig_id": "17917222068669917", "note": ""}
+{"ts": "2026-12-29T19:53:28", "event": "pulado", "headline": "Déficit do Governo Central cai 55% em novembro", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
+{"ts": "2026-12-29T19:55:23", "event": "pulado", "headline": "Lula escolhe Luciana Santos para o Empreendedorismo, ajusta espaço do PCdoB e inicia nova fase de definições para a Esplanada", "source": "", "ig_id": "", "note": "mesmo fato já postado (sentido 0.91): Lula nomeia Gilberto Kassab para Cidades e Fátima Bezerra pa"}
+{"ts": "2026-12-29T20:02:07", "event": "gerado", "headline": "Nasce Mariah, a nova filha de Neymar Jr e Bruna Biancardi", "source": "CNN Brasil, G1", "ig_id": "", "note": ""}
+{"ts": "2026-12-29T20:02:48", "event": "published", "headline": "Nasce Mariah, a nova filha de Neymar Jr e Bruna Biancardi", "source": "CNN Brasil, G1", "ig_id": "17998932957117998", "note": ""}
