@@ -4206,3 +4206,5 @@
 {"ts": "2026-12-29T03:18:20", "event": "falha_publicacao", "headline": "Zeca Veloso e Cristovão Bastos lançam nova versão de Todo o Sentimento", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-29T03:41:26", "event": "gerado", "headline": "Zeca Veloso lança releitura de Todo o Sentimento de Chico Buarque", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2026-12-29T03:41:26", "event": "falha_publicacao", "headline": "Zeca Veloso e Cristovão Bastos lançam nova versão de Todo o Sentimento", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-29T03:52:51", "event": "gerado", "headline": "Zeca Veloso interpreta Todo o Sentimento em single com arranjo de Cristovão Bastos", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2026-12-29T03:52:51", "event": "falha_publicacao", "headline": "Zeca Veloso e Cristovão Bastos lançam nova versão de Todo o Sentimento", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
