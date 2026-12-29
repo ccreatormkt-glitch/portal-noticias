@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18026018957983142": {
-   "ts": 1797912564.8764954,
-   "status": "pulado",
-   "nota": "O material recebido é propaganda de supermercado e não contém fatos noticiosos, apenas publicidade."
-  },
   "18035012003860216": {
    "ts": 1797914017.2751381,
    "status": "erro",
@@ -2356,6 +2351,14 @@
    "nota": "18120182504128527",
    "categoria": "brasil",
    "editoria": "POLÍCIA"
+  },
+  "17990907855121483": {
+   "ts": 1798547958.0754788,
+   "status": "publicado",
+   "nota": "18520835920103481",
+   "categoria": "jp",
+   "editoria": "SERVIÇO",
+   "story": "18227145208346924"
   }
  },
  "tentativas": {
@@ -2646,6 +2649,6 @@
   "18125327666121706": 2
  },
  "refazer": {},
- "aguardando": 1798547507.0560977,
- "ultimo_tipo": "video"
+ "aguardando": 1798548000.0045211,
+ "ultimo_tipo": "imagem"
 }
