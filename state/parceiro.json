@@ -1,36 +1,5 @@
 {
  "vistos": {
-  "17924539329519456": {
-   "ts": 1797978659.1006935,
-   "status": "pulado",
-   "nota": "já está no Instagram (texto parecido):  Confira como ficam os serviços públicos em Campina Grande n"
-  },
-  "18036367262684462": {
-   "ts": 1797978782.6433754,
-   "status": "publicado",
-   "nota": "17924225184544293",
-   "categoria": "jp",
-   "editoria": "CIDADE",
-   "story": "17890817634503584"
-  },
-  "18095183363263192": {
-   "ts": 1797981659.4636211,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia Civil detém homem com mandado aberto na comunidade J"
-  },
-  "18113732519459096": {
-   "ts": 1797981703.7687407,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Moradores flagram passagem de foguete da SpaceX pelo céu da "
-  },
-  "18383155225213986": {
-   "ts": 1797981861.662475,
-   "status": "publicado",
-   "nota": "18142106249506650",
-   "categoria": "cg",
-   "editoria": "SERVIÇO",
-   "story": "18091059923708668"
-  },
   "18087329288724499": {
    "ts": 1797984448.4539533,
    "status": "publicado",
@@ -2354,6 +2323,34 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "17988697821121295"
+  },
+  "18297896257293833": {
+   "ts": 1798584856.25778,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18150677938520172": {
+   "ts": 1798584871.0891752,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18078443360790223": {
+   "ts": 1798584929.8429334,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: UEPB abre 20 vagas com salários de R$ 4,7 mil na Paraíba"
+  },
+  "18103935464399425": {
+   "ts": 1798584992.996861,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: DRACCO prende 599 pessoas e confisca 1,6 tonelada de entorpe"
+  },
+  "18097032833227541": {
+   "ts": 1798585221.971576,
+   "status": "publicado",
+   "nota": "18139734958743180",
+   "categoria": "jp",
+   "editoria": "SAÚDE",
+   "story": "18121198931139635"
   }
  },
  "tentativas": {
@@ -2642,17 +2639,12 @@
   "17943931782412039": 2,
   "18127317116087262": 2,
   "18357977776270425": 1,
-  "18297896257293833": 1,
-  "18150677938520172": 1,
-  "18078443360790223": 1,
-  "18103935464399425": 1,
-  "18097032833227541": 1,
   "18024089078740353": 1,
   "18121335497036939": 1,
   "18349746415259499": 1,
   "18674245825060889": 1
  },
  "refazer": {},
- "aguardando": 1798584499.3931055,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798585290.3731308,
+ "ultimo_tipo": "video"
 }
