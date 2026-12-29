@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18234195010332956": {
-   "ts": 1797912214.7257745,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17949917607395547": {
-   "ts": 1797912215.5502427,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18514356748102518": {
-   "ts": 1797912216.361952,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17893516986689571": {
-   "ts": 1797912217.0970118,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "17997126498080645": {
    "ts": 1797912218.699571,
    "status": "erro",
@@ -2342,6 +2322,26 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18003109695069026"
+  },
+  "18179981863456878": {
+   "ts": 1798527145.5135076,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18003295263022438": {
+   "ts": 1798527407.116917,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18168023248500702": {
+   "ts": 1798527423.3245494,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18141924337729257": {
+   "ts": 1798527643.7072194,
+   "status": "erro",
+   "nota": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"
   }
  },
  "tentativas": {
@@ -2627,21 +2627,17 @@
   "18489345094188246": 1,
   "17981448224935977": 1,
   "18187312744441043": 1,
-  "18003295263022438": 2,
-  "18168023248500702": 2,
-  "18141924337729257": 2,
-  "17897026959454437": 1,
-  "18008640402039992": 1,
-  "18179981863456878": 1,
-  "18008067873001997": 1,
-  "18670027795050149": 1,
-  "18131265652920137": 1,
-  "18125457869322934": 1,
-  "17943931782412039": 1,
-  "18127317116087262": 1,
-  "18125327666121706": 1
+  "17897026959454437": 2,
+  "18008640402039992": 2,
+  "18008067873001997": 2,
+  "18670027795050149": 2,
+  "18131265652920137": 2,
+  "18125457869322934": 2,
+  "17943931782412039": 2,
+  "18127317116087262": 2,
+  "18125327666121706": 2
  },
  "refazer": {},
- "aguardando": 1798525622.4800622,
+ "aguardando": 0,
  "ultimo_tipo": "imagem"
 }
