@@ -4200,3 +4200,5 @@
 {"ts": "2026-12-29T02:22:17", "event": "pulado", "headline": "Interesses políticos e econômicos estão por trás de ataque dos EUA a Cuba, dizem analistas", "source": "", "ig_id": "", "note": "mesmo fato já postado (IA): ONU convoca reunião de emergência após ataques dos EUA a Cub"}
 {"ts": "2026-12-29T02:28:06", "event": "gerado", "headline": "União vai revisar R$ 547 bilhões em incentivos fiscais", "source": "Agência Brasil, Portal CZN", "ig_id": "", "note": ""}
 {"ts": "2026-12-29T02:28:06", "event": "falha_publicacao", "headline": "União vai revisar R$ 547 bilhões em incentivos fiscais", "source": "Agência Brasil, Portal CZN", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-29T02:33:35", "event": "gerado", "headline": "Governo quer revisar R$ 547 bilhões em incentivos fiscais", "source": "Agência Brasil, Portal CZN", "ig_id": "", "note": ""}
+{"ts": "2026-12-29T02:34:41", "event": "published", "headline": "União vai revisar R$ 547 bilhões em incentivos fiscais", "source": "Agência Brasil, Portal CZN", "ig_id": "17919062508590532", "note": ""}
