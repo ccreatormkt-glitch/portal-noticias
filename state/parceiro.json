@@ -1,81 +1,5 @@
 {
  "vistos": {
-  "17906414673387301": {
-   "ts": 1797916543.5177917,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18227856409359083": {
-   "ts": 1797916655.992934,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18233428912333544": {
-   "ts": 1797916672.2210605,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17981681136189976": {
-   "ts": 1797916689.5180914,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18217962715322773": {
-   "ts": 1797941553.4512572,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Idosos celebram encerramento de atividades no Centro de Conv"
-  },
-  "18088602587468914": {
-   "ts": 1797941643.7107148,
-   "status": "publicado",
-   "nota": "17960071821302602",
-   "categoria": "pb",
-   "editoria": "CULTURA",
-   "story": "18117268544081551"
-  },
-  "17925041805530381": {
-   "ts": 1797945965.8410742,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Lucas Ribeiro viabiliza R$ 200 milhões do BNDES para a Paraí"
-  },
-  "18105351395484895": {
-   "ts": 1797946044.8981407,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.94): Saúde da Paraíba define novos critérios para vacinação contr"
-  },
-  "18125420480094644": {
-   "ts": 1797946181.4863346,
-   "status": "publicado",
-   "nota": "17919756393557691",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18000619127840251"
-  },
-  "18011228948793463": {
-   "ts": 1797951349.8544593,
-   "status": "publicado",
-   "nota": "18667570918032875",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "18145088305618843": {
-   "ts": 1797952346.8487372,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Hulk visita pacientes no Hospital Metropolitano de Santa Ri"
-  },
-  "18139385998680315": {
-   "ts": 1797952472.5574002,
-   "status": "publicado",
-   "nota": "17953646847067396",
-   "categoria": "sertao",
-   "editoria": "POLÍCIA",
-   "story": "17973100329245676"
-  },
-  "18363011539169909": {
-   "ts": 1797956406.7728565,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
   "17918797011663156": {
    "ts": 1797958825.6466615,
    "status": "publicado",
@@ -2359,6 +2283,74 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17985121085914702"
+  },
+  "18135510446493762": {
+   "ts": 1798562004.614884,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Caminhonete atinge e mata pedestre de 62 anos em Manaíra"
+  },
+  "17961323667321654": {
+   "ts": 1798562029.0585556,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Homem de 22 anos morre após receber 15 disparos em residênci"
+  },
+  "18109402934023423": {
+   "ts": 1798562160.3784232,
+   "status": "pulado",
+   "nota": "texto ainda parecido com a fonte"
+  },
+  "18115696496344044": {
+   "ts": 1798562296.2590883,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Rodovias federais da Paraíba registram duas mortes e 22 coli"
+  },
+  "18020883954004831": {
+   "ts": 1798562324.4557555,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Moto e dois carros batem e deixam menino ferido no bairro Li"
+  },
+  "18140673904683052": {
+   "ts": 1798562434.2318745,
+   "status": "pulado",
+   "nota": "texto quase igual a uma notícia já postada (Governo da Paraíba mantém subsídio da segunda passagem de ôn)"
+  },
+  "18234915277328380": {
+   "ts": 1798562434.232003,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"em parceria com\" na legenda)"
+  },
+  "18145208467555415": {
+   "ts": 1798562476.6044843,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Tentativa de homicídio contra bebê em Sapé mobiliza a políc"
+  },
+  "17971083840212961": {
+   "ts": 1798562930.8414075,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Caminhonete atinge e mata pedestre de 62 anos em Manaíra"
+  },
+  "18125173598088138": {
+   "ts": 1798563242.9917383,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Vitor Balbino falece no Hospital Regional de Patos após qued"
+  },
+  "18110997536001930": {
+   "ts": 1798563377.9375775,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Rodovias federais da Paraíba registram duas mortes e 22 coli"
+  },
+  "18130827968057222": {
+   "ts": 1798563473.1883311,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Paciente morre com Mpox em Goiás e país atinge marca de seis"
+  },
+  "18084759728405478": {
+   "ts": 1798563757.440291,
+   "status": "publicado",
+   "nota": "18108248228554226",
+   "categoria": "pb",
+   "editoria": "CONCURSO",
+   "story": "17977077711207113"
   }
  },
  "tentativas": {
@@ -2646,9 +2638,10 @@
   "18187312744441043": 1,
   "17943931782412039": 2,
   "18127317116087262": 2,
-  "18125327666121706": 2
+  "18125327666121706": 2,
+  "18357977776270425": 1
  },
  "refazer": {},
- "aguardando": 1798561691.6942472,
- "ultimo_tipo": "video"
+ "aguardando": 1798563797.4057748,
+ "ultimo_tipo": "imagem"
 }
