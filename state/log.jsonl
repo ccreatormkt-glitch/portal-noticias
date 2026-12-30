@@ -4368,3 +4368,5 @@
 {"ts": "2026-12-30T19:27:55", "event": "published", "headline": "Brasil encerra 12 mil vagas com carteira assinada em novembro de 2026", "source": "Portal Sertão da Paraíba, Agência Brasil e +1", "ig_id": "18125596613102745", "note": ""}
 {"ts": "2026-12-30T19:54:48", "event": "gerado", "headline": "Novo premiê de Israel mora em hotel após Netanyahu não sair da residência oficial", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-30T19:55:27", "event": "published", "headline": "Novo premiê de Israel mora em hotel após Netanyahu não sair da residência oficial", "source": "CNN Brasil", "ig_id": "18042504422897645", "note": ""}
+{"ts": "2026-12-30T20:35:41", "event": "gerado", "headline": "Homem é preso após manter companheira grávida trancada em casa em João Pessoa", "source": "Poder Paraíba, ParaíbaJá e +13", "ig_id": "", "note": ""}
+{"ts": "2026-12-30T20:35:41", "event": "falha_publicacao", "headline": "Homem é preso após manter companheira grávida trancada em casa em João Pessoa", "source": "Poder Paraíba, ParaíbaJá e +13", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
