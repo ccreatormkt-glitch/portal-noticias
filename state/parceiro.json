@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18662042371053901": {
-   "ts": 1797999642.9707043,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18182476429449806": {
-   "ts": 1798018529.538644,
-   "status": "publicado",
-   "nota": "18122975501000199",
-   "categoria": "pb",
-   "editoria": "POLÍCIA",
-   "story": "18025230107951033"
-  },
   "18138705076687583": {
    "ts": 1798028486.7847402,
    "status": "publicado",
@@ -2354,6 +2341,19 @@
    "categoria": "cg",
    "editoria": "SERVIÇO",
    "story": "18238942408324935"
+  },
+  "18163390846612486": {
+   "ts": 1798639512.474547,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Buscas seguem por goleiro do Santos após naufrágio de lancha"
+  },
+  "17921342235477950": {
+   "ts": 1798639645.0159194,
+   "status": "publicado",
+   "nota": "18032346500947244",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18040958894907128"
   }
  },
  "tentativas": {
@@ -2643,6 +2643,6 @@
   "18127317116087262": 2
  },
  "refazer": {},
- "aguardando": 1798638752.759832,
- "ultimo_tipo": "video"
+ "aguardando": 1798639723.0231416,
+ "ultimo_tipo": "imagem"
 }
