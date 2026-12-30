@@ -4305,3 +4305,5 @@
 {"ts": "2026-12-29T23:37:38", "event": "story", "headline": "Hemocentro da Paraíba recebe carga emergencial de 160 unidades de sangue do Ceará", "source": "", "ig_id": "18044517896850567", "note": ""}
 {"ts": "2026-12-30T00:13:41", "event": "gerado", "headline": "Daniel Vorcaro é levado ao hospital DF Star após mal-estar na Papuda", "source": "Polêmica Paraíba, G1 e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-30T00:13:41", "event": "falha_publicacao", "headline": "Daniel Vorcaro é levado ao hospital DF Star após mal-estar na Papuda", "source": "Polêmica Paraíba, G1 e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-30T00:24:08", "event": "gerado", "headline": "Daniel Vorcaro recebe atendimento médico no DF Star após crise abdominal", "source": "Polêmica Paraíba, G1 e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-30T00:25:40", "event": "published", "headline": "Daniel Vorcaro é levado ao hospital DF Star após mal-estar na Papuda", "source": "Polêmica Paraíba, G1 e +2", "ig_id": "18089314028719059", "note": ""}
