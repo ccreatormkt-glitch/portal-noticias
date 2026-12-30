@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "18202614412392179": {
-   "ts": 1798032572.5452673,
-   "status": "publicado",
-   "nota": "18138483241767265",
-   "categoria": "brasil",
-   "editoria": "BRASIL"
-  },
-  "18126817648992072": {
-   "ts": 1798033523.433047,
-   "status": "pulado",
-   "nota": "O material recebido está incompleto, interrompendo o texto da nota oficial e não apresentando o fato central ou o conteúdo do vídeo mencionado, impossibilitando a apuração e a redação de um resumo fie"
-  },
-  "18111578956980809": {
-   "ts": 1798033523.433426,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
-  "18065298842805348": {
-   "ts": 1798033713.8560643,
-   "status": "publicado",
-   "nota": "17923568448496099",
-   "categoria": "cg",
-   "editoria": "SERVIÇO",
-   "story": "18105114005669951"
-  },
   "18174261709478343": {
    "ts": 1798039312.4280713,
    "status": "pulado",
@@ -2354,6 +2329,29 @@
    "categoria": "jp",
    "editoria": "BRASIL",
    "story": "18411766993202335"
+  },
+  "18129266174027466": {
+   "ts": 1798648496.6904309,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Buscas seguem por goleiro do Santos após naufrágio de lancha"
+  },
+  "18225767920359505": {
+   "ts": 1798648496.6906133,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"parceria com\" na legenda)"
+  },
+  "18139290487701671": {
+   "ts": 1798648521.1978965,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Polícia investiga morte de casal em flat de Manaíra, em Joã"
+  },
+  "18124909864982316": {
+   "ts": 1798648641.8591816,
+   "status": "publicado",
+   "nota": "17947834650405404",
+   "categoria": "cg",
+   "editoria": "CULTURA",
+   "story": "18584418271077904"
   }
  },
  "tentativas": {
@@ -2643,6 +2641,6 @@
   "18127317116087262": 2
  },
  "refazer": {},
- "aguardando": 1798648162.6535268,
- "ultimo_tipo": "video"
+ "aguardando": 1798648684.324952,
+ "ultimo_tipo": "imagem"
 }
