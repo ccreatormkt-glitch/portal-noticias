@@ -4323,3 +4323,6 @@
 {"ts": "2026-12-30T06:10:45", "event": "falha_publicacao", "headline": "Neymar pede retorno de goleiro desaparecido em Búzios nas redes sociais", "source": "G1, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2026-12-30T08:11:48", "event": "gerado", "headline": "Marco Aurélio Carvalho recebe convite de Lula para comandar Ministério da Justiça", "source": "Poder360, CNN Brasil e +1", "ig_id": "", "note": ""}
 {"ts": "2026-12-30T08:12:33", "event": "published", "headline": "Marco Aurélio Carvalho recebe convite de Lula para comandar Ministério da Justiça", "source": "Poder360, CNN Brasil e +1", "ig_id": "18168743458505768", "note": ""}
+{"ts": "2026-12-30T09:06:51", "event": "gerado", "headline": "Ministério da Saúde envia 150 frascos do imunizante da mpox para a Paraíba", "source": "Paraíba Mix, Repórter PB e +4", "ig_id": "", "note": ""}
+{"ts": "2026-12-30T09:07:50", "event": "published", "headline": "Ministério da Saúde envia 150 frascos do imunizante da mpox para a Paraíba", "source": "Paraíba Mix, Repórter PB e +4", "ig_id": "18185655451432699", "note": ""}
+{"ts": "2026-12-30T09:08:30", "event": "story", "headline": "Ministério da Saúde envia 150 frascos do imunizante da mpox para a Paraíba", "source": "", "ig_id": "18421231021094856", "note": ""}
