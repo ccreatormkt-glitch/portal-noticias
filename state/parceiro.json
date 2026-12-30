@@ -1,185 +1,5 @@
 {
  "vistos": {
-  "17942755221203385": {
-   "ts": 1797998778.876,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18462932692134421": {
-   "ts": 1797998779.6320987,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18123553037005792": {
-   "ts": 1797998780.4019191,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18666580057031808": {
-   "ts": 1797998781.0841131,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17918981628288251": {
-   "ts": 1797998781.6924386,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18044997080648408": {
-   "ts": 1797998799.9213457,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18094035242289534": {
-   "ts": 1797998801.2992659,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18170388172493401": {
-   "ts": 1797998802.0616362,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18122557708813962": {
-   "ts": 1797998804.6679318,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17924697549469079": {
-   "ts": 1797998805.1941414,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18117148772275737": {
-   "ts": 1797998805.7717316,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18118951780862907": {
-   "ts": 1797998806.2116222,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18136078975698295": {
-   "ts": 1797998806.7539198,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17978249253188871": {
-   "ts": 1797998808.1356893,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18669190162039407": {
-   "ts": 1797998808.6382651,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17963244273290766": {
-   "ts": 1797998824.8683462,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18345941548258140": {
-   "ts": 1797998840.7232113,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18654717823050236": {
-   "ts": 1797998841.2700298,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17874190755663138": {
-   "ts": 1797998857.09136,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18106630994071667": {
-   "ts": 1797998872.9542656,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17943588240122352": {
-   "ts": 1797998888.9193723,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18195543568407998": {
-   "ts": 1797998904.8471882,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18178348951465867": {
-   "ts": 1797998905.5248854,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18247377883316010": {
-   "ts": 1797998934.027624,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17918480451578542": {
-   "ts": 1797999011.9256058,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18348154375273846": {
-   "ts": 1797999027.7454855,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18081360704471029": {
-   "ts": 1797999043.5493093,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17877204267648171": {
-   "ts": 1797999063.4829133,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18118703432143307": {
-   "ts": 1797999115.2342136,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18136485445827227": {
-   "ts": 1797999159.6276677,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17920117617553361": {
-   "ts": 1797999201.32966,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18086629187433756": {
-   "ts": 1797999278.5950303,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18131641900918117": {
-   "ts": 1797999324.1681118,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17967261680999073": {
-   "ts": 1797999344.9236226,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18107003186661062": {
-   "ts": 1797999393.165171,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18101606012138069": {
-   "ts": 1797999441.734036,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18119341850154392": {
    "ts": 1797999460.475301,
    "status": "erro",
@@ -2345,6 +2165,186 @@
    "ts": 1798595629.5971804,
    "status": "erro",
    "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18142020230508801": {
+   "ts": 1798597572.2011425,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18105320279665431": {
+   "ts": 1798597591.321918,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18065298029803357": {
+   "ts": 1798597607.6978936,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18031127033924289": {
+   "ts": 1798597623.8674636,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18135817939858275": {
+   "ts": 1798597641.3269815,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18670907821024166": {
+   "ts": 1798597669.64375,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17956093956055801": {
+   "ts": 1798597686.8501148,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18125756435600299": {
+   "ts": 1798597688.1761746,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18177119500470133": {
+   "ts": 1798597688.9782267,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18444608788182278": {
+   "ts": 1798597689.6394293,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18481059712141250": {
+   "ts": 1798597705.563635,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18153651184572752": {
+   "ts": 1798597721.8946857,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17923082016557256": {
+   "ts": 1798597737.8898895,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18103135994448505": {
+   "ts": 1798597764.094085,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18134968235473955": {
+   "ts": 1798597780.228073,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18123108707016579": {
+   "ts": 1798597796.2831748,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18464848654120898": {
+   "ts": 1798597812.453872,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18130047127899209": {
+   "ts": 1798597829.0988283,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18460194712130151": {
+   "ts": 1798597845.2358804,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18422145361095436": {
+   "ts": 1798597861.2639198,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18142664887735585": {
+   "ts": 1798597877.5377629,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18031952558744860": {
+   "ts": 1798597895.619891,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18105908729381999": {
+   "ts": 1798597911.5250819,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18204718498381389": {
+   "ts": 1798597927.60077,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18109955129018007": {
+   "ts": 1798597943.7571726,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18058725302599078": {
+   "ts": 1798597959.7680964,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17962787088338546": {
+   "ts": 1798597975.796032,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18123536242804929": {
+   "ts": 1798597992.1498642,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18085877171749541": {
+   "ts": 1798598008.2924533,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18103941608441378": {
+   "ts": 1798598034.8135831,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18094343966695973": {
+   "ts": 1798598059.6377451,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18398329615225828": {
+   "ts": 1798598083.3127885,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18124098818612772": {
+   "ts": 1798598105.264331,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18101585369402348": {
+   "ts": 1798598125.899459,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18447327397181201": {
+   "ts": 1798598148.78729,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18108565145038777": {
+   "ts": 1798598173.429591,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2632,45 +2632,9 @@
   "18187312744441043": 1,
   "17943931782412039": 2,
   "18127317116087262": 2,
-  "18142020230508801": 2,
-  "18105320279665431": 2,
-  "18065298029803357": 2,
-  "18031127033924289": 2,
-  "18135817939858275": 2,
-  "18670907821024166": 2,
-  "17956093956055801": 2,
-  "18125756435600299": 2,
-  "18177119500470133": 2,
-  "18444608788182278": 2,
-  "18481059712141250": 2,
-  "18153651184572752": 2,
-  "17923082016557256": 2,
-  "18103135994448505": 2,
-  "18134968235473955": 2,
-  "18123108707016579": 2,
-  "18464848654120898": 2,
-  "18130047127899209": 2,
-  "18460194712130151": 2,
-  "18422145361095436": 2,
-  "18142664887735585": 2,
-  "18031952558744860": 2,
-  "18105908729381999": 2,
-  "18204718498381389": 2,
-  "18109955129018007": 2,
-  "18058725302599078": 2,
-  "17962787088338546": 2,
-  "18123536242804929": 2,
-  "18085877171749541": 2,
-  "18103941608441378": 2,
-  "18094343966695973": 2,
-  "18398329615225828": 2,
-  "18124098818612772": 2,
-  "18101585369402348": 2,
-  "18447327397181201": 2,
-  "18108565145038777": 2,
-  "17963073354321772": 1
+  "17963073354321772": 2
  },
  "refazer": {},
- "aguardando": 1798597284.4619398,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
