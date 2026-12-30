@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "18123180527009050": {
-   "ts": 1798039475.5409122,
-   "status": "publicado",
-   "nota": "17949935673374937",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18510941854108980"
-  },
   "18122951716793209": {
    "ts": 1798042259.055504,
    "status": "pulado",
@@ -2355,6 +2347,14 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "17974537347229040"
+  },
+  "17960067516346213": {
+   "ts": 1798660677.5410874,
+   "status": "publicado",
+   "nota": "18155792305562699",
+   "categoria": "cg",
+   "editoria": "SERVIÇO",
+   "story": "18121039646617322"
   }
  },
  "tentativas": {
@@ -2644,6 +2644,6 @@
   "18127317116087262": 2
  },
  "refazer": {},
- "aguardando": 1798658999.1308227,
- "ultimo_tipo": "video"
+ "aguardando": 1798660729.886682,
+ "ultimo_tipo": "imagem"
 }
