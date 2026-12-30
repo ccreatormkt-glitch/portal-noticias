@@ -4303,3 +4303,5 @@
 {"ts": "2026-12-29T23:36:03", "event": "gerado", "headline": "Hemocentro da Paraíba recebe carga emergencial de 160 unidades de sangue do Ceará", "source": "Se Liga PB, Repórter PB e +10", "ig_id": "", "note": ""}
 {"ts": "2026-12-29T23:37:02", "event": "published", "headline": "Hemocentro da Paraíba recebe carga emergencial de 160 unidades de sangue do Ceará", "source": "Se Liga PB, Repórter PB e +10", "ig_id": "17925899856242231", "note": ""}
 {"ts": "2026-12-29T23:37:38", "event": "story", "headline": "Hemocentro da Paraíba recebe carga emergencial de 160 unidades de sangue do Ceará", "source": "", "ig_id": "18044517896850567", "note": ""}
+{"ts": "2026-12-30T00:13:41", "event": "gerado", "headline": "Daniel Vorcaro é levado ao hospital DF Star após mal-estar na Papuda", "source": "Polêmica Paraíba, G1 e +2", "ig_id": "", "note": ""}
+{"ts": "2026-12-30T00:13:41", "event": "falha_publicacao", "headline": "Daniel Vorcaro é levado ao hospital DF Star após mal-estar na Papuda", "source": "Polêmica Paraíba, G1 e +2", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
