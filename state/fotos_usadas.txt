@@ -975,3 +975,4 @@ materia:https://www.bastidoresdapoliticapb.com.br/wp-content/uploads/2026/12/IMG
 materia:https://www.paraibamix.com.br/wp-content/uploads/2026/12/vacina-mpox-800x500.jpg.webp
 pixabay:84598
 pixabay-video:59270
+pixabay-video:236893
