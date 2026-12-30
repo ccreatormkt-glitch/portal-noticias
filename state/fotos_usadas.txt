@@ -970,3 +970,4 @@ materia:https://mauriliojunior.com/wp-content/uploads/2026/12/WhatsApp-Image-202
 pixabay:6596516
 materia:https://seligapb.com.br/wp-content/uploads/2026/12/bolsa-de-sangue.jpeg
 materia:https://www.sertaodaparaiba.com.br/uploads/images/2026/12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp1798586464.jpg
+pixabay:5870037
