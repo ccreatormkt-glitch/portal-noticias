@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18174261709478343": {
-   "ts": 1798039312.4280713,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Prefeitura de João Pessoa limpa óleo das praias nesta quart"
-  },
-  "18138109693802027": {
-   "ts": 1798039343.9346313,
-   "status": "pulado",
-   "nota": "IA: O material trata de crime sexual contra menor, o que se enquadra na regra de risco 'skip' conforme as instruções fornecidas."
-  },
   "18123180527009050": {
    "ts": 1798039475.5409122,
    "status": "publicado",
@@ -2352,6 +2342,19 @@
    "categoria": "cg",
    "editoria": "CULTURA",
    "story": "18584418271077904"
+  },
+  "18085577117559476": {
+   "ts": 1798656347.6326694,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Buscas seguem por goleiro do Santos após naufrágio de lancha"
+  },
+  "18092040320519310": {
+   "ts": 1798656513.9453957,
+   "status": "publicado",
+   "nota": "18086424380771159",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "17974537347229040"
   }
  },
  "tentativas": {
@@ -2641,6 +2644,6 @@
   "18127317116087262": 2
  },
  "refazer": {},
- "aguardando": 1798656007.7031,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798656555.333741,
+ "ultimo_tipo": "video"
 }
