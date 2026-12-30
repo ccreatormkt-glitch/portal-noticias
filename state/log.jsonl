@@ -4319,3 +4319,5 @@
 {"ts": "2026-12-30T01:55:14", "event": "gerado", "headline": "ALPB aprova regras rígidas contra poluição de comércios na orla da Paraíba", "source": "Portal Correio, Assembleia Legislativa da Paraíba e +6", "ig_id": "", "note": ""}
 {"ts": "2026-12-30T01:56:19", "event": "published", "headline": "ALPB endurece punição para comércios que poluem o litoral paraibano", "source": "Portal Correio, Assembleia Legislativa da Paraíba e +6", "ig_id": "18002711801835010", "note": ""}
 {"ts": "2026-12-30T01:56:57", "event": "story", "headline": "ALPB aprova regras rígidas contra poluição de comércios na orla da Paraíba", "source": "", "ig_id": "18066345026545951", "note": ""}
+{"ts": "2026-12-30T06:10:45", "event": "gerado", "headline": "Neymar pede retorno de goleiro desaparecido em Búzios nas redes sociais", "source": "G1, CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2026-12-30T06:10:45", "event": "falha_publicacao", "headline": "Neymar pede retorno de goleiro desaparecido em Búzios nas redes sociais", "source": "G1, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
