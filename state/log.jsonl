@@ -4375,3 +4375,5 @@
 {"ts": "2026-12-30T20:45:09", "event": "story", "headline": "Polícia Civil detém homem de 26 anos por agressão e restrição de liberdade em João Pessoa", "source": "", "ig_id": "18666614953045821", "note": ""}
 {"ts": "2026-12-30T22:23:23", "event": "gerado", "headline": "Dívida pública federal chega a R$ 9,67 trilhões após alta de 1,82%", "source": "83 Agora, Portal CZN e +2", "ig_id": "", "note": ""}
 {"ts": "2026-12-30T22:24:27", "event": "published", "headline": "Dívida pública federal chega a R$ 9,67 trilhões após alta de 1,82%", "source": "83 Agora, Portal CZN e +2", "ig_id": "18114826601290044", "note": ""}
+{"ts": "2026-12-30T22:50:42", "event": "gerado", "headline": "Inmet mantém alertas de calor extremo e baixa umidade em várias regiões do Brasil", "source": "Agência Brasil, Portal CZN", "ig_id": "", "note": ""}
+{"ts": "2026-12-30T22:50:42", "event": "falha_publicacao", "headline": "Inmet mantém alertas de calor extremo e baixa umidade em várias regiões do Brasil", "source": "Agência Brasil, Portal CZN", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}

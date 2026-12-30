@@ -983,3 +983,4 @@ materia:https://pabhlonoticias.com/og/102664.jpg?v=47d1cd38
 materia:https://portalcorreio.com.br/portalcorreio/storage/2026/12/123bd2d99d389b751f77f87ba6672190-51.png
 pixabay:5756894
 materia:https://bigpb.com.br/wp-content/uploads/2026/12/Screenshot_20261230_134041_WhatsApp.jpg
+pixabay:5336747
