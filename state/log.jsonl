@@ -4321,3 +4321,5 @@
 {"ts": "2026-12-30T01:56:57", "event": "story", "headline": "ALPB aprova regras rígidas contra poluição de comércios na orla da Paraíba", "source": "", "ig_id": "18066345026545951", "note": ""}
 {"ts": "2026-12-30T06:10:45", "event": "gerado", "headline": "Neymar pede retorno de goleiro desaparecido em Búzios nas redes sociais", "source": "G1, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2026-12-30T06:10:45", "event": "falha_publicacao", "headline": "Neymar pede retorno de goleiro desaparecido em Búzios nas redes sociais", "source": "G1, CNN Brasil", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2026-12-30T08:11:48", "event": "gerado", "headline": "Marco Aurélio Carvalho recebe convite de Lula para comandar Ministério da Justiça", "source": "Poder360, CNN Brasil e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-30T08:12:33", "event": "published", "headline": "Marco Aurélio Carvalho recebe convite de Lula para comandar Ministério da Justiça", "source": "Poder360, CNN Brasil e +1", "ig_id": "18168743458505768", "note": ""}
