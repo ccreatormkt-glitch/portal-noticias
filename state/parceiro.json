@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18028696970714009": {
-   "ts": 1797999601.3089614,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17975704193962169": {
-   "ts": 1797999621.7027535,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18662042371053901": {
    "ts": 1797999642.9707043,
    "status": "erro",
@@ -2351,6 +2341,19 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "18036673370686053"
+  },
+  "17918406507483005": {
+   "ts": 1798635823.340773,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18380974738242430": {
+   "ts": 1798636051.2011611,
+   "status": "publicado",
+   "nota": "18299405881293338",
+   "categoria": "cg",
+   "editoria": "SERVIÇO",
+   "story": "18238942408324935"
   }
  },
  "tentativas": {
@@ -2640,6 +2643,6 @@
   "18127317116087262": 2
  },
  "refazer": {},
- "aguardando": 1798635411.4468303,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798636125.7601867,
+ "ultimo_tipo": "video"
 }
