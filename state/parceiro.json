@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18122951716793209": {
-   "ts": 1798042259.055504,
-   "status": "pulado",
-   "nota": "texto ainda parecido com a fonte"
-  },
-  "18003526230051900": {
-   "ts": 1798042282.8842118,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Hulk visita pacientes no Hospital Metropolitano de Santa Ri"
-  },
   "18178255426475904": {
    "ts": 1798042407.6034744,
    "status": "publicado",
@@ -2355,6 +2345,19 @@
    "categoria": "cg",
    "editoria": "SERVIÇO",
    "story": "18121039646617322"
+  },
+  "18124526981073269": {
+   "ts": 1798667093.7863975,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Buscas seguem por goleiro do Santos após naufrágio de lancha"
+  },
+  "17879551761639613": {
+   "ts": 1798667251.053032,
+   "status": "publicado",
+   "nota": "18125060620952502",
+   "categoria": "pb",
+   "editoria": "CIDADE",
+   "story": "18229495315340867"
   }
  },
  "tentativas": {
@@ -2641,9 +2644,10 @@
   "17981448224935977": 1,
   "18187312744441043": 1,
   "17943931782412039": 2,
-  "18127317116087262": 2
+  "18127317116087262": 2,
+  "17916512208311078": 1
  },
  "refazer": {},
- "aguardando": 1798664964.0180516,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798667311.1307378,
+ "ultimo_tipo": "video"
 }
