@@ -980,3 +980,4 @@ materia:https://patosverdade.com.br/images/noticias/12620/284794c7d56d8a3b7a378e
 pixabay:2754166
 pixabay-video:371023
 materia:https://pabhlonoticias.com/og/102664.jpg?v=47d1cd38
+materia:https://portalcorreio.com.br/portalcorreio/storage/2026/12/123bd2d99d389b751f77f87ba6672190-51.png
