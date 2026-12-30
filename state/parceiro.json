@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "17919129072589424": {
-   "ts": 1797986830.841807,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.92): Paraíba suspende expediente em órgãos estaduais no Natal e A"
-  },
-  "18113322497205808": {
-   "ts": 1797986956.1585474,
-   "status": "publicado",
-   "nota": "18196640503409899",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18105657134539619"
-  },
   "18101655791667278": {
    "ts": 1797990819.8134625,
    "status": "pulado",
@@ -2351,6 +2338,19 @@
    "categoria": "sertao",
    "editoria": "POLÍCIA",
    "story": "18152442961585629"
+  },
+  "18114031385196300": {
+   "ts": 1798591259.301857,
+   "status": "pulado",
+   "nota": "IA: Conteúdo estritamente publicitário e comercial, sem fato jornalístico."
+  },
+  "18349746415259499": {
+   "ts": 1798591472.5623693,
+   "status": "publicado",
+   "nota": "18120233077851532",
+   "categoria": "cg",
+   "editoria": "SERVIÇO",
+   "story": "18015327932776076"
   }
  },
  "tentativas": {
@@ -2639,9 +2639,8 @@
   "17943931782412039": 2,
   "18127317116087262": 2,
   "18357977776270425": 2,
-  "18024089078740353": 1,
-  "18121335497036939": 1,
-  "18349746415259499": 1,
+  "18024089078740353": 2,
+  "18121335497036939": 2,
   "18674245825060889": 1,
   "18066676643546828": 1,
   "17973310599077566": 1,
@@ -2652,6 +2651,6 @@
   "17916915315596779": 1
  },
  "refazer": {},
- "aguardando": 1798590297.2555964,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798591513.3206136,
+ "ultimo_tipo": "video"
 }
