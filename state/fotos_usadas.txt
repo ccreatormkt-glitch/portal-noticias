@@ -976,3 +976,4 @@ materia:https://www.paraibamix.com.br/wp-content/uploads/2026/12/vacina-mpox-800
 pixabay:84598
 pixabay-video:59270
 pixabay-video:236893
+materia:https://patosverdade.com.br/images/noticias/12620/284794c7d56d8a3b7a378e54c35e56ef.webp
