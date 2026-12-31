@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18063756308804119": {
-   "ts": 1798076627.1844826,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18659524492039336": {
-   "ts": 1798076643.4880257,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18106130816413238": {
    "ts": 1798076660.5493803,
    "status": "erro",
@@ -2370,6 +2360,19 @@
    "categoria": "jp",
    "editoria": "CLIMA",
    "story": "18101152190160617"
+  },
+  "18114670106310483": {
+   "ts": 1798749237.9965632,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18086121926565603": {
+   "ts": 1798749324.3264837,
+   "status": "publicado",
+   "nota": "17962832130304214",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "18435537787152536"
   }
  },
  "tentativas": {
@@ -2682,13 +2685,12 @@
   "18122150977815486": 2,
   "17911758441608308": 1,
   "17973437937216127": 1,
-  "18086121926565603": 2,
   "18100709852155332": 2,
   "18142374904658539": 2,
   "18349667866260425": 2,
   "18116438744234126": 2
  },
  "refazer": {},
- "aguardando": 1798748475.04821,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798749361.5550866,
+ "ultimo_tipo": "video"
 }
