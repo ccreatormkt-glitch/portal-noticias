@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18119001014178178": {
-   "ts": 1798076560.3838747,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18001990893119467": {
-   "ts": 1798076576.8044462,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18068798630799614": {
    "ts": 1798076594.397495,
    "status": "erro",
@@ -2362,6 +2352,19 @@
    "nota": "18120565298115720",
    "categoria": "brasil",
    "editoria": "BRASIL"
+  },
+  "17952612138379395": {
+   "ts": 1798742518.0182753,
+   "status": "pulado",
+   "nota": "O material é uma mensagem de felicitações de ano novo sem conteúdo noticioso ou fato relevante para a comunidade."
+  },
+  "18366265345220698": {
+   "ts": 1798742619.7127924,
+   "status": "publicado",
+   "nota": "18137131897808568",
+   "categoria": "cg",
+   "editoria": "POLÍTICA",
+   "story": "18123282446600632"
   }
  },
  "tentativas": {
@@ -2681,6 +2684,6 @@
   "18116438744234126": 2
  },
  "refazer": {},
- "aguardando": 1798742206.8212523,
- "ultimo_tipo": "video"
+ "aguardando": 1798742699.6467733,
+ "ultimo_tipo": "imagem"
 }
