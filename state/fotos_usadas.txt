@@ -1003,3 +1003,4 @@ materia:https://s2-g1.glbimg.com/30jQTWoAA5R0qUGGq6njQyZgfAE=/1440x0/filters:for
 materia:https://www.reporterpb.com.br/og/196410.jpg
 pixabay-video:35717
 materia:https://www.portaldolitoralpb.com.br/wp-content/uploads/2016/09/energia_aumento-3-850x566.jpg
+commons:51960775
