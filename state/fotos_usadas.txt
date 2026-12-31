@@ -991,3 +991,4 @@ materia:https://s2-g1.glbimg.com/kpPcpZc3w2vM_zJWxe9xwcmNUv8=/1600x0/filters:for
 pixabay:10363743
 materia:https://s2-g1.glbimg.com/edn9RV3T-mUA3lMK9_2TMmZH8Bc=/1170x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/3/DbtBwhSleSjXepGnoPNQ/correios-coleta.jpg
 pixabay:1666012
+materia:https://s2-g1.glbimg.com/jucJebnvRGJAtzGcfmZS7lXsYiY=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/b/G/y67t01TDGmZrS0jXI7eg/piracema-3.jpg
