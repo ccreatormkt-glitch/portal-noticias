@@ -1000,3 +1000,4 @@ pixabay-video:396244
 materia:https://pbesportes.net/wp-content/uploads/2026/12/daniel-vieira-2.jpg
 pixabay-video:216929
 materia:https://s2-g1.glbimg.com/30jQTWoAA5R0qUGGq6njQyZgfAE=/1440x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/q/4/wuwR8iQ9i8jYDbhr6Zdg/litoral-da-paraiba-cabedelo.jpeg
+materia:https://www.reporterpb.com.br/og/196410.jpg
