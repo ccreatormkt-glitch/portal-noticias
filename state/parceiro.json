@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18062963096572664": {
-   "ts": 1798061384.3959534,
-   "status": "pulado",
-   "nota": "texto ainda parecido com a fonte"
-  },
-  "18349621120260592": {
-   "ts": 1798061405.594058,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: PM da Paraíba encerra inscrições para 30 vagas de oficial ne"
-  },
-  "17921565084487365": {
-   "ts": 1798061470.8974955,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Gestão de Lucas Ribeiro é a sétima mais bem avaliada do Bras"
-  },
-  "18080562044774159": {
-   "ts": 1798061510.514171,
-   "status": "pulado",
-   "nota": "Conteúdo publicitário e promocional de estabelecimento comercial, sem valor jornalístico."
-  },
   "17962998798274050": {
    "ts": 1798062040.0306003,
    "status": "pulado",
@@ -2357,6 +2337,29 @@
    "categoria": "cg",
    "editoria": "POLÍTICA",
    "story": "18364931803172813"
+  },
+  "17916512208311078": {
+   "ts": 1798688461.6071708,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] Dhk1AQ8N40Z: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "18112674146250171": {
+   "ts": 1798688484.8474138,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Quatro pessoas morreram em uma tragédia familiar em Búzios,"
+  },
+  "18114384938262140": {
+   "ts": 1798688822.0142617,
+   "status": "publicado",
+   "nota": "18661930453001546",
+   "categoria": "sertao",
+   "editoria": "POLÍCIA",
+   "story": "18140053978838301"
+  },
+  "18086337032729643": {
+   "ts": 1798688885.8978431,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
   }
  },
  "tentativas": {
@@ -2643,10 +2646,9 @@
   "17981448224935977": 1,
   "18187312744441043": 1,
   "17943931782412039": 2,
-  "18127317116087262": 2,
-  "17916512208311078": 2
+  "18127317116087262": 2
  },
  "refazer": {},
- "aguardando": 1798687175.2900417,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798688887.2965498,
+ "ultimo_tipo": "video"
 }
