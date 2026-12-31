@@ -1,36 +1,5 @@
 {
  "vistos": {
-  "18022571459747860": {
-   "ts": 1798048686.9762876,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Vacinação em João Pessoa tem horários modificados pela prefe"
-  },
-  "17916618924574770": {
-   "ts": 1798048983.4917796,
-   "status": "publicado",
-   "nota": "17920132941665125",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18141478538506316"
-  },
-  "18301262524288018": {
-   "ts": 1798051588.2969568,
-   "status": "publicado",
-   "nota": "18151948684603484",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18118719797608644"
-  },
-  "18122438044824518": {
-   "ts": 1798060707.0846713,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Luto em Queimadas após o falecimento do empresário José Ric"
-  },
-  "17892030717623337": {
-   "ts": 1798060942.2492774,
-   "status": "pulado",
-   "nota": "já está no Instagram:  O Procon de Campina Grande divulgou as queixas contra empre"
-  },
   "18062963096572664": {
    "ts": 1798061384.3959534,
    "status": "pulado",
@@ -2360,6 +2329,34 @@
    "nota": "17869477281696237",
    "categoria": "brasil",
    "editoria": "BRASIL"
+  },
+  "18655821853048498": {
+   "ts": 1798686018.9868948,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Polícia investiga morte de casal em flat de Manaíra, em Joã"
+  },
+  "17881746846679976": {
+   "ts": 1798686044.734264,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lula nomeia Camilo Santana para a Casa Civil e muda nove min"
+  },
+  "18139984954748542": {
+   "ts": 1798686074.3302805,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Rosália Lucas assume comando da Investe Paraíba"
+  },
+  "18141258340657947": {
+   "ts": 1798686099.89045,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lula nomeia Camilo Santana para a Casa Civil e muda nove min"
+  },
+  "18140225476886200": {
+   "ts": 1798686311.8252585,
+   "status": "publicado",
+   "nota": "18071696666510289",
+   "categoria": "cg",
+   "editoria": "POLÍTICA",
+   "story": "18364931803172813"
   }
  },
  "tentativas": {
@@ -2650,6 +2647,6 @@
   "17916512208311078": 2
  },
  "refazer": {},
- "aguardando": 1798684255.26529,
- "ultimo_tipo": "video"
+ "aguardando": 1798686366.9413726,
+ "ultimo_tipo": "imagem"
 }
