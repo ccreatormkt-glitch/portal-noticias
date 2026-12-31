@@ -1,72 +1,5 @@
 {
  "vistos": {
-  "17962998798274050": {
-   "ts": 1798062040.0306003,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.91): Sesc abre 30 vagas para ensino médio técnico noturno em Camp"
-  },
-  "18657297175016787": {
-   "ts": 1798062542.0199745,
-   "status": "pulado",
-   "nota": "tema proibido (filtro fixo)"
-  },
-  "18019653074759174": {
-   "ts": 1798062670.5435333,
-   "status": "pulado",
-   "nota": "Material incompleto e sem confirmação oficial sobre as causas e circunstâncias da morte."
-  },
-  "18108664994544288": {
-   "ts": 1798062694.3263953,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma propaganda de um estabelecimento comercial sem fatos noticiosos ou utilidade pública."
-  },
-  "18075377663789181": {
-   "ts": 1798063007.5238853,
-   "status": "publicado",
-   "nota": "18156283195478900",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18112435517403528"
-  },
-  "18505020586105782": {
-   "ts": 1798067516.2709603,
-   "status": "publicado",
-   "nota": "17939492187142289",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18130400576295098"
-  },
-  "18402118681226399": {
-   "ts": 1798070406.4621139,
-   "status": "publicado",
-   "nota": "18154430329559574",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18144404641634006"
-  },
-  "18141603043660359": {
-   "ts": 1798072347.126146,
-   "status": "publicado",
-   "nota": "18113492984208395",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18103261451672064"
-  },
-  "18046857353839434": {
-   "ts": 1798075187.974754,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Veja como fica o funcionamento do Parque Evaldo Cruz neste "
-  },
-  "17919513735489296": {
-   "ts": 1798076382.7102547,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Justiça autoriza prisão de trio por assassinato em Soledade"
-  },
-  "17925653313530768": {
-   "ts": 1798076521.843367,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18295103851295379": {
    "ts": 1798076538.3106632,
    "status": "erro",
@@ -2360,6 +2293,61 @@
    "ts": 1798688885.8978431,
    "status": "pulado",
    "nota": "tema proibido (filtro fixo)"
+  },
+  "18003367413023440": {
+   "ts": 1798691576.9471087,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: João Pedro faz três gols e Chelsea vence pela Premier League"
+  },
+  "17999550498024999": {
+   "ts": 1798691592.2658632,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Homem esfaqueia ex-sogra em Marizópolis após não aceitar fim"
+  },
+  "18117665354139962": {
+   "ts": 1798692034.624891,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, não constituindo uma notícia de interesse público ou fato jornalístico para o portal."
+  },
+  "17889061698652189": {
+   "ts": 1798692092.399824,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Acidente em Uiraúna o teto de um prédio desabou sobre um em"
+  },
+  "18183005863453801": {
+   "ts": 1798692362.9283037,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
+  },
+  "18125672927108674": {
+   "ts": 1798692406.5992987,
+   "status": "pulado",
+   "nota": "O material recebido é puramente publicitário, sem valor jornalístico ou fato de interesse público."
+  },
+  "18149459545606584": {
+   "ts": 1798692469.0178542,
+   "status": "pulado",
+   "nota": "O material recebido é apenas propaganda de um supermercado, sem conter fatos, notícias de interesse público ou utilidade informativa."
+  },
+  "18117163961096773": {
+   "ts": 1798692793.7241693,
+   "status": "pulado",
+   "nota": "O material recebido é propaganda comercial de uma barbearia e não constitui uma notícia de interesse público ou fato jornalístico."
+  },
+  "17979822434947667": {
+   "ts": 1798693019.2033246,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Buscas seguem por goleiro do Santos após naufrágio de lancha"
+  },
+  "17959838046303082": {
+   "ts": 1798693139.0747936,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Uma confusão envolveu integrantes da Carreta da Alegria no "
+  },
+  "17999721741063329": {
+   "ts": 1798693189.1491106,
+   "status": "pulado",
+   "nota": "IA: A fala do vídeo não contém informações, apenas repetições sem sentido, impossibilitando a apuração de um fato concreto para a notícia."
   }
  },
  "tentativas": {
@@ -2646,9 +2634,42 @@
   "17981448224935977": 1,
   "18187312744441043": 1,
   "17943931782412039": 2,
-  "18127317116087262": 2
+  "18127317116087262": 2,
+  "18127740664948212": 1,
+  "18114704786209773": 1,
+  "17944986843407772": 1,
+  "17957677410050951": 1,
+  "18004221990100466": 1,
+  "18035453120863039": 1,
+  "18407225851160967": 1,
+  "18111065981530932": 1,
+  "18408960322203434": 1,
+  "18040959437853622": 1,
+  "17972034789252352": 1,
+  "18118553822219548": 1,
+  "18121465124116230": 1,
+  "18110424584377069": 1,
+  "18163263892508460": 1,
+  "18121347662147109": 1,
+  "18402863041164467": 1,
+  "18098102753223001": 1,
+  "17977042815196423": 1,
+  "18107349812488440": 1,
+  "18172485670420665": 1,
+  "17912379777607495": 1,
+  "18084430790738502": 1,
+  "18122150977815486": 1,
+  "18670904524014295": 1,
+  "17911758441608308": 1,
+  "17973437937216127": 1,
+  "18365390764221890": 1,
+  "18086121926565603": 1,
+  "18100709852155332": 1,
+  "18142374904658539": 1,
+  "18349667866260425": 1,
+  "18116438744234126": 1
  },
  "refazer": {},
- "aguardando": 1798689825.9666185,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
