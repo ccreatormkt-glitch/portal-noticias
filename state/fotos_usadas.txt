@@ -986,3 +986,4 @@ materia:https://bigpb.com.br/wp-content/uploads/2026/12/Screenshot_20261230_1340
 pixabay:5336747
 pixabay-video:381987
 materia:https://www.politicaetc.com.br/wp-content/uploads/2026/12/IMG_2144.jpeg
+pixabay:4768502
