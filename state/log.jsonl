@@ -4398,3 +4398,7 @@
 {"ts": "2026-12-31T01:16:25", "event": "story", "headline": "Rosália Lucas assume comando da Investe Paraíba", "source": "", "ig_id": "18124913996054734", "note": ""}
 {"ts": "2026-12-31T01:58:10", "event": "gerado", "headline": "Estatais federais acumulam rombo de R$ 11,8 bilhões em 2026", "source": "G1", "ig_id": "", "note": ""}
 {"ts": "2026-12-31T01:58:50", "event": "published", "headline": "Estatais federais acumulam rombo de R$ 11,8 bilhões em 2026", "source": "G1", "ig_id": "17993467121878650", "note": ""}
+{"ts": "2026-12-31T02:50:00", "event": "pulado", "headline": "Governo Lula terá 41 ministérios a partir de 2027, maior número desde 1985", "source": "", "ig_id": "", "note": "repetida: Lula nomeia Aguinaldo Ribeiro e Murilo Galdino para ministérios"}
+{"ts": "2026-12-31T02:50:14", "event": "pulado", "headline": "Lula completa lista de ministros de seu novo mandato; confira nomes", "source": "", "ig_id": "", "note": "repetida: Lula nomeia Aguinaldo Ribeiro e Murilo Galdino para ministérios"}
+{"ts": "2026-12-31T02:57:50", "event": "gerado", "headline": "Equipe do SAMU realiza parto de emergência em residência de Monte Horebe", "source": "Patos Online, PB Vale e +1", "ig_id": "", "note": ""}
+{"ts": "2026-12-31T02:57:50", "event": "falha_publicacao", "headline": "Equipe do SAMU realiza parto de emergência em residência de Monte Horebe", "source": "Patos Online, PB Vale e +1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
