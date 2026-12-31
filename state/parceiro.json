@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18295103851295379": {
-   "ts": 1798076538.3106632,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18152578657570858": {
    "ts": 1798076539.922897,
    "status": "erro",
@@ -2348,6 +2343,14 @@
    "ts": 1798693189.1491106,
    "status": "pulado",
    "nota": "IA: A fala do vídeo não contém informações, apenas repetições sem sentido, impossibilitando a apuração de um fato concreto para a notícia."
+  },
+  "18127740664948212": {
+   "ts": 1798694683.899193,
+   "status": "publicado",
+   "nota": "17975981654962001",
+   "categoria": "cg",
+   "editoria": "CULTURA",
+   "story": "18104202218105899"
   }
  },
  "tentativas": {
@@ -2635,7 +2638,6 @@
   "18187312744441043": 1,
   "17943931782412039": 2,
   "18127317116087262": 2,
-  "18127740664948212": 1,
   "18114704786209773": 1,
   "17944986843407772": 1,
   "17957677410050951": 1,
@@ -2670,6 +2672,6 @@
   "18116438744234126": 1
  },
  "refazer": {},
- "aguardando": 0,
- "ultimo_tipo": "video"
+ "aguardando": 1798694738.8696072,
+ "ultimo_tipo": "imagem"
 }
