@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18146133133722580": {
-   "ts": 1798076693.3409126,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18140219077781767": {
    "ts": 1798076709.530731,
    "status": "erro",
@@ -2378,6 +2373,14 @@
    "nota": "18219130426363409",
    "categoria": "brasil",
    "editoria": "CLIMA"
+  },
+  "18466350718192945": {
+   "ts": 1798760895.8909593,
+   "status": "publicado",
+   "nota": "18008943894031934",
+   "categoria": "cg",
+   "editoria": "CULTURA",
+   "story": "18134434213649604"
   }
  },
  "tentativas": {
@@ -2696,6 +2699,6 @@
   "18116438744234126": 2
  },
  "refazer": {},
- "aguardando": 1798760508.1681228,
- "ultimo_tipo": "video"
+ "aguardando": 1798760938.7783484,
+ "ultimo_tipo": "imagem"
 }
