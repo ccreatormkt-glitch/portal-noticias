@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18120555050037816": {
-   "ts": 1798076543.3480492,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18108327440371760": {
-   "ts": 1798076544.1105466,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18119001014178178": {
    "ts": 1798076560.3838747,
    "status": "erro",
@@ -2360,6 +2350,18 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18127582739286669"
+  },
+  "17925508296544025": {
+   "ts": 1798738870.6545196,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Paraíba e João Pessoa estabelecem ponto facultativo na véspe"
+  },
+  "18022180931993581": {
+   "ts": 1798739182.8801594,
+   "status": "publicado",
+   "nota": "18120565298115720",
+   "categoria": "brasil",
+   "editoria": "BRASIL"
   }
  },
  "tentativas": {
@@ -2679,6 +2681,6 @@
   "18116438744234126": 2
  },
  "refazer": {},
- "aguardando": 1798738573.574904,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798739188.785442,
+ "ultimo_tipo": "video"
 }
