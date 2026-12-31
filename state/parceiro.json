@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18140762896792454": {
-   "ts": 1798076541.608455,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18396474703239704": {
-   "ts": 1798076542.4493265,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18120555050037816": {
    "ts": 1798076543.3480492,
    "status": "erro",
@@ -2357,6 +2347,19 @@
    "categoria": "jp",
    "editoria": "CULTURA",
    "story": "18139798714821947"
+  },
+  "17881021461636214": {
+   "ts": 1798732136.459884,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Vitor Balbino falece no Hospital Regional de Patos após qued"
+  },
+  "18081762785774671": {
+   "ts": 1798732403.529474,
+   "status": "publicado",
+   "nota": "17894527179475490",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18127582739286669"
   }
  },
  "tentativas": {
@@ -2676,6 +2679,6 @@
   "18116438744234126": 2
  },
  "refazer": {},
- "aguardando": 1798713213.4731193,
- "ultimo_tipo": "video"
+ "aguardando": 1798732447.6001744,
+ "ultimo_tipo": "imagem"
 }
