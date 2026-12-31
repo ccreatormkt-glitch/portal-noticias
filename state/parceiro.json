@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18106130816413238": {
-   "ts": 1798076660.5493803,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "17961657168306128": {
    "ts": 1798076676.9555128,
    "status": "erro",
@@ -2373,6 +2368,14 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "18435537787152536"
+  },
+  "18160469410530365": {
+   "ts": 1798753972.7538493,
+   "status": "publicado",
+   "nota": "18123840590087161",
+   "categoria": "pb",
+   "editoria": "POLÍCIA",
+   "story": "18026198576955753"
   }
  },
  "tentativas": {
@@ -2691,6 +2694,6 @@
   "18116438744234126": 2
  },
  "refazer": {},
- "aguardando": 1798753410.3531873,
- "ultimo_tipo": "video"
+ "aguardando": 1798754014.0234237,
+ "ultimo_tipo": "imagem"
 }
