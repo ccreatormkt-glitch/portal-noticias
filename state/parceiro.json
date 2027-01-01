@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17894067279476428": {
-   "ts": 1798173478.8347657,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "17983799847151780": {
    "ts": 1798173479.4570937,
    "status": "erro",
@@ -2355,6 +2350,14 @@
    "categoria": "cg",
    "editoria": "MUNDO",
    "story": "17996837460080947"
+  },
+  "18652284439047443": {
+   "ts": 1798815837.1968882,
+   "status": "publicado",
+   "nota": "18105824069412456",
+   "categoria": "pb",
+   "editoria": "CLIMA",
+   "alcance": 9
   }
  },
  "tentativas": {
@@ -2660,6 +2663,6 @@
   "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798815031.670142,
- "ultimo_tipo": "video"
+ "aguardando": 1798815843.996473,
+ "ultimo_tipo": "imagem"
 }
