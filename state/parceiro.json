@@ -1,102 +1,5 @@
 {
  "vistos": {
-  "18142173538774480": {
-   "ts": 1798077727.7349336,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17907900582375291": {
-   "ts": 1798077747.7064228,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17918929509596835": {
-   "ts": 1798077763.7591467,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17982321963157368": {
-   "ts": 1798077779.7357085,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18159862597553163": {
-   "ts": 1798082691.479977,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17963843886269693": {
-   "ts": 1798083988.847373,
-   "status": "publicado",
-   "nota": "17943003243407007",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "17976899277258804": {
-   "ts": 1798085165.811885,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18175234957465582": {
-   "ts": 1798115436.4217448,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Trabalhador rural morre após tiros em propriedade no Conde"
-  },
-  "18347621794273860": {
-   "ts": 1798115566.4729095,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Sudema proíbe banho em três áreas do litoral da Paraíba"
-  },
-  "17923561128516459": {
-   "ts": 1798115616.8256173,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: DNIT entrega último viaduto da triplicação na rota João Pess"
-  },
-  "18119209124035975": {
-   "ts": 1798115632.2347312,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Sudema proíbe banho em três áreas do litoral da Paraíba"
-  },
-  "18114061148636920": {
-   "ts": 1798115656.2336512,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Trabalhador rural morre após tiros em propriedade no Conde"
-  },
-  "18133492826301657": {
-   "ts": 1798115788.4470758,
-   "status": "publicado",
-   "nota": "18134419732868478",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "17985598740148639"
-  },
-  "18134442058889932": {
-   "ts": 1798122409.6404283,
-   "status": "publicado",
-   "nota": "17925541626241248",
-   "categoria": "brasil",
-   "editoria": "POLÍCIA"
-  },
-  "18067169147572121": {
-   "ts": 1798125729.9189236,
-   "status": "pulado",
-   "nota": "mesmo fato já postado (sentido 0.91): Lucas Ribeiro libera pagamento de dezembro para servidores d"
-  },
-  "18130611106897617": {
-   "ts": 1798125941.8567665,
-   "status": "publicado",
-   "nota": "18120939869622860",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18138400171744725"
-  },
-  "18406083844162757": {
-   "ts": 1798130090.4051633,
-   "status": "publicado",
-   "nota": "18098783135355460",
-   "categoria": "mundo",
-   "editoria": "MUNDO"
-  },
   "18144951217623790": {
    "ts": 1798133233.434265,
    "status": "erro",
@@ -2393,6 +2296,94 @@
    "categoria": "cg",
    "editoria": "CIDADE",
    "story": "17874657039661836"
+  },
+  "18173037940490392": {
+   "ts": 1798777704.4113781,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Sudema libera praias da Paraíba e aponta apenas um trecho im"
+  },
+  "17890653876512580": {
+   "ts": 1798777712.915342,
+   "status": "pulado",
+   "nota": "O material recebido é uma mensagem de parabenização de cunho político, sem confirmação oficial de nomeação ou fato jornalístico concreto sobre o cargo mencionado."
+  },
+  "18346013494302296": {
+   "ts": 1798777734.2839558,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Prefeitura de João Pessoa abre 215 vagas para ambulantes nas"
+  },
+  "18114704786209773": {
+   "ts": 1798777737.024302,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17944986843407772": {
+   "ts": 1798777737.9542112,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17957677410050951": {
+   "ts": 1798777739.155333,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18004221990100466": {
+   "ts": 1798777740.1246295,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18035453120863039": {
+   "ts": 1798777741.0417833,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18407225851160967": {
+   "ts": 1798777742.3773603,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18111065981530932": {
+   "ts": 1798777743.3794677,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18408960322203434": {
+   "ts": 1798777744.3647106,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18040959437853622": {
+   "ts": 1798777745.512333,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17968633653408343": {
+   "ts": 1798777750.894374,
+   "status": "pulado",
+   "nota": "tema proibido (filtro fixo)"
+  },
+  "18030124781937104": {
+   "ts": 1798777765.337522,
+   "status": "pulado",
+   "nota": "possível collab/publi (\"parceria com\" na legenda)"
+  },
+  "18103637399556250": {
+   "ts": 1798777786.8608835,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Prefeitura de João Pessoa abre 215 vagas para ambulantes nas"
+  },
+  "18061305578816237": {
+   "ts": 1798777801.841024,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Rosália Lucas assume comando da Investe Paraíba"
+  },
+  "18184551862451472": {
+   "ts": 1798777993.1906283,
+   "status": "publicado",
+   "nota": "18292933930293645",
+   "categoria": "pb",
+   "editoria": "POLÍCIA",
+   "story": "18109845266396682"
   }
  },
  "tentativas": {
@@ -2680,15 +2671,6 @@
   "18187312744441043": 1,
   "17943931782412039": 2,
   "18127317116087262": 2,
-  "18114704786209773": 2,
-  "17944986843407772": 2,
-  "17957677410050951": 2,
-  "18004221990100466": 2,
-  "18035453120863039": 2,
-  "18407225851160967": 2,
-  "18111065981530932": 2,
-  "18408960322203434": 2,
-  "18040959437853622": 2,
   "17972034789252352": 2,
   "18118553822219548": 2,
   "18121465124116230": 2,
@@ -2703,14 +2685,28 @@
   "17912379777607495": 2,
   "18084430790738502": 2,
   "18122150977815486": 2,
-  "17911758441608308": 1,
-  "17973437937216127": 1,
+  "17911758441608308": 2,
+  "17973437937216127": 2,
   "18100709852155332": 2,
   "18142374904658539": 2,
   "18349667866260425": 2,
-  "18116438744234126": 2
+  "18116438744234126": 2,
+  "17911200297350464": 1,
+  "18141588802660972": 1,
+  "18167392918506010": 1,
+  "18216401659370739": 1,
+  "18671044024056746": 1,
+  "18142921954639277": 1,
+  "18193904878411461": 1,
+  "18145053889727509": 1,
+  "18194041771416966": 1,
+  "18352519936250473": 1,
+  "18129913843912091": 1,
+  "17969050998252907": 1,
+  "18104024792399395": 1,
+  "18001011891072909": 1
  },
  "refazer": {},
- "aguardando": 1798776401.1534107,
- "ultimo_tipo": "video"
+ "aguardando": 1798778037.6246436,
+ "ultimo_tipo": "imagem"
 }
