@@ -1,0 +1,8 @@
+# Perfis do Instagram com autorização escrita do dono (01/01/2027, declarada pelo Arthur). Um por linha.
+laoliveiraso
+bianapolitano
+theodoro
+# Páginas de curadoria (repostam vídeos de terceiros): ficam de fora até a autorização cobrir também os donos dos vídeos originais.
+# meltedvideos
+# perrengue_chique
+# saquinhodelixo

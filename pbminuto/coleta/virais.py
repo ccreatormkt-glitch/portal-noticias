@@ -6,14 +6,21 @@ comprovantes). Só esses perfis entram: nada de criador fora da lista. Cada vira
 de terceiros, não coletado aqui.
 """
 import time
+from pathlib import Path
 
 from pbminuto.nucleo import config
 
 POR_DIA = int(config.env("VIRAIS_POR_DIA", "4"))
 
 
+ARQUIVO = Path(__file__).resolve().parents[2] / "state" / "virais_perfis.txt"
+
+
 def perfis() -> list:
+    """Perfis autorizados por escrito: variável VIRAIS_PERFIS + state/virais_perfis.txt (um por linha, # comenta)."""
     bruto = config.env("VIRAIS_PERFIS", "")
+    if ARQUIVO.exists():
+        bruto += " " + " ".join(l.split("#")[0] for l in ARQUIVO.read_text(encoding="utf-8").splitlines())
     return list(dict.fromkeys(x.strip().lstrip("@").lower() for x in bruto.replace(",", " ").replace(";", " ").split() if x.strip()))
 
 
