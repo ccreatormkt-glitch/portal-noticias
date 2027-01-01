@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "17995020059871951": {
-   "ts": 1798173477.4999132,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18119514022863485": {
-   "ts": 1798173478.1467266,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "17894067279476428": {
    "ts": 1798173478.8347657,
    "status": "erro",
@@ -2352,6 +2342,19 @@
    "ts": 1798796895.6134443,
    "status": "erro",
    "nota": "post sem texto ou antigo demais"
+  },
+  "18448511218196819": {
+   "ts": 1798803450.2686288,
+   "status": "pulado",
+   "nota": "mesmo fato já postado (sentido 0.92): Sudema libera praias da Paraíba e aponta apenas um trecho im"
+  },
+  "18174540991473264": {
+   "ts": 1798803526.8103826,
+   "status": "publicado",
+   "nota": "18130623964929458",
+   "categoria": "cg",
+   "editoria": "MUNDO",
+   "story": "17996837460080947"
   }
  },
  "tentativas": {
