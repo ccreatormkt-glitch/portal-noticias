@@ -4508,3 +4508,6 @@
 {"ts": "2027-01-01T04:37:05", "event": "story", "headline": "Prefeitura de João Pessoa aplica alta de 4,8% no IPTU e na taxa de lixo em 2027", "source": "", "ig_id": "18140020676486821", "note": ""}
 {"ts": "2027-01-01T05:11:30", "event": "gerado", "headline": "Prefeitura de Porto Alegre oficializa emergência por danos de vendaval", "source": "Agência Brasil, CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2027-01-01T05:12:25", "event": "published", "headline": "Prefeitura de Porto Alegre oficializa emergência por danos de vendaval", "source": "Agência Brasil, CNN Brasil", "ig_id": "17919394557584673", "note": ""}
+{"ts": "2027-01-01T05:29:54", "event": "pulado", "headline": "Leo Bezerra promete gestão de ‘cara nova’ em 2027", "source": "", "ig_id": "", "note": "mesmo fato já postado: Daniel Rodrigues deixa a Secretaria de Turismo de João Pesso"}
+{"ts": "2027-01-01T05:37:07", "event": "gerado", "headline": "Projeto Cidadania em Movimento soma 15 mil atendimentos na Grande João Pessoa", "source": "Os Guedes, Portal do Litoral PB", "ig_id": "", "note": ""}
+{"ts": "2027-01-01T05:37:07", "event": "falha_publicacao", "headline": "Projeto Cidadania em Movimento soma 15 mil atendimentos na Grande João Pessoa", "source": "Os Guedes, Portal do Litoral PB", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
