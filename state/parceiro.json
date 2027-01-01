@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "18024414443966901": {
-   "ts": 1798077561.8185124,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18039228053911223": {
-   "ts": 1798077564.04116,
-   "status": "erro",
-   "nota": "ERROR: [Instagram] DhTinE5smKw: This content isn't available to everyone: It can't be seen by certain audiences."
-  },
-  "17923336848552358": {
-   "ts": 1798077583.484906,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18348281434274359": {
-   "ts": 1798077655.413204,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18105379811376805": {
    "ts": 1798077691.3110747,
    "status": "pulado",
@@ -2387,6 +2367,29 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "story": "17883605535566647"
+  },
+  "18046112021847173": {
+   "ts": 1798773794.1006625,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Climatempo prevê céu nublado e calor em João Pessoa e Campin"
+  },
+  "17998697049118233": {
+   "ts": 1798773808.842488,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Paraíba e João Pessoa estabelecem ponto facultativo na véspe"
+  },
+  "17869234929696615": {
+   "ts": 1798773848.3717506,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Caixa realiza sorteio de R$ 1 bilhão da Mega da Virada no di"
+  },
+  "18063538583804684": {
+   "ts": 1798774009.7411919,
+   "status": "publicado",
+   "nota": "18125467939968101",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "story": "18125471761969965"
   }
  },
  "tentativas": {
@@ -2703,9 +2706,9 @@
   "18142374904658539": 2,
   "18349667866260425": 2,
   "18116438744234126": 2,
-  "18121436975331049": 1
+  "18121436975331049": 2
  },
  "refazer": {},
- "aguardando": 1798773111.4002645,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798774067.3871138,
+ "ultimo_tipo": "video"
 }
