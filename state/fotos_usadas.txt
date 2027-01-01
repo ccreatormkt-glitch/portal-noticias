@@ -1013,3 +1013,4 @@ pixabay-video:21534
 materia:https://cdn.jornaldaparaiba.com.br/img/inline/220000/iptu-e-taxa-de-coleta-de-lixo-sofrem-reajuste-de-40022375400202612312000.jpg?xid=1248380
 pixabay:7133932
 materia:https://paraibaonline.com.br/wp-content/uploads/2026/12/tenda-reveillon-joao-pessoa.jpg
+pixabay-video:353346
