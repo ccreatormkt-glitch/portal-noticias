@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "17983799847151780": {
-   "ts": 1798173479.4570937,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "18142113742646246": {
    "ts": 1798173480.5264885,
    "status": "erro",
@@ -2358,6 +2353,14 @@
    "categoria": "pb",
    "editoria": "CLIMA",
    "alcance": 9
+  },
+  "18108550079454636": {
+   "ts": 1798829004.5362093,
+   "status": "publicado",
+   "nota": "18130241300516720",
+   "categoria": "brasil",
+   "editoria": "POLÍCIA",
+   "alcance": 50
   }
  },
  "tentativas": {
@@ -2663,6 +2666,6 @@
   "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798826610.6383867,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798829009.739483,
+ "ultimo_tipo": "video"
 }
