@@ -6,3 +6,5 @@ do pacote "social-media-skills" (Frank Heijdenrijk, licença MIT, © 2026). `pb-
 
 MIT License: permission is hereby granted, free of charge, to use, copy, modify and distribute the Software, provided the
 copyright notice and this permission notice are included. The software is provided "as is", without warranty of any kind.
+
+`pb-minuto-trend-jacking` adapta `trend-jacking` (mesmo pacote, MIT). `pb-minuto-tiktok` adapta a skill `tiktok-strategy` do plugin da conta do Arthur.

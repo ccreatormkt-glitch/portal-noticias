@@ -11,7 +11,7 @@ Valem para tudo o que o sistema produz. Cada regra tem um teste que falha se ela
 
 ## 2. Texto: skill STE80 Humanizer em toda escrita e reescrita
 - A skill fica em `skills/ste80-humanizer/` (MIT). Atualizar o `SKILL.md` atualiza a regra.
-- Outras skills do projeto (01/01/2027): `pb-minuto-teste-ab`, `pb-minuto-metricas`, `pb-minuto-erro-comentario` e `pb-minuto-stories` em `skills/` (avisos em `skills/THIRD_PARTY_NOTICES.md`).
+- Outras skills do projeto (01/01/2027): `pb-minuto-teste-ab`, `pb-minuto-metricas`, `pb-minuto-erro-comentario` `pb-minuto-stories`, `pb-minuto-trend-jacking` e `pb-minuto-tiktok` em `skills/` (avisos em `skills/THIRD_PARTY_NOTICES.md`).
 - Na escrita: o prompt do editor (`editor.SYSTEM`) e o do revisor de originalidade
   (`editor.REESCRITOR`) trazem a REGRA DE ESCRITA da skill: uma ideia por frase, frases curtas, voz
   ativa, palavras simples, sem marcas de texto de IA (travessão, "não é só X, é Y", palavras infladas,
