@@ -4525,3 +4525,7 @@
 {"ts": "2027-01-01T07:51:33", "event": "falha_publicacao", "headline": "Contribuição do MEI sobe para R$ 89,15 em 2027 com novo salário mínimo", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2027-01-01T07:59:36", "event": "gerado", "headline": "Contribuição do MEI sobe para R$ 89,15 em 2027 com novo salário mínimo", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2027-01-01T08:00:20", "event": "published", "headline": "Contribuição do MEI sobe para R$ 89,15 em 2027 com novo salário mínimo", "source": "g1", "ig_id": "18107352560545740", "note": ""}
+{"ts": "2027-01-01T08:23:14", "event": "pulado", "headline": "Ações da PM resultam em prisões, apreensão de armas e recuperação de veículo roubado na Paraíba", "source": "", "ig_id": "", "note": "repetida: Perícia busca suspeito após arrombamento em unidade da Cagepa em Bonito de Santa"}
+{"ts": "2027-01-01T08:32:16", "event": "gerado", "headline": "Cacimba de Areia abre inscrições para o preparo do solo da Safra 2027", "source": "Patos Online", "ig_id": "", "note": ""}
+{"ts": "2027-01-01T08:33:35", "event": "published", "headline": "Cacimba de Areia abre inscrições para o preparo do solo da Safra 2027", "source": "Patos Online", "ig_id": "17882814144573330", "note": ""}
+{"ts": "2027-01-01T08:34:24", "event": "story", "headline": "Cacimba de Areia abre inscrições para o preparo do solo da Safra 2027", "source": "", "ig_id": "18036580415923547", "note": ""}
