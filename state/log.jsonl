@@ -4604,3 +4604,6 @@
 {"ts": "2027-01-01T18:36:01", "event": "pulado", "headline": "Confira os números sorteados na Mega da Virada", "source": "", "ig_id": "", "note": "texto ainda parecido com a fonte"}
 {"ts": "2027-01-01T18:41:18", "event": "gerado", "headline": "Neymar vai ao velório do goleiro Diógenes em Santos nesta sexta-feira", "source": "CNN Brasil", "ig_id": "", "note": ""}
 {"ts": "2027-01-01T18:41:58", "event": "published", "headline": "Neymar vai ao velório do goleiro Diógenes em Santos nesta sexta-feira", "source": "CNN Brasil", "ig_id": "18131141732287331", "note": ""}
+{"ts": "2027-01-01T19:00:21", "event": "pulado", "headline": "Primeiro nascimento de 2027 em Campina Grande é registrado no Clipsi", "source": "", "ig_id": "", "note": "repetida: ISEA recebe Khaynara como a primeira criança nascida em 2027 em Campina Grande"}
+{"ts": "2027-01-01T19:04:03", "event": "gerado", "headline": "Maikon Minervino assume a presidência da Câmara de Patos às 17h", "source": "Pabhlo Rhuan Notícias, Folha Patoense e +4", "ig_id": "", "note": ""}
+{"ts": "2027-01-01T19:04:03", "event": "falha_publicacao", "headline": "Maikon Minervino assume a presidência da Câmara de Patos às 17h", "source": "Pabhlo Rhuan Notícias, Folha Patoense e +4", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
