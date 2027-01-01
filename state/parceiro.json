@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18252483499313943": {
-   "ts": 1798173547.764338,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18112198418644739": {
    "ts": 1798173563.9215596,
    "status": "erro",
@@ -2367,6 +2362,11 @@
    "categoria": "brasil",
    "editoria": "POLÍCIA",
    "alcance": 17
+  },
+  "18089744816709360": {
+   "ts": 1798839737.6154644,
+   "status": "pulado",
+   "nota": "IA: O conteúdo trata-se de um registro pessoal e informal de uma mãe com seu filho, sem caráter noticioso ou relevância pública para o portal."
   }
  },
  "tentativas": {
