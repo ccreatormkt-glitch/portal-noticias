@@ -450,7 +450,7 @@ def test_aprovar_da_fila_segue_mix_e_stories(monkeypatch):
     db.record("fp1", set(), "Feira em CG", "", "pending")
     monkeypatch.setattr(main, "_publish", lambda card, imgs: "IG1")
     stories = []
-    monkeypatch.setattr(publish, "story_se_paraiba", lambda cat, v: stories.append(cat) or "ST1")
+    monkeypatch.setattr(publish, "story_se_paraiba", lambda cat, v, d=False: stories.append(cat) or "ST1")
     main.cmd_approve(argparse.Namespace(all=True, id=""))
     assert stories == ["cg"]
     assert [c for _, c in db.categorias_recentes(5)] == ["cg"]

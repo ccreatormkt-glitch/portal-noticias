@@ -128,7 +128,24 @@ BAIXAR_PAGINA = config.env("PARCEIRO_BAIXAR_PAGINA", "1") not in ("0", "false", 
 # navegador) para quando o Instagram exigir login. Use uma conta secundária, não a do PB Minuto.
 COOKIES = config.env("PARCEIRO_IG_COOKIES", "")
 CAMPOS = ("id,media_type,media_product_type,media_url,caption,permalink,timestamp,username,"
-          "children{media_type,media_url}")
+          "like_count,comments_count,children{media_type,media_url}")
+
+
+def metrica(m: dict) -> int:
+    """Alcance do post do parceiro: views (HikerAPI) ou, sem elas, curtidas + comentários (Business Discovery)."""
+    v = int(m.get("views") or 0)
+    return v if v > 0 else int(m.get("like_count") or 0) + int(m.get("comments_count") or 0)
+
+
+def destaque(m: dict, posts: list) -> bool:
+    """Pedido do Arthur (01/01/2027): só vai aos Stories o post que está entre os mais vistos do parceiro
+    (acima do percentil STORIES_PERCENTIL dos posts buscados na rodada). Sem números, não é destaque."""
+    mine = metrica(m)
+    vals = sorted(x for x in (metrica(p) for p in posts) if x > 0)
+    if mine <= 0 or not vals:
+        return False
+    corte = vals[min(len(vals) - 1, int(len(vals) * config.STORIES_PERCENTIL / 100))]
+    return mine >= corte
 
 
 # ------------------------------------------------------------------ estado (o que já foi usado)
@@ -1382,7 +1399,7 @@ def _rodada_imagens(p: dict, est: dict, modo: str, limite: int, so_ids: set = No
             if config.HUMANIZAR:
                 card = editor.humanizar(card, None, validar=False)
             card["_origem"] = {"id": m["id"], "permalink": m.get("permalink"), "timestamp": m.get("timestamp"),
-                               "parceiro": usuario}
+                               "parceiro": usuario, "destaque": destaque(m, posts)}
             ja = "" if (so_ids is not None or modo == "dry") else ja_postado(card)
             if ja:
                 print(f"[parceiro] pulei {m.get('permalink')}: {ja}")
@@ -1427,7 +1444,8 @@ def _rodada_imagens(p: dict, est: dict, modo: str, limite: int, so_ids: set = No
                 est["ultimo_tipo"] = "imagem"
                 _guardar_estado(est)
                 from pbminuto.publicacao import publish
-                sid = publish.story_se_paraiba(est["vistos"][m["id"]]["categoria"], video)
+                est["vistos"][m["id"]]["alcance"] = metrica(m)
+                sid = publish.story_se_paraiba(est["vistos"][m["id"]]["categoria"], video, destaque(m, posts))
                 if sid:
                     est["vistos"][m["id"]]["story"] = sid
                 print(f"[parceiro] publicado {mid}")
@@ -1645,7 +1663,7 @@ def _rodada_parceiro(p: dict, est: dict, modo: str, limite: int, so_ids: set = N
                     _marcar(est, m["id"], "pulado", "IA: " + str(card.get("motivo", "")))
                 continue
             card["_origem"] = {"id": m["id"], "permalink": m.get("permalink"), "timestamp": m.get("timestamp"),
-                               "parceiro": usuario}
+                               "parceiro": usuario, "destaque": destaque(m, posts)}
             ja = "" if (so_ids is not None or modo == "dry") else ja_postado(card)
             if ja:   # o mesmo fato já saiu no perfil (notícia ou vídeo de outro parceiro)
                 print(f"[parceiro] pulei {m.get('permalink')}: {ja}")
@@ -1677,7 +1695,8 @@ def _rodada_parceiro(p: dict, est: dict, modo: str, limite: int, so_ids: set = N
                 est["ultimo_tipo"] = "video"
                 _guardar_estado(est)
                 from pbminuto.publicacao import publish
-                sid = publish.story_se_paraiba(est["vistos"][m["id"]]["categoria"], video)
+                est["vistos"][m["id"]]["alcance"] = metrica(m)
+                sid = publish.story_se_paraiba(est["vistos"][m["id"]]["categoria"], video, destaque(m, posts))
                 if sid:
                     est["vistos"][m["id"]]["story"] = sid
                 print(f"[parceiro] publicado {mid}")
@@ -1717,7 +1736,8 @@ def aprovar(todos: bool = False, ident: str = "") -> int:
         est["vistos"][oid]["editoria"] = card.get("chapeu", "")  # relatório semanal
         _guardar_estado(est)
         from pbminuto.publicacao import publish
-        sid = publish.story_se_paraiba(est["vistos"][oid]["categoria"], video)
+        sid = publish.story_se_paraiba(est["vistos"][oid]["categoria"], video,
+                                       bool(card["_origem"].get("destaque")))
         if sid:
             est["vistos"][oid]["story"] = sid
         for f in (js, video, capa_jpg):

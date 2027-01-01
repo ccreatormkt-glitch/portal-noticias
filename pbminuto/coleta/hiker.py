@@ -61,6 +61,8 @@ def normalizar(m: dict) -> dict:
         "permalink": f"https://www.instagram.com/{'reel' if tipo == 'VIDEO' else 'p'}/{codigo}/" if codigo else "",
         "timestamp": _iso(m.get("taken_at")),
         "username": dono,
+        "views": m.get("play_count") or m.get("view_count") or 0,
+        "like_count": m.get("like_count") or 0,
     }
     if tipo == "CAROUSEL_ALBUM":
         saida["children"] = {"data": [{"media_type": TIPOS.get(r.get("media_type"), ""),

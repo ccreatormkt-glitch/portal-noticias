@@ -51,3 +51,22 @@ def test_story_de_parceiro_conta_no_limite_de_24h(tmp_path):
         "b": {"ts": time.time() - 120, "status": "publicado"}}}))
     assert parceiro.publicados_24h(arq) == 3
     assert parceiro.ultimo_evento(arq)[1] == 2
+
+
+def test_modo_top_so_manda_os_mais_vistos(monkeypatch):
+    feitos = []
+    monkeypatch.setattr(config, "STORIES", "top")
+    monkeypatch.setattr(publish, "quota_left", lambda: 10)
+    monkeypatch.setattr(publish, "post_story", lambda v: feitos.append(v) or "S1")
+    assert publish.story_se_paraiba("cg", "v.mp4") == ""                      # sem destaque: só feed
+    assert publish.story_se_paraiba("brasil", "v.mp4", True) == ""            # Brasil nunca
+    assert publish.story_se_paraiba("cg", "v.mp4", True) == "S1"
+    assert len(feitos) == 1
+
+
+def test_destaque_e_o_topo_dos_posts_do_parceiro(monkeypatch):
+    monkeypatch.setattr(config, "STORIES_PERCENTIL", 70)
+    posts = [{"id": str(i), "views": v} for i, v in enumerate([100, 200, 300, 400, 500, 600, 700, 800, 900, 1000])]
+    assert [parceiro.destaque(p, posts) for p in posts].count(True) == 3
+    assert parceiro.destaque({"views": 0}, posts) is False
+    assert parceiro.destaque({"like_count": 5, "comments_count": 1}, [{"like_count": 5, "comments_count": 1}]) is True

@@ -251,11 +251,16 @@ def post_story(video_path: Path) -> str:
     return _esperar_processar(cid)
 
 
-def story_se_paraiba(categoria: str, video_path) -> str:
+def story_se_paraiba(categoria: str, video_path, destaque: bool = False) -> str:
     """Regra dos Stories: post da Paraíba (cg, jp, sertao, pb) vai também para os Stories; Brasil e Mundo não.
     Falha no Story não derruba o post do feed. Devolve o id do Story ou ''."""
     from pbminuto.nucleo.config import STORIES
-    if not video_path or STORIES == "nenhum" or (STORIES == "paraiba" and categoria not in ("cg", "jp", "sertao", "pb")):
+    if not video_path or STORIES == "nenhum":
+        return ""
+    if STORIES in ("top", "paraiba") and categoria not in ("cg", "jp", "sertao", "pb"):
+        return ""
+    if STORIES == "top" and not destaque:   # só o que foi dos mais vistos no parceiro
+        print("[story] fora dos mais vistos do parceiro: este post fica só no feed")
         return ""
     try:
         if quota_left() == 0:

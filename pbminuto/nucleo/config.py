@@ -75,7 +75,11 @@ MIX_JANELA = int(env("MIX_JANELA", "20"))
 # Stories (pedido do Arthur, 22/11/2026): o vídeo de todo post da Paraíba (Campina Grande, João Pessoa e
 # interior/estado) também sai nos Stories; Brasil e Mundo só no feed. "todos" | "paraiba" | "nenhum".
 # Cada Story conta no limite de 100 publicações/24h da API, por isso o ritmo conta os Stories.
-STORIES = env("STORIES", "paraiba").lower()   # conta a parte de cada categoria nos últimos 20 posts
+# 01/01/2027 (pedido do Arthur): menos Stories. "top" (padrão) = só o vídeo de parceiro da Paraíba que está entre
+# os mais vistos do perfil dele (STORIES_PERCENTIL = % de posts que ficam de fora; 70 = só o top 30%).
+# Notícia do portal não vai mais para os Stories; "paraiba"/"todos"/"nenhum" voltam às regras antigas.
+STORIES = env("STORIES", "top").lower()
+STORIES_PERCENTIL = int(env("STORIES_PERCENTIL", "70"))
 BRASIL_A_CADA = int(env("BRASIL_A_CADA", "3"))  # 1 a cada 3 posts é notícia relevante do Brasil (0 = só reserva)
 CANDIDATOS = int(env("CANDIDATOS", "1"))  # 1 = mais rápido (uma notícia por rodada de 10 min)
 CAROUSEL = env_bool("CAROUSEL", False)  # padrão: só a capa; detalhes vão na legenda

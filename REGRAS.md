@@ -87,8 +87,12 @@ Valem para tudo o que o sistema produz. Cada regra tem um teste que falha se ela
 - Cada Story conta como 1 publicação no limite de 100 por 24h da API do Instagram: o ritmo e o
   limite diário contam os Stories (post com Story gasta 2 vagas; a próxima vaga demora o dobro).
 - Story que falha ou sem vaga no limite não derruba o post do feed.
-- Variável `STORIES`: `paraiba` (padrão), `todos` ou `nenhum`.
-- Onde: `publish.story_se_paraiba`, `publish.post_story`, `parceiro.espera_ritmo`. Testes: `tests/test_stories.py`.
+- **Desde 01/01/2027 (pedido do Arthur): menos Stories.** Padrão `STORIES=top`: só vai aos Stories o vídeo de
+  parceiro da Paraíba que ficou entre os mais vistos do perfil dele (views pela HikerAPI; sem views, curtidas +
+  comentários), acima do percentil `STORIES_PERCENTIL` (70 = top 30% dos posts buscados na rodada). Notícia do
+  portal e post sem números não vão mais aos Stories; o feed não muda.
+- Variável `STORIES`: `top` (padrão), `paraiba` (regra antiga), `todos` ou `nenhum`.
+- Onde: `publish.story_se_paraiba`, `publish.post_story`, `parceiro.destaque`, `parceiro.espera_ritmo`. Testes: `tests/test_stories.py`.
 
 ## 9. Parceiro de imagem @bombaparaiba_ (pedido do Arthur, 22/11/2026)
 - Só postagens estáticas de imagem; nunca Reels, carrossel ou Stories do parceiro; nunca collab.

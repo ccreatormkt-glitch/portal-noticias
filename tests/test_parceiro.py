@@ -140,7 +140,7 @@ def test_aprovar_publica_e_limpa_a_fila(monkeypatch):
     monkeypatch.setattr(parceiro, "_publicar", lambda card, v, c: "IG999")
     from pbminuto.publicacao import publish
     stories = []
-    monkeypatch.setattr(publish, "story_se_paraiba", lambda cat, v: stories.append(cat) or "ST1")
+    monkeypatch.setattr(publish, "story_se_paraiba", lambda cat, v, d=False: stories.append(cat) or "ST1")
     monkeypatch.setattr(parceiro, "categoria_do_card", lambda card: "cg")
     assert parceiro.aprovar(todos=True) == 1
     assert not list(parceiro.FILA.iterdir())
