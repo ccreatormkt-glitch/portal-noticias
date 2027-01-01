@@ -756,6 +756,15 @@ def cmd_ranking(args):
     print(ranking.rodar(" ".join(args.perfis)))
 
 
+def cmd_virais(args):
+    """Os virais do dia dos perfis autorizados (VIRAIS_PERFIS), até VIRAIS_POR_DIA por dia."""
+    if config.env("PAUSAR", "").lower() in ("1", "true", "sim"):
+        print("[virais] PAUSADO (variável PAUSAR=true)")
+        return
+    from pbminuto.coleta import virais
+    virais.rodar(args.modo)
+
+
 def cmd_boletim(args):
     from pbminuto.publicacao import boletim
     if not args.dry_run and not (config.IG_USER_ID and config.IG_ACCESS_TOKEN):
@@ -879,6 +888,9 @@ def main():
     h = sub.add_parser("historico")
     h.add_argument("-n", type=int, default=20)
     h.set_defaults(fn=cmd_historico)
+    vi = sub.add_parser("virais", help="posta os Reels mais vistos dos perfis autorizados (VIRAIS_PERFIS)")
+    vi.add_argument("--modo", choices=["review", "auto", "dry"], default=None)
+    vi.set_defaults(fn=cmd_virais)
     rk = sub.add_parser("ranking", help="seguidores e engajamento dos portais da Paraíba no Instagram")
     rk.add_argument("perfis", nargs="*", help="perfis extras além dos parceiros")
     rk.set_defaults(fn=cmd_ranking)

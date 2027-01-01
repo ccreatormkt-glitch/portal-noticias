@@ -208,3 +208,10 @@ Valem para tudo o que o sistema produz. Cada regra tem um teste que falha se ela
 - O Arthur declarou ter autorização escrita dos parceiros. O sistema só usa post que NÃO é collab (regra mantida: collab
   tem outra conta como coautora) e sempre sai com o layout, a escrita e as regras do PB Minuto.
 - `semmarca` na lista (PARCEIRO_LISTA) desliga a remoção para um perfil. Onde: `parceiro.parceiros`, `tirar_marca_fixa`.
+
+## 19. Virais do dia só de perfis autorizados (01/01/2027)
+- `python main.py virais` (parceiro.yml, 4 vezes ao dia): posta até `VIRAIS_POR_DIA` (4) Reels, sempre o mais visto ainda
+  não usado entre os perfis de `VIRAIS_PERFIS`. Fluxo dos parceiros: marca removida, layout da capa, 4K; nunca collab.
+- `VIRAIS_PERFIS` (variável do repositório) só recebe perfil cuja autorização escrita JÁ está em mãos. Vazio = não posta nada.
+  Não se posta antes de ter a autorização: o pedido ao dono (jurídico) sai antes, e o perfil entra na variável quando ele responde.
+- TikTok: não coletado (sem leitura oficial de perfis de terceiros).

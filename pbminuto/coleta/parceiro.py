@@ -1601,6 +1601,22 @@ def refazer(ids: list, modo: str = None) -> int:
     return total
 
 
+def _processar_refazer_virais(est: dict, modo: str, extras: list) -> int:
+    """Publica os IDs pedidos em est["refazer"] usando os perfis `extras` (virais autorizados)."""
+    agora = time.time()
+    alvo = {k for k, v in est["refazer"].items() if agora - v < 86400}
+    for i in alvo:
+        est["vistos"].pop(i, None)
+        est["tentativas"].pop(i, None)
+    total = 0
+    for p in extras:
+        total += _rodada_parceiro(p, est, modo, len(alvo), so_ids=alvo)
+    for i in list(est["refazer"]):
+        if est["vistos"].get(i, {}).get("status") in ("publicado", "pulado", "erro"):
+            est["refazer"].pop(i)
+    return total
+
+
 def _processar_refazer(est: dict, modo: str) -> int:
     agora = time.time()
     pend = {k: v for k, v in est["refazer"].items() if agora - v < 86400}   # pedido vale por 24h

@@ -5,12 +5,13 @@ name: parceiro-jornaldapb
 on:
   schedule:
     - cron: "2,22,42 * * * *"
+    - cron: "7 11,15,19,23 * * *"   # virais do dia (perfis autorizados por escrito), 4 por dia
   workflow_dispatch:
     inputs:
       acao:
         description: "rodada (busca vídeos novos), aprovar (publica a fila), descartar (tira um da fila), calibrar (quadros com grade) ou testar (só baixa o Reel mais recente)"
         type: choice
-        options: [rodada, aprovar, descartar, calibrar, testar, refazer, amostra, teste-imagem, teste-parceiro, calibrar-marca]
+        options: [rodada, virais, aprovar, descartar, calibrar, testar, refazer, amostra, teste-imagem, teste-parceiro, calibrar-marca]
         default: rodada
       modo:
         description: "na rodada: review (fila), auto (publica) ou dry (só prévia)"
@@ -64,11 +65,13 @@ jobs:
           key: whisper-${{ vars.WHISPER_MODELO || 'small' }}
       - name: Parceiro
         env:
-          ACAO: ${{ github.event.inputs.acao || 'rodada' }}
+          ACAO: ${{ github.event.inputs.acao || (github.event.schedule == '7 11,15,19,23 * * *' && 'virais') || 'rodada' }}
           MODO: ${{ github.event.inputs.modo }}
           ID: ${{ github.event.inputs.id }}
           PARCEIRO_USUARIO: ${{ vars.PARCEIRO_USUARIO }}
           PARCEIRO_LISTA: ${{ vars.PARCEIRO_LISTA }}
+          VIRAIS_PERFIS: ${{ vars.VIRAIS_PERFIS }}   # perfis com autorização escrita; vazio = não posta virais
+          VIRAIS_POR_DIA: ${{ vars.VIRAIS_POR_DIA }}
           PARCEIRO_AUTO_MARCA: ${{ vars.PARCEIRO_AUTO_MARCA }}
           PARCEIRO_MODO: ${{ vars.PARCEIRO_MODO }}
           PARCEIRO_COBRIR: ${{ vars.PARCEIRO_COBRIR }}
@@ -109,6 +112,7 @@ jobs:
           case "$ACAO" in
             aprovar)   if [ -n "$ID" ]; then python main.py parceiro-aprovar "$ID"; else python main.py parceiro-aprovar --all; fi ;;
             descartar) python main.py parceiro-descartar "$ID" ;;
+            virais)    python main.py virais ;;
             calibrar)  python main.py parceiro-calibrar ;;
             testar)    python main.py parceiro-testar ;;
             refazer)   python main.py parceiro-refazer $ID ;;
