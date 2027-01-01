@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18120745580029328": {
-   "ts": 1798173580.0387676,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18110006675636848": {
-   "ts": 1798173596.6794143,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18124962724757398": {
-   "ts": 1798173612.8090386,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18360478675265237": {
    "ts": 1798173629.0414672,
    "status": "erro",
@@ -2370,6 +2355,24 @@
    "categoria": "jp",
    "editoria": "POLÍCIA",
    "alcance": 1
+  },
+  "17937100512424587": {
+   "ts": 1798843582.7145677,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Explosão em São Bernardo do Campo deixa três mortos da mesm"
+  },
+  "17871680286693298": {
+   "ts": 1798843628.7648118,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Caixa realiza sorteio de R$ 1 bilhão da Mega da Virada no di"
+  },
+  "18144794311650096": {
+   "ts": 1798844007.2392228,
+   "status": "publicado",
+   "nota": "18118199705144800",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "alcance": 12
   }
  },
  "tentativas": {
@@ -2675,6 +2678,6 @@
   "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798841469.9293435,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798844010.158786,
+ "ultimo_tipo": "video"
 }
