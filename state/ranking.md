@@ -4,12 +4,18 @@ Fonte: API oficial da Meta (Business Discovery), últimos 12 posts de cada perfi
 
 | # | perfil | seguidores | posts | interações/post | engajamento |
 |---|---|---:|---:|---:|---:|
-| 1 | @portalresumopb | 346.533 | 109.294 | 245 | 0.07% |
-| 2 | @noticiacertapb | 214.161 | 83.074 | 223 | 0.10% |
-| 3 | @bombaparaiba_ | 191.592 | 35.600 | 24 | 0.01% |
-| 4 | @jornaldapb | 161.250 | 12.327 | 933 | 0.58% |
-| 5 | @blognewspb | 39.656 | 3.543 | 14 | 0.03% |
-| 6 | @destaques.dodia | 22.846 | 17.377 | 32 | 0.14% |
+| 1 | @laoliveiraso | 10.708.704 | 1.235 | 1.205.212 | 11.25% |
+| 2 | @theodoro | 7.546.281 | 4.903 | 148.612 | 1.97% |
+| 3 | @bianapolitano | 5.994.090 | 2.574 | 233.295 | 3.89% |
+| 4 | @perrengue_chique | 5.263.372 | 8.750 | 43.962 | 0.84% |
+| 5 | @meltedvideos | 2.170.424 | 13.166 | 70.187 | 3.23% |
+| 6 | @saquinhodelixo | 1.892.992 | 9.758 | 44.398 | 2.35% |
+| 7 | @portalresumopb | 346.531 | 109.294 | 249 | 0.07% |
+| 8 | @noticiacertapb | 214.169 | 83.075 | 229 | 0.11% |
+| 9 | @bombaparaiba_ | 191.617 | 35.601 | 33 | 0.02% |
+| 10 | @jornaldapb | 161.250 | 12.327 | 933 | 0.58% |
+| 11 | @blognewspb | 39.650 | 3.544 | 14 | 0.04% |
+| 12 | @destaques.dodia | 22.846 | 17.377 | 32 | 0.14% |
 
 Não deu para ler (perfil pessoal, privado ou nome errado):
 - @paraibabussines_: Instagram API 400: {"error":{"message":"Invalid user id","code":110,"type":"OAuthException","error_subcode":2207013,"is_
