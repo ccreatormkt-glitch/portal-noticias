@@ -4511,3 +4511,6 @@
 {"ts": "2027-01-01T05:29:54", "event": "pulado", "headline": "Leo Bezerra promete gestão de ‘cara nova’ em 2027", "source": "", "ig_id": "", "note": "mesmo fato já postado: Daniel Rodrigues deixa a Secretaria de Turismo de João Pesso"}
 {"ts": "2027-01-01T05:37:07", "event": "gerado", "headline": "Projeto Cidadania em Movimento soma 15 mil atendimentos na Grande João Pessoa", "source": "Os Guedes, Portal do Litoral PB", "ig_id": "", "note": ""}
 {"ts": "2027-01-01T05:37:07", "event": "falha_publicacao", "headline": "Projeto Cidadania em Movimento soma 15 mil atendimentos na Grande João Pessoa", "source": "Os Guedes, Portal do Litoral PB", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2027-01-01T05:41:56", "event": "gerado", "headline": "Moradores montam tendas na areia para o Réveillon em João Pessoa", "source": "MRNews, Parlamento PB e +2", "ig_id": "", "note": ""}
+{"ts": "2027-01-01T05:42:41", "event": "published", "headline": "Moradores montam tendas na areia para o Réveillon em João Pessoa", "source": "MRNews, Parlamento PB e +2", "ig_id": "18125971967321956", "note": ""}
+{"ts": "2027-01-01T05:44:02", "event": "story", "headline": "Moradores montam tendas na areia para o Réveillon em João Pessoa", "source": "", "ig_id": "18139538521666634", "note": ""}
