@@ -321,7 +321,7 @@ def test_audiograma_completo(tmp_path):
     info = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height,codec_name:format=duration",
                            "-of", "json", str(out)], capture_output=True, text=True).stdout
     assert f'"width": {audiograma.VW}' in info and f'"height": {audiograma.VH}' in info and '"aac"' in info
-    assert (audiograma.VW, audiograma.VH) == ((1440, 2560) if audiograma.VIDEO_2K else (1080, 1920))
+    assert (audiograma.VW, audiograma.VH) == {"4k": (2160, 3840), "2k": (1440, 2560)}.get(audiograma.VIDEO_RES, (1080, 1920))
     assert abs(float(json.loads(info)["format"]["duration"]) - 9.0) < 0.3
     assert (tmp_path / "quadro.png").exists() and (tmp_path / "legenda.ass").exists()
 

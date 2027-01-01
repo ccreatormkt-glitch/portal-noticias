@@ -157,6 +157,44 @@ def _enviar_direto(video_path: Path, caption: str, extra: dict) -> str:
     return _esperar_processar(cid)
 
 
+def _reduzir_para_2k(video_path: Path) -> Path:
+    """Cópia 1440x2560 do vídeo (reserva quando o Instagram recusa o 4K: o limite documentado é 1920 px de largura)."""
+    import subprocess
+    saida = Path(video_path).with_name(Path(video_path).stem + "_2k.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video_path), "-vf", "scale=1440:2560:flags=lanczos",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p",
+                    "-c:a", "copy", "-movflags", "+faststart", str(saida)],
+                   check=True, capture_output=True, timeout=900)
+    return saida
+
+
+def _largura(video_path: Path) -> int:
+    import subprocess
+    try:
+        return int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                   "stream=width", "-of", "csv=p=0", str(video_path)],
+                                  capture_output=True, text=True, timeout=60).stdout.strip() or 0)
+    except Exception:
+        return 0
+
+
+def com_reserva_2k(fn):
+    """Vídeo 4K: tenta enviar como está; se a Meta recusar (largura acima de 1920), tenta de novo em 2K."""
+    import functools
+
+    @functools.wraps(fn)
+    def _envio(video_path, *a, **k):
+        try:
+            return fn(video_path, *a, **k)
+        except Exception as e:
+            if "OAuthException" in str(e) or _largura(Path(video_path)) <= 1920:
+                raise
+            print(f"[video] o Instagram não aceitou o 4K ({_sem_segredos(str(e)[:120])}); tentando em 2K")
+            return fn(_reduzir_para_2k(Path(video_path)), *a, **k)
+    return _envio
+
+
+@com_reserva_2k
 def post_reel(video_path: Path, caption: str, cover_url: str = None, thumb_ms: int = 1500, capa=None) -> str:
     """Publica um Reels. 1º caminho: link público temporário do vídeo (ramo "midia" do
     repositório) que a Meta baixa — é o que tem funcionado. 2º caminho (fora do GitHub ou se o
@@ -221,6 +259,7 @@ def _video_para_story(video_path: Path) -> Path:
     return saida
 
 
+@com_reserva_2k
 def post_story(video_path: Path) -> str:
     """Publica o vídeo também nos Stories (some em 24h). Conta no limite de 100 publicações/24h.
     Mesmo caminho do Reels: link público temporário; se falhar, envio direto."""

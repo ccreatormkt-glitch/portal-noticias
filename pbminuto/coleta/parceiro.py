@@ -697,7 +697,7 @@ def etiqueta(card: dict, out_png: Path, barra: int = None) -> Path:
     m = z(L.FORMATOS["reels"]["margem"])
 
     d = ImageDraw.Draw(camada)
-    A._editoria(d, m, y_chap, card, z(t_chap))          # editoria só em texto (layout.EDITORIA_CAIXA)
+    A._editoria_capa(d, m, y_chap, card, z(t_chap))     # editoria com a tarja da capa (estilo c)
 
     # manchete + data/cidade numa camada própria, para levar a sombra
     txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))

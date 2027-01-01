@@ -22,10 +22,11 @@ from pbminuto.nucleo.config import BRAND_COLOR, FONT_DIR, PORTAL_HANDLE, TIMEZON
 
 W, H, FPS = 1080, 1920, 30              # coordenadas do desenho (o vídeo sai em 2K: ESCALA)
 try:
-    from pbminuto.nucleo.config import VIDEO_2K
+    from pbminuto.nucleo.config import VIDEO_RES, VIDEO_2K
 except ImportError:
-    VIDEO_2K = True
-ESCALA = 4 / 3 if VIDEO_2K else 1.0     # 2K vertical = 1440x2560 (o Instagram aceita até 1920 de largura)
+    VIDEO_RES, VIDEO_2K = "4k", True
+# 4K vertical = 2160x3840 (ESCALA 2); 2K = 1440x2560; 1080 = 1080x1920
+ESCALA = {"4k": 2.0, "2k": 4 / 3}.get(VIDEO_RES, 1.0)
 VW, VH = round(W * ESCALA), round(H * ESCALA)
 
 
@@ -211,6 +212,16 @@ def _bloco_logo(img: Image.Image) -> Image.Image:
     return base if img.mode == "RGBA" else base.convert("RGB")
 
 
+def _editoria_capa(d, x, y_base, card, t):
+    """Editoria no estilo da capa (estilo c): tarja vermelha à esquerda e texto recuado; nos outros, a caixa."""
+    if L.ESTILO_CAPA != "c":
+        return _editoria(d, x, y_base, card, t)
+    tc = L.TARJA_C
+    topo = y_base - round(t * L.ALTURA_MAIUSCULA)
+    d.rectangle((x, topo - z(6), x + z(tc["largura"]), y_base + z(6)), fill=VERMELHO + (255,))
+    return _editoria(d, x + z(tc["folga"]), y_base, card, t)
+
+
 def _credito(d, texto, y, x_esq, largura):
     """Crédito da foto, pequeno, no mesmo eixo esquerdo do resto do texto."""
     if texto:
@@ -364,7 +375,8 @@ def quadro(card: dict, out_path: Path, image_path=None, transparente=False) -> P
         img = _sem_foto(card, VW, VH)
     b = L.barra_video()                                              # barra colada no topo
     y_texto = max(b["fim"] + L.esp(3), L.VIDEO["topo_seguro"])       # topo do chapéu
-    img = _degrade(img, z(b["fim"]), z(y_texto + 260), 150, 0, cor=PRETO)   # sob a barra: leitura
+    estilo_c = L.ESTILO_CAPA == "c"     # layout da capa (01/01/2027): logo em bloco no canto + tarja na editoria
+    img = _degrade(img, 0 if estilo_c else z(b["fim"]), z(y_texto + 260), 150, 0, cor=PRETO)   # leitura sob o topo
     y0, y1 = L.VIDEO["fundo_preto"]
     if transparente:
         img = _degrade(img, z(y0), z(y1), 0, round(255 * L.VIDEO["preto_video"]), cor=PRETO)
@@ -380,7 +392,7 @@ def quadro(card: dict, out_path: Path, image_path=None, transparente=False) -> P
     cap = lambda t: round(t * L.ALTURA_MAIUSCULA)  # noqa: E731
     folga = round(t_ch * L.CAIXA_EDITORIA["folga_y"])
     y_ch = y_texto + folga + cap(t_ch)                                         # barra -> caixa da editoria
-    _editoria(d, z(M), z(y_ch), card, z(t_ch))
+    _editoria_capa(d, z(M), z(y_ch), card, z(t_ch))
     y_meta = y_ch + folga + L.esp(1) + cap(t_meta)                             # caixa -> data: 16
     _texto(d, (z(M), z(y_meta)), f"{_data_g1()}  —  {card.get('cidade') or 'Paraíba'}",
            fonte(L.PAPEIS["meta"]["fonte"], z(t_meta)), L.COR["texto_aux"], track=L.PAPEIS["meta"]["track"])
@@ -389,7 +401,7 @@ def quadro(card: dict, out_path: Path, image_path=None, transparente=False) -> P
     _credito(d, _linha_credito(card, foto is not None or transparente), z(y_cred), z(M),
              z(REELS["direita_segura"] - M))
     img = _com_sombra(img, camada)
-    img = _barra(img, b=b)
+    img = _bloco_logo(img) if estilo_c else _barra(img, b=b)
     if Path(out_path).suffix.lower() == ".png":  # fundo do vídeo: sem perda (o ffmpeg comprime uma vez só)
         img.save(out_path, "PNG", compress_level=1)
     else:
@@ -951,7 +963,8 @@ def montar(card: dict, image_path, audio: Path, total: float, out_mp4: Path, pas
            "-fps_mode", "cfr", "-r", str(FPS),
            "-c:v", "libx264", "-preset", "faster" if video_fundo else "medium", "-crf", "18",  # qualidade alta: o Instagram ainda recomprime
            "-profile:v", "high",
-           "-level", "5.1" if VIDEO_2K else "4.1", "-maxrate", "14M", "-bufsize", "28M",
+           "-level", "5.1" if VIDEO_2K else "4.1",
+           "-maxrate", {"4k": "40M", "2k": "14M"}.get(VIDEO_RES, "8M"), "-bufsize", {"4k": "80M", "2k": "28M"}.get(VIDEO_RES, "16M"),
            "-pix_fmt", "yuv420p", "-bf", "0", "-g", str(FPS * 2), "-keyint_min", str(FPS * 2),
            "-sc_threshold", "0", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
            "-movflags", "+faststart", "-use_editlist", "0", str(out_mp4)]

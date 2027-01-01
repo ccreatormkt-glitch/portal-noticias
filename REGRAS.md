@@ -193,3 +193,10 @@ Valem para tudo o que o sistema produz. Cada regra tem um teste que falha se ela
 - Confirmado o erro: Actions > corrigir-noticia (comentário de correção fixado no post) ou
   Actions > apagar-post. Crítica legítima não se apaga; só spam, ofensa e ameaça (no app).
 - Crise ou luto: variável `PAUSAR=true` para tudo (notícias e parceiros); `false` volta.
+
+## 17. Layout da capa em todos os vídeos e 4K (pedido do Arthur, 01/01/2027)
+- O vídeo do Reels e dos Stories usa o layout da capa (`ESTILO_CAPA=c`): logo no bloco vermelho do canto e tarja
+  vermelha na editoria (`audiograma.quadro`, `_bloco_logo`, `_editoria_capa`). Vídeo de parceiro mantém a barra
+  vermelha do topo (ela cobre a marca d'água do parceiro), com a tarja na editoria (`parceiro.etiqueta`).
+- Capa e vídeos saem em 4K, 2160x3840 (`VIDEO_RES=4k`; `2k` = 1440x2560; `1080`).
+- O Instagram documenta até 1920 px de largura: se recusar o 4K, `publish.com_reserva_2k` reenvia sozinho em 2K.

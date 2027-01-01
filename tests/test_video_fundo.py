@@ -94,4 +94,7 @@ def test_montagem_com_video_de_fundo_em_movimento(tmp_path):
     camada = Image.open(tmp_path / "camada.png")
     assert camada.mode == "RGBA"
     assert camada.getpixel((audiograma.VW // 2, audiograma.VH // 2))[3] < 40
-    assert camada.getpixel((5, 5))[3] == 255
+    # e opaca no bloco da logo (estilo da capa) ou na barra do topo (estilo a)
+    from pbminuto.arte import layout as L
+    topo = (audiograma.z(L.LOGO_C["x"]) + 4, audiograma.z(L.LOGO_C["y"]) + 4) if L.ESTILO_CAPA == "c" else (5, 5)
+    assert camada.getpixel(topo)[3] == 255

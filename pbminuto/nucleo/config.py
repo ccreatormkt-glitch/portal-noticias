@@ -129,7 +129,10 @@ VOZ_MOTOR = env("VOZ_MOTOR", "gemini")  # "clonada" só com máquina mais forte 
 TTS_MODEL = env("TTS_MODEL", "gemini-3.1-flash-tts-preview,gemini-3.8-flash-tts,gemini-2.5-flash-preview-tts")
 VOZ_FIXA = env_bool("VOZ_FIXA", True)
 ESTILO_VIDEO = env("ESTILO_VIDEO", "audiograma")  # "audiograma" (onda + legenda) ou "estatico"
-VIDEO_2K = env_bool("VIDEO_2K", True)  # vídeo em 2K (1440x2560); false = 1080x1920
+# 01/01/2027 (pedido do Arthur): vídeos e capas em 4K (2160x3840). VIDEO_RES = "4k" (padrão) | "2k" (1440x2560) | "1080".
+# O Instagram documenta até 1920 px de largura: se recusar o 4K, a publicação tenta de novo sozinha em 2K (publish.py).
+VIDEO_RES = env("VIDEO_RES", "4k").lower()
+VIDEO_2K = VIDEO_RES in ("4k", "2k")   # compatibilidade: true = acima de 1080
 # anti-redundância na narração/legenda: uma frase sai se esta fração (ou mais) das palavras
 # importantes dela já foi dita antes (0.6 = 60%). Menor = mais rigoroso; 1.0 = desliga.
 REDUNDANCIA_MAX = float(env("REDUNDANCIA_MAX", "0.6"))
