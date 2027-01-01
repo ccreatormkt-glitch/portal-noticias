@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "18144951217623790": {
-   "ts": 1798133233.434265,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18033520415718408": {
-   "ts": 1798133250.1313953,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Homem de 22 anos morre após receber 15 disparos em residênci"
-  },
-  "17928037488453412": {
-   "ts": 1798133272.386052,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: DNIT entrega último viaduto da triplicação na rota João Pess"
-  },
   "18132213592901916": {
    "ts": 1798133370.596915,
    "status": "publicado",
@@ -2384,6 +2369,24 @@
    "categoria": "pb",
    "editoria": "POLÍCIA",
    "story": "18109845266396682"
+  },
+  "18122760224521519": {
+   "ts": 1798781970.4038286,
+   "status": "pulado",
+   "nota": "IA: O conteúdo é uma mensagem de felicitações de ano novo sem caráter jornalístico ou fato noticioso."
+  },
+  "18349667866260425": {
+   "ts": 1798782003.2799623,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Buscas seguem por goleiro do Santos após naufrágio de lancha"
+  },
+  "18116438744234126": {
+   "ts": 1798782156.5648983,
+   "status": "publicado",
+   "nota": "18661306384054955",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "story": "18111680861202359"
   }
  },
  "tentativas": {
@@ -2689,8 +2692,6 @@
   "17973437937216127": 2,
   "18100709852155332": 2,
   "18142374904658539": 2,
-  "18349667866260425": 2,
-  "18116438744234126": 2,
   "17911200297350464": 1,
   "18141588802660972": 1,
   "18167392918506010": 1,
@@ -2704,9 +2705,10 @@
   "18129913843912091": 1,
   "17969050998252907": 1,
   "18104024792399395": 1,
-  "18001011891072909": 1
+  "18001011891072909": 1,
+  "18144134062638517": 1
  },
  "refazer": {},
- "aguardando": 1798780488.8850749,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798782193.9512992,
+ "ultimo_tipo": "video"
 }
