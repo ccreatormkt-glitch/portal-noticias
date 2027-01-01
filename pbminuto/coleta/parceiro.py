@@ -1102,6 +1102,28 @@ def tirar_marca_fixa(origem: Path) -> Path:
     return saida
 
 
+MOTOR_MARCA_CMD = config.env("MARCA_MOTOR_CMD", "")   # ex.: 'runcomfy ... --in {entrada} --out {saida}'; vazio = desligado
+
+
+def motor_externo(origem: Path) -> Path:
+    """Motor de inpainting de vídeo de fora (RunComfy, each::sense, ProPainter...), ligado só se MARCA_MOTOR_CMD existir.
+    O comando usa {entrada} e {saida}. Se falhar ou não gerar arquivo, segue com o vídeo que já tem (nada para a rodada)."""
+    if not MOTOR_MARCA_CMD.strip():
+        return origem
+    import shlex
+    saida = origem.with_name(origem.stem + "_motor.mp4")
+    cmd = [x.format(entrada=str(origem), saida=str(saida)) for x in shlex.split(MOTOR_MARCA_CMD)]
+    try:
+        subprocess.run(cmd, check=True, capture_output=True, timeout=1800)
+        if saida.exists() and saida.stat().st_size > 10_000:
+            print("[parceiro] marca: motor externo aplicado")
+            return saida
+        print("[parceiro] marca: motor externo não gerou o vídeo; sigo sem ele")
+    except Exception as e:
+        print(f"[parceiro] marca: motor externo falhou ({str(e)[:160]}); sigo sem ele")
+    return origem
+
+
 def montar(origem: Path, card: dict, out_mp4: Path, grade: bool = False, faixa: bool = False,
            marca: bool = False, barra: int = None, topo: float = 0.0) -> Path:
     from pbminuto.video import audiograma as A
@@ -1111,6 +1133,7 @@ def montar(origem: Path, card: dict, out_mp4: Path, grade: bool = False, faixa: 
         origem = cortar_faixa(origem)
     if marca:
         origem = tirar_marca_fixa(origem)
+        origem = motor_externo(origem)
     if grade:
         origem = recortar_grade(origem)
     if topo:

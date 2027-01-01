@@ -221,3 +221,8 @@ Valem para tudo o que o sistema produz. Cada regra tem um teste que falha se ela
 ## 20. Nunca pedir collab nem marcar conta ao postar (01/01/2027)
 - Nenhum post do PB Minuto (notícia, parceiro ou viral) convida collab nem marca outra conta: `publish._container` descarta
   `collaborators`, `user_tags` e `invite_collaborators` de qualquer envio. Teste: `tests/test_stories.py`.
+
+## 21. Motor externo de remoção de marca (01/01/2027)
+- O Arthur aceitou usar serviços externos (RunComfy, each::sense e similares) para tirar a marca. Ligam por `MARCA_MOTOR_CMD`
+  (variável do repositório; `{entrada}` e `{saida}` no comando) e pelas chaves `RUNCOMFY_TOKEN` / `EACHLABS_API_KEY` (segredos).
+  Vazio = desligado. O motor roda depois do `removelogo`; se falhar, o vídeo segue sem ele. Onde: `parceiro.motor_externo`.

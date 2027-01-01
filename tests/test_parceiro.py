@@ -507,3 +507,14 @@ def test_noticia_so_cede_a_vaga_por_10_minutos(tmp_path, monkeypatch):
     assert parceiro.vez_do_video(arq)
     arq.write_text(json.dumps({"vistos": {}, "aguardando": time.time() - 700}), encoding="utf-8")
     assert not parceiro.vez_do_video(arq)
+
+
+def test_motor_externo_desligado_e_com_falha_nao_para_o_video(tmp_path, monkeypatch):
+    v = tmp_path / "v.mp4"
+    v.write_bytes(b"x" * 20000)
+    monkeypatch.setattr(parceiro, "MOTOR_MARCA_CMD", "")
+    assert parceiro.motor_externo(v) == v
+    monkeypatch.setattr(parceiro, "MOTOR_MARCA_CMD", "false {entrada} {saida}")
+    assert parceiro.motor_externo(v) == v            # comando falhou: segue com o vídeo que tinha
+    monkeypatch.setattr(parceiro, "MOTOR_MARCA_CMD", "cp {entrada} {saida}")
+    assert parceiro.motor_externo(v).name == "v_motor.mp4"

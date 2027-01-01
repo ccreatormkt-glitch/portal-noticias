@@ -73,6 +73,9 @@ jobs:
           VIRAIS_PERFIS: ${{ vars.VIRAIS_PERFIS }}   # perfis com autorização escrita; vazio = não posta virais
           VIRAIS_POR_DIA: ${{ vars.VIRAIS_POR_DIA }}
           PARCEIRO_AUTO_MARCA: ${{ vars.PARCEIRO_AUTO_MARCA }}
+          MARCA_MOTOR_CMD: ${{ vars.MARCA_MOTOR_CMD }}   # motor externo de inpainting (opcional; vazio = desligado)
+          RUNCOMFY_TOKEN: ${{ secrets.RUNCOMFY_TOKEN }}
+          EACHLABS_API_KEY: ${{ secrets.EACHLABS_API_KEY }}
           PARCEIRO_MODO: ${{ vars.PARCEIRO_MODO }}
           PARCEIRO_COBRIR: ${{ vars.PARCEIRO_COBRIR }}
           PARCEIRO_CORTE: ${{ vars.PARCEIRO_CORTE }}
