@@ -4523,3 +4523,5 @@
 {"ts": "2027-01-01T07:09:13", "event": "story", "headline": "Itaporanga oferece 47 postos de trabalho para docentes da rede municipal", "source": "", "ig_id": "18093879734302930", "note": ""}
 {"ts": "2027-01-01T07:51:33", "event": "gerado", "headline": "Contribuição do MEI sobe para R$ 89,15 em 2027 com novo salário mínimo", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2027-01-01T07:51:33", "event": "falha_publicacao", "headline": "Contribuição do MEI sobe para R$ 89,15 em 2027 com novo salário mínimo", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2027-01-01T07:59:36", "event": "gerado", "headline": "Contribuição do MEI sobe para R$ 89,15 em 2027 com novo salário mínimo", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2027-01-01T08:00:20", "event": "published", "headline": "Contribuição do MEI sobe para R$ 89,15 em 2027 com novo salário mínimo", "source": "g1", "ig_id": "18107352560545740", "note": ""}
