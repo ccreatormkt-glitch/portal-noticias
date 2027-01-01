@@ -4487,3 +4487,5 @@
 {"ts": "2027-01-01T00:23:51", "event": "published", "headline": "Virginia Fonseca usa soro após festas e médicos alertam sobre riscos", "source": "CNN Brasil", "ig_id": "18164946193506738", "note": ""}
 {"ts": "2027-01-01T00:54:31", "event": "gerado", "headline": "Morre aos 99 anos Peter Walker, um dos rostos do Homem Marlboro", "source": "CNN Brasil, G1", "ig_id": "", "note": ""}
 {"ts": "2027-01-01T00:54:31", "event": "falha_publicacao", "headline": "Morre aos 99 anos Peter Walker, um dos rostos do Homem Marlboro", "source": "CNN Brasil, G1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
+{"ts": "2027-01-01T01:30:17", "event": "gerado", "headline": "Peter Walker, um dos rostos do Homem Marlboro, morre aos 99 anos", "source": "CNN Brasil, G1", "ig_id": "", "note": ""}
+{"ts": "2027-01-01T01:30:57", "event": "published", "headline": "Morre aos 99 anos Peter Walker, um dos rostos do Homem Marlboro", "source": "CNN Brasil, G1", "ig_id": "18097009532234053", "note": ""}
