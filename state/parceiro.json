@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "18105379811376805": {
-   "ts": 1798077691.3110747,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Polícia prende suspeito com explosivos e mira rede que plane"
-  },
-  "18175772296462957": {
-   "ts": 1798077710.431597,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18142173538774480": {
    "ts": 1798077727.7349336,
    "status": "erro",
@@ -2390,6 +2380,19 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18125471761969965"
+  },
+  "18121436975331049": {
+   "ts": 1798776205.247529,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DhnEXzqhMWv: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "17979800892187820": {
+   "ts": 1798776359.1344473,
+   "status": "publicado",
+   "nota": "18117913172183253",
+   "categoria": "cg",
+   "editoria": "CIDADE",
+   "story": "17874657039661836"
   }
  },
  "tentativas": {
@@ -2705,10 +2708,9 @@
   "18100709852155332": 2,
   "18142374904658539": 2,
   "18349667866260425": 2,
-  "18116438744234126": 2,
-  "18121436975331049": 2
+  "18116438744234126": 2
  },
  "refazer": {},
- "aguardando": 1798774917.6782508,
+ "aguardando": 1798776401.1534107,
  "ultimo_tipo": "video"
 }
