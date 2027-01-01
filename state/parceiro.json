@@ -1,106 +1,5 @@
 {
  "vistos": {
-  "18098753300690057": {
-   "ts": 1798145377.763993,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Confira como fica o horário bancário e de serviços no feria"
-  },
-  "18158502388550784": {
-   "ts": 1798145418.7370849,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: DNIT entrega último viaduto da triplicação na rota João Pess"
-  },
-  "18054159134828223": {
-   "ts": 1798145538.6155663,
-   "status": "publicado",
-   "nota": "17969363814246874",
-   "categoria": "jp",
-   "editoria": "TRÂNSITO",
-   "story": "18104509796094328"
-  },
-  "18126155773950694": {
-   "ts": 1798149090.1263053,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Homem de 22 anos morre após receber 15 disparos em residênci"
-  },
-  "18384100771212503": {
-   "ts": 1798149364.4222918,
-   "status": "publicado",
-   "nota": "18117091502182148",
-   "categoria": "cg",
-   "editoria": "SERVIÇO",
-   "story": "18041977193854461"
-  },
-  "18000354471119212": {
-   "ts": 1798151732.9558733,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Dois homicídios ocorrem em sequência na Grande João Pessoa n"
-  },
-  "17914462506600312": {
-   "ts": 1798152094.7946136,
-   "status": "publicado",
-   "nota": "18125675981062208",
-   "categoria": "cg",
-   "editoria": "SAÚDE",
-   "story": "17992270860084059"
-  },
-  "17880589575587782": {
-   "ts": 1798154397.0187106,
-   "status": "publicado",
-   "nota": "18109821647548877",
-   "categoria": "cg",
-   "editoria": "ESPORTE",
-   "story": "18104114438559378"
-  },
-  "17936965176163234": {
-   "ts": 1798159741.265728,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Morre a médica pediatra Madalena Crispim em Campina Grande"
-  },
-  "17913925326326202": {
-   "ts": 1798159897.4372907,
-   "status": "publicado",
-   "nota": "17881031730588247",
-   "categoria": "cg",
-   "editoria": "CIDADE",
-   "story": "18103012922664731"
-  },
-  "18104302883396374": {
-   "ts": 1798164314.575695,
-   "status": "publicado",
-   "nota": "18135196229478744",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18124197029099857"
-  },
-  "17904496836615479": {
-   "ts": 1798166819.4055297,
-   "status": "pulado",
-   "nota": "IA: O material é uma peça publicitária de um estabelecimento comercial, não constituindo uma notícia de interesse público."
-  },
-  "18129525134290537": {
-   "ts": 1798166832.0950077,
-   "status": "pulado",
-   "nota": "IA: O material é uma peça publicitária de um supermercado, não constituindo uma notícia de interesse público."
-  },
-  "18030111062707410": {
-   "ts": 1798167176.1457186,
-   "status": "publicado",
-   "nota": "18157401052579027",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18387889861208365"
-  },
-  "18004508658030910": {
-   "ts": 1798169648.8563325,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma propaganda de um estabelecimento comercial sem fatos noticiosos, datas, eventos ou informações de interesse público."
-  },
-  "17918916885287933": {
-   "ts": 1798169875.1214583,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma menção a um estabelecimento comercial sem fatos, notícias ou informações de utilidade pública, tratando-se de conteúdo publicitário."
-  },
   "17875703841695804": {
    "ts": 1798170042.251682,
    "status": "pulado",
@@ -2376,6 +2275,86 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "story": "18106532795421347"
+  },
+  "17911200297350464": {
+   "ts": 1798789385.687122,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18141588802660972": {
+   "ts": 1798789387.287133,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18167392918506010": {
+   "ts": 1798789388.5580006,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18216401659370739": {
+   "ts": 1798789389.8908765,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18671044024056746": {
+   "ts": 1798789391.2814078,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18142921954639277": {
+   "ts": 1798789392.6102076,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18193904878411461": {
+   "ts": 1798789394.0212224,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18145053889727509": {
+   "ts": 1798789395.3543513,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18194041771416966": {
+   "ts": 1798789398.1804173,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18352519936250473": {
+   "ts": 1798789399.4642081,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18129913843912091": {
+   "ts": 1798789401.2071338,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "17969050998252907": {
+   "ts": 1798789402.5549402,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18104024792399395": {
+   "ts": 1798789404.2869515,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18001011891072909": {
+   "ts": 1798789405.931878,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18144134062638517": {
+   "ts": 1798789820.186102,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] Dho4gVsMD7q: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "17964139617339277": {
+   "ts": 1798789844.577696,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Lula nomeia Gilberto Kassab para Cidades e Fátima Bezerra pa"
   }
  },
  "tentativas": {
@@ -2679,26 +2658,11 @@
   "18122150977815486": 2,
   "18100709852155332": 2,
   "18142374904658539": 2,
-  "17911200297350464": 2,
-  "18141588802660972": 2,
-  "18167392918506010": 2,
-  "18216401659370739": 2,
-  "18671044024056746": 2,
-  "18142921954639277": 2,
-  "18193904878411461": 2,
-  "18145053889727509": 2,
-  "18194041771416966": 2,
-  "18352519936250473": 2,
-  "18129913843912091": 2,
-  "17969050998252907": 2,
-  "18104024792399395": 2,
-  "18001011891072909": 2,
-  "18144134062638517": 2,
-  "18112365194526953": 1,
-  "18121296617168073": 1,
-  "18126050627059223": 1
+  "18112365194526953": 2,
+  "18121296617168073": 2,
+  "18126050627059223": 2
  },
  "refazer": {},
- "aguardando": 1798788788.9962509,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
