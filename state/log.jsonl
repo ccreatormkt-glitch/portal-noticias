@@ -4521,3 +4521,5 @@
 {"ts": "2027-01-01T07:07:54", "event": "gerado", "headline": "Itaporanga oferece 47 postos de trabalho para docentes da rede municipal", "source": "Radar Sertanejo, CBN Paraíba e +1", "ig_id": "", "note": ""}
 {"ts": "2027-01-01T07:08:35", "event": "published", "headline": "Itaporanga oferece 47 postos de trabalho para docentes da rede municipal", "source": "Radar Sertanejo, CBN Paraíba e +1", "ig_id": "17924665623538624", "note": ""}
 {"ts": "2027-01-01T07:09:13", "event": "story", "headline": "Itaporanga oferece 47 postos de trabalho para docentes da rede municipal", "source": "", "ig_id": "18093879734302930", "note": ""}
+{"ts": "2027-01-01T07:51:33", "event": "gerado", "headline": "Contribuição do MEI sobe para R$ 89,15 em 2027 com novo salário mínimo", "source": "g1", "ig_id": "", "note": ""}
+{"ts": "2027-01-01T07:51:33", "event": "falha_publicacao", "headline": "Contribuição do MEI sobe para R$ 89,15 em 2027 com novo salário mínimo", "source": "g1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
