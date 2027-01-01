@@ -4618,3 +4618,6 @@
 {"ts": "2027-01-01T20:13:42", "event": "published", "headline": "Light desliga energia de 18 mil clientes em Copacabana após o réveillon", "source": "G1, CNN Brasil", "ig_id": "18086711852379915", "note": ""}
 {"ts": "2027-01-01T20:40:19", "event": "gerado", "headline": "Interno falece em unidade prisional de Guarabira após conflito entre detentos", "source": "CBN Paraíba, G1 e +5", "ig_id": "", "note": ""}
 {"ts": "2027-01-01T20:41:45", "event": "published", "headline": "Interno falece em unidade prisional de Guarabira após conflito entre detentos", "source": "CBN Paraíba, G1 e +5", "ig_id": "17999827071117793", "note": ""}
+{"ts": "2027-01-01T21:04:36", "event": "pulado", "headline": "Confira os números sorteados na Mega da Virada", "source": "", "ig_id": "", "note": "repetida: Sete bilhetes faturam R$ 905 milhões no sorteio da Mega da Virada"}
+{"ts": "2027-01-01T21:12:29", "event": "gerado", "headline": "Jennyfer nasce em Patos no primeiro minuto de 2027", "source": "Se Liga Lagoa Seca, G1 e +7", "ig_id": "", "note": ""}
+{"ts": "2027-01-01T21:12:29", "event": "falha_publicacao", "headline": "Jennyfer nasce em Patos no primeiro minuto de 2027", "source": "Se Liga Lagoa Seca, G1 e +7", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
