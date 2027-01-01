@@ -1,55 +1,5 @@
 {
  "vistos": {
-  "18360478675265237": {
-   "ts": 1798173629.0414672,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18086214539772421": {
-   "ts": 1798173661.6995637,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17986564389145793": {
-   "ts": 1798173683.7438369,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18105291185541708": {
-   "ts": 1798174995.1219468,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17954286807089545": {
-   "ts": 1798175013.3108,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17925115560466085": {
-   "ts": 1798175066.078056,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17974410117216936": {
-   "ts": 1798175089.718435,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18149990326592251": {
-   "ts": 1798175116.4358747,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17910700512672203": {
-   "ts": 1798175169.775002,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "17902917594683893": {
-   "ts": 1798175188.2184172,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18130000727021154": {
    "ts": 1798175214.9690063,
    "status": "pulado",
@@ -2373,6 +2323,60 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "alcance": 12
+  },
+  "18030137885948070": {
+   "ts": 1798844890.270579,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de uma empresa, sem caráter jornalístico ou fato de interesse público."
+  },
+  "18196563205408061": {
+   "ts": 1798844899.2846437,
+   "status": "pulado",
+   "nota": "O material recebido é propaganda de supermercado e não contém fatos noticiosos, utilidade pública ou interesse coletivo."
+  },
+  "18379303144243869": {
+   "ts": 1798844913.7007139,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Vitor Balbino falece no Hospital Regional de Patos após qued"
+  },
+  "18111923948143443": {
+   "ts": 1798844920.4200718,
+   "status": "pulado",
+   "nota": "O material recebido é propaganda de um estabelecimento comercial e não contém um fato jornalístico de interesse público."
+  },
+  "17928519723530400": {
+   "ts": 1798844940.9754553,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: ISEA recebe Khaynara como a primeira criança nascida em 2027"
+  },
+  "18389008189234517": {
+   "ts": 1798844956.944209,
+   "status": "pulado",
+   "nota": "Ocorrência trágica envolvendo morte e identificação de crianças, violando as diretrizes de proteção e temas sensíveis."
+  },
+  "18108273758383270": {
+   "ts": 1798844982.2312958,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: MP denuncia loja de armas em João Pessoa por consertos para "
+  },
+  "18155030494561748": {
+   "ts": 1798844990.0803719,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de uma empresa privada, não constituindo uma notícia de interesse público ou fato jornalístico."
+  },
+  "18004646877102568": {
+   "ts": 1798845011.3715823,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Caixa realiza sorteio de R$ 1 bilhão da Mega da Virada no di"
+  },
+  "18124780624967250": {
+   "ts": 1798845249.2658222,
+   "status": "publicado",
+   "nota": "18117965342338125",
+   "categoria": "jp",
+   "editoria": "POLÍCIA",
+   "alcance": 334,
+   "story": "17877879984648676"
   }
  },
  "tentativas": {
@@ -2678,6 +2682,6 @@
   "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798844010.158786,
- "ultimo_tipo": "video"
+ "aguardando": 1798845316.189246,
+ "ultimo_tipo": "imagem"
 }
