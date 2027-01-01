@@ -217,3 +217,7 @@ Valem para tudo o que o sistema produz. Cada regra tem um teste que falha se ela
 - `VIRAIS_PERFIS` (variável do repositório) só recebe perfil cuja autorização escrita JÁ está em mãos. Vazio = não posta nada.
   Não se posta antes de ter a autorização: o pedido ao dono (jurídico) sai antes, e o perfil entra na variável quando ele responde.
 - TikTok: não coletado (sem leitura oficial de perfis de terceiros).
+
+## 20. Nunca pedir collab nem marcar conta ao postar (01/01/2027)
+- Nenhum post do PB Minuto (notícia, parceiro ou viral) convida collab nem marca outra conta: `publish._container` descarta
+  `collaborators`, `user_tags` e `invite_collaborators` de qualquer envio. Teste: `tests/test_stories.py`.

@@ -86,7 +86,12 @@ def _wait_ready(cid: str):
     raise RuntimeError("o Instagram não terminou de processar a imagem a tempo")
 
 
+CAMPOS_PROIBIDOS = ("collaborators", "user_tags", "invite_collaborators")   # regra 20: nunca convidar collab/marcar conta
+
+
 def _container(**fields) -> str:
+    for c in CAMPOS_PROIBIDOS:
+        fields.pop(c, None)   # nunca convida collab nem marca conta, em nenhum post
     return _check(_ig().post(f"{BASE}/{IG_USER_ID}/media", data=fields, timeout=60))["id"]
 
 

@@ -70,3 +70,17 @@ def test_destaque_e_o_topo_dos_posts_do_parceiro(monkeypatch):
     assert [parceiro.destaque(p, posts) for p in posts].count(True) == 3
     assert parceiro.destaque({"views": 0}, posts) is False
     assert parceiro.destaque({"like_count": 5, "comments_count": 1}, [{"like_count": 5, "comments_count": 1}]) is True
+
+
+def test_nunca_convida_collab_nem_marca_conta(monkeypatch):
+    enviados = []
+
+    class R:
+        def post(self, url, data=None, timeout=None):
+            enviados.append(dict(data))
+            return object()
+    monkeypatch.setattr(publish, "_ig", lambda: R())
+    monkeypatch.setattr(publish, "_check", lambda r: {"id": "1"})
+    publish._container(media_type="REELS", video_url="u", collaborators="x", user_tags="y", invite_collaborators="z")
+    assert enviados and not ({"collaborators", "user_tags", "invite_collaborators"} & set(enviados[0]))
+    assert enviados[0]["media_type"] == "REELS"
