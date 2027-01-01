@@ -172,11 +172,15 @@ def test_etiqueta_usa_layout_e_cobre_o_pe(tmp_path):
     png = parceiro.etiqueta({"chapeu": "POLÍCIA", "cidade": "Paraíba",
                              "titulo": "Polícia apreende 2 toneladas de drogas no Sertão"}, tmp_path / "e.png")
     im = Image.open(png).convert("RGBA")
-    r, g, b, a = im.getpixel((10, 20))
-    assert a == 255 and r > 150 and g < 90                     # barra vermelha
+    if L.ESTILO_CAPA == "c":   # layout da capa: bloco vermelho da logo no canto, sem a barra cheia
+        from pbminuto.video import audiograma as A
+        r, g, b, a = im.getpixel((A.z(L.LOGO_C["x"]) + 6, A.z(L.LOGO_C["y"]) + 6))
+    else:
+        r, g, b, a = im.getpixel((10, 20))
+    assert a == 255 and r > 150 and g < 90                     # vermelho da marca
     r, g, b, a = im.getpixel((im.width - 10, im.height - 10))
     assert a == 255 and max(r, g, b) < 10                       # pé 100% preto
-    assert L.PARCEIRO["degrade"][1] < L.PARCEIRO["pe"]
+    assert L.PARCEIRO["degrade"][1] < L.FORMATOS["reels"]["pe_capa"]
 
 
 def test_so_reels_novos_publicados_depois_da_ativacao():

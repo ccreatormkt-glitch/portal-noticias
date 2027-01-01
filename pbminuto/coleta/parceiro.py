@@ -674,8 +674,20 @@ def etiqueta(card: dict, out_png: Path, barra: int = None) -> Path:
     _degrade_parceiro(camada)
 
     # 2) barra do topo com a logo
-    b = L.barra_video(barra or L.PARCEIRO["barra"])
-    camada.alpha_composite(_logo.barra(W, z(b["fim"]), z(b["logo"]), z(b["centro"]), z(b["borda"])), (0, 0))
+    estilo_c = L.ESTILO_CAPA == "c"
+    if estilo_c:
+        # layout da capa (01/01/2027): logo no bloco vermelho do canto, sem a barra cheia. Um degradê preto
+        # no alto garante a leitura e esconde o resto de marca d'água do parceiro que sobrou.
+        topo_g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dg = ImageDraw.Draw(topo_g)
+        fim_g = z(L.PARCEIRO["barra"] + 60)
+        for y in range(fim_g):
+            dg.line((0, y, W, y), fill=(0, 0, 0, round(215 * (1 - y / fim_g) ** 1.4)))
+        camada.alpha_composite(topo_g)
+        camada = A._bloco_logo(camada)
+    else:
+        b = L.barra_video(barra or L.PARCEIRO["barra"])
+        camada.alpha_composite(_logo.barra(W, z(b["fim"]), z(b["logo"]), z(b["centro"]), z(b["borda"])), (0, 0))
 
     # 3) manchete: maior tamanho da lista que cabe em max_linhas
     man = L.PAPEIS["manchete"]
@@ -691,7 +703,7 @@ def etiqueta(card: dict, out_png: Path, barra: int = None) -> Path:
     # posições de baixo para cima (baselines), como layout.pilha_capa
     meta_p = L.PAPEIS["meta"]
     t_meta, t_chap = L.tam("meta", tam), L.tam("chapeu", tam)
-    y_meta = z(P["pe"])
+    y_meta = z(L.FORMATOS["reels"]["pe_capa"] if estilo_c else P["pe"])   # mesmo pé de texto da capa
     y_ult = y_meta - cap(t_meta) - z(P["manchete_meta"]) - desc(tam)
     y_tit = y_ult - passo * (len(linhas) - 1)
     folga = round(z(t_chap) * L.CAIXA_EDITORIA["folga_y"])
