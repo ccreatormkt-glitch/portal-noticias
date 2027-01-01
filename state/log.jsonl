@@ -4489,3 +4489,6 @@
 {"ts": "2027-01-01T00:54:31", "event": "falha_publicacao", "headline": "Morre aos 99 anos Peter Walker, um dos rostos do Homem Marlboro", "source": "CNN Brasil, G1", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2027-01-01T01:30:17", "event": "gerado", "headline": "Peter Walker, um dos rostos do Homem Marlboro, morre aos 99 anos", "source": "CNN Brasil, G1", "ig_id": "", "note": ""}
 {"ts": "2027-01-01T01:30:57", "event": "published", "headline": "Morre aos 99 anos Peter Walker, um dos rostos do Homem Marlboro", "source": "CNN Brasil, G1", "ig_id": "18097009532234053", "note": ""}
+{"ts": "2027-01-01T01:55:17", "event": "gerado", "headline": "3º BPM ensina música para 140 estudantes em Patos e Teixeira", "source": "Patos Online, Folha Patoense", "ig_id": "", "note": ""}
+{"ts": "2027-01-01T01:56:49", "event": "published", "headline": "3º BPM ensina música para 140 estudantes em Patos e Teixeira", "source": "Patos Online, Folha Patoense", "ig_id": "18424374649088007", "note": ""}
+{"ts": "2027-01-01T01:57:39", "event": "story", "headline": "3º BPM ensina música para 140 estudantes em Patos e Teixeira", "source": "", "ig_id": "18150682963514830", "note": ""}
