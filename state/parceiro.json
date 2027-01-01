@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "17875703841695804": {
-   "ts": 1798170042.251682,
-   "status": "pulado",
-   "nota": "O material recebido é apenas uma peça publicitária de um estabelecimento comercial, sem valor jornalístico ou fato de interesse público."
-  },
-  "17907325053654933": {
-   "ts": 1798170278.9220455,
-   "status": "publicado",
-   "nota": "18112392592970881",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18096909716228162"
-  },
-  "18125145019765826": {
-   "ts": 1798172184.140447,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
   "17995020059871951": {
    "ts": 1798173477.4999132,
    "status": "erro",
@@ -2355,6 +2337,21 @@
    "ts": 1798789844.577696,
    "status": "pulado",
    "nota": "mesmo fato já postado: Lula nomeia Gilberto Kassab para Cidades e Fátima Bezerra pa"
+  },
+  "18112365194526953": {
+   "ts": 1798796892.9832006,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18121296617168073": {
+   "ts": 1798796894.5113516,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
+  },
+  "18126050627059223": {
+   "ts": 1798796895.6134443,
+   "status": "erro",
+   "nota": "post sem texto ou antigo demais"
   }
  },
  "tentativas": {
@@ -2657,12 +2654,9 @@
   "18084430790738502": 2,
   "18122150977815486": 2,
   "18100709852155332": 2,
-  "18142374904658539": 2,
-  "18112365194526953": 2,
-  "18121296617168073": 2,
-  "18126050627059223": 2
+  "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798796580.6005256,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
