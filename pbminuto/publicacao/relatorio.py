@@ -142,6 +142,16 @@ def mix_sugerido(grupos_cat: list, mix_atual: dict, passo_max: int = 10) -> dict
     return novo
 
 
+def _com_story() -> set:
+    """ids dos posts do perfil que também foram para os Stories (vídeos de parceiro, state/parceiro.json)."""
+    try:
+        from pbminuto.coleta import parceiro
+        vistos = parceiro._estado().get("vistos", {})
+    except Exception:
+        return set()
+    return {str(v.get("nota")) for v in vistos.values() if v.get("status") == "publicado" and v.get("story")}
+
+
 def gerar(dias: int = 7) -> str:
     linhas = _linhas(dias)
     hoje = datetime.now(FUSO)
@@ -160,6 +170,9 @@ def gerar(dias: int = 7) -> str:
     g_cat, g_ed = _agrupar(linhas, "categoria"), _agrupar(linhas, "editoria")
     g_hora, g_orig = _agrupar(linhas, "faixa"), _agrupar(linhas, "origem")
     g_var = _agrupar([l for l in linhas if l["variante"]], "variante")
+    st = _com_story()
+    g_story = _agrupar([dict(l, story="com Story" if str(l["ig"]) in st else "só feed")
+                        for l in linhas if l["origem"] == "parceiro"], "story")
     mix = {k: round(v * 100) for k, v in config.MIX.items()}
     novo = mix_sugerido(g_cat, mix)
 
@@ -183,6 +196,9 @@ def gerar(dias: int = 7) -> str:
         "## Por horário", "", _tabela(g_hora, "faixa"), "",
         "## Por origem", "", _tabela(g_orig, "origem"), "",
     ]
+    if len(g_story) > 1:
+        corpo += ["## Stories (só os vídeos de parceiro mais vistos; `STORIES_PERCENTIL`)", "",
+                  _tabela(g_story, "no Story?"), ""]
     if g_var:
         corpo += ["## Teste A/B do gancho (A = fato primeiro · B = efeito no leitor primeiro)", "", _tabela(g_var, "versão"), ""]
     # 3 recomendações, todas tiradas dos números acima
