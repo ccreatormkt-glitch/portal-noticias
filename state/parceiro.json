@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18130000727021154": {
-   "ts": 1798175214.9690063,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Uma abelha interrompeu a fala do secretário Luciano Breno e"
-  },
-  "17944986009127234": {
-   "ts": 1798175522.7595458,
-   "status": "publicado",
-   "nota": "18404181133207947",
-   "categoria": "cg",
-   "editoria": "POLÍTICA",
-   "story": "18040851467904031"
-  },
   "18175926727521082": {
    "ts": 1798179874.1359882,
    "status": "erro",
@@ -2377,6 +2364,19 @@
    "editoria": "POLÍCIA",
    "alcance": 334,
    "story": "17877879984648676"
+  },
+  "17950310382381119": {
+   "ts": 1798847618.733806,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: ISEA recebe Khaynara como a primeira criança nascida em 2027"
+  },
+  "17921875248488626": {
+   "ts": 1798847867.5411701,
+   "status": "publicado",
+   "nota": "18115165886211075",
+   "categoria": "cg",
+   "editoria": "POLÍCIA",
+   "alcance": 4
   }
  },
  "tentativas": {
@@ -2679,9 +2679,10 @@
   "18084430790738502": 2,
   "18122150977815486": 2,
   "18100709852155332": 2,
-  "18142374904658539": 2
+  "18142374904658539": 2,
+  "17907852621680243": 1
  },
  "refazer": {},
- "aguardando": 1798846253.0232913,
- "ultimo_tipo": "imagem"
+ "aguardando": 1798847872.213726,
+ "ultimo_tipo": "video"
 }
