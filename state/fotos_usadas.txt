@@ -1027,3 +1027,4 @@ pixabay-video:337459
 materia:https://s2-g1.glbimg.com/oMUTURnIyquKkQN_hLztyuNHvXM=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/w/8bL8XUSRWp8mABTnBABw/img3-1-.jpg
 pixabay-video:89831
 materia:https://uploads.polemicaparaiba.com.br/2027/01/fotos-2026-12-28t202450-037.webp
+materia:https://folhapatoense.com/wp-content/uploads/folha-social/2027/01/folha-og-439074-cb7cf1479d60.jpg
