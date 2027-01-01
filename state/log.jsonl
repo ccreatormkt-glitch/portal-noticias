@@ -4613,3 +4613,6 @@
 {"ts": "2027-01-01T19:38:22", "event": "falha_publicacao", "headline": "Estação Espacial Internacional cruza o céu da Paraíba em janeiro", "source": "paraibao.com.br, Portal Correio", "ig_id": "", "note": "voz padrão indisponível agora (limite do Gemini); a notícia volta na próxima rodada"}
 {"ts": "2027-01-01T19:43:29", "event": "gerado", "headline": "Estação Espacial Internacional cruza o céu da Paraíba em janeiro", "source": "paraibao.com.br, Portal Correio", "ig_id": "", "note": ""}
 {"ts": "2027-01-01T19:44:53", "event": "published", "headline": "Estação Espacial Internacional cruza o céu da Paraíba em janeiro", "source": "paraibao.com.br, Portal Correio", "ig_id": "17908396827374752", "note": ""}
+{"ts": "2027-01-01T20:03:33", "event": "pulado", "headline": "Cartões de crédito terão novas regras a partir de janeiro", "source": "", "ig_id": "", "note": "mesmo fato já postado: BC impõe aval do cliente e prazo para ofertas de crédito no "}
+{"ts": "2027-01-01T20:12:34", "event": "gerado", "headline": "Light desliga energia de 18 mil clientes em Copacabana após o réveillon", "source": "G1, CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2027-01-01T20:13:42", "event": "published", "headline": "Light desliga energia de 18 mil clientes em Copacabana após o réveillon", "source": "G1, CNN Brasil", "ig_id": "18086711852379915", "note": ""}
