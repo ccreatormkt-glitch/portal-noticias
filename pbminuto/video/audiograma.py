@@ -366,6 +366,8 @@ def quadro(card: dict, out_path: Path, image_path=None, transparente=False) -> P
     foto = None if transparente else _foto_ou_vazio(image_path, VW, VH)
     if transparente:
         img = Image.new("RGBA", (VW, VH), (0, 0, 0, 0))
+    elif foto is not None and L.ESTILO_CAPA == "c":
+        img = foto          # layout da capa (01/01/2027): a foto com as cores dela, sem o efeito vermelho
     elif foto is not None:
         claro = tuple(min(255, int(c + (255 - c) * 0.80)) for c in VERMELHO)
         duo = ImageOps.colorize(ImageOps.autocontrast(ImageOps.grayscale(foto), cutoff=1),
@@ -380,7 +382,7 @@ def quadro(card: dict, out_path: Path, image_path=None, transparente=False) -> P
     y0, y1 = L.VIDEO["fundo_preto"]
     if transparente:
         img = _degrade(img, z(y0), z(y1), 0, round(255 * L.VIDEO["preto_video"]), cor=PRETO)
-    elif foto is not None:
+    elif foto is not None and L.ESTILO_CAPA != "c":
         img = _material(img, z(y0), z(y1), tinta=L.VIDEO["preto"], cor=PRETO)
     else:
         img = _degrade(img, z(y0), z(y1), 0, 245, cor=PRETO)
@@ -909,7 +911,7 @@ def preparar_fundo_video(origem: Path, destino: Path, maximo: float = 20.0) -> P
     aplica o vermelho da marca e guarda com qualidade quase sem perda. A montagem só repete este arquivo,
     o que deixa o vídeo final muito mais rápido do que tratar o 4K a cada quadro."""
     filtro = (f"scale={VW}:{VH}:force_original_aspect_ratio=increase:flags=bicubic,crop={VW}:{VH},"
-              f"fps={FPS},setsar=1,{_cor_fundo_video()},format=yuv420p")
+              f"fps={FPS},setsar=1,{'' if L.ESTILO_CAPA == 'c' else _cor_fundo_video() + ','}format=yuv420p")
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(origem), "-t", f"{maximo:.1f}", "-an",
                         "-vf", filtro, "-c:v", "libx264", "-preset", "veryfast", "-crf", "12",
                         str(destino)], capture_output=True, text=True)

@@ -198,6 +198,8 @@ Valem para tudo o que o sistema produz. Cada regra tem um teste que falha se ela
 - O vídeo do Reels e dos Stories usa o layout da capa (`ESTILO_CAPA=c`): logo no bloco vermelho do canto e tarja
   vermelha na editoria (`audiograma.quadro`, `_bloco_logo`, `_editoria_capa`). Vídeo de parceiro usa o
   mesmo layout (`parceiro.etiqueta`): bloco da logo, tarja, manchete e data no mesmo pé da capa; um degradê preto no alto cobre o que sobrar de marca.
+- O vídeo não tem mais o efeito/blur vermelho: a foto (ou o clipe de fundo) aparece com as cores dela, como na capa, e o degradê
+  preto de baixo segura a onda e a legenda.
 - Capa e vídeos saem em 4K, 2160x3840 (`VIDEO_RES=4k`; `2k` = 1440x2560; `1080`).
 - O Instagram documenta até 1920 px de largura: se recusar o 4K, `publish.com_reserva_2k` reenvia sozinho em 2K.
 

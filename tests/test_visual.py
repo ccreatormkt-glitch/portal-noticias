@@ -354,7 +354,7 @@ def test_capa_padrao_aprovado(tmp_path, monkeypatch):
     assert b > 120
 
 
-def test_video_usa_a_mesma_foto_com_efeito_vermelho(tmp_path):
+def test_video_usa_a_mesma_foto_da_capa(tmp_path):
     from pbminuto.video import audiograma
     from PIL import Image
     foto = tmp_path / "f.jpg"
@@ -362,7 +362,11 @@ def test_video_usa_a_mesma_foto_com_efeito_vermelho(tmp_path):
     out = audiograma.quadro(card(), tmp_path / "q.jpg", foto)
     im = Image.open(out).convert("RGB")
     r, g, b = im.getpixel((im.width // 2, audiograma.z(760)))   # entre a barra e o fundo preto
-    assert r > g + 30 and r > b + 30  # a foto ganhou o tom vermelho da marca
+    from pbminuto.arte import layout as L
+    if L.ESTILO_CAPA == "c":   # layout da capa: a foto mantém as cores, sem efeito vermelho
+        assert abs(r - g) < 25 and abs(g - b) < 25
+    else:
+        assert r > g + 30 and r > b + 30  # estilo a: a foto ganha o tom vermelho da marca
 
 
 def test_sem_redundancia_na_narracao():
