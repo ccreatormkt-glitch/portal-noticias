@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "18142113742646246": {
-   "ts": 1798173480.5264885,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17922176874515326": {
-   "ts": 1798173481.2491908,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "17893979100620519": {
-   "ts": 1798173482.3478062,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18123725693611522": {
-   "ts": 1798173482.852346,
-   "status": "erro",
-   "nota": "post sem texto ou antigo demais"
-  },
-  "18119325494165012": {
-   "ts": 1798173499.7916825,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18016446341833420": {
-   "ts": 1798173515.8736463,
-   "status": "erro",
-   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
   "18128017420820617": {
    "ts": 1798173531.8987265,
    "status": "erro",
@@ -2361,6 +2331,39 @@
    "categoria": "brasil",
    "editoria": "POLÍCIA",
    "alcance": 50
+  },
+  "18402473545162905": {
+   "ts": 1798832439.3720524,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Moradores denunciam acúmulo de lixo na Rua Antônio Leite da "
+  },
+  "17963785080277285": {
+   "ts": 1798832462.5311863,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Caixa realiza sorteio de R$ 1 bilhão da Mega da Virada no di"
+  },
+  "18007027347058182": {
+   "ts": 1798832492.0060263,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Vitor Balbino falece no Hospital Regional de Patos após qued"
+  },
+  "17979942903196296": {
+   "ts": 1798832501.379999,
+   "status": "pulado",
+   "nota": "O material é propaganda de uma marca específica (Imperial Pizza) e não possui valor jornalístico ou utilidade pública para o portal."
+  },
+  "17964182964336309": {
+   "ts": 1798832515.04015,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Moradores denunciam acúmulo de lixo na Rua Antônio Leite da "
+  },
+  "18200015266355239": {
+   "ts": 1798832821.6091678,
+   "status": "publicado",
+   "nota": "18067093865589137",
+   "categoria": "pb",
+   "editoria": "SERVIÇO",
+   "alcance": 37
   }
  },
  "tentativas": {
@@ -2666,6 +2669,6 @@
   "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798830906.6691272,
- "ultimo_tipo": "video"
+ "aguardando": 1798832824.0512087,
+ "ultimo_tipo": "imagem"
 }
