@@ -1033,3 +1033,4 @@ materia:https://portalpatos.com/arquivos/imagens1/pp_20270101145407_2625.jpg
 materia:https://cdn.jornaldaparaiba.com.br/img/inline/210000/CNH-sem-autoescola-governo-lanca-aplicativo-com-au0021491000202512101735.png?xid=1248382
 pixabay:9874140
 materia:https://pabhlonoticias.com/og/102694.jpg?v=ab006f42
+pixabay-video:201891
