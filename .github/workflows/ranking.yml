@@ -1,0 +1,39 @@
+name: ranking-portais
+# Seguidores e engajamento dos portais da Paraíba no Instagram (parceiros + perfis extras).
+# Resultado no resumo do job e em state/ranking.md.
+on:
+  workflow_dispatch:
+    inputs:
+      perfis:
+        description: "perfis extras, separados por espaço (ex.: clickpb portalcorreio)"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: ranking
+  cancel-in-progress: false
+jobs:
+  ranking:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Ranking
+        env:
+          PERFIS: ${{ github.event.inputs.perfis }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python main.py ranking $PERFIS | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar
+        run: |
+          git config user.name "pbminuto-bot"
+          git config user.email "pbminuto-bot@users.noreply.github.com"
+          git add state/ranking.md
+          git diff --cached --quiet && exit 0
+          git commit -qm "ranking $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 10; done
+          exit 1

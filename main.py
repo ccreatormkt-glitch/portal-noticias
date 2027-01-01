@@ -750,6 +750,12 @@ def cmd_historico(args):
         print(f"{quando} | {ig} | {titulo}\n            fontes: {fonte or '-'}")
 
 
+def cmd_ranking(args):
+    """Seguidores e engajamento dos portais da Paraíba (parceiros + perfis extras)."""
+    from pbminuto.coleta import ranking
+    print(ranking.rodar(" ".join(args.perfis)))
+
+
 def cmd_boletim(args):
     from pbminuto.publicacao import boletim
     if not args.dry_run and not (config.IG_USER_ID and config.IG_ACCESS_TOKEN):
@@ -873,6 +879,9 @@ def main():
     h = sub.add_parser("historico")
     h.add_argument("-n", type=int, default=20)
     h.set_defaults(fn=cmd_historico)
+    rk = sub.add_parser("ranking", help="seguidores e engajamento dos portais da Paraíba no Instagram")
+    rk.add_argument("perfis", nargs="*", help="perfis extras além dos parceiros")
+    rk.set_defaults(fn=cmd_ranking)
     b = sub.add_parser("boletim")
     b.add_argument("--dry-run", action="store_true")
     b.set_defaults(fn=cmd_boletim)
