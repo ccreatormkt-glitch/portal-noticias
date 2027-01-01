@@ -200,3 +200,11 @@ Valem para tudo o que o sistema produz. Cada regra tem um teste que falha se ela
   vermelha do topo (ela cobre a marca d'água do parceiro), com a tarja na editoria (`parceiro.etiqueta`).
 - Capa e vídeos saem em 4K, 2160x3840 (`VIDEO_RES=4k`; `2k` = 1440x2560; `1080`).
 - O Instagram documenta até 1920 px de largura: se recusar o 4K, `publish.com_reserva_2k` reenvia sozinho em 2K.
+
+## 18. Marcas dos parceiros sempre removidas (pedido do Arthur, 01/01/2027)
+- Todos os perfis da lista (ranking: @portalresumopb, @noticiacertapb, @bombaparaiba_, @jornaldapb, @blognewspb,
+  @destaques.dodia, @paraibabussines_) têm a marca tirada por padrão: logo fixo apagado (`removelogo`),
+  marca d'água e texto parado desfocados (`PARCEIRO_AUTO_MARCA`), moldura e faixa cortadas e barra vermelha no topo.
+- O Arthur declarou ter autorização escrita dos parceiros. O sistema só usa post que NÃO é collab (regra mantida: collab
+  tem outra conta como coautora) e sempre sai com o layout, a escrita e as regras do PB Minuto.
+- `semmarca` na lista (PARCEIRO_LISTA) desliga a remoção para um perfil. Onde: `parceiro.parceiros`, `tirar_marca_fixa`.

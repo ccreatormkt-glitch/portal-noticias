@@ -102,7 +102,9 @@ def parceiros(texto: str = None) -> list:
                                      for x in partes[2:] if x.lower() == "faixa" or x.lower().startswith("faixa=")),
                                     False),
                       # "marca": logo translúcido fixo do parceiro no meio do vídeo: some com removelogo
-                      "marca": any(x.lower() == "marca" for x in partes[2:]),
+                      # 01/01/2027 (pedido do Arthur, com autorização escrita dos parceiros): regra de TODOS os
+                      # perfis; "semmarca" desliga para um perfil. Sem logo fixo no vídeo, não faz nada.
+                      "marca": not any(x.lower() == "semmarca" for x in partes[2:]),
                       # "carrossel" (com "imagem"): usa a 1ª foto dos carrosséis e ignora imagens soltas
                       "carrossel": any(x.lower() == "carrossel" for x in partes[2:]),
                       # "barra=NNN": a barra vermelha desce até y NNN (de 1920) e cobre a marca do

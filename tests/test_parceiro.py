@@ -405,7 +405,8 @@ def test_flags_faixa_e_marca():
     from pbminuto.coleta import parceiro
     p = parceiro.parceiros("destaques.dodia|2026-11-22T16:40:00+0000|faixa|marca; destaques.dodia|x|imagem|faixa")
     assert p[0]["faixa"] and p[0]["marca"] and not p[0]["imagem"]
-    assert p[1]["imagem"] and p[1]["faixa"] and not p[1]["marca"]
+    assert p[1]["imagem"] and p[1]["faixa"] and p[1]["marca"]   # marca removida por padrão (regra 18)
+    assert not parceiro.parceiros("x|2026-11-22T00:00:00+0000|semmarca")[0]["marca"]
 
 
 def test_barra_480_em_todos_os_parceiros():
