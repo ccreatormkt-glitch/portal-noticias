@@ -61,7 +61,7 @@ LISTA_PADRAO = ("jornaldapb|2026-11-20T03:00:00+0000; "
                 # 01/01/2027: entrou PAUSADO até o teste/OK do Arthur (tipo de post e moldura ainda a confirmar)
                 "hojepelomundo|2027-01-01T15:30:00+0000|pausado; "
                 # 02/01/2027: memes (autorização informada pelo Arthur); corta as faixas de frase; PAUSADO até a prévia
-                "memesbrasil|2027-01-02T10:00:00+0000|texto|pausado")
+                "memesbrasil|2027-01-02T10:00:00+0000|texto")
 MODO = config.env("PARCEIRO_MODO", "auto")            # auto = publica direto (pedido do Arthur); review = fila
 JANELA_HORAS = int(config.env("PARCEIRO_JANELA_HORAS", "48"))   # vídeo mais velho que isso é ignorado
 # Só Reels NOVOS (pedido do Arthur): nada publicado antes deste momento entra, mesmo dentro da janela.
@@ -484,7 +484,7 @@ def _testar_um(p: dict, k: int, limite: int) -> bool:
     # o nome casa com o passo "Prévia" do workflow (quadros de 1s e 4s no ramo previa-parceiro)
     final = config.OUT_DIR / f"parceiro_teste_{k}.mp4"
     try:
-        card = escrever(m.get("caption") or "", transcrever(destino))
+        card = escrever(m.get("caption") or "", transcrever(destino), meme=p.get("texto", False))
         if card.get("skip"):
             print(f"[parceiro] teste @{usuario}: a IA pularia este vídeo ({card.get('motivo', '')}); "
                   "montando assim mesmo só para ver o layout")
@@ -550,6 +550,24 @@ Regras:
 Responda APENAS com JSON: skip, motivo, risco, chapeu, titulo, legenda, cidade, abrangencia, hashtags."""
 
 
+SISTEMA_MEME = """Você é o redator de humor do {portal}. Recebe a legenda e a fala de um vídeo de meme de um perfil
+que autorizou o uso. O vídeo vai ao ar com a marca do {portal} e a frase escrita do original foi removida,
+então o texto precisa ser TODO nosso, leve e engraçado, em português do Brasil, sem ofender ninguém.
+Regras:
+- Outras palavras e outra piada: nenhuma sequência de 4 palavras seguidas igual ao material.
+- Nunca cite o perfil de origem, @, sites ou marcas de outras contas.
+- Sem humor com morte, doença, crime, política partidária, religião, menores ou grupos de pessoas.
+- chapeu: sempre "CULTURA".
+- titulo: a frase que aparece na tela, a piada ou situação em até 12 palavras e 80 caracteres, sem ponto final.
+- legenda: 2 blocos separados por linha em branco: 1) a piada com 1 emoji no início; 2) chamada curta para
+  marcar um amigo ou comentar. Sem hashtags e sem "siga" (o sistema acrescenta).
+- cidade: "Brasil". abrangencia: "brasil".
+- hashtags: 3 a 5 rótulos do assunto, sem '#', só letras minúsculas (ex.: memes, humor).
+- skip = true só se o vídeo for propaganda, tiver conteúdo ofensivo ou não der para fazer uma piada sem copiar.
+{regra_escrita}
+Responda APENAS com JSON: skip, motivo, risco, chapeu, titulo, legenda, cidade, abrangencia, hashtags."""
+
+
 def _regra_escrita() -> str:
     """A REGRA DE ESCRITA da skill STE80 Humanizer, a mesma do editor do portal."""
     from pbminuto.arte import editor
@@ -590,10 +608,13 @@ def copiado(card: dict, legenda_original: str, transcricao: str, tolerancia: int
     return sorted(set(achados))
 
 
-def escrever(legenda_original: str, transcricao: str, tentativas: int = 3) -> dict:
+def escrever(legenda_original: str, transcricao: str, tentativas: int = 3, meme: bool = False) -> dict:
     from pbminuto.arte import editor
-    sistema = SISTEMA.format(portal=config.PORTAL_NAME, editorias=", ".join(editor.EDITORIAS),
-                             regra_escrita=_regra_escrita())
+    if meme:
+        sistema = SISTEMA_MEME.format(portal=config.PORTAL_NAME, regra_escrita=_regra_escrita())
+    else:
+        sistema = SISTEMA.format(portal=config.PORTAL_NAME, editorias=", ".join(editor.EDITORIAS),
+                                 regra_escrita=_regra_escrita())
     material = f"LEGENDA DO POST:\n{legenda_original.strip()}\n\nFALA DO VÍDEO:\n{transcricao.strip()}"
     pedido, card = material, {}
     for _ in range(tentativas):
@@ -1544,7 +1565,14 @@ def _rodada_imagens(p: dict, est: dict, modo: str, limite: int, so_ids: set = No
                 _guardar_estado(est)
                 from pbminuto.publicacao import publish
                 est["vistos"][m["id"]]["alcance"] = metrica(m)
-                sid = publish.story_se_paraiba(est["vistos"][m["id"]]["categoria"], video, destaque(m, posts))
+                if p.get("texto"):   # meme: vai sempre também aos Stories (pedido do Arthur, 02/01/2027)
+                    try:
+                        sid = publish.post_story(video)
+                    except Exception as e:
+                        sid = ""
+                        print(f"[story] meme: falhou ({str(e)[:160]})")
+                else:
+                    sid = publish.story_se_paraiba(est["vistos"][m["id"]]["categoria"], video, destaque(m, posts))
                 if sid:
                     est["vistos"][m["id"]]["story"] = sid
                 print(f"[parceiro] publicado {mid}")
@@ -1771,7 +1799,7 @@ def _rodada_parceiro(p: dict, est: dict, modo: str, limite: int, so_ids: set = N
         pasta.mkdir(parents=True, exist_ok=True)
         try:
             origem = baixar(m, pasta / f"{stamp}_original.mp4")
-            card = escrever(m.get("caption") or "", transcrever(origem))
+            card = escrever(m.get("caption") or "", transcrever(origem), meme=p.get("texto", False))
             if card.get("skip"):
                 print(f"[parceiro] a IA pulou {m.get('permalink')}: {card.get('motivo', '')}")
                 if modo != "dry":
