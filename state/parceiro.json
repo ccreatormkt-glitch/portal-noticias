@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18093999638284858": {
-   "ts": 1798216726.302127,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: São José de Piranhas ganha decoração natalina com luzes e el"
-  },
   "18125701249983383": {
    "ts": 1798216741.0648372,
    "status": "pulado",
@@ -2365,6 +2360,11 @@
    "ts": 1798860944.4009259,
    "status": "pulado",
    "nota": "IA: O conteúdo é um relato pessoal de maternidade sem caráter noticioso ou relevância pública."
+  },
+  "18136147664475002": {
+   "ts": 1798882447.8656573,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Inmet emite alertas de baixa umidade e chuvas intensas na Pa"
   }
  },
  "tentativas": {
@@ -2670,6 +2670,6 @@
   "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798881705.9574697,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
