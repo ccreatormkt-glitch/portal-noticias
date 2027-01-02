@@ -1051,3 +1051,4 @@ materia:https://s2-g1.glbimg.com/uN16gygiCWFzbhKdTxrvnlJv-_g=/1280x0/filters:for
 materia:https://s2-g1.glbimg.com/zbzLrtSlESFaL_x12XUVAmeBlJM=/1500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/q/cCnNqFS0a63tWfupyRQQ/14227.jpg
 pixabay-video:70579
 commons:158256378
+materia:https://folhapatoense.com/wp-content/uploads/folha-social/2027/01/folha-og-439148-8729dc0082c8.jpg
