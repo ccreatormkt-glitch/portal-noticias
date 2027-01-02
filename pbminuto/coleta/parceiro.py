@@ -554,6 +554,7 @@ SISTEMA_MEME = """Você é o redator de humor do {portal}. Recebe a legenda e a 
 que autorizou o uso. O vídeo vai ao ar com a marca do {portal} e a frase escrita do original foi removida,
 então o texto precisa ser TODO nosso, leve e engraçado, em português do Brasil, sem ofender ninguém.
 Regras:
+- Use só o que está no material; não invente detalhes (quem, onde, como, câmeras, precisão, números).
 - Outras palavras e outra piada: nenhuma sequência de 4 palavras seguidas igual ao material.
 - Nunca cite o perfil de origem, @, sites ou marcas de outras contas.
 - Sem humor com morte, doença, crime, política partidária, religião, menores ou grupos de pessoas.
@@ -1036,7 +1037,7 @@ def montar_meme(origem: Path, out_mp4: Path) -> Path:
     pre = []
     if mascara is not None:
         m = cv2.resize(mascara.astype(np.uint8) * 255, (w0, h0), interpolation=cv2.INTER_NEAREST)
-        m = cv2.dilate(m, np.ones((5, 5), np.uint8))          # pega o serrilhado da quina
+        m = cv2.dilate(m, np.ones((11, 11), np.uint8))          # pega o serrilhado da quina
         alfa = np.zeros((h0, w0, 4), np.uint8)
         alfa[..., 3] = m
         png_m = out_mp4.with_suffix(".borda.png")
