@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "18357041401251599": {
-   "ts": 1798216588.9897873,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Suspeitos de tráfico fogem da Polícia Militar no bairro do "
-  },
   "18139415455773656": {
    "ts": 1798216711.8322535,
    "status": "pulado",
@@ -2365,6 +2360,11 @@
    "ts": 1798852150.8474176,
    "status": "erro",
    "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18041284766880649": {
+   "ts": 1798855454.7041376,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Climatempo prevê céu nublado e calor em João Pessoa e Campin"
   }
  },
  "tentativas": {
@@ -2667,10 +2667,9 @@
   "18084430790738502": 2,
   "18122150977815486": 2,
   "18100709852155332": 2,
-  "18142374904658539": 2,
-  "18041284766880649": 2
+  "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798853897.9027023,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
