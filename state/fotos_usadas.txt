@@ -1050,3 +1050,4 @@ materia:https://patosonline.com/images/noticias/283577/a042539ec106e270a899f8cf7
 materia:https://s2-g1.glbimg.com/uN16gygiCWFzbhKdTxrvnlJv-_g=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/a/ERzwIITHW0QrRJT71uGA/forroverao-04-01-2025-daniel-silva-82.jpeg
 materia:https://s2-g1.glbimg.com/zbzLrtSlESFaL_x12XUVAmeBlJM=/1500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/q/cCnNqFS0a63tWfupyRQQ/14227.jpg
 pixabay-video:70579
+commons:158256378
