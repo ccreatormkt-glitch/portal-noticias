@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "18445202134181700": {
-   "ts": 1798205764.1392162,
-   "status": "publicado",
-   "nota": "17934230823439375",
-   "categoria": "jp",
-   "editoria": "CLIMA",
-   "story": "17928973467220858"
-  },
   "18408557620161891": {
    "ts": 1798211343.903709,
    "status": "pulado",
@@ -2374,6 +2366,11 @@
    "ts": 1798848779.4815547,
    "status": "pulado",
    "nota": "mesmo fato já postado: Inmet emite alertas de baixa umidade e chuvas intensas na Pa"
+  },
+  "17907852621680243": {
+   "ts": 1798850515.5739267,
+   "status": "erro",
+   "nota": "ERROR: [Instagram] DhqFsh8uhyu: This content isn't available to everyone: It can't be seen by certain audiences."
   }
  },
  "tentativas": {
@@ -2677,12 +2674,11 @@
   "18122150977815486": 2,
   "18100709852155332": 2,
   "18142374904658539": 2,
-  "17907852621680243": 2,
-  "18081772727466389": 1,
-  "18665537065035836": 1,
-  "18662775823009926": 1,
-  "18093582440298363": 1,
-  "17976007920195524": 1
+  "18081772727466389": 2,
+  "18665537065035836": 2,
+  "18662775823009926": 2,
+  "18093582440298363": 2,
+  "17976007920195524": 2
  },
  "refazer": {},
  "aguardando": 0,
