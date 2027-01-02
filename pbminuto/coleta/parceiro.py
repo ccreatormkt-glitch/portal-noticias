@@ -995,30 +995,74 @@ def _quadros_pequenos(origem: Path) -> list:
     return quadros
 
 
+def _mascara_borda(quadros):
+    """Máscara (bool, 480x270) da borda colorida do meme: a região lisa (degradê ou cor chapada) ligada às
+    margens do quadro e separada do cartão/vídeo por uma quina nítida. Só vale o que é borda em TODOS os
+    quadros (o vídeo mexe, a moldura não). Devolve None se não há moldura (menos de 3% ou mais de 65%)."""
+    import numpy as np
+    import cv2
+    total = None
+    for a in quadros:
+        a = a.astype(np.int16)
+        dx = np.abs(np.diff(a, axis=1)).max(axis=2)
+        dy = np.abs(np.diff(a, axis=0)).max(axis=2)
+        nitida = np.zeros(a.shape[:2], bool)
+        nitida[:, 1:] |= dx > 9
+        nitida[:, :-1] |= dx > 9
+        nitida[1:, :] |= dy > 9
+        nitida[:-1, :] |= dy > 9
+        n, lab = cv2.connectedComponents((~nitida).astype(np.uint8), connectivity=4)
+        nas_margens = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+        m = np.isin(lab, list(nas_margens))
+        total = m if total is None else (total & m)
+    if total is None:
+        return None
+    cob = float(total.mean())
+    if cob < 0.03 or cob > 0.65:
+        return None
+    return total
+
+
 def montar_meme(origem: Path, out_mp4: Path) -> Path:
-    """Meme (pedido do Arthur, 02/01/2027): mantém o vídeo como está, pinta de PRETO só as bordas
-    lisas (onde fica a frase escrita), centraliza no 9:16 e põe a logo do PB Minuto no canto."""
+    """Meme (pedido do Arthur, 02/01/2027): mantém o cartão/vídeo como está, pinta de PRETO só a borda
+    colorida da moldura, centraliza no 9:16 e põe a logo do PB Minuto no canto."""
+    import numpy as np
+    import cv2
     from pbminuto.video import audiograma as A
     w0, h0 = _tamanho(origem)
     q = _quadros_pequenos(origem)
-    achou = _faixas_de_texto(q) if len(q) >= 3 else None
-    caixas_pretas = []
-    if achou:
-        y0, y1 = int(achou[0] * h0) // 2 * 2, int(achou[1] * h0) // 2 * 2
-        if y0 > 0:
-            caixas_pretas.append(f"drawbox=x=0:y=0:w={w0}:h={y0}:color=black:t=fill")
-        if y1 < h0:
-            caixas_pretas.append(f"drawbox=x=0:y={y1}:w={w0}:h={h0 - y1}:color=black:t=fill")
-        print(f"[parceiro] meme: bordas pintadas de preto (vídeo entre {y0} e {y1} de {h0})")
+    mascara = _mascara_borda(q) if len(q) >= 3 else None
+    entradas = ["-i", str(origem)]
+    pre = []
+    if mascara is not None:
+        m = cv2.resize(mascara.astype(np.uint8) * 255, (w0, h0), interpolation=cv2.INTER_NEAREST)
+        m = cv2.dilate(m, np.ones((5, 5), np.uint8))          # pega o serrilhado da quina
+        alfa = np.zeros((h0, w0, 4), np.uint8)
+        alfa[..., 3] = m
+        png_m = out_mp4.with_suffix(".borda.png")
+        Image.fromarray(alfa, "RGBA").save(png_m)
+        entradas += ["-i", str(png_m)]
+        print(f"[parceiro] meme: borda colorida pintada de preto ({mascara.mean():.0%} do quadro)")
     else:
-        print("[parceiro] meme: não achei borda lisa, mantenho o vídeo como está")
+        print("[parceiro] meme: não achei borda colorida, mantenho o vídeo como está")
     png = out_mp4.with_suffix(".logo.png")
     camada = A._bloco_logo(Image.new("RGBA", (A.VW, A.VH), (0, 0, 0, 0)))
     camada.save(png)
-    pre = ",".join(caixas_pretas + [f"scale={A.VW}:{A.VH}:force_original_aspect_ratio=decrease",
-                                    f"pad={A.VW}:{A.VH}:(ow-iw)/2:(oh-ih)/2:black", "setsar=1"])
-    filtro = f"[0:v]{pre}[b];[b][1:v]overlay=0:0:format=auto,format=yuv420p[saida]"
-    return _rodar_ffmpeg(origem, png, filtro, out_mp4)
+    entradas += ["-loop", "1", "-i", str(png)]
+    i_logo = 2 if mascara is not None else 1
+    fit = f"scale={A.VW}:{A.VH}:force_original_aspect_ratio=decrease,pad={A.VW}:{A.VH}:(ow-iw)/2:(oh-ih)/2:black,setsar=1"
+    if mascara is not None:
+        filtro = f"[0:v][1:v]overlay=0:0:format=auto,{fit}[b];"
+    else:
+        filtro = f"[0:v]{fit}[b];"
+    filtro += f"[b][{i_logo}:v]overlay=0:0:format=auto,format=yuv420p[saida]"
+    cmd = ["ffmpeg", "-v", "error", "-y"] + entradas + ["-filter_complex", filtro, "-map", "[saida]"]
+    if _tem_audio(origem):
+        cmd += ["-map", "0:a:0", "-c:a", "aac", "-b:a", "160k"]
+    cmd += ["-t", str(MAX_SEGUNDOS), "-shortest", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+            "-profile:v", "high", "-movflags", "+faststart", str(out_mp4)]
+    subprocess.run(cmd, check=True, capture_output=True, timeout=900)
+    return out_mp4
 
 
 def cortar_texto(origem: Path) -> Path:
