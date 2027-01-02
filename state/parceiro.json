@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18175926727521082": {
-   "ts": 1798179874.1359882,
-   "status": "erro",
-   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
-  },
-  "18066113660801823": {
-   "ts": 1798201374.3510492,
-   "status": "publicado",
-   "nota": "18226419853354015",
-   "categoria": "jp",
-   "editoria": "POLÍCIA",
-   "story": "18120690584265369"
-  },
   "18445202134181700": {
    "ts": 1798205764.1392162,
    "status": "publicado",
@@ -2377,6 +2364,16 @@
    "categoria": "cg",
    "editoria": "POLÍCIA",
    "alcance": 4
+  },
+  "18126083813104450": {
+   "ts": 1798848756.034231,
+   "status": "pulado",
+   "nota": "O material recebido é uma peça publicitária de um estabelecimento comercial, não constituindo uma notícia de interesse público ou fato jornalístico."
+  },
+  "17997427628858799": {
+   "ts": 1798848779.4815547,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Inmet emite alertas de baixa umidade e chuvas intensas na Pa"
   }
  },
  "tentativas": {
@@ -2680,9 +2677,14 @@
   "18122150977815486": 2,
   "18100709852155332": 2,
   "18142374904658539": 2,
-  "17907852621680243": 1
+  "17907852621680243": 2,
+  "18081772727466389": 1,
+  "18665537065035836": 1,
+  "18662775823009926": 1,
+  "18093582440298363": 1,
+  "17976007920195524": 1
  },
  "refazer": {},
- "aguardando": 1798847872.213726,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
