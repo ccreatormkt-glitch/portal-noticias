@@ -1,36 +1,5 @@
 {
  "vistos": {
-  "18408557620161891": {
-   "ts": 1798211343.903709,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Castra+ Paraíba agenda 140 castrações para cães e gatos no V"
-  },
-  "17973089847233708": {
-   "ts": 1798211533.8447924,
-   "status": "publicado",
-   "nota": "17920267143473950",
-   "categoria": "pb",
-   "editoria": "POLÍTICA",
-   "story": "18130820731905882"
-  },
-  "18234023725328382": {
-   "ts": 1798215301.271072,
-   "status": "pulado",
-   "nota": "IA: O material é uma mensagem de felicitações de Natal sem conteúdo noticioso."
-  },
-  "17877067998648456": {
-   "ts": 1798215409.0561416,
-   "status": "publicado",
-   "nota": "18003967502994582",
-   "categoria": "cg",
-   "editoria": "CULTURA",
-   "story": "18124702687958375"
-  },
-  "18025690793735119": {
-   "ts": 1798216566.8957362,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Papa Leão XIV fala de caridade e humildade em missa na Basíl"
-  },
   "18357041401251599": {
    "ts": 1798216588.9897873,
    "status": "pulado",
@@ -2371,6 +2340,31 @@
    "ts": 1798850515.5739267,
    "status": "erro",
    "nota": "ERROR: [Instagram] DhqFsh8uhyu: This content isn't available to everyone: It can't be seen by certain audiences."
+  },
+  "18081772727466389": {
+   "ts": 1798851993.0977418,
+   "status": "erro",
+   "nota": "openai: OpenAI sem créditos (adicione saldo em platform.openai.com > Billing); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18665537065035836": {
+   "ts": 1798852028.6803296,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "18662775823009926": {
+   "ts": 1798852107.0834992,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: HTTP 503)"
+  },
+  "18093582440298363": {
+   "ts": 1798852123.8486836,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
+  },
+  "17976007920195524": {
+   "ts": 1798852150.8474176,
+   "status": "erro",
+   "nota": "openai: sem créditos (pulado nesta execução); gemini: Gemini indisponível (gemini-flash-latest: limite de uso (429))"
   }
  },
  "tentativas": {
@@ -2674,13 +2668,9 @@
   "18122150977815486": 2,
   "18100709852155332": 2,
   "18142374904658539": 2,
-  "18081772727466389": 2,
-  "18665537065035836": 2,
-  "18662775823009926": 2,
-  "18093582440298363": 2,
-  "17976007920195524": 2
+  "18041284766880649": 1
  },
  "refazer": {},
- "aguardando": 1798851638.3668747,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
