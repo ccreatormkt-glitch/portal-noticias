@@ -59,7 +59,9 @@ LISTA_PADRAO = ("jornaldapb|2026-11-20T03:00:00+0000; "
                 # (editoria, manchete e patrocinadores) e o logo Notícia Certa no alto da foto
                 "noticiacertapb|2026-11-21T03:00:00+0000|imagem|carrossel|faixa=vermelha|topo=15; "
                 # 01/01/2027: entrou PAUSADO até o teste/OK do Arthur (tipo de post e moldura ainda a confirmar)
-                "hojepelomundo|2027-01-01T15:30:00+0000|pausado")
+                "hojepelomundo|2027-01-01T15:30:00+0000|pausado; "
+                # 02/01/2027: memes (autorização informada pelo Arthur); corta as faixas de frase; PAUSADO até a prévia
+                "memesbrasil|2027-01-02T10:00:00+0000|texto|pausado")
 MODO = config.env("PARCEIRO_MODO", "auto")            # auto = publica direto (pedido do Arthur); review = fila
 JANELA_HORAS = int(config.env("PARCEIRO_JANELA_HORAS", "48"))   # vídeo mais velho que isso é ignorado
 # Só Reels NOVOS (pedido do Arthur): nada publicado antes deste momento entra, mesmo dentro da janela.
@@ -107,6 +109,8 @@ def parceiros(texto: str = None) -> list:
                       # 01/01/2027 (pedido do Arthur, com autorização escrita dos parceiros): regra de TODOS os
                       # perfis; "semmarca" desliga para um perfil. Sem logo fixo no vídeo, não faz nada.
                       "marca": not any(x.lower() == "semmarca" for x in partes[2:]),
+                      # "texto" (memes): corta as faixas de frase/texto escrito em cima e embaixo do vídeo
+                      "texto": any(x.lower() == "texto" for x in partes[2:]),
                       # "carrossel" (com "imagem"): usa a 1ª foto dos carrosséis e ignora imagens soltas
                       "carrossel": any(x.lower() == "carrossel" for x in partes[2:]),
                       # "barra=NNN": a barra vermelha desce até y NNN (de 1920) e cobre a marca do
@@ -486,7 +490,8 @@ def _testar_um(p: dict, k: int, limite: int) -> bool:
                   "montando assim mesmo só para ver o layout")
         print(f"[parceiro] teste @{usuario}: {card.get('chapeu')} | {card.get('titulo')} | {card.get('cidade')}")
         montar(destino, card, final, grade=p["grade"], faixa=p.get("faixa", False),
-               marca=p.get("marca", False), barra=p.get("barra"), topo=p.get("topo", 0.0))
+               marca=p.get("marca", False), barra=p.get("barra"), topo=p.get("topo", 0.0),
+               texto=p.get("texto", False))
         print(f"[parceiro] teste @{usuario}: vídeo montado -> {final.name}")
     except Exception as e:
         print(f"[parceiro] teste @{usuario}: baixou, mas falhou a montagem: {str(e)[:400]}")
@@ -924,6 +929,58 @@ def cortar_topo(origem: Path, pct: float) -> Path:
     return saida
 
 
+def _faixas_de_texto(quadros) -> tuple:
+    """(y0, y1) em fração da altura do miolo do vídeo, sem as faixas lisas de cima/embaixo onde o meme
+    escreve a frase (fundo claro ou escuro liso, com letras). Faixa = linhas de fundo liso (quase só uma
+    cor) em TODOS os quadros, coladas na borda. Sem faixa, devolve None."""
+    import numpy as np
+    lisas = []
+    for a in quadros:
+        g = a.mean(axis=2)
+        H, W = g.shape
+        borda = np.median(g, axis=1)                       # cor de fundo da linha
+        dentro = (np.abs(g - borda[:, None]) < 40).mean(axis=1)   # fração do fundo (letras são poucas)
+        lisas.append(((borda > 215) | (borda < 25)) & (dentro > 0.55))
+    f = np.stack(lisas).all(axis=0)          # só o que é liso em todos os quadros (o vídeo mexe)
+    H = len(f)
+    y0 = 0
+    while y0 < H and f[y0]:
+        y0 += 1
+    y1 = H
+    while y1 > y0 and f[y1 - 1]:
+        y1 -= 1
+    if y0 < H * 0.06 and y1 > H * 0.94:
+        return None
+    if (y1 - y0) < H * 0.3:                   # sobrou pouco: deve ser engano, não corta
+        return None
+    return y0 / H, y1 / H
+
+
+def cortar_texto(origem: Path) -> Path:
+    """Meme: corta as faixas com frase escrita acima e abaixo do vídeo (texto sobre a própria imagem fica)."""
+    import numpy as np
+    w0, h0 = _tamanho(origem)
+    dur = _duracao(origem) or 10.0
+    quadros = []
+    for f in (0.1, 0.3, 0.5, 0.7, 0.9):
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{dur * f:.2f}", "-i", str(origem), "-frames:v", "1",
+                            "-vf", "scale=270:480,format=rgb24", "-f", "rawvideo", "-"], capture_output=True, timeout=120)
+        if len(r.stdout) == 270 * 480 * 3:
+            quadros.append(np.frombuffer(r.stdout, np.uint8).reshape(480, 270, 3))
+    achou = _faixas_de_texto(quadros) if len(quadros) >= 3 else None
+    if not achou:
+        print("[parceiro] texto: não achei faixa de frase, uso o vídeo inteiro")
+        return origem
+    y0, y1 = int(achou[0] * h0) // 2 * 2, int(achou[1] * h0) // 2 * 2
+    saida = origem.with_name(origem.stem + "_sem_texto.mp4")
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(origem), "-vf", f"crop={w0 // 2 * 2}:{y1 - y0}:0:{y0}",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "16"]
+    cmd += ["-c:a", "copy"] if _tem_audio(origem) else ["-an"]
+    subprocess.run(cmd + [str(saida)], check=True, capture_output=True, timeout=900)
+    print(f"[parceiro] texto: cortei as faixas de frase (linhas {y0} a {y1} de {h0})")
+    return saida
+
+
 # ------------------------------------------------------------------ faixa e logo fixos do parceiro
 def _linhas_da_faixa(quadros, cor: str = "roxa") -> tuple:
     if cor == "vermelha":
@@ -1127,10 +1184,13 @@ def motor_externo(origem: Path) -> Path:
 
 
 def montar(origem: Path, card: dict, out_mp4: Path, grade: bool = False, faixa: bool = False,
-           marca: bool = False, barra: int = None, topo: float = 0.0) -> Path:
+           marca: bool = False, barra: int = None, topo: float = 0.0,
+           texto: bool = False) -> Path:
     from pbminuto.video import audiograma as A
     from pbminuto.arte import layout as L
     png = etiqueta(card, out_mp4.with_suffix(".etiqueta.png"), barra=barra)
+    if texto:            # meme: tira as faixas de frase antes de tudo
+        origem = cortar_texto(origem)
     if faixa:            # primeiro corta a faixa (ela também é fixa e entraria na máscara do logo)
         origem = cortar_faixa(origem)
     if marca:
@@ -1726,7 +1786,7 @@ def _rodada_parceiro(p: dict, est: dict, modo: str, limite: int, so_ids: set = N
                 continue
             video = montar(origem, card, pasta / f"{stamp}.mp4", grade=p["grade"],
                            faixa=p.get("faixa", False), marca=p.get("marca", False),
-                           barra=p.get("barra"), topo=p.get("topo", 0.0))
+                           barra=p.get("barra"), topo=p.get("topo", 0.0), texto=p.get("texto", False))
             capa_jpg = capa(video, pasta / f"{stamp}_capa.jpg", card=card)
         except Exception as e:
             print(f"[parceiro] falhou {m.get('permalink')}: {str(e)[:300]}")
