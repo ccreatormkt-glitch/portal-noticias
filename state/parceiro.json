@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "17963104389298587": {
-   "ts": 1798225579.9512653,
-   "status": "publicado",
-   "nota": "18449311669198239",
-   "categoria": "sertao",
-   "editoria": "POLÍCIA",
-   "story": "17964057018016114"
-  },
-  "18038118041912234": {
-   "ts": 1798229103.942413,
-   "status": "pulado",
-   "nota": "IA: fora da região (notícia do mundo)"
-  },
-  "17909665299437423": {
-   "ts": 1798229236.1087666,
-   "status": "publicado",
-   "nota": "18004046726826453",
-   "categoria": "brasil",
-   "editoria": "CIDADE"
-  },
-  "18121995473022080": {
-   "ts": 1798230925.3676937,
-   "status": "pulado",
-   "nota": "O material recebido é propaganda comercial de uma empresa específica, não constituindo uma notícia de interesse público ou fato jornalístico."
-  },
-  "17973861438248165": {
-   "ts": 1798230940.7218597,
-   "status": "pulado",
-   "nota": "já está no Instagram:  Suspeitos de tráfico fogem da Polícia Militar no bairro do "
-  },
   "18129194176902313": {
    "ts": 1798230963.185559,
    "status": "pulado",
@@ -2365,6 +2335,35 @@
    "categoria": "brasil",
    "editoria": "CULTURA",
    "alcance": 244384
+  },
+  "17918082972598568": {
+   "ts": 1798896422.234075,
+   "status": "pulado",
+   "nota": "O material recebido é apenas uma propaganda de um estabelecimento comercial sem nenhum fato noticioso, serviço público ou utilidade pública."
+  },
+  "18218316013367966": {
+   "ts": 1798896444.452947,
+   "status": "pulado",
+   "nota": "mesmo fato já postado: Interno falece em unidade prisional de Guarabira após confli"
+  },
+  "18113452562348747": {
+   "ts": 1798896460.35729,
+   "status": "pulado",
+   "nota": "já está no Instagram: Tragédia em Rio Tinto irmãs de 1 e 6 anos morrem em incêndio"
+  },
+  "18112310671982671": {
+   "ts": 1798896496.1424417,
+   "status": "pulado",
+   "nota": "IA: fora da região (notícia do mundo)"
+  },
+  "18160939861528412": {
+   "ts": 1798896593.7065573,
+   "status": "publicado",
+   "nota": "18003867861051730",
+   "categoria": "pb",
+   "editoria": "POLÍCIA",
+   "alcance": 27,
+   "story": "18133013750307179"
   }
  },
  "tentativas": {
@@ -2670,6 +2669,6 @@
   "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798894038.9596784,
+ "aguardando": 1798896654.2432213,
  "ultimo_tipo": "video"
 }
