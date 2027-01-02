@@ -4683,3 +4683,6 @@
 {"ts": "2027-01-02T10:52:55", "event": "published", "headline": "João Pessoa recebe Flávio José e Brasas do Forró na estreia do Forró Verão 2027", "source": "83 Agora, g1 Paraíba e +4", "ig_id": "18405539455162794", "note": ""}
 {"ts": "2027-01-02T11:08:41", "event": "gerado", "headline": "Psicólogo dá dicas para cumprir metas de ano novo em 2027", "source": "g1", "ig_id": "", "note": ""}
 {"ts": "2027-01-02T11:09:56", "event": "published", "headline": "Psicólogo dá dicas para cumprir metas de ano novo em 2027", "source": "g1", "ig_id": "18124396922007726", "note": ""}
+{"ts": "2027-01-02T11:24:44", "event": "pulado", "headline": "Trump tomou decisão de retomar guerra com Irã na véspera do Ano Novo, dizem fontes", "source": "", "ig_id": "", "note": "Material vago e sem detalhes suficientes para elaboração de reportagem precisa sem gerar redundâncias ou invenção de fatos."}
+{"ts": "2027-01-02T11:30:39", "event": "gerado", "headline": "Trump sugere ataque a suposto sítio nuclear na Montanha Pickaxe", "source": "CNN Brasil", "ig_id": "", "note": ""}
+{"ts": "2027-01-02T11:31:51", "event": "published", "headline": "Trump sugere ataque a suposto sítio nuclear na Montanha Pickaxe", "source": "CNN Brasil", "ig_id": "18154763455601791", "note": ""}
