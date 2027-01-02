@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "18137804452681964": {
-   "ts": 1798219192.3952696,
-   "status": "publicado",
-   "nota": "18144285667654132",
-   "categoria": "cg",
-   "editoria": "TRÂNSITO",
-   "story": "18103310951661080"
-  },
   "17963104389298587": {
    "ts": 1798225579.9512653,
    "status": "publicado",
@@ -2365,6 +2357,14 @@
    "categoria": "brasil",
    "editoria": "POLÍCIA",
    "alcance": 57
+  },
+  "18100991753492184": {
+   "ts": 1798890622.8732939,
+   "status": "publicado",
+   "nota": "18114965027525338",
+   "categoria": "brasil",
+   "editoria": "CULTURA",
+   "alcance": 244384
   }
  },
  "tentativas": {
@@ -2670,6 +2670,6 @@
   "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798890311.611266,
+ "aguardando": 0,
  "ultimo_tipo": "video"
 }
