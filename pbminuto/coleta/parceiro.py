@@ -984,15 +984,19 @@ def _faixas_de_texto(quadros) -> tuple:
     return y0 / H, y1 / H
 
 
-def _quadros_pequenos(origem: Path) -> list:
+def _quadros_pequenos(origem: Path, largura: int = 270) -> list:
+    """5 quadros RGB do vídeo (numpy HxWx3), com `largura` px (altura na proporção do vídeo)."""
     import numpy as np
     dur = _duracao(origem) or 10.0
+    w0, h0 = _tamanho(origem)
+    W = largura
+    H = max(2, round(W * h0 / w0))
     quadros = []
     for f in (0.1, 0.3, 0.5, 0.7, 0.9):
         r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{dur * f:.2f}", "-i", str(origem), "-frames:v", "1",
-                            "-vf", "scale=270:480,format=rgb24", "-f", "rawvideo", "-"], capture_output=True, timeout=120)
-        if len(r.stdout) == 270 * 480 * 3:
-            quadros.append(np.frombuffer(r.stdout, np.uint8).reshape(480, 270, 3))
+                            "-vf", f"scale={W}:{H},format=rgb24", "-f", "rawvideo", "-"], capture_output=True, timeout=120)
+        if len(r.stdout) == W * H * 3:
+            quadros.append(np.frombuffer(r.stdout, np.uint8).reshape(H, W, 3))
     return quadros
 
 
@@ -1031,13 +1035,17 @@ def montar_meme(origem: Path, out_mp4: Path) -> Path:
     import cv2
     from pbminuto.video import audiograma as A
     w0, h0 = _tamanho(origem)
-    q = _quadros_pequenos(origem)
+    q = _quadros_pequenos(origem, 540)          # 540 px de largura: quina redonda sem serrilhado
     mascara = _mascara_borda(q) if len(q) >= 3 else None
     entradas = ["-i", str(origem)]
     pre = []
     if mascara is not None:
-        m = cv2.resize(mascara.astype(np.uint8) * 255, (w0, h0), interpolation=cv2.INTER_NEAREST)
-        m = cv2.dilate(m, np.ones((11, 11), np.uint8))          # pega o serrilhado da quina
+        m = cv2.resize(mascara.astype(np.uint8) * 255, (w0, h0), interpolation=cv2.INTER_LINEAR)
+        m = cv2.GaussianBlur(m, (0, 0), max(1.0, w0 / 360))      # quina suave, sem degraus
+        m = ((m > 110).astype(np.uint8)) * 255
+        k = max(7, round(w0 / 85) // 2 * 2 + 1)                 # engole o filete de cor da quina
+        m = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k)))
+        m = cv2.GaussianBlur(m, (0, 0), 0.8)
         alfa = np.zeros((h0, w0, 4), np.uint8)
         alfa[..., 3] = m
         png_m = out_mp4.with_suffix(".borda.png")
