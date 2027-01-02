@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "18125701249983383": {
-   "ts": 1798216741.0648372,
-   "status": "pulado",
-   "nota": "mesmo fato já postado: Dois homicídios ocorrem em sequência na Grande João Pessoa n"
-  },
-  "18108978974377318": {
-   "ts": 1798216923.8454676,
-   "status": "publicado",
-   "nota": "18001519200107164",
-   "categoria": "cg",
-   "editoria": "POLÍCIA",
-   "story": "18113205704260739"
-  },
   "18137804452681964": {
    "ts": 1798219192.3952696,
    "status": "publicado",
@@ -2365,6 +2352,19 @@
    "ts": 1798882447.8656573,
    "status": "pulado",
    "nota": "mesmo fato já postado: Inmet emite alertas de baixa umidade e chuvas intensas na Pa"
+  },
+  "18086904488455429": {
+   "ts": 1798889088.6782682,
+   "status": "pulado",
+   "nota": "já está no Instagram:  Roubo em residência no bairro São José, em Campina Grande, "
+  },
+  "18384079774300956": {
+   "ts": 1798889559.4324954,
+   "status": "publicado",
+   "nota": "18029743139719252",
+   "categoria": "brasil",
+   "editoria": "POLÍCIA",
+   "alcance": 57
   }
  },
  "tentativas": {
@@ -2670,6 +2670,6 @@
   "18142374904658539": 2
  },
  "refazer": {},
- "aguardando": 1798885139.284176,
+ "aguardando": 1798889563.3099322,
  "ultimo_tipo": "video"
 }
