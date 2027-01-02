@@ -951,36 +951,40 @@ def cortar_topo(origem: Path, pct: float) -> Path:
 
 
 def _faixas_de_texto(quadros) -> tuple:
-    """(y0, y1) em fração da altura do miolo do vídeo, sem as faixas lisas de cima/embaixo onde o meme
-    escreve a frase (fundo claro ou escuro liso, com letras). Faixa = linhas de fundo liso (quase só uma
-    cor) em TODOS os quadros, coladas na borda. Sem faixa, devolve None."""
+    """(y0, y1) em fração da altura: onde o vídeo de verdade começa e termina, sem as bordas lisas de
+    qualquer cor (branca, colorida ou preta) coladas em cima/embaixo, onde o meme escreve a frase.
+    Borda = linhas de fundo liso (quase uma cor só, letras são minoria) e com a mesma cor em TODOS os
+    quadros (o vídeo mexe). Sem borda, devolve None."""
     import numpy as np
-    lisas = []
+    lisas, cores = [], []
     for a in quadros:
-        g = a.mean(axis=2)
-        H, W = g.shape
-        borda = np.median(g, axis=1)                       # cor de fundo da linha
-        dentro = (np.abs(g - borda[:, None]) < 40).mean(axis=1)   # fração do fundo (letras são poucas)
-        lisas.append(((borda > 215) | (borda < 25)) & (dentro > 0.55))
-    f = np.stack(lisas).all(axis=0)          # só o que é liso em todos os quadros (o vídeo mexe)
+        a = a.astype(np.int16)
+        med = np.median(a, axis=1)                                    # (H, 3) cor de fundo da linha
+        dentro = (np.abs(a - med[:, None, :]).max(axis=2) < 40).mean(axis=1)
+        lisas.append(dentro > 0.55)
+        cores.append(med)
+    f = np.stack(lisas).all(axis=0) & (np.stack(cores).std(axis=0).max(axis=1) < 12)
     H = len(f)
-    y0 = 0
-    while y0 < H and f[y0]:
-        y0 += 1
-    y1 = H
-    while y1 > y0 and f[y1 - 1]:
-        y1 -= 1
-    if y0 < H * 0.06 and y1 > H * 0.94:
+    blocos = _blocos(f, juntar=max(3, int(H * 0.08)))   # a frase escrita abre buracos na borda lisa
+    y0, y1 = 0, H
+    for a, b in blocos:
+        if a <= 1:
+            y0 = b
+        if b >= H - 1:
+            y1 = a
+    if y0 < H * 0.03:
+        y0 = 0
+    if y1 > H * 0.97:
+        y1 = H
+    if y0 == 0 and y1 == H:
         return None
-    if (y1 - y0) < H * 0.3:                   # sobrou pouco: deve ser engano, não corta
+    if (y1 - y0) < H * 0.3:                   # sobrou pouco: deve ser engano, não mexe
         return None
     return y0 / H, y1 / H
 
 
-def cortar_texto(origem: Path) -> Path:
-    """Meme: corta as faixas com frase escrita acima e abaixo do vídeo (texto sobre a própria imagem fica)."""
+def _quadros_pequenos(origem: Path) -> list:
     import numpy as np
-    w0, h0 = _tamanho(origem)
     dur = _duracao(origem) or 10.0
     quadros = []
     for f in (0.1, 0.3, 0.5, 0.7, 0.9):
@@ -988,6 +992,39 @@ def cortar_texto(origem: Path) -> Path:
                             "-vf", "scale=270:480,format=rgb24", "-f", "rawvideo", "-"], capture_output=True, timeout=120)
         if len(r.stdout) == 270 * 480 * 3:
             quadros.append(np.frombuffer(r.stdout, np.uint8).reshape(480, 270, 3))
+    return quadros
+
+
+def montar_meme(origem: Path, out_mp4: Path) -> Path:
+    """Meme (pedido do Arthur, 02/01/2027): mantém o vídeo como está, pinta de PRETO só as bordas
+    lisas (onde fica a frase escrita), centraliza no 9:16 e põe a logo do PB Minuto no canto."""
+    from pbminuto.video import audiograma as A
+    w0, h0 = _tamanho(origem)
+    q = _quadros_pequenos(origem)
+    achou = _faixas_de_texto(q) if len(q) >= 3 else None
+    caixas_pretas = []
+    if achou:
+        y0, y1 = int(achou[0] * h0) // 2 * 2, int(achou[1] * h0) // 2 * 2
+        if y0 > 0:
+            caixas_pretas.append(f"drawbox=x=0:y=0:w={w0}:h={y0}:color=black:t=fill")
+        if y1 < h0:
+            caixas_pretas.append(f"drawbox=x=0:y={y1}:w={w0}:h={h0 - y1}:color=black:t=fill")
+        print(f"[parceiro] meme: bordas pintadas de preto (vídeo entre {y0} e {y1} de {h0})")
+    else:
+        print("[parceiro] meme: não achei borda lisa, mantenho o vídeo como está")
+    png = out_mp4.with_suffix(".logo.png")
+    camada = A._bloco_logo(Image.new("RGBA", (A.VW, A.VH), (0, 0, 0, 0)))
+    camada.save(png)
+    pre = ",".join(caixas_pretas + [f"scale={A.VW}:{A.VH}:force_original_aspect_ratio=decrease",
+                                    f"pad={A.VW}:{A.VH}:(ow-iw)/2:(oh-ih)/2:black", "setsar=1"])
+    filtro = f"[0:v]{pre}[b];[b][1:v]overlay=0:0:format=auto,format=yuv420p[saida]"
+    return _rodar_ffmpeg(origem, png, filtro, out_mp4)
+
+
+def cortar_texto(origem: Path) -> Path:
+    """Meme: corta as faixas com frase escrita acima e abaixo do vídeo (texto sobre a própria imagem fica)."""
+    w0, h0 = _tamanho(origem)
+    quadros = _quadros_pequenos(origem)
     achou = _faixas_de_texto(quadros) if len(quadros) >= 3 else None
     if not achou:
         print("[parceiro] texto: não achei faixa de frase, uso o vídeo inteiro")
@@ -1209,9 +1246,9 @@ def montar(origem: Path, card: dict, out_mp4: Path, grade: bool = False, faixa: 
            texto: bool = False) -> Path:
     from pbminuto.video import audiograma as A
     from pbminuto.arte import layout as L
+    if texto:            # meme: bordas lisas em preto + logo do PB Minuto, sem manchete por cima
+        return montar_meme(origem, out_mp4)
     png = etiqueta(card, out_mp4.with_suffix(".etiqueta.png"), barra=barra)
-    if texto:            # meme: tira as faixas de frase antes de tudo
-        origem = cortar_texto(origem)
     if faixa:            # primeiro corta a faixa (ela também é fixa e entraria na máscara do logo)
         origem = cortar_faixa(origem)
     if marca:
