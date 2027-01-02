@@ -60,8 +60,8 @@ LISTA_PADRAO = ("jornaldapb|2026-11-20T03:00:00+0000; "
                 "noticiacertapb|2026-11-21T03:00:00+0000|imagem|carrossel|faixa=vermelha|topo=15; "
                 # 01/01/2027: entrou PAUSADO até o teste/OK do Arthur (tipo de post e moldura ainda a confirmar)
                 "hojepelomundo|2027-01-01T15:30:00+0000|pausado; "
-                # 02/01/2027: memes (autorização informada pelo Arthur); corta as faixas de frase; PAUSADO até a prévia
-                "memesbrasil|2027-01-02T10:00:00+0000|texto")
+                # 02/01/2027: memes (autorização escrita do perfil, informada pelo Arthur); texto novo no nosso padrão
+                "memesbrasil|2027-01-01T12:00:00+0000|texto")
 MODO = config.env("PARCEIRO_MODO", "auto")            # auto = publica direto (pedido do Arthur); review = fila
 JANELA_HORAS = int(config.env("PARCEIRO_JANELA_HORAS", "48"))   # vídeo mais velho que isso é ignorado
 # Só Reels NOVOS (pedido do Arthur): nada publicado antes deste momento entra, mesmo dentro da janela.
